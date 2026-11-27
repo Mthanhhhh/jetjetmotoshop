@@ -1,0 +1,167 @@
+{
+  "sku": "CAT-MLM-11107",
+  "name": "POWELLDD SHINE",
+  "colors": [
+    {
+      "code": "shine-cam",
+      "name": "Shine: Cam",
+      "oldImage": "/catalog/cat-mlm-11107/9ca304a27a5bfa8b77.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://i.etsystatic.com/26136948/r/il/4959a8/7636651638/il_fullxfull.7636651638_2ka0.jpg",
+          "localPath": "/catalog/cat-mlm-11107/285f8958bbc0754f5b.jpg",
+          "detectedText": "POWELL.",
+          "dealerMarkDetected": false,
+          "score": 0.3496,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://cdn.shoppub.io/cdn-cgi/image/w%3D1000%2Ch%3D1000%2Cq%3D80%2Cf%3Dauto/useshelter/media/uploads/produtos/foto/ytjpwgtk/tenis-feminino-glow-deluxe-white-03.jpg",
+          "sourceUrl": "https://www.useshelter.com.br/produto/tenis-feminino-glow-deluxe-white/",
+          "localPath": "/catalog/cat-mlm-11107/c90fc870c7553f7d86.jpg",
+          "detectedText": "POWER POWER GRAND SNEAKEA",
+          "dealerMarkDetected": false,
+          "score": 0.2347,
+          "matchingFeatures": 2
+        },
+        {
+          "imageUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-7r98s-lqt643eniswo5a",
+          "localPath": "/catalog/cat-mlm-11107/b812a960833f0dbfc4.jpg",
+          "detectedText": "MOTIV. POWER GEL SHINE Ultra High Luster Polishing Compound 5500 GRIT RATING 16FIl.Oz.(473mL)",
+          "dealerMarkDetected": false,
+          "score": 0.1968,
+          "matchingFeatures": 4
+        }
+      ]
+    },
+    {
+      "code": "shine-den",
+      "name": "Shine: Đen",
+      "oldImage": "/catalog/cat-mlm-11107/2ab29596f4d5dbe5f3.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.shoppub.io/cdn-cgi/image/w%3D1000%2Ch%3D1000%2Cq%3D80%2Cf%3Dauto/useshelter/media/uploads/produtos/foto/ytjpwgtk/tenis-feminino-glow-deluxe-white-03.jpg",
+          "sourceUrl": "https://www.useshelter.com.br/produto/tenis-feminino-glow-deluxe-white/",
+          "localPath": "/catalog/cat-mlm-11107/c90fc870c7553f7d86.jpg",
+          "detectedText": "POWER POWER GRAND SNEAKEA",
+          "dealerMarkDetected": false,
+          "score": 0.3732,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://images.tcdn.com.br/img/img_prod/1241933/tenis_tesla_shine_black_reflect_301_6_5ee3aec5cc2870db2fe313084c7ef527.jpg",
+          "localPath": "/catalog/cat-mlm-11107/5f7a9e4a4f11932d0f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3327,
+          "matchingFeatures": 15
+        },
+        {
+          "imageUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-7r98s-lqt643eniswo5a",
+          "localPath": "/catalog/cat-mlm-11107/b812a960833f0dbfc4.jpg",
+          "detectedText": "MOTIV. POWER GEL SHINE Ultra High Luster Polishing Compound 5500 GRIT RATING 16FIl.Oz.(473mL)",
+          "dealerMarkDetected": false,
+          "score": 0.2557,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "shine-trang",
+      "name": "Shine: Trắng",
+      "oldImage": "/catalog/cat-mlm-11107/c4797ec63778a33138.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.shoppub.io/cdn-cgi/image/w%3D1000%2Ch%3D1000%2Cq%3D80%2Cf%3Dauto/useshelter/media/uploads/produtos/foto/ytjpwgtk/tenis-feminino-glow-deluxe-white-03.jpg",
+          "sourceUrl": "https://www.useshelter.com.br/produto/tenis-feminino-glow-deluxe-white/",
+          "localPath": "/catalog/cat-mlm-11107/c90fc870c7553f7d86.jpg",
+          "detectedText": "POWER POWER GRAND SNEAKEA",
+          "dealerMarkDetected": false,
+          "score": 0.3581,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://images.tcdn.com.br/img/img_prod/1241933/tenis_tesla_shine_black_reflect_301_6_5ee3aec5cc2870db2fe313084c7ef527.jpg",
+          "localPath": "/catalog/cat-mlm-11107/5f7a9e4a4f11932d0f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3243,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://i.etsystatic.com/26136948/r/il/4959a8/7636651638/il_fullxfull.7636651638_2ka0.jpg",
+          "localPath": "/catalog/cat-mlm-11107/285f8958bbc0754f5b.jpg",
+          "detectedText": "POWELL.",
+          "dealerMarkDetected": false,
+          "score": 0.2587,
+          "matchingFeatures": 9
+        }
+      ]
+    },
+    {
+      "code": "shine-xanh-la",
+      "name": "Shine: Xanh lá",
+      "oldImage": "/catalog/cat-mlm-11107/658c4526ddce90639c.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.shoppub.io/cdn-cgi/image/w%3D1000%2Ch%3D1000%2Cq%3D80%2Cf%3Dauto/useshelter/media/uploads/produtos/foto/ytjpwgtk/tenis-feminino-glow-deluxe-white-03.jpg",
+          "sourceUrl": "https://www.useshelter.com.br/produto/tenis-feminino-glow-deluxe-white/",
+          "localPath": "/catalog/cat-mlm-11107/c90fc870c7553f7d86.jpg",
+          "detectedText": "POWER POWER GRAND SNEAKEA",
+          "dealerMarkDetected": false,
+          "score": 0.3514,
+          "matchingFeatures": 5
+        },
+        {
+          "imageUrl": "https://images.tcdn.com.br/img/img_prod/1241933/tenis_tesla_shine_black_reflect_301_6_5ee3aec5cc2870db2fe313084c7ef527.jpg",
+          "localPath": "/catalog/cat-mlm-11107/5f7a9e4a4f11932d0f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3299,
+          "matchingFeatures": 13
+        },
+        {
+          "imageUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-7r98s-lqt643eniswo5a",
+          "localPath": "/catalog/cat-mlm-11107/b812a960833f0dbfc4.jpg",
+          "detectedText": "MOTIV. POWER GEL SHINE Ultra High Luster Polishing Compound 5500 GRIT RATING 16FIl.Oz.(473mL)",
+          "dealerMarkDetected": false,
+          "score": 0.2531,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "shine-tim",
+      "name": "Shine: Tím",
+      "oldImage": "/catalog/cat-mlm-11107/a4b3209fd4a5763a71.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.shoppub.io/cdn-cgi/image/w%3D1000%2Ch%3D1000%2Cq%3D80%2Cf%3Dauto/useshelter/media/uploads/produtos/foto/ytjpwgtk/tenis-feminino-glow-deluxe-white-03.jpg",
+          "sourceUrl": "https://www.useshelter.com.br/produto/tenis-feminino-glow-deluxe-white/",
+          "localPath": "/catalog/cat-mlm-11107/c90fc870c7553f7d86.jpg",
+          "detectedText": "POWER POWER GRAND SNEAKEA",
+          "dealerMarkDetected": false,
+          "score": 0.366,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://images.tcdn.com.br/img/img_prod/1241933/tenis_tesla_shine_black_reflect_301_6_5ee3aec5cc2870db2fe313084c7ef527.jpg",
+          "localPath": "/catalog/cat-mlm-11107/5f7a9e4a4f11932d0f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3133,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-7r98s-lqt643eniswo5a",
+          "localPath": "/catalog/cat-mlm-11107/b812a960833f0dbfc4.jpg",
+          "detectedText": "MOTIV. POWER GEL SHINE Ultra High Luster Polishing Compound 5500 GRIT RATING 16FIl.Oz.(473mL)",
+          "dealerMarkDetected": false,
+          "score": 0.2596,
+          "matchingFeatures": 6
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

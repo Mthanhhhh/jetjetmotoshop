@@ -1,0 +1,143 @@
+{
+  "sku": "CAT-MLM-2289",
+  "name": "SUZUKI IMPULSE 125 FI",
+  "colors": [
+    {
+      "code": "den-mo",
+      "name": "Đen mờ",
+      "oldImage": "/catalog/cat-mlm-2289/c2190a355535adbd7e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.hungson.com.vn/datafiles/29677/upload/files/SUZUKI%20IMPULSE%20125%20FI%20/impulse-trang-nau-bac.png",
+          "sourceUrl": "https://www.hungson.com.vn/impulse-125-fi-gia",
+          "localPath": "/catalog/cat-mlm-2289/83c2de8e106cf248e5.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9892,
+          "matchingFeatures": 521
+        },
+        {
+          "imageUrl": "https://img.otofun.net/upload/v7/images/7830/7830539-f7441cc48c64aa0967374c2efbdc4868.jpg",
+          "sourceUrl": "https://www.otofun.net/threads/em-tim-suzuki-impulse.1900199/",
+          "localPath": "/catalog/cat-mlm-2289/21dc1b549ba6136a19.jpg",
+          "detectedText": "TRANG CHU / SANPHAM / XEMAY / XE TAY GA Impulse125Fl",
+          "dealerMarkDetected": false,
+          "score": 0.5751,
+          "matchingFeatures": 52
+        },
+        {
+          "imageUrl": "https://inoxxe.vn/storage/images/hinhdaidien/Suzuki%20Impulse.png",
+          "sourceUrl": "https://inoxxe.vn/suzuki-ra-mat-mau-xe-moi-mang-ten-impulse.html",
+          "localPath": "/catalog/cat-mlm-2289/eb2a92fea45a196772.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4967,
+          "matchingFeatures": 78
+        }
+      ]
+    },
+    {
+      "code": "den-mo-xam",
+      "name": "Đen mờ xám",
+      "oldImage": "/catalog/cat-mlm-2289/c2190a355535adbd7e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.hungson.com.vn/datafiles/29677/upload/files/SUZUKI%20IMPULSE%20125%20FI%20/impulse-trang-nau-bac.png",
+          "sourceUrl": "https://www.hungson.com.vn/impulse-125-fi-gia",
+          "localPath": "/catalog/cat-mlm-2289/83c2de8e106cf248e5.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9892,
+          "matchingFeatures": 521
+        },
+        {
+          "imageUrl": "https://img.otofun.net/upload/v7/images/7830/7830539-f7441cc48c64aa0967374c2efbdc4868.jpg",
+          "sourceUrl": "https://www.otofun.net/threads/em-tim-suzuki-impulse.1900199/",
+          "localPath": "/catalog/cat-mlm-2289/21dc1b549ba6136a19.jpg",
+          "detectedText": "TRANG CHU / SANPHAM / XEMAY / XE TAY GA Impulse125Fl",
+          "dealerMarkDetected": false,
+          "score": 0.5751,
+          "matchingFeatures": 52
+        },
+        {
+          "imageUrl": "https://inoxxe.vn/storage/images/hinhdaidien/Suzuki%20Impulse.png",
+          "sourceUrl": "https://inoxxe.vn/suzuki-ra-mat-mau-xe-moi-mang-ten-impulse.html",
+          "localPath": "/catalog/cat-mlm-2289/eb2a92fea45a196772.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4967,
+          "matchingFeatures": 78
+        }
+      ]
+    },
+    {
+      "code": "trang-nau-bac",
+      "name": "Trắng nâu bạc",
+      "oldImage": "/catalog/cat-mlm-2289/c2190a355535adbd7e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.hungson.com.vn/datafiles/29677/upload/files/SUZUKI%20IMPULSE%20125%20FI%20/impulse-trang-nau-bac.png",
+          "sourceUrl": "https://www.hungson.com.vn/impulse-125-fi-gia",
+          "localPath": "/catalog/cat-mlm-2289/83c2de8e106cf248e5.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9892,
+          "matchingFeatures": 521
+        },
+        {
+          "imageUrl": "https://img.otofun.net/upload/v7/images/7830/7830539-f7441cc48c64aa0967374c2efbdc4868.jpg",
+          "sourceUrl": "https://www.otofun.net/threads/em-tim-suzuki-impulse.1900199/",
+          "localPath": "/catalog/cat-mlm-2289/21dc1b549ba6136a19.jpg",
+          "detectedText": "TRANG CHU / SANPHAM / XEMAY / XE TAY GA Impulse125Fl",
+          "dealerMarkDetected": false,
+          "score": 0.5751,
+          "matchingFeatures": 52
+        },
+        {
+          "imageUrl": "https://inoxxe.vn/storage/images/hinhdaidien/Suzuki%20Impulse.png",
+          "sourceUrl": "https://inoxxe.vn/suzuki-ra-mat-mau-xe-moi-mang-ten-impulse.html",
+          "localPath": "/catalog/cat-mlm-2289/eb2a92fea45a196772.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4967,
+          "matchingFeatures": 78
+        }
+      ]
+    },
+    {
+      "code": "xanh-do",
+      "name": "Xanh đỏ",
+      "oldImage": "/catalog/cat-mlm-2289/c2190a355535adbd7e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.hungson.com.vn/datafiles/29677/upload/files/SUZUKI%20IMPULSE%20125%20FI%20/impulse-trang-nau-bac.png",
+          "sourceUrl": "https://www.hungson.com.vn/impulse-125-fi-gia",
+          "localPath": "/catalog/cat-mlm-2289/83c2de8e106cf248e5.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9892,
+          "matchingFeatures": 521
+        },
+        {
+          "imageUrl": "https://img.otofun.net/upload/v7/images/7830/7830539-f7441cc48c64aa0967374c2efbdc4868.jpg",
+          "sourceUrl": "https://www.otofun.net/threads/em-tim-suzuki-impulse.1900199/",
+          "localPath": "/catalog/cat-mlm-2289/21dc1b549ba6136a19.jpg",
+          "detectedText": "TRANG CHU / SANPHAM / XEMAY / XE TAY GA Impulse125Fl",
+          "dealerMarkDetected": false,
+          "score": 0.5751,
+          "matchingFeatures": 52
+        },
+        {
+          "imageUrl": "https://inoxxe.vn/storage/images/hinhdaidien/Suzuki%20Impulse.png",
+          "sourceUrl": "https://inoxxe.vn/suzuki-ra-mat-mau-xe-moi-mang-ten-impulse.html",
+          "localPath": "/catalog/cat-mlm-2289/eb2a92fea45a196772.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4967,
+          "matchingFeatures": 78
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

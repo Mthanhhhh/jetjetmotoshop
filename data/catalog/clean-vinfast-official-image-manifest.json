@@ -1,0 +1,168 @@
+[
+  {
+    "productSku": "CAT-MLM-11047",
+    "role": "clean-manufacturer-color:Xanh cẩm thạch",
+    "sourceUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/rasad/hinh-anh-vinfast-rasad-color-xanh-cam-thach-hq-20261118.webp",
+    "localPath": "/catalog/cat-mlm-11047/b994c5f2a82af5e0bb.webp",
+    "width": 1840,
+    "height": 1035,
+    "bytes": 258770,
+    "sha256": "b994c5f2a82af5e0bb73f3cb003263671975abe193fa74a79d88a7342ad5f1fe"
+  },
+  {
+    "productSku": "CAT-MLM-11047",
+    "role": "clean-manufacturer-color:Nâu Titanium",
+    "sourceUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/rasad/hinh-anh-vinfast-rasad-color-nau-titanium-hq-20261118.webp",
+    "localPath": "/catalog/cat-mlm-11047/a121835c3d5caf0aa2.webp",
+    "width": 1840,
+    "height": 1035,
+    "bytes": 263110,
+    "sha256": "a121835c3d5caf0aa2c1cd7d3d67fbc45c01210e05029ed534ca0e8cf0a983cd"
+  },
+  {
+    "productSku": "CAT-MLM-11047",
+    "role": "clean-manufacturer-color:Đen bóng",
+    "sourceUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/rasad/hinh-anh-vinfast-rasad-color-den-bong-hq-20261118.webp",
+    "localPath": "/catalog/cat-mlm-11047/f37403119d9a8db633.webp",
+    "width": 1840,
+    "height": 1035,
+    "bytes": 246270,
+    "sha256": "f37403119d9a8db633442aa3cf6a7bf280e334af3c320a177a92f0275cc11f17"
+  },
+  {
+    "productSku": "CAT-MLM-11047",
+    "role": "clean-manufacturer-color:Trắng sữa",
+    "sourceUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/rasad/hinh-anh-vinfast-rasad-color-trang-sua-hq-20261118.webp",
+    "localPath": "/catalog/cat-mlm-11047/edcb7dd6fbb191951d.webp",
+    "width": 1840,
+    "height": 1035,
+    "bytes": 255562,
+    "sha256": "edcb7dd6fbb191951db003259f48102e35512d705bbcb60455271780eae0d676"
+  },
+  {
+    "productSku": "CAT-MLM-11025",
+    "role": "clean-manufacturer-color:Đen bóng",
+    "sourceUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-den-bong-v3.webp",
+    "localPath": "/catalog/cat-mlm-11025/5276cea93226d4772b.webp",
+    "width": 587,
+    "height": 330,
+    "bytes": 37842,
+    "sha256": "5276cea93226d4772bbf443bd72d63a259ac1da17bafae85ed1b5397e47f0f1b",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-11025",
+    "role": "clean-manufacturer-color:Nâu Titanium",
+    "sourceUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-nau-titanium-v3.webp",
+    "localPath": "/catalog/cat-mlm-11025/c9dfe51fab47c3b27a.webp",
+    "width": 587,
+    "height": 330,
+    "bytes": 37084,
+    "sha256": "c9dfe51fab47c3b27ae44c3296a5cbeb8a3cb2444d0807ea8204db95fe79b2a1",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-11025",
+    "role": "clean-manufacturer-color:Đỏ tươi",
+    "sourceUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-do-tuoi-v3.webp",
+    "localPath": "/catalog/cat-mlm-11025/8b697fb002bcbf3fca.webp",
+    "width": 587,
+    "height": 330,
+    "bytes": 38528,
+    "sha256": "8b697fb002bcbf3fca7e98b7bfecf6d987a06faa1cc4e8526012773cf8bf1765",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-11025",
+    "role": "clean-manufacturer-color:Trắng sữa",
+    "sourceUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-trang-sua-v3.webp",
+    "localPath": "/catalog/cat-mlm-11025/a325a5fb3404ef8a9a.webp",
+    "width": 587,
+    "height": 330,
+    "bytes": 37806,
+    "sha256": "a325a5fb3404ef8a9a9611bb9e22dcbabeb32e45b06d22a4fd2e7d1e1e882392",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-11025",
+    "role": "clean-manufacturer-color:Xanh cẩm thạch",
+    "sourceUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-xanh-cam-thach-v3.webp",
+    "localPath": "/catalog/cat-mlm-11025/9df88e50c2464ff789.webp",
+    "width": 587,
+    "height": 330,
+    "bytes": 37462,
+    "sha256": "9df88e50c2464ff789a02ac147175e8904ac1b98331cece06ed25149b8aaa9b9",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-11025",
+    "role": "clean-manufacturer-color:Xám xi măng",
+    "sourceUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-xam-xi-mang-v3.webp",
+    "localPath": "/catalog/cat-mlm-11025/604f23b8fee26a35d6.webp",
+    "width": 587,
+    "height": 330,
+    "bytes": 37768,
+    "sha256": "604f23b8fee26a35d6f47e90930e90cfbc09c20bd39ef2900f785a8a4abac133",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-10767",
+    "role": "clean-manufacturer-color:Xanh rêu",
+    "sourceUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/hinh-anh-vinfast-evo-grand-ii-mau-xanh-la-mobile.webp",
+    "localPath": "/catalog/cat-mlm-10767/78a4619ab8982650d6.webp",
+    "width": 1074,
+    "height": 1074,
+    "bytes": 98528,
+    "sha256": "78a4619ab8982650d667a080953545603fca8f06de24121501148e3ac6fd2ecf"
+  },
+  {
+    "productSku": "CAT-MLM-10767",
+    "role": "clean-manufacturer-color:Đỏ tươi",
+    "sourceUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/hinh-anh-vinfast-evo-grand-ii-mau-do-mobile.webp",
+    "localPath": "/catalog/cat-mlm-10767/6d0c3f0322883686f1.webp",
+    "width": 1074,
+    "height": 1074,
+    "bytes": 124260,
+    "sha256": "6d0c3f0322883686f108827a0f550884c59003ec44d1a6bed7b6786a047c99c6"
+  },
+  {
+    "productSku": "CAT-MLM-10767",
+    "role": "clean-manufacturer-color:Trắng ngọc trai",
+    "sourceUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/hinh-anh-vinfast-evo-grand-ii-mau-trang-mobile.webp",
+    "localPath": "/catalog/cat-mlm-10767/9d2a9fe34aec58690e.webp",
+    "width": 1074,
+    "height": 1074,
+    "bytes": 127120,
+    "sha256": "9d2a9fe34aec58690ee3bb94e8cc0a8bda90c889c0c4cc3c22d26220966208f1"
+  },
+  {
+    "productSku": "CAT-MLM-10773",
+    "role": "clean-manufacturer-color:Xanh oliu",
+    "sourceUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-premia/hinh-anh-vinfast-evo-grand-premia-mau-xanh-mint-mobile.webp",
+    "localPath": "/catalog/cat-mlm-10773/180a5d7005cd43f6ad.webp",
+    "width": 1074,
+    "height": 1074,
+    "bytes": 104394,
+    "sha256": "180a5d7005cd43f6ada680e7d5596ea694c5e2423ea1a7681e7df9173ba13244"
+  },
+  {
+    "productSku": "CAT-MLM-10773",
+    "role": "clean-manufacturer-color:Nâu Titanium",
+    "sourceUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-premia/hinh-anh-vinfast-evo-grand-premia-mau-nau-mobile.webp",
+    "localPath": "/catalog/cat-mlm-10773/5e3ca961abf58bfba0.webp",
+    "width": 1074,
+    "height": 1074,
+    "bytes": 107166,
+    "sha256": "5e3ca961abf58bfba0663bde924d5f050205ef664e9858e1ccf4bf152e51a4e9"
+  },
+  {
+    "productSku": "CAT-MLM-10773",
+    "role": "clean-manufacturer-color:Đen bóng mới",
+    "sourceUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-premia/hinh-anh-vinfast-evo-grand-premia-mau-den-mobile.webp",
+    "localPath": "/catalog/cat-mlm-10773/ed8093e652838da2ac.webp",
+    "width": 1074,
+    "height": 1074,
+    "bytes": 104902,
+    "sha256": "ed8093e652838da2ac79333b44b0c50bdf1e2351fcfa23544fd4a30354142125"
+  }
+]

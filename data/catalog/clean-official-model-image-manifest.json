@@ -1,0 +1,1323 @@
+[
+  {
+    "productSku": "CAT-MLM-10551",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://dibao.com.vn/filemanager/photos/1/tesla-x-50cc/tesla-x-0017-2.png",
+    "localPath": "/catalog/cat-mlm-10551/e8c94faf2ab90cb650.png",
+    "width": 1080,
+    "height": 720,
+    "bytes": 315819,
+    "sha256": "e8c94faf2ab90cb6509880332725e1f824d44f4327ac5849ecb22bb83cc304ef"
+  },
+  {
+    "productSku": "CAT-MLM-11079",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://xedienpowelldd.com/wp-content/uploads/2026/05/10.png",
+    "localPath": "/catalog/cat-mlm-11079/5a7ed97d1d112bfe55.png",
+    "width": 1800,
+    "height": 1080,
+    "bytes": 226119,
+    "sha256": "5a7ed97d1d112bfe5526a11f39cf79ba600610e5f13bb50fcc76900b1a20f8aa"
+  },
+  {
+    "productSku": "CAT-MLM-11107",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://xedienpowelldd.com/wp-content/uploads/2025/08/Shine-hong-trang.png",
+    "localPath": "/catalog/cat-mlm-11107/c3185f37aeea855ff1.png",
+    "width": 1750,
+    "height": 1050,
+    "bytes": 850678,
+    "sha256": "c3185f37aeea855ff143d653bbc1a6295d9cf7bdf2fb73b2a1a016b485a39169"
+  },
+  {
+    "productSku": "CAT-MLM-10551",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://dibao.com.vn/filemanager/photos/1/tesla-x-50cc/tesla-x-0023.png",
+    "localPath": "/catalog/cat-mlm-10551/a0be7e7a2aa9ce07f6.png",
+    "width": 1080,
+    "height": 720,
+    "bytes": 305483,
+    "sha256": "a0be7e7a2aa9ce07f6652c5c975c97286077816e3f08446696e9964bc1cd7c3a"
+  },
+  {
+    "productSku": "CAT-MLM-11079",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://xedienpowelldd.com/wp-content/uploads/2026/05/12.png",
+    "localPath": "/catalog/cat-mlm-11079/113289efd70f9419b1.png",
+    "width": 1800,
+    "height": 1080,
+    "bytes": 222187,
+    "sha256": "113289efd70f9419b1dd8b81026deebad467a40ce7af57b2fc26f606bf952344"
+  },
+  {
+    "productSku": "CAT-MLM-11107",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://xedienpowelldd.com/wp-content/uploads/2025/08/Shien-den.png",
+    "localPath": "/catalog/cat-mlm-11107/af840a189a2c198d1d.png",
+    "width": 1750,
+    "height": 1050,
+    "bytes": 777662,
+    "sha256": "af840a189a2c198d1dd0a0ac5d6e30ed630ec5a6588e15f31631245951bb10f7"
+  },
+  {
+    "productSku": "CAT-MLM-11079",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://xedienpowelldd.com/wp-content/uploads/2026/05/11.png",
+    "localPath": "/catalog/cat-mlm-11079/a126dcc204fa24e906.png",
+    "width": 1800,
+    "height": 1080,
+    "bytes": 252394,
+    "sha256": "a126dcc204fa24e90619d92ae417df163c96086c646a54dc9fcdf62950d59698"
+  },
+  {
+    "productSku": "CAT-MLM-10551",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://dibao.com.vn/filemanager/photos/1/tesla-x-50cc/tesla-x-0033.png",
+    "localPath": "/catalog/cat-mlm-10551/f8ee33d38504ff1ea1.png",
+    "width": 1080,
+    "height": 720,
+    "bytes": 267357,
+    "sha256": "f8ee33d38504ff1ea14a37a703c1a7ce67c38ae3fd6a29e57c81f344caecfc21"
+  },
+  {
+    "productSku": "CAT-MLM-11107",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://xedienpowelldd.com/wp-content/uploads/2025/08/Shine-tim-hong.png",
+    "localPath": "/catalog/cat-mlm-11107/52619d45fa5d4d424c.png",
+    "width": 1750,
+    "height": 1050,
+    "bytes": 915699,
+    "sha256": "52619d45fa5d4d424c155138a9b1994ca9e367a0bb0f7855ddab22d1424da9a2"
+  },
+  {
+    "productSku": "CAT-MLM-10551",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://dibao.com.vn/filemanager/photos/1/tesla-x-50cc/tesla-x-0035.png",
+    "localPath": "/catalog/cat-mlm-10551/ed04197eb1290c4135.png",
+    "width": 1080,
+    "height": 720,
+    "bytes": 262695,
+    "sha256": "ed04197eb1290c4135d6fe80bb7fc0a9f0259719ed8617fe8acea4a2d0a209f5"
+  },
+  {
+    "productSku": "CAT-MLM-11107",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://xedienpowelldd.com/wp-content/uploads/2025/08/Shine-Cam-do.png",
+    "localPath": "/catalog/cat-mlm-11107/b92ffde6f16741cfd0.png",
+    "width": 1750,
+    "height": 1050,
+    "bytes": 841222,
+    "sha256": "b92ffde6f16741cfd09bee9cc2b740e904122715fbcf0d850b2a0f3002f710a4"
+  },
+  {
+    "productSku": "CAT-MLM-11143",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://xedienpowelldd.com/wp-content/uploads/2026/07/Shine-Pro-mau-kem-sunset.png",
+    "localPath": "/catalog/cat-mlm-11143/9bf802398ef7c3223b.png",
+    "width": 1350,
+    "height": 810,
+    "bytes": 407157,
+    "sha256": "9bf802398ef7c3223bcd927e7e48fa5d89b862690d67558101496273d663d5a2"
+  },
+  {
+    "productSku": "CAT-MLM-10551",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://dibao.com.vn/filemanager/photos/1/tesla-x-50cc/tesla-x-0056.png",
+    "localPath": "/catalog/cat-mlm-10551/7fcb01478c38856ec0.png",
+    "width": 1080,
+    "height": 720,
+    "bytes": 304628,
+    "sha256": "7fcb01478c38856ec0fbbd792930b9a7b94b53cbaab2dae9514a0a852c3c0ab4"
+  },
+  {
+    "productSku": "CAT-MLM-11107",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://xedienpowelldd.com/wp-content/uploads/2025/08/Shine-xanh-nhat.png",
+    "localPath": "/catalog/cat-mlm-11107/34c676f1535f548d4b.png",
+    "width": 1750,
+    "height": 1050,
+    "bytes": 844524,
+    "sha256": "34c676f1535f548d4b91ce68882858829d27d42aba9c13fbc0585dcead223b9b"
+  },
+  {
+    "productSku": "CAT-MLM-11143",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://xedienpowelldd.com/wp-content/uploads/2026/07/Shine-Pro-mau-hong-blush.png",
+    "localPath": "/catalog/cat-mlm-11143/0e528f1d05cb095a53.png",
+    "width": 1350,
+    "height": 810,
+    "bytes": 433732,
+    "sha256": "0e528f1d05cb095a531d24e136ddbb5cbe11fb0ed95572510f15496d63e6c954"
+  },
+  {
+    "productSku": "CAT-MLM-10551",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://dibao.com.vn/filemanager/photos/1/tesla-x-50cc/tesla-x-bl0105.png",
+    "localPath": "/catalog/cat-mlm-10551/af9fe9f6a54257e938.png",
+    "width": 1080,
+    "height": 720,
+    "bytes": 320668,
+    "sha256": "af9fe9f6a54257e938a1fdd34276c96f5387791a825f8aee705b9f858d8ad6f8"
+  },
+  {
+    "productSku": "CAT-MLM-11143",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://xedienpowelldd.com/wp-content/uploads/2026/07/Shine-Pro-mau-trang-pearl.png",
+    "localPath": "/catalog/cat-mlm-11143/639e89c2ceabb2ae17.png",
+    "width": 1350,
+    "height": 810,
+    "bytes": 404261,
+    "sha256": "639e89c2ceabb2ae1761303666967002ad43103cce5568cc6db10b3833ccd64d"
+  },
+  {
+    "productSku": "CAT-MLM-11143",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://xedienpowelldd.com/wp-content/uploads/2026/07/Shine-Pro-mau-xam-titan.png",
+    "localPath": "/catalog/cat-mlm-11143/f1bbc58a95c93aff25.png",
+    "width": 1350,
+    "height": 810,
+    "bytes": 416617,
+    "sha256": "f1bbc58a95c93aff2549145214357402696832bd9622bd652ce4ca633488a7cc"
+  },
+  {
+    "productSku": "CAT-MLM-11143",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://xedienpowelldd.com/wp-content/uploads/2026/07/Shine-Pro-mau-xam-metallic.png",
+    "localPath": "/catalog/cat-mlm-11143/4185be4233c68f08a5.png",
+    "width": 1350,
+    "height": 810,
+    "bytes": 443230,
+    "sha256": "4185be4233c68f08a577fb5a8985fb7f3277aeaf4246a61cac5f0aa48c6b24d4"
+  },
+  {
+    "productSku": "CAT-MLM-11143",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://xedienpowelldd.com/wp-content/uploads/2026/07/Shine-Pro-mau-den-matte.png",
+    "localPath": "/catalog/cat-mlm-11143/41899a00215ac9b0e9.png",
+    "width": 1350,
+    "height": 810,
+    "bytes": 424313,
+    "sha256": "41899a00215ac9b0e9c55c68c371e1bea041b794c29f5d05d210ed97a6e2800d"
+  },
+  {
+    "productSku": "CAT-MLM-1486",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Vehicles/Details/Non-Premium/Callisto-110/Web/Colours/CALLISTO-MINT-GREEN-2.webp",
+    "localPath": "/catalog/cat-mlm-1486/a15d2107b19fb98925.webp",
+    "width": 952,
+    "height": 650,
+    "bytes": 55150,
+    "sha256": "a15d2107b19fb98925d4a59e8b413b7f366b6ae6cfb01f2ccfb90fabf6100151"
+  },
+  {
+    "productSku": "CAT-MLM-1486",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Vehicles/Details/Non-Premium/Callisto-110/Web/Colours/CALLISTO-90-RIGHT-BANANA-YELLOW.webp",
+    "localPath": "/catalog/cat-mlm-1486/21736a23b36e4cd6f3.webp",
+    "width": 880,
+    "height": 650,
+    "bytes": 58110,
+    "sha256": "21736a23b36e4cd6f3ed82c2e41ffbd75ce1c144927214edb1c7a618b46a7304"
+  },
+  {
+    "productSku": "CAT-MLM-1486",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Vehicles/Details/Non-Premium/Callisto-110/Web/Colours/CALLISTO-90-RIGHT-PINKY-PROMISE.webp",
+    "localPath": "/catalog/cat-mlm-1486/ea041888f0db42fddb.webp",
+    "width": 880,
+    "height": 650,
+    "bytes": 55762,
+    "sha256": "ea041888f0db42fddb523e39c90bbda3746425587580d7ee69a21d3f2662a684"
+  },
+  {
+    "productSku": "CAT-MLM-1486",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Webp-Images/Non-Premium/Callisto-110/Web/Colours/Callisto-110-Red.webp",
+    "localPath": "/catalog/cat-mlm-1486/067d80d85ce35e25cd.webp",
+    "width": 880,
+    "height": 650,
+    "bytes": 51820,
+    "sha256": "067d80d85ce35e25cdeb636a19045fed8ec142d4c0997b63ea37ee09266c78a0"
+  },
+  {
+    "productSku": "CAT-MLM-1486",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Vehicles/Details/Non-Premium/Callisto-110/Web/Colours/CALLISTO-90-RIGHT-OLIVE-GREEN.webp",
+    "localPath": "/catalog/cat-mlm-1486/cabc19e4c1109f7b34.webp",
+    "width": 880,
+    "height": 650,
+    "bytes": 55342,
+    "sha256": "cabc19e4c1109f7b342280615ad273b9a3f39e74a01b2d3688314b3fd48387ec"
+  },
+  {
+    "productSku": "CAT-MLM-1486",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Vehicles/Details/Non-Premium/Callisto-110/Web/Colours/CALLISTO-90-RIGHT-AUTUMN-BROWN.webp",
+    "localPath": "/catalog/cat-mlm-1486/3f6548df13e179ae35.webp",
+    "width": 880,
+    "height": 650,
+    "bytes": 55132,
+    "sha256": "3f6548df13e179ae3587b014600899b28657fedfd5b5ee5bd7d483530bef97ff"
+  },
+  {
+    "productSku": "CAT-MLM-1486",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Vehicles/Details/Non-Premium/Callisto-110/Web/Colours/CALLISTO-90-RIGHT-MYSTERIOUS-BLUE.webp",
+    "localPath": "/catalog/cat-mlm-1486/0bfa93418dd0f75c4b.webp",
+    "width": 880,
+    "height": 650,
+    "bytes": 55840,
+    "sha256": "0bfa93418dd0f75c4b0172353d867c097384212cd97a5f97739b6a6cb41c83de"
+  },
+  {
+    "productSku": "CAT-MLM-1486",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Vehicles/Details/Non-Premium/Callisto-110/Web/Colours/CALLISTO-90-RIGHT-INDIBLUE.webp",
+    "localPath": "/catalog/cat-mlm-1486/f9b480ef96707d3cf0.webp",
+    "width": 880,
+    "height": 650,
+    "bytes": 55696,
+    "sha256": "f9b480ef96707d3cf0d94ed576a8507ca0bf019c521f14febef61708133c386a"
+  },
+  {
+    "productSku": "CAT-MLM-1391",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026080316375451807H45960.png",
+    "localPath": "/catalog/cat-mlm-1391/12f0ef70a791f9e825.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 244545,
+    "sha256": "12f0ef70a791f9e825e070bfceaa763f2684f91a2a80fb73a2a8467cc0f0f242",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-1391",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/202603021616392454D52822.png",
+    "localPath": "/catalog/cat-mlm-1391/dfdc46d3a1fcaa9e44.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 257040,
+    "sha256": "dfdc46d3a1fcaa9e443881205482de0343d923457eb175c3fee78f4004c25537",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-1391",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026012315110540976J2461.png",
+    "localPath": "/catalog/cat-mlm-1391/75cf2e9ff30e1808b3.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 230631,
+    "sha256": "75cf2e9ff30e1808b395779cae54298c91679bc603d919f3420e8b3f64e45cc5",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-1391",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026012315101756736A45457.png",
+    "localPath": "/catalog/cat-mlm-1391/883a0737993907ff92.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 238775,
+    "sha256": "883a0737993907ff920eb0f7796c888b8a3112fda0670757fbc6dcd0a0605df7",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-1391",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/202601231711304860C78501.png",
+    "localPath": "/catalog/cat-mlm-1391/ef284d5c4e50b3a549.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 235576,
+    "sha256": "ef284d5c4e50b3a549aa4a94fd87bbd7c5fda1d001c07c7dd118e36e3c208107",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-1391",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026012315073710159J99507.png",
+    "localPath": "/catalog/cat-mlm-1391/b077a5cba60227d507.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 239848,
+    "sha256": "b077a5cba60227d50757ba67ff7a2cb5e1a4ad4581e000f50efb2ecf88c12445",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-1391",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026012315075513962R64993.png",
+    "localPath": "/catalog/cat-mlm-1391/661141224e5ac6d691.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 245246,
+    "sha256": "661141224e5ac6d691ae1a3aba8441981e7c22cd137e29933c39573e7ebcb65e",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-1391",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/202601231508455255U66303.png",
+    "localPath": "/catalog/cat-mlm-1391/93735c28fea1ab48a9.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 235287,
+    "sha256": "93735c28fea1ab48a9bf49de81b7571e67a496c6dfe8c79e6d10ce10bc90881e",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-1391",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026012317153856719H48710.png",
+    "localPath": "/catalog/cat-mlm-1391/3e881d8c82501ef73a.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 245931,
+    "sha256": "3e881d8c82501ef73a8546c5124cd861524a344d1d879fa365497ba638c09e54",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-1391",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026012315093684262D3348.png",
+    "localPath": "/catalog/cat-mlm-1391/6a18da54bf84e47bcf.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 221325,
+    "sha256": "6a18da54bf84e47bcf2416f10ac996e73109f09f1119586b4a567d1a0f5eb0ef",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-1391",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025062114190814455O18634.png",
+    "localPath": "/catalog/cat-mlm-1391/2b62771d2041b33f82.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 251250,
+    "sha256": "2b62771d2041b33f825008591c35fc86a984e4245aadd5a8607de2eb2add1e65",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-1391",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025062114193117991G63536.png",
+    "localPath": "/catalog/cat-mlm-1391/188bc6c29d099a556e.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 256366,
+    "sha256": "188bc6c29d099a556e1c4759ee7ce3640e9d7ef2b3318257288c8dd46243d7be",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-10743",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://dibao.com.vn/filemanager/photos/1/dibao-tesla-x1/dibao-tesla-x1-1-1.png",
+    "localPath": "/catalog/cat-mlm-10743/a074988802cb0d6dae.png",
+    "width": 800,
+    "height": 500,
+    "bytes": 151572,
+    "sha256": "a074988802cb0d6daeda0d1ea612bee7c06906d9b6af9cf8f065838d86ebb830"
+  },
+  {
+    "productSku": "CAT-MLM-310",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026062207303160354M62891.png",
+    "localPath": "/catalog/cat-mlm-310/69bd84e1fbc2b4db3d.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 257559,
+    "sha256": "69bd84e1fbc2b4db3d1c1f1108157599923da33d577b40d7cfc23e44c11a48c3",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-310",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026012212570650164D72125.png",
+    "localPath": "/catalog/cat-mlm-310/a9c3f5dc2178795052.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 246549,
+    "sha256": "a9c3f5dc217879505236a2b295690bdf1ee57bad7b2d654a73565c8fabbc082b",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-310",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025120815501128784Y48788.png",
+    "localPath": "/catalog/cat-mlm-310/049a2c7fbdb25c0088.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 266551,
+    "sha256": "049a2c7fbdb25c008879115cc730b5dff7e4333f167d00ffcee2b9355661ee48",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-310",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025120815502299713A93187.png",
+    "localPath": "/catalog/cat-mlm-310/ece9eb743d3cd9e874.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 276665,
+    "sha256": "ece9eb743d3cd9e8747864da9615d17f256011da8057ab172fae8d4bd205f74b",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-310",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025120815502963133Z5037.png",
+    "localPath": "/catalog/cat-mlm-310/11a8d6e1cbfdce7275.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 258487,
+    "sha256": "11a8d6e1cbfdce727527e1855644d2210f73466b49b28017a846639e9b7d2872",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-1476",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Vehicles/Details/Non-Premium/Rockz/web/Colours/ROCKZWHITE-BLUE.webp",
+    "localPath": "/catalog/cat-mlm-1476/dee6995c5d476d3459.webp",
+    "width": 880,
+    "height": 650,
+    "bytes": 74548,
+    "sha256": "dee6995c5d476d345912f869758759e7d580e015392c86b377f5bbeb813fe3e4"
+  },
+  {
+    "productSku": "CAT-MLM-1476",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Vehicles/Details/Non-Premium/Rockz/web/Colours/ROCKZ-BLACK-BLUE-.webp",
+    "localPath": "/catalog/cat-mlm-1476/e13529fe6242d409ef.webp",
+    "width": 880,
+    "height": 650,
+    "bytes": 76186,
+    "sha256": "e13529fe6242d409ef9714c369e15e25448629e19ff6b9182caed7e46fe7ab25"
+  },
+  {
+    "productSku": "CAT-MLM-10743",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://dibao.com.vn/filemanager/photos/1/dibao-tesla-x1/dibao-tesla-x1-2-1.png",
+    "localPath": "/catalog/cat-mlm-10743/38467509d4112c3b19.png",
+    "width": 800,
+    "height": 500,
+    "bytes": 148034,
+    "sha256": "38467509d4112c3b19e58095117895ac15b9ea153f6b7e9e146bb99f3c8ba0c1"
+  },
+  {
+    "productSku": "CAT-MLM-1476",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Vehicles/Details/Non-Premium/Rockz/web/Colours/ROCKZ-BLACK-RED-.webp",
+    "localPath": "/catalog/cat-mlm-1476/a0b25f10dbed9d420b.webp",
+    "width": 880,
+    "height": 650,
+    "bytes": 75778,
+    "sha256": "a0b25f10dbed9d420bcd508da9ee9f19dbdd591d7b018ff73da5e1969a9fa7c9"
+  },
+  {
+    "productSku": "CAT-MLM-1476",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Vehicles/Details/Non-Premium/Rockz/web/Colours/ROCKZ-WHITE-RED-.webp",
+    "localPath": "/catalog/cat-mlm-1476/98eaa0e65052071343.webp",
+    "width": 880,
+    "height": 650,
+    "bytes": 76224,
+    "sha256": "98eaa0e65052071343ef405d35626164a1e783f48c56f210669bae309c49e5a9"
+  },
+  {
+    "productSku": "CAT-MLM-1476",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Vehicles/Details/Non-Premium/Rockz/web/Colours/rockz-balck-orange2.webp",
+    "localPath": "/catalog/cat-mlm-1476/7bd12c08b43314da46.webp",
+    "width": 880,
+    "height": 650,
+    "bytes": 61048,
+    "sha256": "7bd12c08b43314da468da81e2a9e82dfe7faf9b366182c7273ee0f14b03f4374"
+  },
+  {
+    "productSku": "CAT-MLM-365",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026012212283641750K65588.png",
+    "localPath": "/catalog/cat-mlm-365/84d8ecb9f3e0fb5bb0.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 275056,
+    "sha256": "84d8ecb9f3e0fb5bb06bd362faa2df35405be9969d1f6211e20b3f97334d01a8",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-365",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025012015091380240D96357.png",
+    "localPath": "/catalog/cat-mlm-365/5393750e4b2917383c.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 276599,
+    "sha256": "5393750e4b2917383c45291c7c6ae8d0af0ac04a6ebb70f007c8df86ba96776b",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-365",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2022122614535230076F30677.png",
+    "localPath": "/catalog/cat-mlm-365/e1b5cb9d77ff7beece.png",
+    "width": 560,
+    "height": 495,
+    "bytes": 98400,
+    "sha256": "e1b5cb9d77ff7beece5ff792694666188a13f33f938adb0d29f7d9ec8270952e",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-365",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025012015100168918C54101.png",
+    "localPath": "/catalog/cat-mlm-365/063ced5ae3e8cd04cb.png",
+    "width": 560,
+    "height": 492,
+    "bytes": 272477,
+    "sha256": "063ced5ae3e8cd04cbc0c3dbc37c3bdf98b08ed2a36d6571c1c07cfcfddfddea",
+    "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+  },
+  {
+    "productSku": "CAT-MLM-10453",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/10/zontes-368d-xanh-den-2.png",
+    "localPath": "/catalog/cat-mlm-10453/75dd63aeb6ea8b39cd.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 199933,
+    "sha256": "75dd63aeb6ea8b39cd9859dc07f04b4b7653c5d5558e9c4b289c81ed339bf003"
+  },
+  {
+    "productSku": "CAT-MLM-10453",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/10/zontes-368d-xanh-den-6.png",
+    "localPath": "/catalog/cat-mlm-10453/b84145bd39240f9724.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 529742,
+    "sha256": "b84145bd39240f97242d815b7a360ce0f7efc113c31592d6f7476d96be32c48e"
+  },
+  {
+    "productSku": "CAT-MLM-10453",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/10/zontes-368d-den-3.png",
+    "localPath": "/catalog/cat-mlm-10453/2b84fd2df8cf7e5201.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 216013,
+    "sha256": "2b84fd2df8cf7e5201c41597eef50bcf04715ddec760d5257f79dd4e33743ef3"
+  },
+  {
+    "productSku": "CAT-MLM-10453",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/10/zontes-368d-den-7.png",
+    "localPath": "/catalog/cat-mlm-10453/c371cb3e940dfb70dd.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 574645,
+    "sha256": "c371cb3e940dfb70dd79bcd5e3bd30fb915204f1a0737b52b67a86b8b6e1e857"
+  },
+  {
+    "productSku": "CAT-MLM-10453",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/10/zontes-368d-xam-den-3.png",
+    "localPath": "/catalog/cat-mlm-10453/ed576341816b72d976.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 212903,
+    "sha256": "ed576341816b72d9768058c6f4ad2f31086c30b62ff0fbcbc13215f4c6fbb289"
+  },
+  {
+    "productSku": "CAT-MLM-10453",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/10/zontes-368d-xam-den-7.png",
+    "localPath": "/catalog/cat-mlm-10453/70752a0e36dc7e0f84.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 518300,
+    "sha256": "70752a0e36dc7e0f84fd9f69ad2cecd278d77c8a4919bb2382724f1ad8977892"
+  },
+  {
+    "productSku": "CAT-MLM-8155",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2025/09/zontes-368e-den-2.jpg",
+    "localPath": "/catalog/cat-mlm-8155/47e25f10d1cccadab0.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 72510,
+    "sha256": "47e25f10d1cccadab09dd74df2942343044410c6d0c619c38bdf54a945c23626"
+  },
+  {
+    "productSku": "CAT-MLM-8155",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2025/09/zontes-368e-den-6.jpg",
+    "localPath": "/catalog/cat-mlm-8155/621fd5e1928c894e83.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 128138,
+    "sha256": "621fd5e1928c894e83d71a98778f566f7fb36b8b8a08f3ca87cf2530aded1f3f"
+  },
+  {
+    "productSku": "CAT-MLM-8155",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2025/09/zontes-368e-trang-3.jpg",
+    "localPath": "/catalog/cat-mlm-8155/8e8322dd4ef0eafa86.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 69897,
+    "sha256": "8e8322dd4ef0eafa861c07fbd62e13853b1f66f5e778c24c6f95ea1470fe2efd"
+  },
+  {
+    "productSku": "CAT-MLM-8155",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2025/09/zontes-368e-trang-7.jpg",
+    "localPath": "/catalog/cat-mlm-8155/3490814f1b46c8ea65.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 126006,
+    "sha256": "3490814f1b46c8ea65a093c65266f539fbde0f62f0be4062a8bf72f7e9906ea5"
+  },
+  {
+    "productSku": "CAT-MLM-8155",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2025/09/zontes-368e-trang-xanh-3.jpg",
+    "localPath": "/catalog/cat-mlm-8155/99224846d7086a59cc.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 70082,
+    "sha256": "99224846d7086a59cc8a678389b982f8d6f166a83bf81096879d14280f257aa7"
+  },
+  {
+    "productSku": "CAT-MLM-8155",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2025/09/zontes-368e-trang-xanh-7.jpg",
+    "localPath": "/catalog/cat-mlm-8155/02d9ea6923dd106e36.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 133383,
+    "sha256": "02d9ea6923dd106e363c08b264fce091fe68df6e2f656f172ad9eb6cfde2ef50"
+  },
+  {
+    "productSku": "CAT-MLM-8155",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2025/09/zontes-368e-xanh-3.jpg",
+    "localPath": "/catalog/cat-mlm-8155/0bc7851d72a8a7d8e0.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 76724,
+    "sha256": "0bc7851d72a8a7d8e0b860558f358affa3dfc79bd51068beb4ff5039d4cef9b8"
+  },
+  {
+    "productSku": "CAT-MLM-8155",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2025/09/zontes-368e-xanh-7.jpg",
+    "localPath": "/catalog/cat-mlm-8155/f1ae919d3081884640.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 132311,
+    "sha256": "f1ae919d3081884640692fd25325660afe6d9de1c22ecc38714c1d271cdbbd0c"
+  },
+  {
+    "productSku": "CAT-MLM-7399",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/04/den-zontes-368g-v2-nau.png",
+    "localPath": "/catalog/cat-mlm-7399/2d00ad3f52894b24b4.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 612538,
+    "sha256": "2d00ad3f52894b24b447b3ee7cee407bc82c696ac552ecf7d9ec8d4932e1e5da"
+  },
+  {
+    "productSku": "CAT-MLM-7399",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/04/den-zontes-368g-v2-xanh-reu.png",
+    "localPath": "/catalog/cat-mlm-7399/b75f729bb4e285c0fa.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 629114,
+    "sha256": "b75f729bb4e285c0faff9fdf2a538c929a5f9b0e82193634b5cd2bc7b03b60b7"
+  },
+  {
+    "productSku": "CAT-MLM-7399",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/04/den-zontes-368g-v2-trang.png",
+    "localPath": "/catalog/cat-mlm-7399/63172356039133f1e1.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 609976,
+    "sha256": "63172356039133f1e13395e82327badb144c3ae8cd8fe1efa5005dd0fc42f1df"
+  },
+  {
+    "productSku": "CAT-MLM-7399",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/04/den-zontes-368g-v2-den.png",
+    "localPath": "/catalog/cat-mlm-7399/311fcdb8e932531b99.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 686650,
+    "sha256": "311fcdb8e932531b991e437d33173a1a4da965983711b1de90c8cdcf178b5c14"
+  },
+  {
+    "productSku": "CAT-MLM-8148",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2025/09/zontes-368k-den-2.jpg",
+    "localPath": "/catalog/cat-mlm-8148/6bb1b310d0a0138613.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 179908,
+    "sha256": "6bb1b310d0a01386136530a50a9971c59b9f9f6e530a521bddc5f57717408286"
+  },
+  {
+    "productSku": "CAT-MLM-8148",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2025/09/zontes-368k-den-6.jpg",
+    "localPath": "/catalog/cat-mlm-8148/002d8e029354b3cd05.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 273676,
+    "sha256": "002d8e029354b3cd053313e902bf79010b57e6045955a855edde5823fc0cb4ec"
+  },
+  {
+    "productSku": "CAT-MLM-8148",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2025/09/zontes-368k-xam-7.png",
+    "localPath": "/catalog/cat-mlm-8148/b7a6233c16879ab7b5.png",
+    "width": 1100,
+    "height": 733,
+    "bytes": 270540,
+    "sha256": "b7a6233c16879ab7b5322f0e27e1f01619a29edea026463d1bbd8d128c4493b1"
+  },
+  {
+    "productSku": "CAT-MLM-8148",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2025/09/zontes-368k-xam-3.png",
+    "localPath": "/catalog/cat-mlm-8148/925da6c796df2d4abd.png",
+    "width": 1100,
+    "height": 733,
+    "bytes": 471694,
+    "sha256": "925da6c796df2d4abdfa9293944a62d15808b8a43fac55959d44785f10817def"
+  },
+  {
+    "productSku": "CAT-MLM-7436",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/09/zontes-703f-v2-den-6.png",
+    "localPath": "/catalog/cat-mlm-7436/d5f8edbbba03565e35.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 277946,
+    "sha256": "d5f8edbbba03565e35b9657ecd77be25ecc534e07a5a001424ccdebc5a1e1ba2"
+  },
+  {
+    "productSku": "CAT-MLM-7436",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/09/zontes-703f-v2-den-2.png",
+    "localPath": "/catalog/cat-mlm-7436/5e54e47870c3ca1eb4.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 596284,
+    "sha256": "5e54e47870c3ca1eb42f72fd0c45168a28c92be4a886d9173ce5c70dbcec0ca4"
+  },
+  {
+    "productSku": "CAT-MLM-7436",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/09/zontes-703f-v2-bac-den-8.png",
+    "localPath": "/catalog/cat-mlm-7436/ae6235ded0cf54bd5a.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 278638,
+    "sha256": "ae6235ded0cf54bd5ab6d8e592ea818dc9036286e7a0b37db792fe29b53034c0"
+  },
+  {
+    "productSku": "CAT-MLM-7436",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/09/zontes-703f-v2-bac-den-3.png",
+    "localPath": "/catalog/cat-mlm-7436/5a3b00cc187f21b0a6.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 594471,
+    "sha256": "5a3b00cc187f21b0a6b1a990784f1a9838e228103855554c986a9435128c770d"
+  },
+  {
+    "productSku": "CAT-MLM-10439",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/09/zontes-703t-den-8-1.png",
+    "localPath": "/catalog/cat-mlm-10439/ae750bdd1cd4225376.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 278537,
+    "sha256": "ae750bdd1cd42253766ed22ade5cd190c2a8b834153b92d58feb4cc694c7c700"
+  },
+  {
+    "productSku": "CAT-MLM-10439",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/09/zontes-703t-den-4.png",
+    "localPath": "/catalog/cat-mlm-10439/4b14f080027af36d36.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 640047,
+    "sha256": "4b14f080027af36d36121cecbf9c35e3bfaa7dfa7de763060fde798cddf71956"
+  },
+  {
+    "productSku": "CAT-MLM-10439",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/09/zontes-703t-bac-1.png",
+    "localPath": "/catalog/cat-mlm-10439/d1650dce1962df0a30.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 275382,
+    "sha256": "d1650dce1962df0a3079101715626f25025db4b070f0cacbb3392e56cd3db8a9"
+  },
+  {
+    "productSku": "CAT-MLM-2642",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202205191106291133.jpeg",
+    "localPath": "/catalog/cat-mlm-2642/693337f1fb2f2e5fc1.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 285093,
+    "sha256": "693337f1fb2f2e5fc1d3dbebd2d35dcb07c515ea89108c9b2c0bd597868a83d9"
+  },
+  {
+    "productSku": "CAT-MLM-10439",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2026/09/zontes-703t-bac-5.png",
+    "localPath": "/catalog/cat-mlm-10439/22e5d9c372782016c2.png",
+    "width": 2200,
+    "height": 1466,
+    "bytes": 629427,
+    "sha256": "22e5d9c372782016c26d0005c3adcb48f0e9f6dc50fa522f36059ff1b65abde9"
+  },
+  {
+    "productSku": "CAT-MLM-2642",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202205191106341171.jpeg",
+    "localPath": "/catalog/cat-mlm-2642/39980c05e00f469482.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 215398,
+    "sha256": "39980c05e00f469482df71a74e763fddb0972b74a160f64f0bba83766c860a87"
+  },
+  {
+    "productSku": "CAT-MLM-2642",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202205191108489994.jpeg",
+    "localPath": "/catalog/cat-mlm-2642/228de13e26115e2bae.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 282144,
+    "sha256": "228de13e26115e2baeff1dae6f86d57a008cad5b995005ed6d9cb47def612319"
+  },
+  {
+    "productSku": "CAT-MLM-2667",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202209010917510665.jpeg",
+    "localPath": "/catalog/cat-mlm-2667/c921ee085c018ec5c1.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 263034,
+    "sha256": "c921ee085c018ec5c1c48283560ad720e3913246af2b9b5d3de6e9eb51a4c229"
+  },
+  {
+    "productSku": "CAT-MLM-2642",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202205191108527550.jpeg",
+    "localPath": "/catalog/cat-mlm-2642/1354190d379e9cd3af.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 218496,
+    "sha256": "1354190d379e9cd3af37ea37316dba4e9cacaea63fa0a78005cf929ee655745e"
+  },
+  {
+    "productSku": "CAT-MLM-2667",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202209010917559312.jpeg",
+    "localPath": "/catalog/cat-mlm-2667/99531d5e6a22886d0b.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 179401,
+    "sha256": "99531d5e6a22886d0b3ac04e9988327b670b8653c252260eeb7ae9800f949e7d"
+  },
+  {
+    "productSku": "CAT-MLM-2667",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202209010916466758.jpeg",
+    "localPath": "/catalog/cat-mlm-2667/9049ba31ca0d17832e.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 294437,
+    "sha256": "9049ba31ca0d17832e98ec69e5b85fd51a82767b9d2e3b2bdcdf8c6a2b63e29a"
+  },
+  {
+    "productSku": "CAT-MLM-2642",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202205191110349469.jpeg",
+    "localPath": "/catalog/cat-mlm-2642/0d904710ebdcd7bf00.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 290876,
+    "sha256": "0d904710ebdcd7bf00b5993d1f61596be6447fb593aac9fbbfa3593b3c7c3980"
+  },
+  {
+    "productSku": "CAT-MLM-2642",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202205191110390699.jpeg",
+    "localPath": "/catalog/cat-mlm-2642/170ae129ecc5fa894a.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 213589,
+    "sha256": "170ae129ecc5fa894a8b52b2ed1755541a0f1bfa598f5f797ef2a8c7d7a0f6bb"
+  },
+  {
+    "productSku": "CAT-MLM-2667",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202209010916467338.jpeg",
+    "localPath": "/catalog/cat-mlm-2667/520bd925d758e40487.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 206702,
+    "sha256": "520bd925d758e40487d88a8a3ebd1d6ec10d4cf9885d73e24315048cec1ee004"
+  },
+  {
+    "productSku": "CAT-MLM-2692",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202112241050215371.jpeg",
+    "localPath": "/catalog/cat-mlm-2692/da9e1228e68f735cdf.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 213784,
+    "sha256": "da9e1228e68f735cdf8841b9d5d043968b1dbea202ef9ed2457e3d9380471c1e"
+  },
+  {
+    "productSku": "CAT-MLM-2693",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/11/Car202210091343128873.jpeg",
+    "localPath": "/catalog/cat-mlm-2693/cf3fa4eb4f104fe6d1.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 331033,
+    "sha256": "cf3fa4eb4f104fe6d13a67e141cf1e2c328930528de949a09b5434c77e45f153"
+  },
+  {
+    "productSku": "CAT-MLM-2693",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/11/Car202210091343130215.jpeg",
+    "localPath": "/catalog/cat-mlm-2693/6cad123b902ab9118f.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 234825,
+    "sha256": "6cad123b902ab9118f75b7addb013a48479e2ffb74323eae316e6096e8000a8f"
+  },
+  {
+    "productSku": "CAT-MLM-2693",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/11/Car202210091345135960.jpeg",
+    "localPath": "/catalog/cat-mlm-2693/0ff4040d1dac7273f7.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 366111,
+    "sha256": "0ff4040d1dac7273f7a42212b1ec1be8d3cdecd344d29878e551ce30296a0f1e"
+  },
+  {
+    "productSku": "CAT-MLM-2693",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/11/Car202210091345136551.jpeg",
+    "localPath": "/catalog/cat-mlm-2693/df1a878b8fdac5e9c7.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 251466,
+    "sha256": "df1a878b8fdac5e9c7deb15a46371ace6a2da17cc369de93bd6dcbbefc73e95a"
+  },
+  {
+    "productSku": "CAT-MLM-2692",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202112241158220607.jpeg",
+    "localPath": "/catalog/cat-mlm-2692/b2669d6bf92c96f343.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 186964,
+    "sha256": "b2669d6bf92c96f343a596b3aa9ab257cc2ea9479f63ec0354468039ccbebb94"
+  },
+  {
+    "productSku": "CAT-MLM-2841",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202203070922462919.jpeg",
+    "localPath": "/catalog/cat-mlm-2841/b510caef27225951e2.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 461768,
+    "sha256": "b510caef27225951e286b6456027e0777b6d6e59b4bd4fee23e5cc69d20bd9f8"
+  },
+  {
+    "productSku": "CAT-MLM-2841",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202203070922496711.jpeg",
+    "localPath": "/catalog/cat-mlm-2841/050956f0a557f26284.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 362853,
+    "sha256": "050956f0a557f26284195d1384c84c598e7fb33d512950f8be8e477ec32338b9"
+  },
+  {
+    "productSku": "CAT-MLM-2841",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202203070921139764.jpeg",
+    "localPath": "/catalog/cat-mlm-2841/b254a6d420dfc8f75b.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 431856,
+    "sha256": "b254a6d420dfc8f75bccf5bd31e39f909368cf03eba2e35c8aab6ff85b3c9632"
+  },
+  {
+    "productSku": "CAT-MLM-2841",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202203070921185157.jpeg",
+    "localPath": "/catalog/cat-mlm-2841/aa49f12fcea488ed2f.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 308914,
+    "sha256": "aa49f12fcea488ed2f9737e278e8e0596dfedd8bf63d879f6c2fa4bafb6ae412"
+  },
+  {
+    "productSku": "CAT-MLM-2841",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202203070922146645.jpeg",
+    "localPath": "/catalog/cat-mlm-2841/7f464910094f04683e.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 449566,
+    "sha256": "7f464910094f04683ec78ce5e5b0232f770ba443e3d56c3773437f360579257f"
+  },
+  {
+    "productSku": "CAT-MLM-2841",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202203070922191528.jpeg",
+    "localPath": "/catalog/cat-mlm-2841/3a14c62aab87e09df3.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 324893,
+    "sha256": "3a14c62aab87e09df3b82342f2d721e8b54961a35da0f3705fb5fb20e799eb65"
+  },
+  {
+    "productSku": "CAT-MLM-2692",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202112061720201031.jpeg",
+    "localPath": "/catalog/cat-mlm-2692/75f603317c7a4f685a.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 407168,
+    "sha256": "75f603317c7a4f685a79855f8fd95067a0008350f9d42b16f3951a133ca8f1f9"
+  },
+  {
+    "productSku": "CAT-MLM-2692",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202112061720229888.jpeg",
+    "localPath": "/catalog/cat-mlm-2692/a489e7178e828fcc2e.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 334896,
+    "sha256": "a489e7178e828fcc2e68726f99307366ba81ff3d574cf0b4c21428551c2a9867"
+  },
+  {
+    "productSku": "CAT-MLM-2692",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202112061713234748.jpeg",
+    "localPath": "/catalog/cat-mlm-2692/f4abd267987d0384ef.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 402171,
+    "sha256": "f4abd267987d0384ef001fd1838d21cd4727d94ddebc1f56f84d7d99ced1187d"
+  },
+  {
+    "productSku": "CAT-MLM-2692",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202112061713268450.jpeg",
+    "localPath": "/catalog/cat-mlm-2692/250b94e79d959eaf52.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 343018,
+    "sha256": "250b94e79d959eaf520e62ab3cf105b4f386b6ab6a008b34b122c934e5a73cc1"
+  },
+  {
+    "productSku": "CAT-MLM-2695",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/03/Car202203171030036519.jpeg",
+    "localPath": "/catalog/cat-mlm-2695/0b6c281ebda7d6161a.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 443762,
+    "sha256": "0b6c281ebda7d6161a9f5da1fc253ec303d473f62f2cec13f0e4e6c39b40ca7f"
+  },
+  {
+    "productSku": "CAT-MLM-2695",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/03/Car202203171030070061.jpeg",
+    "localPath": "/catalog/cat-mlm-2695/e3577373cce5139f45.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 358275,
+    "sha256": "e3577373cce5139f4570233487fcd680258af01081f8274cc0201fea527fd97f"
+  },
+  {
+    "productSku": "CAT-MLM-2695",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/03/Car202202160935442561.jpeg",
+    "localPath": "/catalog/cat-mlm-2695/54f90e3e2d4ee8246f.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 428110,
+    "sha256": "54f90e3e2d4ee8246f7c20ef3cadb2fe3069ee4ffeb12103c7e320b18fd0187f"
+  },
+  {
+    "productSku": "CAT-MLM-2695",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/03/Car202202160935480427.jpeg",
+    "localPath": "/catalog/cat-mlm-2695/177a3cc46ae79715c4.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 339571,
+    "sha256": "177a3cc46ae79715c406910d01e598aad2f0f7d8820bf8154a8c5de4e2ef70d7"
+  },
+  {
+    "productSku": "CAT-MLM-2695",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/03/Car202202160939306500.jpeg",
+    "localPath": "/catalog/cat-mlm-2695/8cff64a8bbe89c8bc6.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 436389,
+    "sha256": "8cff64a8bbe89c8bc663541d00e6f78212672e6bfa1a42ff34112ed96b04eee8"
+  },
+  {
+    "productSku": "CAT-MLM-2695",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/03/Car202202160939465793.jpeg",
+    "localPath": "/catalog/cat-mlm-2695/20a93036fb520224b5.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 355684,
+    "sha256": "20a93036fb520224b507715c5ecb0a4b14c07f208f37f1f5f494a3e55b0140bc"
+  },
+  {
+    "productSku": "CAT-MLM-2696",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202203121729460449.jpeg",
+    "localPath": "/catalog/cat-mlm-2696/e3555fb772e9060a48.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 229451,
+    "sha256": "e3555fb772e9060a486f664722e32fae36a279db54d974963034b641dc07ebf6"
+  },
+  {
+    "productSku": "CAT-MLM-2696",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202203141705282409.jpeg",
+    "localPath": "/catalog/cat-mlm-2696/502e86eb7b136d5691.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 306337,
+    "sha256": "502e86eb7b136d5691d87d3356d2d3323eb571c2069a2bbdab2dce2684fd6f6c"
+  },
+  {
+    "productSku": "CAT-MLM-2696",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202203140853382576.jpeg",
+    "localPath": "/catalog/cat-mlm-2696/f1234f5b746f57b7a3.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 218399,
+    "sha256": "f1234f5b746f57b7a3337c8e18df63f9acce1212b72a2920d8764e6ffd9dfc3d"
+  },
+  {
+    "productSku": "CAT-MLM-2696",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202203141706429365.jpeg",
+    "localPath": "/catalog/cat-mlm-2696/a2232eda5b2abeb65c.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 334611,
+    "sha256": "a2232eda5b2abeb65c3b1972590a31498c43898b90ffa5f43ea55c7eff42bc12"
+  },
+  {
+    "productSku": "CAT-MLM-2696",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202203141102081735.jpeg",
+    "localPath": "/catalog/cat-mlm-2696/3de5e64add198ead4b.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 435372,
+    "sha256": "3de5e64add198ead4b5989420a18be73c16a82e9c252cf9cfa2e88221fd7e80a"
+  },
+  {
+    "productSku": "CAT-MLM-2696",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/09/Car202203281338556120.jpeg",
+    "localPath": "/catalog/cat-mlm-2696/2644ef8d8a2d937a21.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 323782,
+    "sha256": "2644ef8d8a2d937a21edc92947f0c9fb21fbca966b59bc37e2f812491529bb78"
+  },
+  {
+    "productSku": "CAT-MLM-2694",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/11/Car202209241649233411.jpeg",
+    "localPath": "/catalog/cat-mlm-2694/c92f3ecd11096a30cb.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 333622,
+    "sha256": "c92f3ecd11096a30cb39cd177ca4b7280615891a5c2efd60b9298679495f0b71"
+  },
+  {
+    "productSku": "CAT-MLM-2694",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/11/Car202209241649234031.jpeg",
+    "localPath": "/catalog/cat-mlm-2694/ae08b2cb8654f4ee7e.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 218623,
+    "sha256": "ae08b2cb8654f4ee7ecb36d3df194dd2773cfb9b4159d90c56255c1c355a5614"
+  },
+  {
+    "productSku": "CAT-MLM-2694",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/11/Car202209241702234537.jpeg",
+    "localPath": "/catalog/cat-mlm-2694/d845e0bb57254f6137.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 359433,
+    "sha256": "d845e0bb57254f6137240ebb05aebfda62ec002ccc42d61966ef49323986e83c"
+  },
+  {
+    "productSku": "CAT-MLM-2694",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://zontes.vn/wp-content/uploads/2022/11/Car202209241702235808.jpeg",
+    "localPath": "/catalog/cat-mlm-2694/d416ff180a644efc68.jpg",
+    "width": 1100,
+    "height": 733,
+    "bytes": 245167,
+    "sha256": "d416ff180a644efc68ba7b63d758827c93c078da151e632acab60f8082f997a4"
+  },
+  {
+    "productSku": "CAT-MLM-10743",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://dibao.com.vn/filemanager/photos/1/dibao-tesla-x1/dibao-tesla-x1-4-1.png",
+    "localPath": "/catalog/cat-mlm-10743/cb468e41b92bc3c04b.png",
+    "width": 800,
+    "height": 500,
+    "bytes": 140029,
+    "sha256": "cb468e41b92bc3c04b13e0bde65f69ff9227f5f70ff2fafeee8b70ac3a03339e"
+  },
+  {
+    "productSku": "CAT-MLM-10743",
+    "role": "clean-manufacturer-model",
+    "sourceUrl": "https://dibao.com.vn/filemanager/photos/1/dibao-tesla-x1/dibao-tesla-x1-1.png",
+    "localPath": "/catalog/cat-mlm-10743/54ab97e9652af5a270.png",
+    "width": 800,
+    "height": 500,
+    "bytes": 150384,
+    "sha256": "54ab97e9652af5a2702f93caa86a38a4836ff3738e6759640b81913845e67bbe"
+  }
+]

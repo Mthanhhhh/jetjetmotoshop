@@ -1,0 +1,116 @@
+{
+  "sku": "CAT-MLM-330",
+  "name": "GPX LEGEND 150 FI",
+  "colors": [
+    {
+      "code": "den-bong",
+      "name": "Đen bóng",
+      "oldImage": "/catalog/cat-mlm-330/5bb7bc6530f4e48999.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2023/08/15/0d22deec537d68943f06967b19efece249fa7060_xlarge.jpg",
+          "sourceUrl": "https://www.autoby.jp/_ct/17648336",
+          "localPath": "/catalog/cat-mlm-330/a23dc80ab9f7af48fb.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9919,
+          "matchingFeatures": 375
+        },
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2022/09/14/0a18d9ae23ccc63fa171ab71fb21416f0407de05.jpg",
+          "localPath": "/catalog/cat-mlm-330/9f8d5e790545e895be.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9918,
+          "matchingFeatures": 378
+        },
+        {
+          "imageUrl": "https://pandulaju.com.my/wp-content/uploads/2020/12/GPX-Legend-6.png",
+          "localPath": "/catalog/cat-mlm-330/5cd0b203642655ded1.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9918,
+          "matchingFeatures": 342
+        }
+      ]
+    },
+    {
+      "code": "den-nham",
+      "name": "Đen nhám",
+      "oldImage": "/catalog/cat-mlm-330/dc43e92e9eb2b21779.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://pandulaju.com.my/wp-content/uploads/2020/12/GPX-Legend-6.png",
+          "localPath": "/catalog/cat-mlm-330/5cd0b203642655ded1.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9919,
+          "matchingFeatures": 348
+        },
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2023/08/15/0d22deec537d68943f06967b19efece249fa7060_xlarge.jpg",
+          "sourceUrl": "https://www.autoby.jp/_ct/17648336",
+          "localPath": "/catalog/cat-mlm-330/a23dc80ab9f7af48fb.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9918,
+          "matchingFeatures": 345
+        },
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2022/09/14/0a18d9ae23ccc63fa171ab71fb21416f0407de05.jpg",
+          "localPath": "/catalog/cat-mlm-330/9f8d5e790545e895be.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9917,
+          "matchingFeatures": 369
+        }
+      ]
+    },
+    {
+      "code": "xam",
+      "name": "Xám",
+      "oldImage": "/catalog/cat-mlm-330/26c609a91cacf0438f.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://pandulaju.com.my/wp-content/uploads/2020/12/GPX-Legend-6.png",
+          "localPath": "/catalog/cat-mlm-330/5cd0b203642655ded1.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9919,
+          "matchingFeatures": 463
+        },
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2023/08/15/0d22deec537d68943f06967b19efece249fa7060_xlarge.jpg",
+          "sourceUrl": "https://www.autoby.jp/_ct/17648336",
+          "localPath": "/catalog/cat-mlm-330/a23dc80ab9f7af48fb.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9918,
+          "matchingFeatures": 458
+        },
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2022/09/14/0a18d9ae23ccc63fa171ab71fb21416f0407de05.jpg",
+          "localPath": "/catalog/cat-mlm-330/9f8d5e790545e895be.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9917,
+          "matchingFeatures": 487
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "imageUrl": "https://rshop.rweb-images.com/tSK1eOiKSotochd0eo8LftWr2SQ%3D/778eae2e41cf4d538aedf771baf02c11",
+      "localPath": "/catalog/cat-mlm-330/61ade69d5682131fb9.jpg",
+      "detectedText": "bike W-Turi ASUIASODISODUOICIOSTBA L0855564888  www.P-bike.net I ID: @p-bike.net",
+      "dealerMarkDetected": true
+    },
+    {
+      "imageUrl": "https://shop-image.readyplanet.com/r_8iQXS4AE8qwaGoIIXoq5rJ-ac%3D/ab8955dd58a3453bb0da697cd2be326f",
+      "localPath": "/catalog/cat-mlm-330/408206120ba505ea16.jpg",
+      "detectedText": "bike ni-m ASUIASODISODUOICNOSTSA C085556 4888 ( www.P-bike.net  ID: @p-bike.net",
+      "dealerMarkDetected": true
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "sku": "CAT-MLM-4278",
+  "name": "HONDA STYLO 160",
+  "colors": [
+    {
+      "code": "2026-abs-xanh",
+      "name": "2026 - ABS - Xanh",
+      "oldImage": "/catalog/cat-mlm-4278/481614ce30ce380783.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://media.techz.vn/resize_x700x/media2019/source/0-hiep/Th%C3%A1ng%204-2026/3-4/honda-stylo-160-6.jpg",
+          "localPath": "/catalog/cat-mlm-4278/22f3fba7f4281d9477.jpg",
+          "detectedText": "ABS Royal Brown",
+          "dealerMarkDetected": false,
+          "score": 0.8806,
+          "matchingFeatures": 413
+        },
+        {
+          "imageUrl": "https://ik.imagekit.io/zlt25mb52fx/uploads/product-draft/colors/variant-warna-masterr-04-02042026-044635.png",
+          "localPath": "/catalog/cat-mlm-4278/e5148f3ed19157327d.png",
+          "detectedText": "ABS Royal Green",
+          "dealerMarkDetected": false,
+          "score": 0.8739,
+          "matchingFeatures": 407
+        },
+        {
+          "imageUrl": "https://www.suryahondagarut.com/storage/products/colors/xQedGVPyW8lGLWk0OPFhDWE3wn8aFp8JSNHgfvpu.webp",
+          "localPath": "/catalog/cat-mlm-4278/05717365fb7c95b7ce.webp",
+          "detectedText": "ABS Royal Green",
+          "dealerMarkDetected": false,
+          "score": 0.8714,
+          "matchingFeatures": 405
+        }
+      ]
+    },
+    {
+      "code": "2026-abs-nau",
+      "name": "2026 - ABS - Nâu",
+      "oldImage": "/catalog/cat-mlm-4278/7181271ff8bbe8deab.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://media.techz.vn/resize_x700x/media2019/source/0-hiep/Th%C3%A1ng%204-2026/3-4/honda-stylo-160-6.jpg",
+          "localPath": "/catalog/cat-mlm-4278/22f3fba7f4281d9477.jpg",
+          "detectedText": "ABS Royal Brown",
+          "dealerMarkDetected": false,
+          "score": 0.9889,
+          "matchingFeatures": 505
+        },
+        {
+          "imageUrl": "https://ik.imagekit.io/zlt25mb52fx/uploads/product-draft/colors/variant-warna-masterr-04-02042026-044635.png",
+          "localPath": "/catalog/cat-mlm-4278/e5148f3ed19157327d.png",
+          "detectedText": "ABS Royal Green",
+          "dealerMarkDetected": false,
+          "score": 0.8739,
+          "matchingFeatures": 453
+        },
+        {
+          "imageUrl": "https://www.suryahondagarut.com/storage/products/colors/xQedGVPyW8lGLWk0OPFhDWE3wn8aFp8JSNHgfvpu.webp",
+          "localPath": "/catalog/cat-mlm-4278/05717365fb7c95b7ce.webp",
+          "detectedText": "ABS Royal Green",
+          "dealerMarkDetected": false,
+          "score": 0.871,
+          "matchingFeatures": 464
+        }
+      ]
+    },
+    {
+      "code": "2026-abs-xanh-luc-bao",
+      "name": "2026 - ABS - Xanh lục bảo",
+      "oldImage": "/catalog/cat-mlm-4278/612db68b3add4e4ddc.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://ik.imagekit.io/zlt25mb52fx/uploads/product-draft/colors/variant-warna-masterr-04-02042026-044635.png",
+          "localPath": "/catalog/cat-mlm-4278/e5148f3ed19157327d.png",
+          "detectedText": "ABS Royal Green",
+          "dealerMarkDetected": false,
+          "score": 0.99,
+          "matchingFeatures": 478
+        },
+        {
+          "imageUrl": "https://www.suryahondagarut.com/storage/products/colors/xQedGVPyW8lGLWk0OPFhDWE3wn8aFp8JSNHgfvpu.webp",
+          "localPath": "/catalog/cat-mlm-4278/05717365fb7c95b7ce.webp",
+          "detectedText": "ABS Royal Green",
+          "dealerMarkDetected": false,
+          "score": 0.9768,
+          "matchingFeatures": 484
+        },
+        {
+          "imageUrl": "https://media.techz.vn/resize_x700x/media2019/source/0-hiep/Th%C3%A1ng%204-2026/3-4/honda-stylo-160-6.jpg",
+          "localPath": "/catalog/cat-mlm-4278/22f3fba7f4281d9477.jpg",
+          "detectedText": "ABS Royal Brown",
+          "dealerMarkDetected": false,
+          "score": 0.8663,
+          "matchingFeatures": 491
+        }
+      ]
+    },
+    {
+      "code": "2026-cbs-trang",
+      "name": "2026 - CBS - Trắng",
+      "oldImage": "/catalog/cat-mlm-4278/cf4c68822d5c3a983c.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://media.techz.vn/resize_x700x/media2019/source/0-hiep/Th%C3%A1ng%204-2026/3-4/honda-stylo-160-9.jpg",
+          "localPath": "/catalog/cat-mlm-4278/402c042ecd9930e565.jpg",
+          "detectedText": "CBS Glam White",
+          "dealerMarkDetected": false,
+          "score": 0.9919,
+          "matchingFeatures": 459
+        },
+        {
+          "imageUrl": "https://radarbanyumas.disway.id/upload/d81448d07c2f4776e9e36123db112109.jpg",
+          "localPath": "/catalog/cat-mlm-4278/bbba0e2011872ec6f3.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5359,
+          "matchingFeatures": 65
+        },
+        {
+          "imageUrl": "https://hondamotormakassar.com/images/WATERMARK/202503/30341/stylo-160-cbs-glam-red-12083533541.jpg",
+          "sourceUrl": "https://hondamotormakassar.com/detail/30341/stylo-160-cbs-glam-red.html",
+          "localPath": "/catalog/cat-mlm-4278/680a1458b3ac496884.jpg",
+          "detectedText": "GLAMRED CBS",
+          "dealerMarkDetected": false,
+          "score": 0.3558,
+          "matchingFeatures": 35
+        }
+      ]
+    },
+    {
+      "code": "2026-cbs-den",
+      "name": "2026 - CBS - Đen",
+      "oldImage": "/catalog/cat-mlm-4278/c148656bcc2df2cb88.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://media.techz.vn/resize_x700x/media2019/source/0-hiep/Th%C3%A1ng%204-2026/3-4/honda-stylo-160-6.jpg",
+          "localPath": "/catalog/cat-mlm-4278/22f3fba7f4281d9477.jpg",
+          "detectedText": "ABS Royal Brown",
+          "dealerMarkDetected": false,
+          "score": 0.8291,
+          "matchingFeatures": 236
+        },
+        {
+          "imageUrl": "https://hondamotormakassar.com/images/WATERMARK/202503/30341/stylo-160-cbs-glam-red-12083533541.jpg",
+          "sourceUrl": "https://hondamotormakassar.com/detail/30341/stylo-160-cbs-glam-red.html",
+          "localPath": "/catalog/cat-mlm-4278/680a1458b3ac496884.jpg",
+          "detectedText": "GLAMRED CBS",
+          "dealerMarkDetected": false,
+          "score": 0.8166,
+          "matchingFeatures": 262
+        },
+        {
+          "imageUrl": "https://ik.imagekit.io/zlt25mb52fx/uploads/product-draft/colors/variant-warna-masterr-04-02042026-044635.png",
+          "localPath": "/catalog/cat-mlm-4278/e5148f3ed19157327d.png",
+          "detectedText": "ABS Royal Green",
+          "dealerMarkDetected": false,
+          "score": 0.8071,
+          "matchingFeatures": 228
+        }
+      ]
+    },
+    {
+      "code": "2026-cbs-kem",
+      "name": "2026 - CBS - Kem",
+      "oldImage": "/catalog/cat-mlm-4278/8f807fc1f004dcf0ae.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://media.techz.vn/resize_x700x/media2019/source/0-hiep/Th%C3%A1ng%204-2026/3-4/honda-stylo-160-9.jpg",
+          "localPath": "/catalog/cat-mlm-4278/402c042ecd9930e565.jpg",
+          "detectedText": "CBS Glam White",
+          "dealerMarkDetected": false,
+          "score": 0.8921,
+          "matchingFeatures": 351
+        },
+        {
+          "imageUrl": "https://radarbanyumas.disway.id/upload/d81448d07c2f4776e9e36123db112109.jpg",
+          "localPath": "/catalog/cat-mlm-4278/bbba0e2011872ec6f3.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4063,
+          "matchingFeatures": 72
+        },
+        {
+          "imageUrl": "https://hondamotormakassar.com/images/WATERMARK/202503/30341/stylo-160-cbs-glam-red-12083533541.jpg",
+          "sourceUrl": "https://hondamotormakassar.com/detail/30341/stylo-160-cbs-glam-red.html",
+          "localPath": "/catalog/cat-mlm-4278/680a1458b3ac496884.jpg",
+          "detectedText": "GLAMRED CBS",
+          "dealerMarkDetected": false,
+          "score": 0.358,
+          "matchingFeatures": 43
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

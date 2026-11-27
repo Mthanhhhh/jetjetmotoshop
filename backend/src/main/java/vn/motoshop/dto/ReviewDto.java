@@ -1,0 +1,25 @@
+package vn.motoshop.dto;
+
+import java.time.Instant;
+import java.util.List;
+import vn.motoshop.document.Review;
+
+public record ReviewDto(
+    String id,
+    Long productId,
+    int rating,
+    String content,
+    List<String> images,
+    Instant createdAt,
+    String author) {
+  public static ReviewDto from(Review r) {
+    return new ReviewDto(
+        r.getId(),
+        r.getProductId(),
+        r.getRating(),
+        r.getContent(),
+        r.getImages(),
+        r.getCreatedAt(),
+        "Khách hàng đã mua");
+  }
+}

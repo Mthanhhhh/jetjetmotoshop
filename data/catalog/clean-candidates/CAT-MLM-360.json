@@ -1,0 +1,109 @@
+{
+  "sku": "CAT-MLM-360",
+  "name": "ZONTES 310X1",
+  "colors": [
+    {
+      "code": "310x1-xam-mam-den",
+      "name": "310X1 - Xám mâm đen",
+      "oldImage": "/catalog/cat-mlm-360/99cddfa3ce1af18e29.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://storage.googleapis.com/zontes-malaysia.appspot.com/image/products/C4ihSKVi4AeFbdGkEvEQ/upload-img/22_05_04_x1_21_blackjpg",
+          "sourceUrl": "https://shop.zontesmalaysia.com/product/IW1ex6jSSVx93glTpcr6/C4ihSKVi4AeFbdGkEvEQ/zt310_x1.html",
+          "localPath": "/catalog/cat-mlm-360/137dc6d48694dec7fe.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9443,
+          "matchingFeatures": 271
+        },
+        {
+          "imageUrl": "https://www.motoscal.com/_next/image?q=75&url=https%3A%2F%2Fapi.motoscal.com%2Fstorage%2Fmotors%2Fzontes-zt310x1-gp-blue-20240721154015.png&w=1080",
+          "sourceUrl": "https://www.motoscal.com/motorcycle/zontes/zt310x1",
+          "localPath": "/catalog/cat-mlm-360/824fa8af6f304b9dc9.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3725,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://cdn1.npcdn.net/images/7cb2626b3dd713366415f12b1ac4c90f_1765006597.webp?from=jpeg&md5id=1f9a72a09b50fed7cde992033530b7c0&new_height=1000&new_width=1000&size=max&type=1&w=1739589906",
+          "sourceUrl": "https://www.apexmotorsports.com.my/showproducts/productid/6257343/cid/611950/zontes-zt310x1/",
+          "localPath": "/catalog/cat-mlm-360/0b7c77caaa6515b1b7.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3422,
+          "matchingFeatures": 20
+        }
+      ]
+    },
+    {
+      "code": "310x1-xanh-mam-den",
+      "name": "310X1 - Xanh mâm đen",
+      "oldImage": "/catalog/cat-mlm-360/99cddfa3ce1af18e29.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://storage.googleapis.com/zontes-malaysia.appspot.com/image/products/C4ihSKVi4AeFbdGkEvEQ/upload-img/22_05_04_x1_21_blackjpg",
+          "sourceUrl": "https://shop.zontesmalaysia.com/product/IW1ex6jSSVx93glTpcr6/C4ihSKVi4AeFbdGkEvEQ/zt310_x1.html",
+          "localPath": "/catalog/cat-mlm-360/137dc6d48694dec7fe.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9443,
+          "matchingFeatures": 271
+        },
+        {
+          "imageUrl": "https://www.motoscal.com/_next/image?q=75&url=https%3A%2F%2Fapi.motoscal.com%2Fstorage%2Fmotors%2Fzontes-zt310x1-gp-blue-20240721154015.png&w=1080",
+          "sourceUrl": "https://www.motoscal.com/motorcycle/zontes/zt310x1",
+          "localPath": "/catalog/cat-mlm-360/824fa8af6f304b9dc9.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3725,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://cdn1.npcdn.net/images/7cb2626b3dd713366415f12b1ac4c90f_1765006597.webp?from=jpeg&md5id=1f9a72a09b50fed7cde992033530b7c0&new_height=1000&new_width=1000&size=max&type=1&w=1739589906",
+          "sourceUrl": "https://www.apexmotorsports.com.my/showproducts/productid/6257343/cid/611950/zontes-zt310x1/",
+          "localPath": "/catalog/cat-mlm-360/0b7c77caaa6515b1b7.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3422,
+          "matchingFeatures": 20
+        }
+      ]
+    },
+    {
+      "code": "310x1-gp-den-do-mam-den",
+      "name": "310X1 GP - Đen đỏ mâm đen",
+      "oldImage": "/catalog/cat-mlm-360/99cddfa3ce1af18e29.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://storage.googleapis.com/zontes-malaysia.appspot.com/image/products/C4ihSKVi4AeFbdGkEvEQ/upload-img/22_05_04_x1_21_blackjpg",
+          "sourceUrl": "https://shop.zontesmalaysia.com/product/IW1ex6jSSVx93glTpcr6/C4ihSKVi4AeFbdGkEvEQ/zt310_x1.html",
+          "localPath": "/catalog/cat-mlm-360/137dc6d48694dec7fe.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9443,
+          "matchingFeatures": 271
+        },
+        {
+          "imageUrl": "https://www.motoscal.com/_next/image?q=75&url=https%3A%2F%2Fapi.motoscal.com%2Fstorage%2Fmotors%2Fzontes-zt310x1-gp-blue-20240721154015.png&w=1080",
+          "sourceUrl": "https://www.motoscal.com/motorcycle/zontes/zt310x1",
+          "localPath": "/catalog/cat-mlm-360/824fa8af6f304b9dc9.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3725,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://cdn1.npcdn.net/images/7cb2626b3dd713366415f12b1ac4c90f_1765006597.webp?from=jpeg&md5id=1f9a72a09b50fed7cde992033530b7c0&new_height=1000&new_width=1000&size=max&type=1&w=1739589906",
+          "sourceUrl": "https://www.apexmotorsports.com.my/showproducts/productid/6257343/cid/611950/zontes-zt310x1/",
+          "localPath": "/catalog/cat-mlm-360/0b7c77caaa6515b1b7.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3422,
+          "matchingFeatures": 20
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,378 @@
+{
+  "sku": "CAT-MLM-206",
+  "name": "HONDA PCX 160",
+  "targetedQuery": "Honda PCX 160 2026 png",
+  "colors": [
+    {
+      "code": "2026-abs-xanh-luc-bao",
+      "name": "2026 - ABS - Xanh lục bảo",
+      "oldImage": "/catalog/cat-mlm-206/8479610954b96b4e4f.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://ik.imagekit.io/zlt25mb52fx/uploads/product-draft/colors/varian-warna-515x504-10-3-11022026-060043.png",
+          "sourceUrl": "https://www.astra-honda.com/product/pcx",
+          "localPath": "/catalog/cat-mlm-206/8bdf4c35a4ef231608.png",
+          "detectedText": "NEW Signature Brown Tipe Honda RoadSync",
+          "dealerMarkDetected": false,
+          "score": 0.8169,
+          "matchingFeatures": 373
+        },
+        {
+          "imageUrl": "https://img.olx.com.br/images/13/132528937665297.jpg",
+          "sourceUrl": "https://pe.olx.com.br/grande-recife/autos-e-pecas/motos/honda-pcx-2026-abs-preco-abaixo-do-mercado-1447991276",
+          "localPath": "/catalog/cat-mlm-206/d35f136a2a20c8becc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2575,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/1200x675/photo/2026/06/06/4291635810.png",
+          "sourceUrl": "https://garut60.pikiran-rakyat.com/headline/pr-38510254518/elegan-dan-nyaman-honda-pcx-160-2026-makin-menggoda-dengan-fitur-modern",
+          "localPath": "/catalog/cat-mlm-206/eed16f77892f18354e.png",
+          "detectedText": "epuoH 2026",
+          "dealerMarkDetected": false,
+          "score": 0.2438,
+          "matchingFeatures": 27
+        },
+        {
+          "imageUrl": "https://cdn.ennxo.com/content/uploads/1200/%E0%B8%AA%E0%B8%B5%E0%B8%A3%E0%B8%96%E0%B8%82%E0%B8%AD%E0%B8%87-honda-pcx-160-2026.jpg",
+          "sourceUrl": "https://www.ennxo.com/motorcycle/installment/honda-pcx-160-2026-installment",
+          "localPath": "/catalog/cat-mlm-206/6955ecdc674486b02d.jpg",
+          "detectedText": "ENNXO HONDA Honda PCX 160 sn 2026 su Standard NEW unu-n (Amber Blaze) (Victory Blue) (Pearl Smoke Gray) (Matt Gunpowder Black) su RoadSync NEW LD-CLRD (Matt Red) (InnovateBlue) (White Blaze)",
+          "dealerMarkDetected": false,
+          "score": 0.189,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://www.car250.com/wp-content/uploads/2025/11/Color_Chart__White_Blaze_-1.png",
+          "sourceUrl": "https://www.car250.com/honda-pcx160-2026.html",
+          "localPath": "/catalog/cat-mlm-206/48575c356447b69cc8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.1821,
+          "matchingFeatures": 3
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/1200x675/photo/2026/05/24/3401305012.png",
+          "sourceUrl": "https://garut60.pikiran-rakyat.com/headline/pr-38510227576/honda-pcx-160-2026-tampil-makin-elegan-mesin-halus-dan-fitur-modern-bikin-nyaman-harian",
+          "localPath": "/catalog/cat-mlm-206/4c4c70845d42db844e.png",
+          "detectedText": "HONDA est ALL NEW 2026 EXCEED THE EXCEPTIONAL eSP+ 160cc ENHANCED SMART POWER Honda SMART KEY KEYLESS & ANSWER BACK SYSTEM FULL LED LIGHTING SHARPER & BRIGHTER ABS & HSTC MAXIMUM SAFETY & CONTROL 3OL EXTRA LARGE LUGGAGE BOX MORE SPACE, MORE CONVENIENCE",
+          "dealerMarkDetected": false,
+          "score": 0.177,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "2026-abs-xanh-duong",
+      "name": "2026 - ABS - Xanh dương",
+      "oldImage": "/catalog/cat-mlm-206/aa76b54dc37b10c140.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://ik.imagekit.io/zlt25mb52fx/uploads/product-draft/colors/varian-warna-515x504-10-3-11022026-060043.png",
+          "sourceUrl": "https://www.astra-honda.com/product/pcx",
+          "localPath": "/catalog/cat-mlm-206/8bdf4c35a4ef231608.png",
+          "detectedText": "NEW Signature Brown Tipe Honda RoadSync",
+          "dealerMarkDetected": false,
+          "score": 0.8298,
+          "matchingFeatures": 296
+        },
+        {
+          "imageUrl": "https://img.olx.com.br/images/13/132528937665297.jpg",
+          "sourceUrl": "https://pe.olx.com.br/grande-recife/autos-e-pecas/motos/honda-pcx-2026-abs-preco-abaixo-do-mercado-1447991276",
+          "localPath": "/catalog/cat-mlm-206/d35f136a2a20c8becc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2874,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/1200x675/photo/2026/06/06/4291635810.png",
+          "sourceUrl": "https://garut60.pikiran-rakyat.com/headline/pr-38510254518/elegan-dan-nyaman-honda-pcx-160-2026-makin-menggoda-dengan-fitur-modern",
+          "localPath": "/catalog/cat-mlm-206/eed16f77892f18354e.png",
+          "detectedText": "epuoH 2026",
+          "dealerMarkDetected": false,
+          "score": 0.2866,
+          "matchingFeatures": 37
+        },
+        {
+          "imageUrl": "https://cdn.ennxo.com/content/uploads/1200/%E0%B8%AA%E0%B8%B5%E0%B8%A3%E0%B8%96%E0%B8%82%E0%B8%AD%E0%B8%87-honda-pcx-160-2026.jpg",
+          "sourceUrl": "https://www.ennxo.com/motorcycle/installment/honda-pcx-160-2026-installment",
+          "localPath": "/catalog/cat-mlm-206/6955ecdc674486b02d.jpg",
+          "detectedText": "ENNXO HONDA Honda PCX 160 sn 2026 su Standard NEW unu-n (Amber Blaze) (Victory Blue) (Pearl Smoke Gray) (Matt Gunpowder Black) su RoadSync NEW LD-CLRD (Matt Red) (InnovateBlue) (White Blaze)",
+          "dealerMarkDetected": false,
+          "score": 0.2254,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/1200x675/photo/2026/05/24/3401305012.png",
+          "sourceUrl": "https://garut60.pikiran-rakyat.com/headline/pr-38510227576/honda-pcx-160-2026-tampil-makin-elegan-mesin-halus-dan-fitur-modern-bikin-nyaman-harian",
+          "localPath": "/catalog/cat-mlm-206/4c4c70845d42db844e.png",
+          "detectedText": "HONDA est ALL NEW 2026 EXCEED THE EXCEPTIONAL eSP+ 160cc ENHANCED SMART POWER Honda SMART KEY KEYLESS & ANSWER BACK SYSTEM FULL LED LIGHTING SHARPER & BRIGHTER ABS & HSTC MAXIMUM SAFETY & CONTROL 3OL EXTRA LARGE LUGGAGE BOX MORE SPACE, MORE CONVENIENCE",
+          "dealerMarkDetected": false,
+          "score": 0.2134,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://www.car250.com/wp-content/uploads/2025/11/Color_Chart__White_Blaze_-1.png",
+          "sourceUrl": "https://www.car250.com/honda-pcx160-2026.html",
+          "localPath": "/catalog/cat-mlm-206/48575c356447b69cc8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2095,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "2026-abs-trang",
+      "name": "2026 - ABS - Trắng",
+      "oldImage": "/catalog/cat-mlm-206/7eb1886c809ce974e3.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://ik.imagekit.io/zlt25mb52fx/uploads/product-draft/colors/varian-warna-515x504-10-3-11022026-060043.png",
+          "sourceUrl": "https://www.astra-honda.com/product/pcx",
+          "localPath": "/catalog/cat-mlm-206/8bdf4c35a4ef231608.png",
+          "detectedText": "NEW Signature Brown Tipe Honda RoadSync",
+          "dealerMarkDetected": false,
+          "score": 0.7022,
+          "matchingFeatures": 122
+        },
+        {
+          "imageUrl": "https://www.car250.com/wp-content/uploads/2025/11/Color_Chart__White_Blaze_-1.png",
+          "sourceUrl": "https://www.car250.com/honda-pcx160-2026.html",
+          "localPath": "/catalog/cat-mlm-206/48575c356447b69cc8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4014,
+          "matchingFeatures": 17
+        },
+        {
+          "imageUrl": "https://img.olx.com.br/images/13/132528937665297.jpg",
+          "sourceUrl": "https://pe.olx.com.br/grande-recife/autos-e-pecas/motos/honda-pcx-2026-abs-preco-abaixo-do-mercado-1447991276",
+          "localPath": "/catalog/cat-mlm-206/d35f136a2a20c8becc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3539,
+          "matchingFeatures": 12
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/1200x675/photo/2026/05/24/3401305012.png",
+          "sourceUrl": "https://garut60.pikiran-rakyat.com/headline/pr-38510227576/honda-pcx-160-2026-tampil-makin-elegan-mesin-halus-dan-fitur-modern-bikin-nyaman-harian",
+          "localPath": "/catalog/cat-mlm-206/4c4c70845d42db844e.png",
+          "detectedText": "HONDA est ALL NEW 2026 EXCEED THE EXCEPTIONAL eSP+ 160cc ENHANCED SMART POWER Honda SMART KEY KEYLESS & ANSWER BACK SYSTEM FULL LED LIGHTING SHARPER & BRIGHTER ABS & HSTC MAXIMUM SAFETY & CONTROL 3OL EXTRA LARGE LUGGAGE BOX MORE SPACE, MORE CONVENIENCE",
+          "dealerMarkDetected": false,
+          "score": 0.3336,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://cdn.ennxo.com/content/uploads/1200/%E0%B8%AA%E0%B8%B5%E0%B8%A3%E0%B8%96%E0%B8%82%E0%B8%AD%E0%B8%87-honda-pcx-160-2026.jpg",
+          "sourceUrl": "https://www.ennxo.com/motorcycle/installment/honda-pcx-160-2026-installment",
+          "localPath": "/catalog/cat-mlm-206/6955ecdc674486b02d.jpg",
+          "detectedText": "ENNXO HONDA Honda PCX 160 sn 2026 su Standard NEW unu-n (Amber Blaze) (Victory Blue) (Pearl Smoke Gray) (Matt Gunpowder Black) su RoadSync NEW LD-CLRD (Matt Red) (InnovateBlue) (White Blaze)",
+          "dealerMarkDetected": false,
+          "score": 0.3317,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/720x0/webp/photo/2026/05/16/3284806730.png",
+          "sourceUrl": "https://garut60.pikiran-rakyat.com/headline/pr-38510210480/new-honda-pcx-160-2026-jadi-andalan-baru-desain-mewah-dan-performa-halus-bikin-jatuh-hati",
+          "localPath": "/catalog/cat-mlm-206/e7bc4a4bb0867b4b74.webp",
+          "detectedText": "NEW HONDA One HEART. 2026 EXCELLEN RIDETHE HSTC NEXT onea SelectieleToreveCorers DUALCHANNEL EXCELLENCE Fitur & spesiikasi dapat berbeda di setiap tipe",
+          "dealerMarkDetected": false,
+          "score": 0.2566,
+          "matchingFeatures": 3
+        }
+      ]
+    },
+    {
+      "code": "2026-abs-den",
+      "name": "2026 - ABS - Đen",
+      "oldImage": "/catalog/cat-mlm-206/7ad3fd7388c105bd70.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://ik.imagekit.io/zlt25mb52fx/uploads/product-draft/colors/varian-warna-515x504-10-3-11022026-060043.png",
+          "sourceUrl": "https://www.astra-honda.com/product/pcx",
+          "localPath": "/catalog/cat-mlm-206/8bdf4c35a4ef231608.png",
+          "detectedText": "NEW Signature Brown Tipe Honda RoadSync",
+          "dealerMarkDetected": false,
+          "score": 0.8803,
+          "matchingFeatures": 312
+        },
+        {
+          "imageUrl": "https://www.car250.com/wp-content/uploads/2025/11/Color_Chart__White_Blaze_-1.png",
+          "sourceUrl": "https://www.car250.com/honda-pcx160-2026.html",
+          "localPath": "/catalog/cat-mlm-206/48575c356447b69cc8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3712,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://img.olx.com.br/images/13/132528937665297.jpg",
+          "sourceUrl": "https://pe.olx.com.br/grande-recife/autos-e-pecas/motos/honda-pcx-2026-abs-preco-abaixo-do-mercado-1447991276",
+          "localPath": "/catalog/cat-mlm-206/d35f136a2a20c8becc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3378,
+          "matchingFeatures": 5
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/1200x675/photo/2026/05/24/3401305012.png",
+          "sourceUrl": "https://garut60.pikiran-rakyat.com/headline/pr-38510227576/honda-pcx-160-2026-tampil-makin-elegan-mesin-halus-dan-fitur-modern-bikin-nyaman-harian",
+          "localPath": "/catalog/cat-mlm-206/4c4c70845d42db844e.png",
+          "detectedText": "HONDA est ALL NEW 2026 EXCEED THE EXCEPTIONAL eSP+ 160cc ENHANCED SMART POWER Honda SMART KEY KEYLESS & ANSWER BACK SYSTEM FULL LED LIGHTING SHARPER & BRIGHTER ABS & HSTC MAXIMUM SAFETY & CONTROL 3OL EXTRA LARGE LUGGAGE BOX MORE SPACE, MORE CONVENIENCE",
+          "dealerMarkDetected": false,
+          "score": 0.3375,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://cdn.ennxo.com/content/uploads/1200/%E0%B8%AA%E0%B8%B5%E0%B8%A3%E0%B8%96%E0%B8%82%E0%B8%AD%E0%B8%87-honda-pcx-160-2026.jpg",
+          "sourceUrl": "https://www.ennxo.com/motorcycle/installment/honda-pcx-160-2026-installment",
+          "localPath": "/catalog/cat-mlm-206/6955ecdc674486b02d.jpg",
+          "detectedText": "ENNXO HONDA Honda PCX 160 sn 2026 su Standard NEW unu-n (Amber Blaze) (Victory Blue) (Pearl Smoke Gray) (Matt Gunpowder Black) su RoadSync NEW LD-CLRD (Matt Red) (InnovateBlue) (White Blaze)",
+          "dealerMarkDetected": false,
+          "score": 0.3248,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/1200x675/photo/2026/06/06/4291635810.png",
+          "sourceUrl": "https://garut60.pikiran-rakyat.com/headline/pr-38510254518/elegan-dan-nyaman-honda-pcx-160-2026-makin-menggoda-dengan-fitur-modern",
+          "localPath": "/catalog/cat-mlm-206/eed16f77892f18354e.png",
+          "detectedText": "epuoH 2026",
+          "dealerMarkDetected": false,
+          "score": 0.257,
+          "matchingFeatures": 31
+        }
+      ]
+    },
+    {
+      "code": "2026-roadsync-nau",
+      "name": "2026 - RoadSync - Nâu",
+      "oldImage": "/catalog/cat-mlm-206/2580ba54e7792571f6.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://ik.imagekit.io/zlt25mb52fx/uploads/product-draft/colors/varian-warna-515x504-10-3-11022026-060043.png",
+          "sourceUrl": "https://www.astra-honda.com/product/pcx",
+          "localPath": "/catalog/cat-mlm-206/8bdf4c35a4ef231608.png",
+          "detectedText": "NEW Signature Brown Tipe Honda RoadSync",
+          "dealerMarkDetected": false,
+          "score": 0.9916,
+          "matchingFeatures": 406
+        },
+        {
+          "imageUrl": "https://www.car250.com/wp-content/uploads/2025/11/Color_Chart__White_Blaze_-1.png",
+          "sourceUrl": "https://www.car250.com/honda-pcx160-2026.html",
+          "localPath": "/catalog/cat-mlm-206/48575c356447b69cc8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3218,
+          "matchingFeatures": 3
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/1200x675/photo/2026/05/24/3401305012.png",
+          "sourceUrl": "https://garut60.pikiran-rakyat.com/headline/pr-38510227576/honda-pcx-160-2026-tampil-makin-elegan-mesin-halus-dan-fitur-modern-bikin-nyaman-harian",
+          "localPath": "/catalog/cat-mlm-206/4c4c70845d42db844e.png",
+          "detectedText": "HONDA est ALL NEW 2026 EXCEED THE EXCEPTIONAL eSP+ 160cc ENHANCED SMART POWER Honda SMART KEY KEYLESS & ANSWER BACK SYSTEM FULL LED LIGHTING SHARPER & BRIGHTER ABS & HSTC MAXIMUM SAFETY & CONTROL 3OL EXTRA LARGE LUGGAGE BOX MORE SPACE, MORE CONVENIENCE",
+          "dealerMarkDetected": false,
+          "score": 0.3124,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://sumateraekspres.bacakoran.co/upload/500e5bf0bf8f5ab75ab94f59e95d0162.jpg",
+          "sourceUrl": "https://sumateraekspres.bacakoran.co/ekonomi/read/102292/honda-pcx-160-2026-tampil-lebih-premium-andalkan-teknologi-canggih-untuk-mobilitas-harian",
+          "localPath": "/catalog/cat-mlm-206/1ba750b32da64233da.jpg",
+          "detectedText": "HONDA 160",
+          "dealerMarkDetected": false,
+          "score": 0.2387,
+          "matchingFeatures": 3
+        },
+        {
+          "imageUrl": "https://img.olx.com.br/images/13/132528937665297.jpg",
+          "sourceUrl": "https://pe.olx.com.br/grande-recife/autos-e-pecas/motos/honda-pcx-2026-abs-preco-abaixo-do-mercado-1447991276",
+          "localPath": "/catalog/cat-mlm-206/d35f136a2a20c8becc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2212,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://cdn.ennxo.com/content/uploads/1200/%E0%B8%AA%E0%B8%B5%E0%B8%A3%E0%B8%96%E0%B8%82%E0%B8%AD%E0%B8%87-honda-pcx-160-2026.jpg",
+          "sourceUrl": "https://www.ennxo.com/motorcycle/installment/honda-pcx-160-2026-installment",
+          "localPath": "/catalog/cat-mlm-206/6955ecdc674486b02d.jpg",
+          "detectedText": "ENNXO HONDA Honda PCX 160 sn 2026 su Standard NEW unu-n (Amber Blaze) (Victory Blue) (Pearl Smoke Gray) (Matt Gunpowder Black) su RoadSync NEW LD-CLRD (Matt Red) (InnovateBlue) (White Blaze)",
+          "dealerMarkDetected": false,
+          "score": 0.2069,
+          "matchingFeatures": 1
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "allCandidates": [
+    {
+      "imageUrl": "https://img.olx.com.br/images/13/132528937665297.jpg",
+      "sourceUrl": "https://pe.olx.com.br/grande-recife/autos-e-pecas/motos/honda-pcx-2026-abs-preco-abaixo-do-mercado-1447991276",
+      "localPath": "/catalog/cat-mlm-206/d35f136a2a20c8becc.jpg",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/1200x675/photo/2026/01/19/959334841.jpg",
+      "sourceUrl": "https://musianapedia.pikiran-rakyat.com/otomotif/pr-2269942688/honda-pcx-160-2026-terungkap-skutik-premium-yang-bikin-motor-lain-kelihatan-tua",
+      "localPath": "/catalog/cat-mlm-206/1b4ac0d4b5beb4ca64.jpg",
+      "detectedText": "New! HONDA 2026 PCX160 HONDA PCX 160",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://sumateraekspres.bacakoran.co/upload/500e5bf0bf8f5ab75ab94f59e95d0162.jpg",
+      "sourceUrl": "https://sumateraekspres.bacakoran.co/ekonomi/read/102292/honda-pcx-160-2026-tampil-lebih-premium-andalkan-teknologi-canggih-untuk-mobilitas-harian",
+      "localPath": "/catalog/cat-mlm-206/1ba750b32da64233da.jpg",
+      "detectedText": "HONDA 160",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/1200x675/photo/2026/05/24/3401305012.png",
+      "sourceUrl": "https://garut60.pikiran-rakyat.com/headline/pr-38510227576/honda-pcx-160-2026-tampil-makin-elegan-mesin-halus-dan-fitur-modern-bikin-nyaman-harian",
+      "localPath": "/catalog/cat-mlm-206/4c4c70845d42db844e.png",
+      "detectedText": "HONDA est ALL NEW 2026 EXCEED THE EXCEPTIONAL eSP+ 160cc ENHANCED SMART POWER Honda SMART KEY KEYLESS & ANSWER BACK SYSTEM FULL LED LIGHTING SHARPER & BRIGHTER ABS & HSTC MAXIMUM SAFETY & CONTROL 3OL EXTRA LARGE LUGGAGE BOX MORE SPACE, MORE CONVENIENCE",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/1200x675/photo/2026/06/06/4291635810.png",
+      "sourceUrl": "https://garut60.pikiran-rakyat.com/headline/pr-38510254518/elegan-dan-nyaman-honda-pcx-160-2026-makin-menggoda-dengan-fitur-modern",
+      "localPath": "/catalog/cat-mlm-206/eed16f77892f18354e.png",
+      "detectedText": "epuoH 2026",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://cdn.ennxo.com/content/uploads/1200/%E0%B8%AA%E0%B8%B5%E0%B8%A3%E0%B8%96%E0%B8%82%E0%B8%AD%E0%B8%87-honda-pcx-160-2026.jpg",
+      "sourceUrl": "https://www.ennxo.com/motorcycle/installment/honda-pcx-160-2026-installment",
+      "localPath": "/catalog/cat-mlm-206/6955ecdc674486b02d.jpg",
+      "detectedText": "ENNXO HONDA Honda PCX 160 sn 2026 su Standard NEW unu-n (Amber Blaze) (Victory Blue) (Pearl Smoke Gray) (Matt Gunpowder Black) su RoadSync NEW LD-CLRD (Matt Red) (InnovateBlue) (White Blaze)",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/720x0/webp/photo/2026/05/16/3284806730.png",
+      "sourceUrl": "https://garut60.pikiran-rakyat.com/headline/pr-38510210480/new-honda-pcx-160-2026-jadi-andalan-baru-desain-mewah-dan-performa-halus-bikin-jatuh-hati",
+      "localPath": "/catalog/cat-mlm-206/e7bc4a4bb0867b4b74.webp",
+      "detectedText": "NEW HONDA One HEART. 2026 EXCELLEN RIDETHE HSTC NEXT onea SelectieleToreveCorers DUALCHANNEL EXCELLENCE Fitur & spesiikasi dapat berbeda di setiap tipe",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://www.car250.com/wp-content/uploads/2025/11/Color_Chart__White_Blaze_-1.png",
+      "sourceUrl": "https://www.car250.com/honda-pcx160-2026.html",
+      "localPath": "/catalog/cat-mlm-206/48575c356447b69cc8.png",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://ik.imagekit.io/zlt25mb52fx/uploads/product-draft/colors/varian-warna-515x504-10-3-11022026-060043.png",
+      "sourceUrl": "https://www.astra-honda.com/product/pcx",
+      "localPath": "/catalog/cat-mlm-206/8bdf4c35a4ef231608.png",
+      "detectedText": "NEW Signature Brown Tipe Honda RoadSync",
+      "dealerMarkDetected": false
+    }
+  ]
+}

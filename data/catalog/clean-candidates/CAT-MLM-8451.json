@@ -1,0 +1,143 @@
+{
+  "sku": "CAT-MLM-8451",
+  "name": "VINFAST ZGOO",
+  "colors": [
+    {
+      "code": "do-tuoi",
+      "name": "Đỏ tươi",
+      "oldImage": "/catalog/cat-mlm-8451/75ff3298b53d2f45f6.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://img.websosanh.vn/v10/users/review/images/jcydg6pap6ifj/xe-may-dien-vinfast-zgoo-1.jpg?compress=85",
+          "sourceUrl": "https://websosanh.vn/tin-tuc/xe-may-dien-vinfast-zgoo-khien-genz-phat-sot-nho-thiet-ke-tre-trung-pin-lfp-ma-gia-sieu-re-c83-20251124032425915.htm",
+          "localPath": "/catalog/cat-mlm-8451/c53a370b1d2703cd4b.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9574,
+          "matchingFeatures": 180
+        },
+        {
+          "imageUrl": "https://nqs.1cdn.vn/2026/01/27/126D_gia-vinfast-zgoo.png",
+          "sourceUrl": "https://nguoiquansat.vn/tu-gia-sieu-hoi-den-pin-lfp-von-dung-cho-xe-dat-tien-dieu-gi-khien-mau-xe-dien-nay-duoc-gen-z-quan-tam-271290.html",
+          "localPath": "/catalog/cat-mlm-8451/df534018fcefa94d82.png",
+          "detectedText": "VINFAST ZG",
+          "dealerMarkDetected": false,
+          "score": 0.7806,
+          "matchingFeatures": 387
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwea735899/landingpage/lp-xmd/img-sale10.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-vinfast.html",
+          "localPath": "/catalog/cat-mlm-8451/20806ef87ba574f788.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.4222,
+          "matchingFeatures": 15
+        }
+      ]
+    },
+    {
+      "code": "den-bong",
+      "name": "Đen bóng",
+      "oldImage": "/catalog/cat-mlm-8451/674c8ea222804d3e47.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://img.websosanh.vn/v10/users/review/images/jcydg6pap6ifj/xe-may-dien-vinfast-zgoo-1.jpg?compress=85",
+          "sourceUrl": "https://websosanh.vn/tin-tuc/xe-may-dien-vinfast-zgoo-khien-genz-phat-sot-nho-thiet-ke-tre-trung-pin-lfp-ma-gia-sieu-re-c83-20251124032425915.htm",
+          "localPath": "/catalog/cat-mlm-8451/c53a370b1d2703cd4b.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9839,
+          "matchingFeatures": 202
+        },
+        {
+          "imageUrl": "https://nqs.1cdn.vn/2026/01/27/126D_gia-vinfast-zgoo.png",
+          "sourceUrl": "https://nguoiquansat.vn/tu-gia-sieu-hoi-den-pin-lfp-von-dung-cho-xe-dat-tien-dieu-gi-khien-mau-xe-dien-nay-duoc-gen-z-quan-tam-271290.html",
+          "localPath": "/catalog/cat-mlm-8451/df534018fcefa94d82.png",
+          "detectedText": "VINFAST ZG",
+          "dealerMarkDetected": false,
+          "score": 0.8107,
+          "matchingFeatures": 333
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwea735899/landingpage/lp-xmd/img-sale10.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-vinfast.html",
+          "localPath": "/catalog/cat-mlm-8451/20806ef87ba574f788.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.437,
+          "matchingFeatures": 12
+        }
+      ]
+    },
+    {
+      "code": "xanh-reu",
+      "name": "Xanh rêu",
+      "oldImage": "/catalog/cat-mlm-8451/d3dc466eca6bf684bd.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://img.websosanh.vn/v10/users/review/images/jcydg6pap6ifj/xe-may-dien-vinfast-zgoo-1.jpg?compress=85",
+          "sourceUrl": "https://websosanh.vn/tin-tuc/xe-may-dien-vinfast-zgoo-khien-genz-phat-sot-nho-thiet-ke-tre-trung-pin-lfp-ma-gia-sieu-re-c83-20251124032425915.htm",
+          "localPath": "/catalog/cat-mlm-8451/c53a370b1d2703cd4b.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9999,
+          "matchingFeatures": 510
+        },
+        {
+          "imageUrl": "https://nqs.1cdn.vn/2026/01/27/126D_gia-vinfast-zgoo.png",
+          "sourceUrl": "https://nguoiquansat.vn/tu-gia-sieu-hoi-den-pin-lfp-von-dung-cho-xe-dat-tien-dieu-gi-khien-mau-xe-dien-nay-duoc-gen-z-quan-tam-271290.html",
+          "localPath": "/catalog/cat-mlm-8451/df534018fcefa94d82.png",
+          "detectedText": "VINFAST ZG",
+          "dealerMarkDetected": false,
+          "score": 0.7712,
+          "matchingFeatures": 136
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwea735899/landingpage/lp-xmd/img-sale10.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-vinfast.html",
+          "localPath": "/catalog/cat-mlm-8451/20806ef87ba574f788.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.4677,
+          "matchingFeatures": 21
+        }
+      ]
+    },
+    {
+      "code": "trang-ngoc-trai",
+      "name": "Trắng ngọc trai",
+      "oldImage": "/catalog/cat-mlm-8451/aef1b488fb6ca408ea.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://img.websosanh.vn/v10/users/review/images/jcydg6pap6ifj/xe-may-dien-vinfast-zgoo-1.jpg?compress=85",
+          "sourceUrl": "https://websosanh.vn/tin-tuc/xe-may-dien-vinfast-zgoo-khien-genz-phat-sot-nho-thiet-ke-tre-trung-pin-lfp-ma-gia-sieu-re-c83-20251124032425915.htm",
+          "localPath": "/catalog/cat-mlm-8451/c53a370b1d2703cd4b.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9839,
+          "matchingFeatures": 202
+        },
+        {
+          "imageUrl": "https://nqs.1cdn.vn/2026/01/27/126D_gia-vinfast-zgoo.png",
+          "sourceUrl": "https://nguoiquansat.vn/tu-gia-sieu-hoi-den-pin-lfp-von-dung-cho-xe-dat-tien-dieu-gi-khien-mau-xe-dien-nay-duoc-gen-z-quan-tam-271290.html",
+          "localPath": "/catalog/cat-mlm-8451/df534018fcefa94d82.png",
+          "detectedText": "VINFAST ZG",
+          "dealerMarkDetected": false,
+          "score": 0.6337,
+          "matchingFeatures": 101
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwea735899/landingpage/lp-xmd/img-sale10.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-vinfast.html",
+          "localPath": "/catalog/cat-mlm-8451/20806ef87ba574f788.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.4141,
+          "matchingFeatures": 8
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

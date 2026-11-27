@@ -1,0 +1,466 @@
+{
+  "entities": 28,
+  "documents": 12,
+  "relations": [
+    {
+      "from": "Address",
+      "to": "User",
+      "field": "user",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "AppliedPromotion",
+      "to": "OrderItem",
+      "field": "orderItem",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "AppliedPromotion",
+      "to": "Promotion",
+      "field": "promotion",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "CashAdjustment",
+      "to": "Payment",
+      "field": "payment",
+      "head": "0..1",
+      "tail": "0..1",
+      "audit": false
+    },
+    {
+      "from": "CashAdjustment",
+      "to": "Refund",
+      "field": "refund",
+      "head": "0..1",
+      "tail": "0..1",
+      "audit": false
+    },
+    {
+      "from": "CashAdjustment",
+      "to": "Payment",
+      "field": "replacementPayment",
+      "head": "0..1",
+      "tail": "0..1",
+      "audit": false
+    },
+    {
+      "from": "CashAdjustment",
+      "to": "Refund",
+      "field": "replacementRefund",
+      "head": "0..1",
+      "tail": "0..1",
+      "audit": false
+    },
+    {
+      "from": "CashAdjustment",
+      "to": "Order",
+      "field": "order",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "CashAdjustment",
+      "to": "User",
+      "field": "actor",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "ConsultationRequest",
+      "to": "User",
+      "field": "user",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "ConsultationRequest",
+      "to": "Product",
+      "field": "product",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "FulfillmentEvent",
+      "to": "Order",
+      "field": "order",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "FulfillmentEvent",
+      "to": "User",
+      "field": "actor",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "InventoryCheck",
+      "to": "Product",
+      "field": "product",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "InventoryCheck",
+      "to": "ProductVariant",
+      "field": "variant",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "InventoryCheck",
+      "to": "User",
+      "field": "actor",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "Order",
+      "to": "User",
+      "field": "user",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "OrderItem",
+      "to": "Order",
+      "field": "order",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "OrderItem",
+      "to": "Product",
+      "field": "product",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "OrderItem",
+      "to": "ProductVariant",
+      "field": "variant",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "OrderItem",
+      "to": "OrderItem",
+      "field": "giftSource",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "OrderReturnInspection",
+      "to": "OrderItem",
+      "field": "orderItem",
+      "head": "1",
+      "tail": "0..1",
+      "audit": false
+    },
+    {
+      "from": "OrderReturnInspection",
+      "to": "User",
+      "field": "inspectedBy",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "OrderStatusHistory",
+      "to": "Order",
+      "field": "order",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "OrderStatusHistory",
+      "to": "User",
+      "field": "changedBy",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "OutboxEvent",
+      "to": "User",
+      "field": "lastRetriedBy",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "Payment",
+      "to": "Order",
+      "field": "order",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "Payment",
+      "to": "User",
+      "field": "collectedBy",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "PriceHistory",
+      "to": "Product",
+      "field": "product",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "PriceHistory",
+      "to": "ProductVariant",
+      "field": "variant",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "PriceHistory",
+      "to": "User",
+      "field": "changedBy",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "Product",
+      "to": "Brand",
+      "field": "brand",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "Product",
+      "to": "Category",
+      "field": "category",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "ProductVariant",
+      "to": "Product",
+      "field": "product",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "Promotion",
+      "to": "Product",
+      "field": "product",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "Promotion",
+      "to": "ProductVariant",
+      "field": "giftVariant",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "RefreshToken",
+      "to": "User",
+      "field": "user",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "Refund",
+      "to": "Order",
+      "field": "order",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "Refund",
+      "to": "User",
+      "field": "refundedBy",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "Refund",
+      "to": "ReturnRequest",
+      "field": "returnRequest",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "ReturnRequest",
+      "to": "OrderItem",
+      "field": "orderItem",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "StockMovement",
+      "to": "Product",
+      "field": "product",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "StockMovement",
+      "to": "ProductVariant",
+      "field": "variant",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "StockMovement",
+      "to": "User",
+      "field": "actor",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "VehicleAssignment",
+      "to": "VehicleUnit",
+      "field": "vehicleUnit",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "VehicleAssignment",
+      "to": "OrderItem",
+      "field": "orderItem",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "VehicleInspection",
+      "to": "VehicleUnit",
+      "field": "vehicleUnit",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "VehicleInspection",
+      "to": "User",
+      "field": "inspectedBy",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "VehicleUnit",
+      "to": "ProductVariant",
+      "field": "variant",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "VehicleUnit",
+      "to": "OrderItem",
+      "field": "orderItem",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "WarrantyClaim",
+      "to": "OrderItem",
+      "field": "orderItem",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "WarrantyClaim",
+      "to": "VehicleUnit",
+      "field": "vehicleUnit",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "WarrantyHistory",
+      "to": "WarrantyClaim",
+      "field": "claim",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "WarrantyHistory",
+      "to": "User",
+      "field": "actor",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "OutboxEvent",
+      "to": "Order",
+      "field": "orderId",
+      "head": "0..1",
+      "tail": "0..*"
+    },
+    {
+      "from": "StockMovement",
+      "to": "Order",
+      "field": "orderId",
+      "head": "0..1",
+      "tail": "0..*"
+    },
+    {
+      "from": "ReturnVehicleLink",
+      "to": "ReturnRequest",
+      "field": "return_request_id",
+      "head": "1",
+      "tail": "0..*"
+    },
+    {
+      "from": "ReturnVehicleLink",
+      "to": "VehicleUnit",
+      "field": "vehicle_unit_id",
+      "head": "1",
+      "tail": "0..*"
+    }
+  ]
+}

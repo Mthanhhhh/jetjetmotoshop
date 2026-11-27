@@ -1,0 +1,211 @@
+{
+  "sku": "CAT-MLM-11025",
+  "name": "VINFAST SADIE",
+  "colors": [
+    {
+      "code": "nau-titanium",
+      "name": "Nâu Titanium",
+      "oldImage": "/catalog/cat-mlm-11025/5e16242e5f4da19b78.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://medias.docnhanh.vn/1/image/post/202605/07/1038241/15512707-1778120114-can-canh-sadie-va-saxil-bo-doi-xe-may-dien-cao-cap-cua-vinfast-sap-trinh-lang.avif",
+          "sourceUrl": "https://docnhanh.vn/oto-xe-may/can-canh-sadie-va-saxil-bo-doi-xe-may-dien-cao-cap-cua-vinfast-sap-trinh-lang-tintuc1038245",
+          "localPath": "/catalog/cat-mlm-11025/858bfb5d2e26a817b2.png",
+          "detectedText": "1.2 1.3 1.4 1.5 1.6 1.7 1.8 1.9 1.10",
+          "dealerMarkDetected": false,
+          "score": 0.453,
+          "matchingFeatures": 29
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/1-2026/images/2026-01-30/a2---sadie-1769737613-594-width740height416.jpg",
+          "sourceUrl": "https://kenhtinxe.com/tin-tuc-xe/xe-trong-nuoc/vinfast-ra-mat-7-dong-xe-may-dien-hoan-toan-moi-xe-the-thao-cuc-ngau/75569",
+          "localPath": "/catalog/cat-mlm-11025/cd12dbd09941fe54d4.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3431,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://medias.docnhanh.vn/thumb_x1200x630/1/image/post/202605/07/1038241/15513015512807-1778120114-can-canh-sadie-va-saxil-bo-doi-xe-may-dien-cao-cap-cua-vinfast-sap-trinh-lang.avif",
+          "sourceUrl": "https://docnhanh.vn/oto-xe-may/can-canh-sadie-va-saxil-bo-doi-xe-may-dien-cao-cap-cua-vinfast-sap-trinh-lang-tintuc1038245",
+          "localPath": "/catalog/cat-mlm-11025/c36c26f3a8213437b3.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3204,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "trang-sua",
+      "name": "Trắng sữa",
+      "oldImage": "/catalog/cat-mlm-11025/f820e83ab368370607.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://medias.docnhanh.vn/1/image/post/202605/07/1038241/15512707-1778120114-can-canh-sadie-va-saxil-bo-doi-xe-may-dien-cao-cap-cua-vinfast-sap-trinh-lang.avif",
+          "sourceUrl": "https://docnhanh.vn/oto-xe-may/can-canh-sadie-va-saxil-bo-doi-xe-may-dien-cao-cap-cua-vinfast-sap-trinh-lang-tintuc1038245",
+          "localPath": "/catalog/cat-mlm-11025/858bfb5d2e26a817b2.png",
+          "detectedText": "1.2 1.3 1.4 1.5 1.6 1.7 1.8 1.9 1.10",
+          "dealerMarkDetected": false,
+          "score": 0.4936,
+          "matchingFeatures": 24
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/1-2026/images/2026-01-30/a2---sadie-1769737613-594-width740height416.jpg",
+          "sourceUrl": "https://kenhtinxe.com/tin-tuc-xe/xe-trong-nuoc/vinfast-ra-mat-7-dong-xe-may-dien-hoan-toan-moi-xe-the-thao-cuc-ngau/75569",
+          "localPath": "/catalog/cat-mlm-11025/cd12dbd09941fe54d4.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3159,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://asset.autocarindia.com/static/news/images/20260122_084347_4ccc96e9.jpg",
+          "sourceUrl": "https://www.autocarindia.com/bike-news/vinfast-to-launch-electric-scooters-in-india-later-this-year-438883",
+          "localPath": "/catalog/cat-mlm-11025/739a4042bb4b64c648.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3109,
+          "matchingFeatures": 4
+        }
+      ]
+    },
+    {
+      "code": "xanh-cam-thach",
+      "name": "Xanh cẩm thạch",
+      "oldImage": "/catalog/cat-mlm-11025/bc70403f13fe87119f.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://medias.docnhanh.vn/1/image/post/202605/07/1038241/15512707-1778120114-can-canh-sadie-va-saxil-bo-doi-xe-may-dien-cao-cap-cua-vinfast-sap-trinh-lang.avif",
+          "sourceUrl": "https://docnhanh.vn/oto-xe-may/can-canh-sadie-va-saxil-bo-doi-xe-may-dien-cao-cap-cua-vinfast-sap-trinh-lang-tintuc1038245",
+          "localPath": "/catalog/cat-mlm-11025/858bfb5d2e26a817b2.png",
+          "detectedText": "1.2 1.3 1.4 1.5 1.6 1.7 1.8 1.9 1.10",
+          "dealerMarkDetected": false,
+          "score": 0.4821,
+          "matchingFeatures": 29
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/1-2026/images/2026-01-30/a2---sadie-1769737613-594-width740height416.jpg",
+          "sourceUrl": "https://kenhtinxe.com/tin-tuc-xe/xe-trong-nuoc/vinfast-ra-mat-7-dong-xe-may-dien-hoan-toan-moi-xe-the-thao-cuc-ngau/75569",
+          "localPath": "/catalog/cat-mlm-11025/cd12dbd09941fe54d4.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3029,
+          "matchingFeatures": 13
+        },
+        {
+          "imageUrl": "https://asset.autocarindia.com/static/news/images/20260122_084347_4ccc96e9.jpg",
+          "sourceUrl": "https://www.autocarindia.com/bike-news/vinfast-to-launch-electric-scooters-in-india-later-this-year-438883",
+          "localPath": "/catalog/cat-mlm-11025/739a4042bb4b64c648.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2999,
+          "matchingFeatures": 3
+        }
+      ]
+    },
+    {
+      "code": "den-bong",
+      "name": "Đen bóng",
+      "oldImage": "/catalog/cat-mlm-11025/e35c322cafb0d43f7e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://medias.docnhanh.vn/1/image/post/202605/07/1038241/15512707-1778120114-can-canh-sadie-va-saxil-bo-doi-xe-may-dien-cao-cap-cua-vinfast-sap-trinh-lang.avif",
+          "sourceUrl": "https://docnhanh.vn/oto-xe-may/can-canh-sadie-va-saxil-bo-doi-xe-may-dien-cao-cap-cua-vinfast-sap-trinh-lang-tintuc1038245",
+          "localPath": "/catalog/cat-mlm-11025/858bfb5d2e26a817b2.png",
+          "detectedText": "1.2 1.3 1.4 1.5 1.6 1.7 1.8 1.9 1.10",
+          "dealerMarkDetected": false,
+          "score": 0.498,
+          "matchingFeatures": 33
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/1-2026/images/2026-01-30/a2---sadie-1769737613-594-width740height416.jpg",
+          "sourceUrl": "https://kenhtinxe.com/tin-tuc-xe/xe-trong-nuoc/vinfast-ra-mat-7-dong-xe-may-dien-hoan-toan-moi-xe-the-thao-cuc-ngau/75569",
+          "localPath": "/catalog/cat-mlm-11025/cd12dbd09941fe54d4.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3251,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://asset.autocarindia.com/static/news/images/20260122_084347_4ccc96e9.jpg",
+          "sourceUrl": "https://www.autocarindia.com/bike-news/vinfast-to-launch-electric-scooters-in-india-later-this-year-438883",
+          "localPath": "/catalog/cat-mlm-11025/739a4042bb4b64c648.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3228,
+          "matchingFeatures": 5
+        }
+      ]
+    },
+    {
+      "code": "do-tuoi",
+      "name": "Đỏ tươi",
+      "oldImage": "/catalog/cat-mlm-11025/1bd546e04b1009cbab.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://medias.docnhanh.vn/1/image/post/202605/07/1038241/15512707-1778120114-can-canh-sadie-va-saxil-bo-doi-xe-may-dien-cao-cap-cua-vinfast-sap-trinh-lang.avif",
+          "sourceUrl": "https://docnhanh.vn/oto-xe-may/can-canh-sadie-va-saxil-bo-doi-xe-may-dien-cao-cap-cua-vinfast-sap-trinh-lang-tintuc1038245",
+          "localPath": "/catalog/cat-mlm-11025/858bfb5d2e26a817b2.png",
+          "detectedText": "1.2 1.3 1.4 1.5 1.6 1.7 1.8 1.9 1.10",
+          "dealerMarkDetected": false,
+          "score": 0.3361,
+          "matchingFeatures": 24
+        },
+        {
+          "imageUrl": "https://channel.mediacdn.vn/428462621602512896/2023/3/7/photo-1-16781614790401914344605.jpg",
+          "sourceUrl": "https://kenh14.vn/ly-do-xe-may-dien-vinfast-duoc-long-chi-em-phu-nu-20230307123923504.chn",
+          "localPath": "/catalog/cat-mlm-11025/d6ad9a76b181ca5575.jpg",
+          "detectedText": "hat 12K 121 Gidt Khat XE NUOCSUOi DUAUOPLANH NUIOC NGOT",
+          "dealerMarkDetected": false,
+          "score": 0.2285,
+          "matchingFeatures": 12
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/1-2026/images/2026-01-30/a2---sadie-1769737613-594-width740height416.jpg",
+          "sourceUrl": "https://kenhtinxe.com/tin-tuc-xe/xe-trong-nuoc/vinfast-ra-mat-7-dong-xe-may-dien-hoan-toan-moi-xe-the-thao-cuc-ngau/75569",
+          "localPath": "/catalog/cat-mlm-11025/cd12dbd09941fe54d4.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2275,
+          "matchingFeatures": 9
+        }
+      ]
+    },
+    {
+      "code": "xam-xi-mang",
+      "name": "Xám xi măng",
+      "oldImage": "/catalog/cat-mlm-11025/3ecaf5f017d55abf1b.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://medias.docnhanh.vn/1/image/post/202605/07/1038241/15512707-1778120114-can-canh-sadie-va-saxil-bo-doi-xe-may-dien-cao-cap-cua-vinfast-sap-trinh-lang.avif",
+          "sourceUrl": "https://docnhanh.vn/oto-xe-may/can-canh-sadie-va-saxil-bo-doi-xe-may-dien-cao-cap-cua-vinfast-sap-trinh-lang-tintuc1038245",
+          "localPath": "/catalog/cat-mlm-11025/858bfb5d2e26a817b2.png",
+          "detectedText": "1.2 1.3 1.4 1.5 1.6 1.7 1.8 1.9 1.10",
+          "dealerMarkDetected": false,
+          "score": 0.499,
+          "matchingFeatures": 33
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/1-2026/images/2026-01-30/a2---sadie-1769737613-594-width740height416.jpg",
+          "sourceUrl": "https://kenhtinxe.com/tin-tuc-xe/xe-trong-nuoc/vinfast-ra-mat-7-dong-xe-may-dien-hoan-toan-moi-xe-the-thao-cuc-ngau/75569",
+          "localPath": "/catalog/cat-mlm-11025/cd12dbd09941fe54d4.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3445,
+          "matchingFeatures": 23
+        },
+        {
+          "imageUrl": "https://asset.autocarindia.com/static/news/images/20260122_084347_4ccc96e9.jpg",
+          "sourceUrl": "https://www.autocarindia.com/bike-news/vinfast-to-launch-electric-scooters-in-india-later-this-year-438883",
+          "localPath": "/catalog/cat-mlm-11025/739a4042bb4b64c648.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3043,
+          "matchingFeatures": 4
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

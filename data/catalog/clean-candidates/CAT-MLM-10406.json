@@ -1,0 +1,185 @@
+{
+  "sku": "CAT-MLM-10406",
+  "name": "VINFAST KYO – CHO ĐỔI PIN",
+  "colors": [
+    {
+      "code": "nau-anh-kim",
+      "name": "Nâu ánh kim",
+      "oldImage": "/catalog/cat-mlm-10406/d33514af58396b5f16.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://daknong.1cdn.vn/2026/08/31/img_dc6b1bbd.jpg",
+          "sourceUrl": "https://baolamdong.vn/top-7-xe-may-dien-vinfast-doi-pin-the-he-moi-da-dang-phan-khuc-voi-gia-tu-125-trieu-dong-462656.html",
+          "localPath": "/catalog/cat-mlm-10406/f0146eb369e44a6adb.jpg",
+          "detectedText": "KYO",
+          "dealerMarkDetected": false,
+          "score": 0.9988,
+          "matchingFeatures": 438
+        },
+        {
+          "imageUrl": "https://syygwdognfqsblyhksew.supabase.co/storage/v1/object/public/images/products/vinfast-kyo-mau-nau-nghieng-phai-1784777237443.webp",
+          "sourceUrl": "https://vinfastxanhmekong.vn/",
+          "localPath": "/catalog/cat-mlm-10406/6af2e93fdadf823580.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3821,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://cdn.petrotimes.vn/stores/news_dataimages/2026/102026/03/21/in_article/vinfast-kyo-mau-xe-cho-lich-di-lam-mua-sam-va-gap-go-cuoi-tuan-20261003210909.jpg?rt=20261003210951",
+          "sourceUrl": "https://petrotimes.vn/vinfast-kyo-mau-xe-cho-lich-di-lam-mua-sam-va-gap-go-cuoi-tuan-746265.html",
+          "localPath": "/catalog/cat-mlm-10406/7338a7802779aeefbb.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2878,
+          "matchingFeatures": 4
+        }
+      ]
+    },
+    {
+      "code": "do",
+      "name": "Đỏ",
+      "oldImage": "/catalog/cat-mlm-10406/d076c1e428bc7778be.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://daknong.1cdn.vn/2026/08/31/img_dc6b1bbd.jpg",
+          "sourceUrl": "https://baolamdong.vn/top-7-xe-may-dien-vinfast-doi-pin-the-he-moi-da-dang-phan-khuc-voi-gia-tu-125-trieu-dong-462656.html",
+          "localPath": "/catalog/cat-mlm-10406/f0146eb369e44a6adb.jpg",
+          "detectedText": "KYO",
+          "dealerMarkDetected": false,
+          "score": 0.739,
+          "matchingFeatures": 85
+        },
+        {
+          "imageUrl": "https://syygwdognfqsblyhksew.supabase.co/storage/v1/object/public/images/products/vinfast-kyo-mau-nau-nghieng-phai-1784777237443.webp",
+          "sourceUrl": "https://vinfastxanhmekong.vn/",
+          "localPath": "/catalog/cat-mlm-10406/6af2e93fdadf823580.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4032,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://cdn.petrotimes.vn/stores/news_dataimages/2026/102026/03/21/in_article/vinfast-kyo-mau-xe-cho-lich-di-lam-mua-sam-va-gap-go-cuoi-tuan-20261003210909.jpg?rt=20261003210951",
+          "sourceUrl": "https://petrotimes.vn/vinfast-kyo-mau-xe-cho-lich-di-lam-mua-sam-va-gap-go-cuoi-tuan-746265.html",
+          "localPath": "/catalog/cat-mlm-10406/7338a7802779aeefbb.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3013,
+          "matchingFeatures": 3
+        }
+      ]
+    },
+    {
+      "code": "xanh-oliu",
+      "name": "Xanh oliu",
+      "oldImage": "/catalog/cat-mlm-10406/06a287c4b404b44a03.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://daknong.1cdn.vn/2026/08/31/img_dc6b1bbd.jpg",
+          "sourceUrl": "https://baolamdong.vn/top-7-xe-may-dien-vinfast-doi-pin-the-he-moi-da-dang-phan-khuc-voi-gia-tu-125-trieu-dong-462656.html",
+          "localPath": "/catalog/cat-mlm-10406/f0146eb369e44a6adb.jpg",
+          "detectedText": "KYO",
+          "dealerMarkDetected": false,
+          "score": 0.8337,
+          "matchingFeatures": 114
+        },
+        {
+          "imageUrl": "https://syygwdognfqsblyhksew.supabase.co/storage/v1/object/public/images/products/vinfast-kyo-mau-nau-nghieng-phai-1784777237443.webp",
+          "sourceUrl": "https://vinfastxanhmekong.vn/",
+          "localPath": "/catalog/cat-mlm-10406/6af2e93fdadf823580.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3789,
+          "matchingFeatures": 12
+        },
+        {
+          "imageUrl": "https://cdn.petrotimes.vn/stores/news_dataimages/2026/102026/03/21/in_article/vinfast-kyo-mau-xe-cho-lich-di-lam-mua-sam-va-gap-go-cuoi-tuan-20261003210909.jpg?rt=20261003210951",
+          "sourceUrl": "https://petrotimes.vn/vinfast-kyo-mau-xe-cho-lich-di-lam-mua-sam-va-gap-go-cuoi-tuan-746265.html",
+          "localPath": "/catalog/cat-mlm-10406/7338a7802779aeefbb.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.313,
+          "matchingFeatures": 8
+        }
+      ]
+    },
+    {
+      "code": "trang-ngoc-trai",
+      "name": "Trắng ngọc trai",
+      "oldImage": "/catalog/cat-mlm-10406/18dd6975c055fb285f.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://daknong.1cdn.vn/2026/08/31/img_dc6b1bbd.jpg",
+          "sourceUrl": "https://baolamdong.vn/top-7-xe-may-dien-vinfast-doi-pin-the-he-moi-da-dang-phan-khuc-voi-gia-tu-125-trieu-dong-462656.html",
+          "localPath": "/catalog/cat-mlm-10406/f0146eb369e44a6adb.jpg",
+          "detectedText": "KYO",
+          "dealerMarkDetected": false,
+          "score": 0.7425,
+          "matchingFeatures": 103
+        },
+        {
+          "imageUrl": "https://syygwdognfqsblyhksew.supabase.co/storage/v1/object/public/images/products/vinfast-kyo-mau-nau-nghieng-phai-1784777237443.webp",
+          "sourceUrl": "https://vinfastxanhmekong.vn/",
+          "localPath": "/catalog/cat-mlm-10406/6af2e93fdadf823580.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3499,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://baoxaydung.mediacdn.vn/603483875699699712/2026/7/20/vinfast-kyo-1-17845338333261851530546.jpg",
+          "sourceUrl": "https://xe.baoxaydung.vn/xe-may-dien-vinfast-kinet-va-kyo-ra-mat-tai-viet-nam-192260720145808607.htm",
+          "localPath": "/catalog/cat-mlm-10406/89ea7b4c570385d99a.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2554,
+          "matchingFeatures": 11
+        }
+      ]
+    },
+    {
+      "code": "den-bong",
+      "name": "Đen bóng",
+      "oldImage": "/catalog/cat-mlm-10406/3e2b2483322c5e6a47.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://daknong.1cdn.vn/2026/08/31/img_dc6b1bbd.jpg",
+          "sourceUrl": "https://baolamdong.vn/top-7-xe-may-dien-vinfast-doi-pin-the-he-moi-da-dang-phan-khuc-voi-gia-tu-125-trieu-dong-462656.html",
+          "localPath": "/catalog/cat-mlm-10406/f0146eb369e44a6adb.jpg",
+          "detectedText": "KYO",
+          "dealerMarkDetected": false,
+          "score": 0.7808,
+          "matchingFeatures": 105
+        },
+        {
+          "imageUrl": "https://syygwdognfqsblyhksew.supabase.co/storage/v1/object/public/images/products/vinfast-kyo-mau-nau-nghieng-phai-1784777237443.webp",
+          "sourceUrl": "https://vinfastxanhmekong.vn/",
+          "localPath": "/catalog/cat-mlm-10406/6af2e93fdadf823580.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3804,
+          "matchingFeatures": 18
+        },
+        {
+          "imageUrl": "https://cdn.petrotimes.vn/stores/news_dataimages/2026/102026/03/21/in_article/vinfast-kyo-mau-xe-cho-lich-di-lam-mua-sam-va-gap-go-cuoi-tuan-20261003210909.jpg?rt=20261003210951",
+          "sourceUrl": "https://petrotimes.vn/vinfast-kyo-mau-xe-cho-lich-di-lam-mua-sam-va-gap-go-cuoi-tuan-746265.html",
+          "localPath": "/catalog/cat-mlm-10406/7338a7802779aeefbb.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2489,
+          "matchingFeatures": 6
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "imageUrl": "https://cdn.hstatic.net/files/200001005978/article/he-lo-2-cai-ten-moi-kyo-va-kinet_7178953de22c4a76bdd3266a0594eefc.jpg",
+      "sourceUrl": "https://vinfastgiahuy.vn/blogs/news/gia-xe-vinfast-vero-x-2025-moi-nhat-pin-kep-chay-duoc-262km-toc-do",
+      "localPath": "/catalog/cat-mlm-10406/cfdbbe05f0c985dd85.jpg",
+      "detectedText": "VINFAST GIAHUY HELO2CAITENMOI VINFASTKYO va VINFASTKNET VINFAST VinFast Gia Huy Bien Hoa: 0367 693 699 VinFastGia HuyThuDuic:0384589599 VinFast Gia Huy Binh Thanh: 0357 666 499",
+      "dealerMarkDetected": true
+    }
+  ]
+}

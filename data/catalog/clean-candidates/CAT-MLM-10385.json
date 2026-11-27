@@ -1,0 +1,177 @@
+{
+  "sku": "CAT-MLM-10385",
+  "name": "VINFAST KINET – CHO ĐỔI PIN",
+  "colors": [
+    {
+      "code": "xam-xi-mang",
+      "name": "Xám xi măng",
+      "oldImage": "/catalog/cat-mlm-10385/1a42545c3d1baf95d0.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bqn.1cdn.vn/2026/08/31/img_27a4a284.jpg",
+          "sourceUrl": "https://baodanang.vn/danh-gia-7-mau-xe-may-dien-vinfast-doi-pin-moi-nhat-nam-2026-gia-ban-tu-125-trieu-dong-3350718.html",
+          "localPath": "/catalog/cat-mlm-10385/d22849438ef3614307.jpg",
+          "detectedText": "KINET",
+          "dealerMarkDetected": false,
+          "score": 0.9914,
+          "matchingFeatures": 504
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200001005978/vinfast-kinet-4_1980cac093dd45f1bc19f084aeeb5fab.jpg",
+          "sourceUrl": "https://vinfastgiahuy.vn/products/xe-may-dien-vinfast-kinet",
+          "localPath": "/catalog/cat-mlm-10385/ce7598fc2c7289535b.jpg",
+          "detectedText": "KINET",
+          "dealerMarkDetected": false,
+          "score": 0.9304,
+          "matchingFeatures": 337
+        },
+        {
+          "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/open-graph/e-scooter/hinh-anh-vinfast-kinet-mau-xam-xi-mang-og.png",
+          "sourceUrl": "https://stg-cms-v2.vinfastauto.com/vn_vi/xe-may-dien-vinfast-kinet",
+          "localPath": "/catalog/cat-mlm-10385/2a9e3b2e30d129a600.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.3944,
+          "matchingFeatures": 20
+        }
+      ]
+    },
+    {
+      "code": "trang-ngoc-trai",
+      "name": "Trắng ngọc trai",
+      "oldImage": "/catalog/cat-mlm-10385/d076c1e428bc7778be.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bqn.1cdn.vn/2026/08/31/img_27a4a284.jpg",
+          "sourceUrl": "https://baodanang.vn/danh-gia-7-mau-xe-may-dien-vinfast-doi-pin-moi-nhat-nam-2026-gia-ban-tu-125-trieu-dong-3350718.html",
+          "localPath": "/catalog/cat-mlm-10385/d22849438ef3614307.jpg",
+          "detectedText": "KINET",
+          "dealerMarkDetected": false,
+          "score": 0.984,
+          "matchingFeatures": 281
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200001005978/vinfast-kinet-4_1980cac093dd45f1bc19f084aeeb5fab.jpg",
+          "sourceUrl": "https://vinfastgiahuy.vn/products/xe-may-dien-vinfast-kinet",
+          "localPath": "/catalog/cat-mlm-10385/ce7598fc2c7289535b.jpg",
+          "detectedText": "KINET",
+          "dealerMarkDetected": false,
+          "score": 0.9217,
+          "matchingFeatures": 210
+        },
+        {
+          "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/open-graph/e-scooter/hinh-anh-vinfast-kinet-mau-xam-xi-mang-og.png",
+          "sourceUrl": "https://stg-cms-v2.vinfastauto.com/vn_vi/xe-may-dien-vinfast-kinet",
+          "localPath": "/catalog/cat-mlm-10385/2a9e3b2e30d129a600.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.3672,
+          "matchingFeatures": 15
+        }
+      ]
+    },
+    {
+      "code": "den-bong",
+      "name": "Đen bóng",
+      "oldImage": "/catalog/cat-mlm-10385/06a287c4b404b44a03.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bqn.1cdn.vn/2026/08/31/img_27a4a284.jpg",
+          "sourceUrl": "https://baodanang.vn/danh-gia-7-mau-xe-may-dien-vinfast-doi-pin-moi-nhat-nam-2026-gia-ban-tu-125-trieu-dong-3350718.html",
+          "localPath": "/catalog/cat-mlm-10385/d22849438ef3614307.jpg",
+          "detectedText": "KINET",
+          "dealerMarkDetected": false,
+          "score": 0.9905,
+          "matchingFeatures": 301
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200001005978/vinfast-kinet-4_1980cac093dd45f1bc19f084aeeb5fab.jpg",
+          "sourceUrl": "https://vinfastgiahuy.vn/products/xe-may-dien-vinfast-kinet",
+          "localPath": "/catalog/cat-mlm-10385/ce7598fc2c7289535b.jpg",
+          "detectedText": "KINET",
+          "dealerMarkDetected": false,
+          "score": 0.9393,
+          "matchingFeatures": 353
+        },
+        {
+          "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/open-graph/e-scooter/hinh-anh-vinfast-kinet-mau-xam-xi-mang-og.png",
+          "sourceUrl": "https://stg-cms-v2.vinfastauto.com/vn_vi/xe-may-dien-vinfast-kinet",
+          "localPath": "/catalog/cat-mlm-10385/2a9e3b2e30d129a600.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.3721,
+          "matchingFeatures": 14
+        }
+      ]
+    },
+    {
+      "code": "do-den",
+      "name": "Đỏ đen",
+      "oldImage": "/catalog/cat-mlm-10385/18dd6975c055fb285f.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200001005978/vinfast-kinet-4_1980cac093dd45f1bc19f084aeeb5fab.jpg",
+          "sourceUrl": "https://vinfastgiahuy.vn/products/xe-may-dien-vinfast-kinet",
+          "localPath": "/catalog/cat-mlm-10385/ce7598fc2c7289535b.jpg",
+          "detectedText": "KINET",
+          "dealerMarkDetected": false,
+          "score": 0.9543,
+          "matchingFeatures": 437
+        },
+        {
+          "imageUrl": "https://bqn.1cdn.vn/2026/08/31/img_27a4a284.jpg",
+          "sourceUrl": "https://baodanang.vn/danh-gia-7-mau-xe-may-dien-vinfast-doi-pin-moi-nhat-nam-2026-gia-ban-tu-125-trieu-dong-3350718.html",
+          "localPath": "/catalog/cat-mlm-10385/d22849438ef3614307.jpg",
+          "detectedText": "KINET",
+          "dealerMarkDetected": false,
+          "score": 0.9389,
+          "matchingFeatures": 388
+        },
+        {
+          "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/open-graph/e-scooter/hinh-anh-vinfast-kinet-mau-xam-xi-mang-og.png",
+          "sourceUrl": "https://stg-cms-v2.vinfastauto.com/vn_vi/xe-may-dien-vinfast-kinet",
+          "localPath": "/catalog/cat-mlm-10385/2a9e3b2e30d129a600.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.3446,
+          "matchingFeatures": 21
+        }
+      ]
+    },
+    {
+      "code": "nau-anh-kim",
+      "name": "Nâu ánh kim",
+      "oldImage": "/catalog/cat-mlm-10385/3e2b2483322c5e6a47.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bqn.1cdn.vn/2026/08/31/img_27a4a284.jpg",
+          "sourceUrl": "https://baodanang.vn/danh-gia-7-mau-xe-may-dien-vinfast-doi-pin-moi-nhat-nam-2026-gia-ban-tu-125-trieu-dong-3350718.html",
+          "localPath": "/catalog/cat-mlm-10385/d22849438ef3614307.jpg",
+          "detectedText": "KINET",
+          "dealerMarkDetected": false,
+          "score": 0.97,
+          "matchingFeatures": 334
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200001005978/vinfast-kinet-4_1980cac093dd45f1bc19f084aeeb5fab.jpg",
+          "sourceUrl": "https://vinfastgiahuy.vn/products/xe-may-dien-vinfast-kinet",
+          "localPath": "/catalog/cat-mlm-10385/ce7598fc2c7289535b.jpg",
+          "detectedText": "KINET",
+          "dealerMarkDetected": false,
+          "score": 0.8104,
+          "matchingFeatures": 395
+        },
+        {
+          "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/open-graph/e-scooter/hinh-anh-vinfast-kinet-mau-xam-xi-mang-og.png",
+          "sourceUrl": "https://stg-cms-v2.vinfastauto.com/vn_vi/xe-may-dien-vinfast-kinet",
+          "localPath": "/catalog/cat-mlm-10385/2a9e3b2e30d129a600.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.3692,
+          "matchingFeatures": 19
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,219 @@
+{
+  "sku": "CAT-MLM-9143",
+  "name": "VINFAST VIPER – CHO ĐỔI PIN",
+  "colors": [
+    {
+      "code": "xam-xi-mang",
+      "name": "Xám xi măng",
+      "oldImage": "/catalog/cat-mlm-9143/a023de7478f92bf0ae.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://nqs.1cdn.vn/thumbs/1200x630/2026/03/31/71D7_xe-dien-viper-2-1-.jpg",
+          "sourceUrl": "https://nguoiquansat.vn/khach-nam-thich-me-mau-xe-may-dien-doi-pin-gia-duoi-50-trieu-cua-vinfast-dang-lam-mua-lam-gio-vi-dep-ngau-qua-nhieu-uu-diem-282993.html",
+          "localPath": "/catalog/cat-mlm-9143/d4a21ffc1da411e9b1.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2113,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://cdn.tienphong.vn/images/bdfc554ea35983ad68a96e0050b6e2cb1fcd01d764dfd8498209e00721f79d6f993e05cf1e56543f8ca3dad952a4360da560f4de2ca9279a9ba20e9b82877a9c/vinfast-viper-3-4863.jpg.webp",
+          "sourceUrl": "https://tienphong.vn/xe-may-dien-moi-nhat-cua-vinfast-lo-anh-thuc-te-post1828309.tpo",
+          "localPath": "/catalog/cat-mlm-9143/6a8fb566d507e6c63a.webp",
+          "detectedText": "DNEES",
+          "dealerMarkDetected": false,
+          "score": 0.1764,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://xehay.vn/uploads/images/2026/3/03/Xehay_vinfast%20viper_180326_11.jpg",
+          "sourceUrl": "https://xehay.vn/thuc-te-vinfast-viper-truoc-ngay-mo-ban-xe-may-dien-the-thao-danh-rieng-cho-phai-manh-gia-tu-39-9-trieu-dong.html",
+          "localPath": "/catalog/cat-mlm-9143/1619e6cb0b7042e047.jpg",
+          "detectedText": "VINFAST XEHAY.VN",
+          "dealerMarkDetected": false,
+          "score": 0.1756,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "vang-cat",
+      "name": "Vàng cát",
+      "oldImage": "/catalog/cat-mlm-9143/9dccb975f97ee99341.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://nqs.1cdn.vn/thumbs/1200x630/2026/03/31/71D7_xe-dien-viper-2-1-.jpg",
+          "sourceUrl": "https://nguoiquansat.vn/khach-nam-thich-me-mau-xe-may-dien-doi-pin-gia-duoi-50-trieu-cua-vinfast-dang-lam-mua-lam-gio-vi-dep-ngau-qua-nhieu-uu-diem-282993.html",
+          "localPath": "/catalog/cat-mlm-9143/d4a21ffc1da411e9b1.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2234,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://cdn.tienphong.vn/images/bdfc554ea35983ad68a96e0050b6e2cb1fcd01d764dfd8498209e00721f79d6f993e05cf1e56543f8ca3dad952a4360da560f4de2ca9279a9ba20e9b82877a9c/vinfast-viper-3-4863.jpg.webp",
+          "sourceUrl": "https://tienphong.vn/xe-may-dien-moi-nhat-cua-vinfast-lo-anh-thuc-te-post1828309.tpo",
+          "localPath": "/catalog/cat-mlm-9143/6a8fb566d507e6c63a.webp",
+          "detectedText": "DNEES",
+          "dealerMarkDetected": false,
+          "score": 0.1988,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://xehay.vn/uploads/images/2026/3/03/Xehay_vinfast%20viper_180326_11.jpg",
+          "sourceUrl": "https://xehay.vn/thuc-te-vinfast-viper-truoc-ngay-mo-ban-xe-may-dien-the-thao-danh-rieng-cho-phai-manh-gia-tu-39-9-trieu-dong.html",
+          "localPath": "/catalog/cat-mlm-9143/1619e6cb0b7042e047.jpg",
+          "detectedText": "VINFAST XEHAY.VN",
+          "dealerMarkDetected": false,
+          "score": 0.1923,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "trang",
+      "name": "Trắng",
+      "oldImage": "/catalog/cat-mlm-9143/8732f0c2aeacc65426.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://nqs.1cdn.vn/thumbs/1200x630/2026/03/31/71D7_xe-dien-viper-2-1-.jpg",
+          "sourceUrl": "https://nguoiquansat.vn/khach-nam-thich-me-mau-xe-may-dien-doi-pin-gia-duoi-50-trieu-cua-vinfast-dang-lam-mua-lam-gio-vi-dep-ngau-qua-nhieu-uu-diem-282993.html",
+          "localPath": "/catalog/cat-mlm-9143/d4a21ffc1da411e9b1.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.206,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://otoxemay.vn/storage/images/2026/03/2631773845676-thuc-te-vinfast-viper-truoc-ngay-mo-ban-anhdaidien.jpg",
+          "sourceUrl": "https://www.otoxemay.vn/xe-xanh/thuc-te-vinfast-viper-truoc-ngay-mo-ban-xe-may-dien-the-thao-danh-cho-phai-manh-gia-tu-399-trieu-dong",
+          "localPath": "/catalog/cat-mlm-9143/defde0859eda81122e.jpg",
+          "detectedText": "VINFAST",
+          "dealerMarkDetected": false,
+          "score": 0.1908,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://cdn.tienphong.vn/images/bdfc554ea35983ad68a96e0050b6e2cb1fcd01d764dfd8498209e00721f79d6f993e05cf1e56543f8ca3dad952a4360da560f4de2ca9279a9ba20e9b82877a9c/vinfast-viper-3-4863.jpg.webp",
+          "sourceUrl": "https://tienphong.vn/xe-may-dien-moi-nhat-cua-vinfast-lo-anh-thuc-te-post1828309.tpo",
+          "localPath": "/catalog/cat-mlm-9143/6a8fb566d507e6c63a.webp",
+          "detectedText": "DNEES",
+          "dealerMarkDetected": false,
+          "score": 0.1837,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "do-den",
+      "name": "Đỏ đen",
+      "oldImage": "/catalog/cat-mlm-9143/401fb596c641d09dbd.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://skds.1cdn.vn/2026/03/10/cdn-i.vtcnews.vn-upload-2026-03-10-_a02-15463921.jpg",
+          "sourceUrl": "https://phapluat.suckhoedoisong.vn/vinfast-viper-xe-may-dien-ca-tinh-doi-pin-2-phut-chi-phi-su-dung-gan-bang-0-265536.html",
+          "localPath": "/catalog/cat-mlm-9143/d49f493d227bd714a2.jpg",
+          "detectedText": "VINFAST VINFAST",
+          "dealerMarkDetected": false,
+          "score": 0.1915,
+          "matchingFeatures": 13
+        },
+        {
+          "imageUrl": "https://nqs.1cdn.vn/thumbs/1200x630/2026/03/31/71D7_xe-dien-viper-2-1-.jpg",
+          "sourceUrl": "https://nguoiquansat.vn/khach-nam-thich-me-mau-xe-may-dien-doi-pin-gia-duoi-50-trieu-cua-vinfast-dang-lam-mua-lam-gio-vi-dep-ngau-qua-nhieu-uu-diem-282993.html",
+          "localPath": "/catalog/cat-mlm-9143/d4a21ffc1da411e9b1.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.1809,
+          "matchingFeatures": 5
+        },
+        {
+          "imageUrl": "https://xehay.vn/uploads/images/2026/3/03/Xehay_vinfast%20viper_180326_11.jpg",
+          "sourceUrl": "https://xehay.vn/thuc-te-vinfast-viper-truoc-ngay-mo-ban-xe-may-dien-the-thao-danh-rieng-cho-phai-manh-gia-tu-39-9-trieu-dong.html",
+          "localPath": "/catalog/cat-mlm-9143/1619e6cb0b7042e047.jpg",
+          "detectedText": "VINFAST XEHAY.VN",
+          "dealerMarkDetected": false,
+          "score": 0.179,
+          "matchingFeatures": 5
+        }
+      ]
+    },
+    {
+      "code": "den",
+      "name": "Đen",
+      "oldImage": "/catalog/cat-mlm-9143/c6f686fdc9ec577bb0.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://nqs.1cdn.vn/thumbs/1200x630/2026/03/31/71D7_xe-dien-viper-2-1-.jpg",
+          "sourceUrl": "https://nguoiquansat.vn/khach-nam-thich-me-mau-xe-may-dien-doi-pin-gia-duoi-50-trieu-cua-vinfast-dang-lam-mua-lam-gio-vi-dep-ngau-qua-nhieu-uu-diem-282993.html",
+          "localPath": "/catalog/cat-mlm-9143/d4a21ffc1da411e9b1.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2016,
+          "matchingFeatures": 3
+        },
+        {
+          "imageUrl": "https://cdn.tienphong.vn/images/bdfc554ea35983ad68a96e0050b6e2cb1fcd01d764dfd8498209e00721f79d6f993e05cf1e56543f8ca3dad952a4360da560f4de2ca9279a9ba20e9b82877a9c/vinfast-viper-3-4863.jpg.webp",
+          "sourceUrl": "https://tienphong.vn/xe-may-dien-moi-nhat-cua-vinfast-lo-anh-thuc-te-post1828309.tpo",
+          "localPath": "/catalog/cat-mlm-9143/6a8fb566d507e6c63a.webp",
+          "detectedText": "DNEES",
+          "dealerMarkDetected": false,
+          "score": 0.1876,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://skds.1cdn.vn/2026/03/10/cdn-i.vtcnews.vn-upload-2026-03-10-_a02-15463921.jpg",
+          "sourceUrl": "https://phapluat.suckhoedoisong.vn/vinfast-viper-xe-may-dien-ca-tinh-doi-pin-2-phut-chi-phi-su-dung-gan-bang-0-265536.html",
+          "localPath": "/catalog/cat-mlm-9143/d49f493d227bd714a2.jpg",
+          "detectedText": "VINFAST VINFAST",
+          "dealerMarkDetected": false,
+          "score": 0.1855,
+          "matchingFeatures": 12
+        }
+      ]
+    },
+    {
+      "code": "pin-phu",
+      "name": "Pin phụ",
+      "oldImage": "/catalog/cat-mlm-9143/d70246bb37bae2f13e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://nqs.1cdn.vn/thumbs/1200x630/2026/03/31/71D7_xe-dien-viper-2-1-.jpg",
+          "sourceUrl": "https://nguoiquansat.vn/khach-nam-thich-me-mau-xe-may-dien-doi-pin-gia-duoi-50-trieu-cua-vinfast-dang-lam-mua-lam-gio-vi-dep-ngau-qua-nhieu-uu-diem-282993.html",
+          "localPath": "/catalog/cat-mlm-9143/d4a21ffc1da411e9b1.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.18,
+          "matchingFeatures": 0
+        },
+        {
+          "imageUrl": "https://cdn.tienphong.vn/images/bdfc554ea35983ad68a96e0050b6e2cb1fcd01d764dfd8498209e00721f79d6f993e05cf1e56543f8ca3dad952a4360da560f4de2ca9279a9ba20e9b82877a9c/vinfast-viper-3-4863.jpg.webp",
+          "sourceUrl": "https://tienphong.vn/xe-may-dien-moi-nhat-cua-vinfast-lo-anh-thuc-te-post1828309.tpo",
+          "localPath": "/catalog/cat-mlm-9143/6a8fb566d507e6c63a.webp",
+          "detectedText": "DNEES",
+          "dealerMarkDetected": false,
+          "score": 0.1788,
+          "matchingFeatures": 3
+        },
+        {
+          "imageUrl": "https://cdn.tienphong.vn/images/4a827a45a28f470f28dd921daef1c186f5011689682597d78f99e8d2554d051d4f41ce1fe4d704c9e31eb9ebba69aa34f0ca7ea95604f1801b5908427e7f00fe/vinfast-viper-3.jpg.webp",
+          "sourceUrl": "https://tienphong.vn/xe-may-dien-moi-nhat-cua-vinfast-lo-anh-thuc-te-post1828309.tpo",
+          "localPath": "/catalog/cat-mlm-9143/e4cea50b61403da6c3.webp",
+          "detectedText": "VII",
+          "dealerMarkDetected": false,
+          "score": 0.17,
+          "matchingFeatures": 2
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "imageUrl": "https://cdn.hstatic.net/files/200001005978/article/gen-h-z7592990411617_e171b1e645af66459f3552f39428641b_20e8654ade5e4e439be83381b27a752c.jpg",
+      "sourceUrl": "https://vinfastgiahuy.vn/blogs/news/vinfast-evo-max-tai-vinfast-gia-huy-gia-chi-tu-hon-17-trieu-dong",
+      "localPath": "/catalog/cat-mlm-9143/bf8b776f3938697ef0.jpg",
+      "detectedText": "MO COC GIAHUY DOI PIN MIEN PHi VINFAST VIPER KHONG GIOI HAN GIAM GIA MUA PIN DATCOC SOMUU DAI 8% TANG1.000.000D 45.500.000g GIA THUE PIN 39.900.000g HOTLNE:0367693 699(CN:BIEN HOA) HOTUINE: 0384 589 599 (CN : THU DUC)",
+      "dealerMarkDetected": true
+    }
+  ]
+}

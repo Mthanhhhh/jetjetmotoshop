@@ -1,0 +1,177 @@
+{
+  "sku": "CAT-MLM-6744",
+  "name": "VINFAST EVO LITE NEO",
+  "colors": [
+    {
+      "code": "xanh-reu",
+      "name": "Xanh rêu",
+      "oldImage": "/catalog/cat-mlm-6744/3e63082ff46a5ca3d8.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwa0f5f777/images/PDP-XMD/evoliteneo/img-top-evoliteneo-black-sp.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-evo-lite-neo.html",
+          "localPath": "/catalog/cat-mlm-6744/85658208636664dc42.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.985,
+          "matchingFeatures": 322
+        },
+        {
+          "imageUrl": "https://vinfastphunhuan.com/thumbnail/1600x911x2/upload/product/img-top-evoliteneo-green-4135.jpg",
+          "sourceUrl": "https://vinfastphunhuan.com/evo-lite-neo",
+          "localPath": "/catalog/cat-mlm-6744/208d3299b58882c43b.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9787,
+          "matchingFeatures": 390
+        },
+        {
+          "imageUrl": "https://www.vtbike.com/images/image/vinfast/xe-may-dien-vinfast-evo-lite-neo-mau-den-2.jpg",
+          "sourceUrl": "https://www.vtbike.com/xe-may-dien-vinfast-evo-lite-neo.htm",
+          "localPath": "/catalog/cat-mlm-6744/e78c7de64157c69375.jpg",
+          "detectedText": "XEDIENUIETTHANH",
+          "dealerMarkDetected": false,
+          "score": 0.9654,
+          "matchingFeatures": 256
+        }
+      ]
+    },
+    {
+      "code": "trang-ngoc-trai",
+      "name": "Trắng ngọc trai",
+      "oldImage": "/catalog/cat-mlm-6744/06db9fb394e1aa8f40.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwa0f5f777/images/PDP-XMD/evoliteneo/img-top-evoliteneo-black-sp.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-evo-lite-neo.html",
+          "localPath": "/catalog/cat-mlm-6744/85658208636664dc42.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.7356,
+          "matchingFeatures": 96
+        },
+        {
+          "imageUrl": "https://vinfastphunhuan.com/thumbnail/1600x911x2/upload/product/img-top-evoliteneo-green-4135.jpg",
+          "sourceUrl": "https://vinfastphunhuan.com/evo-lite-neo",
+          "localPath": "/catalog/cat-mlm-6744/208d3299b58882c43b.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.647,
+          "matchingFeatures": 120
+        },
+        {
+          "imageUrl": "https://product.hstatic.net/200000981564/product/vinfast-evoliteneo-dennham_2ceb2c0445ba44d2855d02da89d4e9ba.jpg",
+          "sourceUrl": "https://xedienthanhvuongphat.com/products/xe-may-dien-vinfast-evo-lite-neo",
+          "localPath": "/catalog/cat-mlm-6744/c65823f1a633913e3b.jpg",
+          "detectedText": "THANH VUONG PHAT TRA GOP Sat canh cung ban -Vuot moi gidi han Qua tang hapdan",
+          "dealerMarkDetected": false,
+          "score": 0.621,
+          "matchingFeatures": 74
+        }
+      ]
+    },
+    {
+      "code": "do-tuoi",
+      "name": "Đỏ tươi",
+      "oldImage": "/catalog/cat-mlm-6744/8cd24337dfde6085c5.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwa0f5f777/images/PDP-XMD/evoliteneo/img-top-evoliteneo-black-sp.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-evo-lite-neo.html",
+          "localPath": "/catalog/cat-mlm-6744/85658208636664dc42.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.8512,
+          "matchingFeatures": 267
+        },
+        {
+          "imageUrl": "https://www.vtbike.com/images/image/vinfast/xe-may-dien-vinfast-evo-lite-neo-mau-den-2.jpg",
+          "sourceUrl": "https://www.vtbike.com/xe-may-dien-vinfast-evo-lite-neo.htm",
+          "localPath": "/catalog/cat-mlm-6744/e78c7de64157c69375.jpg",
+          "detectedText": "XEDIENUIETTHANH",
+          "dealerMarkDetected": false,
+          "score": 0.8396,
+          "matchingFeatures": 197
+        },
+        {
+          "imageUrl": "https://product.hstatic.net/200000281285/product/evo_lite_neo100003_47d27c35e85d48e482e7361e83b1a268.png",
+          "sourceUrl": "https://hoangcau.com/products/evo-lite-neo",
+          "localPath": "/catalog/cat-mlm-6744/5dd0a87c755a9c6e0d.png",
+          "detectedText": "EVUEe",
+          "dealerMarkDetected": false,
+          "score": 0.8192,
+          "matchingFeatures": 358
+        }
+      ]
+    },
+    {
+      "code": "den-nham",
+      "name": "Đen nhám",
+      "oldImage": "/catalog/cat-mlm-6744/5b9d3b5cfaf46559bf.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwa0f5f777/images/PDP-XMD/evoliteneo/img-top-evoliteneo-black-sp.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-evo-lite-neo.html",
+          "localPath": "/catalog/cat-mlm-6744/85658208636664dc42.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.9809,
+          "matchingFeatures": 356
+        },
+        {
+          "imageUrl": "https://www.vtbike.com/images/image/vinfast/xe-may-dien-vinfast-evo-lite-neo-mau-den-2.jpg",
+          "sourceUrl": "https://www.vtbike.com/xe-may-dien-vinfast-evo-lite-neo.htm",
+          "localPath": "/catalog/cat-mlm-6744/e78c7de64157c69375.jpg",
+          "detectedText": "XEDIENUIETTHANH",
+          "dealerMarkDetected": false,
+          "score": 0.9757,
+          "matchingFeatures": 262
+        },
+        {
+          "imageUrl": "https://vinfastphunhuan.com/thumbnail/1600x911x2/upload/product/img-top-evoliteneo-green-4135.jpg",
+          "sourceUrl": "https://vinfastphunhuan.com/evo-lite-neo",
+          "localPath": "/catalog/cat-mlm-6744/208d3299b58882c43b.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9605,
+          "matchingFeatures": 344
+        }
+      ]
+    },
+    {
+      "code": "xanh-tim-than",
+      "name": "Xanh tím than",
+      "oldImage": "/catalog/cat-mlm-6744/48dc84f46977e9c5d6.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://product.hstatic.net/200000281285/product/evo_lite_neo100003_47d27c35e85d48e482e7361e83b1a268.png",
+          "sourceUrl": "https://hoangcau.com/products/evo-lite-neo",
+          "localPath": "/catalog/cat-mlm-6744/5dd0a87c755a9c6e0d.png",
+          "detectedText": "EVUEe",
+          "dealerMarkDetected": false,
+          "score": 0.9972,
+          "matchingFeatures": 400
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000665815/img-top-evoliteneo-blue_6da65f9ff39644a782d2d6265a60330a_master.png",
+          "sourceUrl": "https://tpbiker.vn/products/xe-may-dien-vinfast-evo-lite-neo",
+          "localPath": "/catalog/cat-mlm-6744/2f22ed1f960b87174d.png",
+          "detectedText": "EVOucin",
+          "dealerMarkDetected": false,
+          "score": 0.9627,
+          "matchingFeatures": 326
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/462/534/products/khung-anh-web-evo-lite-neo-4.png?v=1762509992697",
+          "sourceUrl": "https://xemayhadang.com/vinfast-evo-lite-neo",
+          "localPath": "/catalog/cat-mlm-6744/ff39e784245da8f121.png",
+          "detectedText": "1900 9478",
+          "dealerMarkDetected": false,
+          "score": 0.9315,
+          "matchingFeatures": 219
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

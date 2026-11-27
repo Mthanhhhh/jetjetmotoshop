@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "usesMockedApis": false,
+  "database": "Persistent local PostgreSQL + MongoDB",
+  "ordersAreTestTransactions": true,
+  "scenarios": [
+    {
+      "kind": "ACCESSORY",
+      "orderId": 8,
+      "totalAmount": 225000.0,
+      "status": "DONE",
+      "duplicateCheckoutPrevented": true,
+      "duplicateReceiptPrevented": true,
+      "returnId": 2,
+      "ledgerEntries": 2
+    },
+    {
+      "kind": "MOTORBIKE",
+      "orderId": 9,
+      "totalAmount": 36808363.0,
+      "status": "DONE",
+      "duplicateCheckoutPrevented": true,
+      "duplicateReceiptPrevented": true,
+      "vehicleUnitId": 37,
+      "warrantyClaimId": 2,
+      "warrantyHistoryEntries": 7,
+      "ledgerEntries": 1
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "sku": "CAT-MLM-10785",
+  "name": "VINFAST AMIO S2",
+  "colors": [
+    {
+      "code": "xanh-ngoc",
+      "name": "Xanh ngọc",
+      "oldImage": "/catalog/cat-mlm-10785/71b82d89f2af3ff526.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bna.1cdn.vn/2026/07/28/img_5949d3c2.jpg",
+          "sourceUrl": "https://baonghean.vn/9-xe-may-dien-vinfast-evo-lite-den-amio-s2-cho-hoc-sinh-cap-3-gia-va-thong-so-10346053.html",
+          "localPath": "/catalog/cat-mlm-10785/72401230686acf9160.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9754,
+          "matchingFeatures": 321
+        },
+        {
+          "imageUrl": "https://static-cms-prod.vinfastauto.com/amio-s2-herobanner-do.png",
+          "sourceUrl": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-S2",
+          "localPath": "/catalog/cat-mlm-10785/ae4094d460af6a42b1.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.8076,
+          "matchingFeatures": 122
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwdc2816dd/landingpage/lp-xmd/img-sale-amios2.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-vinfast.html",
+          "localPath": "/catalog/cat-mlm-10785/297ae905cf8275ba99.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.4186,
+          "matchingFeatures": 9
+        }
+      ]
+    },
+    {
+      "code": "trang-tim",
+      "name": "Trắng tím",
+      "oldImage": "/catalog/cat-mlm-10785/1e1fe33af9676ecca4.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bna.1cdn.vn/2026/07/28/img_5949d3c2.jpg",
+          "sourceUrl": "https://baonghean.vn/9-xe-may-dien-vinfast-evo-lite-den-amio-s2-cho-hoc-sinh-cap-3-gia-va-thong-so-10346053.html",
+          "localPath": "/catalog/cat-mlm-10785/72401230686acf9160.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9841,
+          "matchingFeatures": 441
+        },
+        {
+          "imageUrl": "https://static-cms-prod.vinfastauto.com/amio-s2-herobanner-do.png",
+          "sourceUrl": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-S2",
+          "localPath": "/catalog/cat-mlm-10785/ae4094d460af6a42b1.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.7597,
+          "matchingFeatures": 108
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwdc2816dd/landingpage/lp-xmd/img-sale-amios2.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-vinfast.html",
+          "localPath": "/catalog/cat-mlm-10785/297ae905cf8275ba99.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.4289,
+          "matchingFeatures": 10
+        }
+      ]
+    },
+    {
+      "code": "trang-den",
+      "name": "Trắng đen",
+      "oldImage": "/catalog/cat-mlm-10785/2f541f476380d49bc8.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bna.1cdn.vn/2026/07/28/img_5949d3c2.jpg",
+          "sourceUrl": "https://baonghean.vn/9-xe-may-dien-vinfast-evo-lite-den-amio-s2-cho-hoc-sinh-cap-3-gia-va-thong-so-10346053.html",
+          "localPath": "/catalog/cat-mlm-10785/72401230686acf9160.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9835,
+          "matchingFeatures": 202
+        },
+        {
+          "imageUrl": "https://static-cms-prod.vinfastauto.com/amio-s2-herobanner-do.png",
+          "sourceUrl": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-S2",
+          "localPath": "/catalog/cat-mlm-10785/ae4094d460af6a42b1.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.9369,
+          "matchingFeatures": 221
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwdc2816dd/landingpage/lp-xmd/img-sale-amios2.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-vinfast.html",
+          "localPath": "/catalog/cat-mlm-10785/297ae905cf8275ba99.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.4616,
+          "matchingFeatures": 17
+        }
+      ]
+    },
+    {
+      "code": "do-tuoi",
+      "name": "Đỏ tươi",
+      "oldImage": "/catalog/cat-mlm-10785/0810bf4747e4d941f1.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://static-cms-prod.vinfastauto.com/amio-s2-herobanner-do.png",
+          "sourceUrl": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-S2",
+          "localPath": "/catalog/cat-mlm-10785/ae4094d460af6a42b1.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.9936,
+          "matchingFeatures": 377
+        },
+        {
+          "imageUrl": "https://bna.1cdn.vn/2026/07/28/img_5949d3c2.jpg",
+          "sourceUrl": "https://baonghean.vn/9-xe-may-dien-vinfast-evo-lite-den-amio-s2-cho-hoc-sinh-cap-3-gia-va-thong-so-10346053.html",
+          "localPath": "/catalog/cat-mlm-10785/72401230686acf9160.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7736,
+          "matchingFeatures": 111
+        },
+        {
+          "imageUrl": "https://cdnphoto.dantri.com.vn/A9u3o8t7BfYH6rdGBuBvwiaS28A%3D/2026/07/17/a1-1784263738525.jpg",
+          "sourceUrl": "https://dantri.com.vn/o-to-xe-may/vinfast-amio-s2-thu-hut-phu-huynh-hoc-sinh-truoc-nam-hoc-moi-20260717115055424.htm",
+          "localPath": "/catalog/cat-mlm-10785/589aeedfdbf5c92607.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4199,
+          "matchingFeatures": 13
+        }
+      ]
+    },
+    {
+      "code": "den-bong",
+      "name": "Đen bóng",
+      "oldImage": "/catalog/cat-mlm-10785/f6df7eb496063ad93e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://static-cms-prod.vinfastauto.com/amio-s2-herobanner-do.png",
+          "sourceUrl": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-S2",
+          "localPath": "/catalog/cat-mlm-10785/ae4094d460af6a42b1.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.9456,
+          "matchingFeatures": 227
+        },
+        {
+          "imageUrl": "https://bna.1cdn.vn/2026/07/28/img_5949d3c2.jpg",
+          "sourceUrl": "https://baonghean.vn/9-xe-may-dien-vinfast-evo-lite-den-amio-s2-cho-hoc-sinh-cap-3-gia-va-thong-so-10346053.html",
+          "localPath": "/catalog/cat-mlm-10785/72401230686acf9160.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6373,
+          "matchingFeatures": 60
+        },
+        {
+          "imageUrl": "https://nqs.1cdn.vn/thumbs/1200x630/2026/07/17/7513_vinfast-ra-mat-xe-may-dien-hoc-sinh-amio-s2.jpg",
+          "sourceUrl": "https://nguoiquansat.vn/xe-dien-vinfast-amio-s2-lo-dien-voi-gia-12-trieu-dong-giai-phap-di-lai-an-toan-khong-can-bang-lai-pin-lfp-di-65-km-moi-lan-sac-304686.html",
+          "localPath": "/catalog/cat-mlm-10785/8fdd77f6826339e8ca.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4268,
+          "matchingFeatures": 12
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,109 @@
+{
+  "sku": "CAT-MLM-6823",
+  "name": "VINFAST KLARA NEO",
+  "colors": [
+    {
+      "code": "den-nham",
+      "name": "Đen nhám",
+      "oldImage": "/catalog/cat-mlm-6823/a717285a5293ee2777.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://vinfastdienbien.vn/thumbnail/720x504x1/upload/product/3-9590.jpg",
+          "sourceUrl": "https://vinfastdienbien.vn/xe-may-dien-vinfast-klara-neo",
+          "localPath": "/catalog/cat-mlm-6823/b7e3f73655a1db00af.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 1.0,
+          "matchingFeatures": 470
+        },
+        {
+          "imageUrl": "https://product.hstatic.net/200000281285/product/img-top-klaraneo-black-ezgif.com-webp-to-png-converter_6e26b215e6a14cf2985f1c5c029faf47_1024x1024.png",
+          "sourceUrl": "https://hoangcau.com/products/vinfast-klara-neo",
+          "localPath": "/catalog/cat-mlm-6823/19267d71adcbb934d0.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.992,
+          "matchingFeatures": 429
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/thumb/grande/100/388/493/products/anh-1-vinfast-klara-neo-do.png?v=1766809766363",
+          "sourceUrl": "https://xemaysaigon.vn/xe-may-dien-vinfast-klara-neo",
+          "localPath": "/catalog/cat-mlm-6823/755e08932a3bc11950.png",
+          "detectedText": "PHUCTIENPHAT",
+          "dealerMarkDetected": false,
+          "score": 0.8645,
+          "matchingFeatures": 348
+        }
+      ]
+    },
+    {
+      "code": "do-tuoi",
+      "name": "Đỏ tươi",
+      "oldImage": "/catalog/cat-mlm-6823/1ad2aac43b88d1943c.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/thumb/grande/100/388/493/products/anh-1-vinfast-klara-neo-do.png?v=1766809766363",
+          "sourceUrl": "https://xemaysaigon.vn/xe-may-dien-vinfast-klara-neo",
+          "localPath": "/catalog/cat-mlm-6823/755e08932a3bc11950.png",
+          "detectedText": "PHUCTIENPHAT",
+          "dealerMarkDetected": false,
+          "score": 0.9975,
+          "matchingFeatures": 500
+        },
+        {
+          "imageUrl": "https://vinfastdienbien.vn/thumbnail/720x504x1/upload/product/3-9590.jpg",
+          "sourceUrl": "https://vinfastdienbien.vn/xe-may-dien-vinfast-klara-neo",
+          "localPath": "/catalog/cat-mlm-6823/b7e3f73655a1db00af.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8659,
+          "matchingFeatures": 339
+        },
+        {
+          "imageUrl": "https://product.hstatic.net/200000281285/product/img-top-klaraneo-black-ezgif.com-webp-to-png-converter_6e26b215e6a14cf2985f1c5c029faf47_1024x1024.png",
+          "sourceUrl": "https://hoangcau.com/products/vinfast-klara-neo",
+          "localPath": "/catalog/cat-mlm-6823/19267d71adcbb934d0.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8579,
+          "matchingFeatures": 318
+        }
+      ]
+    },
+    {
+      "code": "trang-ngoc-trai",
+      "name": "Trắng ngọc trai",
+      "oldImage": "/catalog/cat-mlm-6823/655f6b84150e11a682.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://product.hstatic.net/200001005978/product/screen_shot_2025-05-22_at_10.16.29_a62166b2057541e4b96ae63f76b5f122_1024x1024.png",
+          "sourceUrl": "https://vinfastgiahuy.vn/products/xe-may-dien-klara-neo",
+          "localPath": "/catalog/cat-mlm-6823/5c27b79f60400580a0.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9918,
+          "matchingFeatures": 482
+        },
+        {
+          "imageUrl": "https://vinfastdienbien.vn/thumbnail/1600x911x2/upload/product/2-3994.jpg",
+          "sourceUrl": "https://vinfastdienbien.vn/xe-may-dien-vinfast-klara-neo",
+          "localPath": "/catalog/cat-mlm-6823/df8899460904e71aa0.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9839,
+          "matchingFeatures": 437
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/thumb/grande/100/388/493/products/anh-3-vinfast-klara-neo-trang-ngoc-trai.png?v=1766809768400",
+          "sourceUrl": "https://xemaysaigon.vn/xe-may-dien-vinfast-klara-neo",
+          "localPath": "/catalog/cat-mlm-6823/df45543fd46eca7e27.png",
+          "detectedText": "PHUC TIEN PHAT",
+          "dealerMarkDetected": false,
+          "score": 0.976,
+          "matchingFeatures": 440
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,484 @@
+classDiagram
+class Address {
+  +Long id
+  +User user
+  +String receiverName
+  +String receiverPhone
+  +String fullAddress
+  +boolean defaultAddress
+}
+Address --> User : user
+class AppliedPromotion {
+  +Long id
+  +OrderItem orderItem
+  +Promotion promotion
+  +String nameSnapshot
+  +String typeSnapshot
+  +BigDecimal discountValueSnapshot
+  +BigDecimal unitDiscount
+  +String giftSkuSnapshot
+  +Integer giftQuantitySnapshot
+  +Instant appliedAt
+}
+AppliedPromotion --> OrderItem : orderItem
+AppliedPromotion --> Promotion : promotion
+class Brand {
+  +Long id
+  +String name
+  +String slug
+}
+class CashAdjustment {
+  +Long id
+  +Payment payment
+  +Refund refund
+  +Payment replacementPayment
+  +Refund replacementRefund
+  +Order order
+  +User actor
+  +String reason
+  +String requestKey
+  +BigDecimal replacementAmount
+  +Instant createdAt
+}
+CashAdjustment --> Payment : payment
+CashAdjustment --> Refund : refund
+CashAdjustment --> Payment : replacementPayment
+CashAdjustment --> Refund : replacementRefund
+CashAdjustment --> Order : order
+CashAdjustment --> User : actor
+class Category {
+  +Long id
+  +String name
+  +String slug
+}
+class ConsultationRequest {
+  +Long id
+  +User user
+  +Product product
+  +String requestType
+  +String customerName
+  +String phone
+  +String note
+  +String status
+  +Instant createdAt
+}
+ConsultationRequest --> User : user
+ConsultationRequest --> Product : product
+class FulfillmentEvent {
+  +Long id
+  +Order order
+  +User actor
+  +String type
+  +String reason
+  +Instant createdAt
+}
+FulfillmentEvent --> Order : order
+FulfillmentEvent --> User : actor
+class InventoryCheck {
+  +Long id
+  +Product product
+  +ProductVariant variant
+  +User actor
+  +int beforeQuantity
+  +int countedQuantity
+  +int productBefore
+  +int productAfter
+  +String reason
+  +Instant createdAt
+}
+InventoryCheck --> Product : product
+InventoryCheck --> ProductVariant : variant
+InventoryCheck --> User : actor
+class Order {
+  +Long id
+  +User user
+  +java.util.UUID checkoutKey
+  +String orderType
+  +String status
+  +String paymentMethod
+  +String customerName
+  +String phone
+  +String address
+  +String note
+  +BigDecimal totalAmount
+  +BigDecimal depositAmount
+  +Instant createdAt
+  +String fulfillmentMethod
+  +BigDecimal shippingFee
+  +String trackingNumber
+  +Instant pickupAt
+  +Instant deliveredAt
+  +boolean paymentReview
+}
+Order --> User : user
+class OrderItem {
+  +Long id
+  +Order order
+  +Product product
+  +String productNameSnapshot
+  +String colorCode
+  +String colorName
+  +BigDecimal unitPrice
+  +Integer quantity
+  +ProductVariant variant
+  +String skuSnapshot
+  +String sizeSnapshot
+  +int warrantyMonths
+  +boolean gift
+  +OrderItem giftSource
+  +BigDecimal discountApplied
+}
+OrderItem --> Order : order
+OrderItem --> Product : product
+OrderItem --> ProductVariant : variant
+OrderItem --> OrderItem : giftSource
+class OrderReturnInspection {
+  +Long id
+  +OrderItem orderItem
+  +User inspectedBy
+  +String decision
+  +String reason
+  +Instant inspectedAt
+}
+OrderReturnInspection --> OrderItem : orderItem
+OrderReturnInspection --> User : inspectedBy
+class OrderStatusHistory {
+  +Long id
+  +Order order
+  +User changedBy
+  +String previousStatus
+  +String status
+  +String reason
+  +Instant changedAt
+}
+OrderStatusHistory --> Order : order
+OrderStatusHistory --> User : changedBy
+class OutboxEvent {
+  +Long id
+  +String type
+  +Long orderId
+  +String payload
+  +int attempts
+  +Instant createdAt
+  +Instant completedAt
+  +String status
+  +Instant nextAttemptAt
+  +String lastError
+  +User lastRetriedBy
+  +Instant lastRetriedAt
+  +String retryReason
+}
+OutboxEvent --> User : lastRetriedBy
+class Payment {
+  +Long id
+  +Order order
+  +User collectedBy
+  +BigDecimal amount
+  +String method
+  +String receiptKey
+  +Instant collectedAt
+}
+Payment --> Order : order
+Payment --> User : collectedBy
+class PriceHistory {
+  +Long id
+  +Product product
+  +ProductVariant variant
+  +User changedBy
+  +BigDecimal oldPrice
+  +BigDecimal newPrice
+  +Instant changedAt
+}
+PriceHistory --> Product : product
+PriceHistory --> ProductVariant : variant
+PriceHistory --> User : changedBy
+class Product {
+  +Long id
+  +String sku
+  +String name
+  +String slug
+  +ProductType productType
+  +Brand brand
+  +Category category
+  +BigDecimal price
+  +Integer stockQuantity
+  +ProductStatus status
+  +String thumbnailUrl
+  +Long version
+  +Instant createdAt
+  +Instant updatedAt
+  +java.util.Set variants
+}
+Product --> Brand : brand
+Product --> Category : category
+class ProductVariant {
+  +Long id
+  +Product product
+  +String sku
+  +String name
+  +String colorCode
+  +String colorName
+  +String size
+  +BigDecimal price
+  +int stockQuantity
+  +int warrantyMonths
+  +boolean active
+  +Long version
+}
+ProductVariant --> Product : product
+class Promotion {
+  +Long id
+  +Product product
+  +String name
+  +String type
+  +BigDecimal discountValue
+  +Instant startAt
+  +Instant endAt
+  +boolean active
+  +ProductVariant giftVariant
+  +Integer giftQuantity
+}
+Promotion --> Product : product
+Promotion --> ProductVariant : giftVariant
+class RefreshToken {
+  +Long id
+  +User user
+  +String tokenHash
+  +Instant expiresAt
+  +Instant revokedAt
+  +Instant createdAt
+}
+RefreshToken --> User : user
+class Refund {
+  +Long id
+  +Order order
+  +User refundedBy
+  +BigDecimal amount
+  +String receiptKey
+  +String reason
+  +ReturnRequest returnRequest
+  +Instant refundedAt
+}
+Refund --> Order : order
+Refund --> User : refundedBy
+Refund --> ReturnRequest : returnRequest
+class ReturnRequest {
+  +Long id
+  +OrderItem orderItem
+  +java.util.Set vehicleUnits
+  +int quantity
+  +String reason
+  +String status
+  +boolean restocked
+  +boolean refundReview
+  +BigDecimal refundAmount
+  +Instant requestedAt
+  +Instant resolvedAt
+}
+ReturnRequest --> OrderItem : orderItem
+class StockMovement {
+  +Long id
+  +Product product
+  +ProductVariant variant
+  +User actor
+  +int quantity
+  +String reason
+  +Long orderId
+  +Instant createdAt
+}
+StockMovement --> Product : product
+StockMovement --> ProductVariant : variant
+StockMovement --> User : actor
+class User {
+  +Long id
+  +String username
+  +String email
+  +String passwordHash
+  +String fullName
+  +String phone
+  +String address
+  +String role
+  +boolean enabled
+  +Instant createdAt
+}
+class VehicleAssignment {
+  +Long id
+  +VehicleUnit vehicleUnit
+  +OrderItem orderItem
+  +Instant assignedAt
+  +Instant returnedAt
+  +Instant cancelledAt
+}
+VehicleAssignment --> VehicleUnit : vehicleUnit
+VehicleAssignment --> OrderItem : orderItem
+class VehicleInspection {
+  +Long id
+  +VehicleUnit vehicleUnit
+  +User inspectedBy
+  +String previousStatus
+  +String status
+  +String reason
+  +Instant inspectedAt
+}
+VehicleInspection --> VehicleUnit : vehicleUnit
+VehicleInspection --> User : inspectedBy
+class VehicleUnit {
+  +Long id
+  +ProductVariant variant
+  +String chassisNumber
+  +String engineNumber
+  +OrderItem orderItem
+  +String status
+  +Instant receivedAt
+}
+VehicleUnit --> ProductVariant : variant
+VehicleUnit --> OrderItem : orderItem
+class WarrantyClaim {
+  +Long id
+  +OrderItem orderItem
+  +VehicleUnit vehicleUnit
+  +String issue
+  +String status
+  +String resolution
+  +Instant requestedAt
+  +Instant resolvedAt
+  +Instant receivedAt
+  +Instant repairStartedAt
+  +Instant waitingPartsAt
+  +Instant repairedAt
+  +Instant handedBackAt
+}
+WarrantyClaim --> OrderItem : orderItem
+WarrantyClaim --> VehicleUnit : vehicleUnit
+class WarrantyHistory {
+  +Long id
+  +WarrantyClaim claim
+  +User actor
+  +String previousStatus
+  +String status
+  +String note
+  +Instant createdAt
+}
+WarrantyHistory --> WarrantyClaim : claim
+WarrantyHistory --> User : actor
+class AiAuditLog {
+  +String id
+  +String conversationId
+  +List tools
+  +long latencyMs
+  +String outcome
+  +Instant ts
+  +Instant expiresAt
+}
+class Article {
+  +String id
+  +String slug
+  +String title
+  +String type
+  +String content
+  +String status
+  +Instant createdAt
+}
+class Cart {
+  +String id
+  +Long userId
+  +Long revision
+  +Instant updatedAt
+  +List items
+}
+class ChatConversation {
+  +String id
+  +String owner
+  +Instant updatedAt
+  +Instant expiresAt
+  +Instant busyUntil
+  +String lease
+  +List messages
+}
+class ChatGuest {
+  +String id
+  +String proofHash
+  +Instant expiresAt
+}
+class ProductDetails {
+  +String id
+  +Long productId
+  +Long syncVersion
+  +Long revision
+  +String description
+  +Map specs
+  +List features
+  +List gallery
+  +List colors
+  +List compatibleModels
+  +List fitments
+  +List tags
+  +String seoTitle
+  +String seoDescription
+  +long reviewCount
+  +double avgRating
+}
+class Review {
+  +String id
+  +Long userId
+  +Long productId
+  +int rating
+  +String content
+  +List images
+  +Instant createdAt
+}
+class TrackingIdentity {
+  +String id
+  +String proofHash
+  +boolean consent
+  +Long userId
+  +String sessionId
+  +Instant updatedAt
+}
+class TrackingState {
+  +String id
+  +Long userId
+  +boolean consent
+  +boolean dirty
+  +String anonymousId
+  +String sessionId
+  +Instant updatedAt
+}
+class UserEvent {
+  +String id
+  +EventType eventType
+  +Instant ts
+  +Long userId
+  +String anonymousId
+  +String sessionId
+  +Long productId
+  +String colorCode
+  +Long categoryId
+  +Long brandId
+  +String productType
+  +String keyword
+  +BigDecimal price
+  +Integer quantity
+  +Long dwellMs
+  +String source
+  +String page
+  +String referrer
+  +String device
+  +String userAgent
+}
+class UserProfile {
+  +String id
+  +Long userId
+  +Instant computedAt
+  +Map categoryScores
+  +PriceRange priceRange
+  +List topKeywords
+  +List recentProductIds
+}
+class WishlistItem {
+  +String id
+  +Long userId
+  +Long productId
+  +Long variantId
+  +Instant addedAt
+}

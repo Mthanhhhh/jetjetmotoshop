@@ -1,0 +1,143 @@
+{
+  "sku": "CAT-MLM-1498",
+  "name": "TVS DAZZ 110",
+  "colors": [
+    {
+      "code": "den-do",
+      "name": "Đen đỏ",
+      "oldImage": "/catalog/cat-mlm-1498/83d501d9fe28e5c79e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://auteco.vtexassets.com/arquivos/ids/1605038/TVS-Dazz-110-Thumbnail.webp?v=639239775680070000",
+          "sourceUrl": "https://www.auteco.com.co/moto-tvs-dazz-110/p",
+          "localPath": "/catalog/cat-mlm-1498/4cee844ac54fc3173d.webp",
+          "detectedText": "outeco TVS",
+          "dealerMarkDetected": false,
+          "score": 0.3512,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://movilidadco.vtexassets.com/arquivos/ids/1586350-800-auto?aspect=true&height=auto&v=638721398135170000&width=800",
+          "sourceUrl": "https://movilidadtu360.bancolombia.com/tvs-dazz-110-auteco-sas-tvs/p",
+          "localPath": "/catalog/cat-mlm-1498/c9efb214d371ac2586.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3299,
+          "matchingFeatures": 13
+        },
+        {
+          "imageUrl": "https://static.wixstatic.com/media/8bdcd6_c616b5fa9c38465c877eb4af2b8fb96b~mv2.png/v1/fill/w_782%2Ch_513%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/DAZZ%20110.png",
+          "sourceUrl": "https://www.cusapmotos.com/tvs-dazz100",
+          "localPath": "/catalog/cat-mlm-1498/31042b62c767f127b8.png",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.3251,
+          "matchingFeatures": 8
+        }
+      ]
+    },
+    {
+      "code": "trang-do",
+      "name": "Trắng đỏ",
+      "oldImage": "/catalog/cat-mlm-1498/aeebbbe99eca892b8d.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://movilidadco.vtexassets.com/arquivos/ids/1586350-800-auto?aspect=true&height=auto&v=638721398135170000&width=800",
+          "sourceUrl": "https://movilidadtu360.bancolombia.com/tvs-dazz-110-auteco-sas-tvs/p",
+          "localPath": "/catalog/cat-mlm-1498/c9efb214d371ac2586.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4684,
+          "matchingFeatures": 35
+        },
+        {
+          "imageUrl": "https://auteco.vtexassets.com/arquivos/ids/1605038/TVS-Dazz-110-Thumbnail.webp?v=639239775680070000",
+          "sourceUrl": "https://www.auteco.com.co/moto-tvs-dazz-110/p",
+          "localPath": "/catalog/cat-mlm-1498/4cee844ac54fc3173d.webp",
+          "detectedText": "outeco TVS",
+          "dealerMarkDetected": false,
+          "score": 0.3868,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://static.wixstatic.com/media/8bdcd6_c616b5fa9c38465c877eb4af2b8fb96b~mv2.png/v1/fill/w_782%2Ch_513%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/DAZZ%20110.png",
+          "sourceUrl": "https://www.cusapmotos.com/tvs-dazz100",
+          "localPath": "/catalog/cat-mlm-1498/31042b62c767f127b8.png",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.3793,
+          "matchingFeatures": 9
+        }
+      ]
+    },
+    {
+      "code": "trang-hong",
+      "name": "Trắng hồng",
+      "oldImage": "/catalog/cat-mlm-1498/02d3e1da9650889c00.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://static.wixstatic.com/media/8bdcd6_c616b5fa9c38465c877eb4af2b8fb96b~mv2.png/v1/fill/w_782%2Ch_513%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/DAZZ%20110.png",
+          "sourceUrl": "https://www.cusapmotos.com/tvs-dazz100",
+          "localPath": "/catalog/cat-mlm-1498/31042b62c767f127b8.png",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.9571,
+          "matchingFeatures": 173
+        },
+        {
+          "imageUrl": "https://somosmoto.pe/images/models/thumbnails/colors/tvs-dazz-110-2022-azul-068021.png",
+          "sourceUrl": "https://somosmoto.pe/tvs/scooter/dazz-110-2022/gVz",
+          "localPath": "/catalog/cat-mlm-1498/94023c56d47933ef59.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6248,
+          "matchingFeatures": 75
+        },
+        {
+          "imageUrl": "https://auteco.vtexassets.com/arquivos/ids/1605038/TVS-Dazz-110-Thumbnail.webp?v=639239775680070000",
+          "sourceUrl": "https://www.auteco.com.co/moto-tvs-dazz-110/p",
+          "localPath": "/catalog/cat-mlm-1498/4cee844ac54fc3173d.webp",
+          "detectedText": "outeco TVS",
+          "dealerMarkDetected": false,
+          "score": 0.5373,
+          "matchingFeatures": 42
+        }
+      ]
+    },
+    {
+      "code": "xam-do",
+      "name": "Xám đỏ",
+      "oldImage": "/catalog/cat-mlm-1498/7e891e420537cd218c.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://movilidadco.vtexassets.com/arquivos/ids/1586350-800-auto?aspect=true&height=auto&v=638721398135170000&width=800",
+          "sourceUrl": "https://movilidadtu360.bancolombia.com/tvs-dazz-110-auteco-sas-tvs/p",
+          "localPath": "/catalog/cat-mlm-1498/c9efb214d371ac2586.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5636,
+          "matchingFeatures": 60
+        },
+        {
+          "imageUrl": "https://static.wixstatic.com/media/8bdcd6_c616b5fa9c38465c877eb4af2b8fb96b~mv2.png/v1/fill/w_782%2Ch_513%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/DAZZ%20110.png",
+          "sourceUrl": "https://www.cusapmotos.com/tvs-dazz100",
+          "localPath": "/catalog/cat-mlm-1498/31042b62c767f127b8.png",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.4086,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://auteco.vtexassets.com/arquivos/ids/1605038/TVS-Dazz-110-Thumbnail.webp?v=639239775680070000",
+          "sourceUrl": "https://www.auteco.com.co/moto-tvs-dazz-110/p",
+          "localPath": "/catalog/cat-mlm-1498/4cee844ac54fc3173d.webp",
+          "detectedText": "outeco TVS",
+          "dealerMarkDetected": false,
+          "score": 0.3979,
+          "matchingFeatures": 18
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

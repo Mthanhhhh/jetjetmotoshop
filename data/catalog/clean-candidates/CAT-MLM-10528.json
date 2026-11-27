@@ -1,0 +1,39 @@
+{
+  "sku": "CAT-MLM-10528",
+  "name": "DAT BIKE ERA E2",
+  "colors": [
+    {
+      "code": "e2-den",
+      "name": "E2 - Đen",
+      "oldImage": "/catalog/cat-mlm-10528/3a58a7505fd9c51304.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://titanmoto.vn/uploads/images/tintuc/2026/xe-may-dien-dat-bike-era/xe-may-dien-dat-bike-era-4.jpg",
+          "localPath": "/catalog/cat-mlm-10528/df1a3e62f3b454de7f.webp",
+          "detectedText": "XEMAYDIENDATBIKEERARAMATVOIGIATU29,9TRIEUDONG",
+          "dealerMarkDetected": false,
+          "score": 0.2992,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://cdn2.tuoitre.vn/471584752817336320/2026/5/23/dat-bike-era-11-17795069385171151794759.png",
+          "localPath": "/catalog/cat-mlm-10528/90ae997b46b4a991ec.png",
+          "detectedText": "ERAG",
+          "dealerMarkDetected": false,
+          "score": 0.281,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://autopro8.mediacdn.vn/thumb_w/1200/134505113543774208/2026/6/3/photo1780392430558-17803924312631023162144-17804638140331005634652.png",
+          "sourceUrl": "https://autopro.com.vn/boc-tach-2-phien-ban-dat-bike-era-chenh-tu-3-trieu-dong-khac-nhe-tien-nghi-cong-nghe-sac-tich-hop-lan-dau-duoc-cong-bo-177260603121652092.chn",
+          "localPath": "/catalog/cat-mlm-10528/648370efffc40044b9.webp",
+          "detectedText": "DAT.BIKE SIEU SIEU SIEU 50L 15PHUT COP SAC PIN 200KM CONGNGHESACTiCHHOPLANDAUTIENXUATHIENTRENXEHAI BANH ERA ERAE",
+          "dealerMarkDetected": false,
+          "score": 0.1879,
+          "matchingFeatures": 15
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

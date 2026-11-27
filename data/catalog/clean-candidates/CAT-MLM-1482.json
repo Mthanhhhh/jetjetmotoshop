@@ -1,0 +1,177 @@
+{
+  "sku": "CAT-MLM-1482",
+  "name": "TVS NTORQ 125",
+  "colors": [
+    {
+      "code": "re-xanh-den",
+      "name": "RE: Xanh đen",
+      "oldImage": "/catalog/cat-mlm-1482/da2f6ae09ae0645ba8.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.tvsmotor-italia.com/o/commerce-media/accounts/54068/images/2414523?download=true",
+          "sourceUrl": "https://www.tvsmotor-italia.com/it/p/models/tvs-ntorq-125",
+          "localPath": "/catalog/cat-mlm-1482/421a08637b6f4a66a4.webp",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.3786,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://www.motorom.com.tr/storage/app/uploads/public/68c/813/632/68c813632e20a304657936.jpg",
+          "sourceUrl": "https://www.motorom.com.tr/urun/tvs-ntorq-125",
+          "localPath": "/catalog/cat-mlm-1482/867b1331ad3f954c58.jpg",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.363,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://cdn.bikedekho.com/processedimages/tvs/ntorq-125/source/ntorq-12568c3e6dac5d03.jpg?impolicy=resize&imwidth=890",
+          "sourceUrl": "https://www.bikedekho.com/tvs/ntorq-125/metallic-blue-colour",
+          "localPath": "/catalog/cat-mlm-1482/72d7eec6d9031cb23a.jpg",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.3399,
+          "matchingFeatures": 8
+        }
+      ]
+    },
+    {
+      "code": "xp-cam",
+      "name": "XP: Cam",
+      "oldImage": "/catalog/cat-mlm-1482/08a4eb3a2d1e294e7e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/223664/ntorq-125-right-side-view-2.png?isig=0&q=80",
+          "sourceUrl": "https://www.bikewale.com/tvs-bikes/ntorq-125/images/ntorq-right-side-view-779512/",
+          "localPath": "/catalog/cat-mlm-1482/dfe5407c1e7553596d.webp",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.3223,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://cdn.bikedekho.com/processedimages/tvs/ntorq-125/source/ntorq-12568c3e6dac5d03.jpg?impolicy=resize&imwidth=890",
+          "sourceUrl": "https://www.bikedekho.com/tvs/ntorq-125/metallic-blue-colour",
+          "localPath": "/catalog/cat-mlm-1482/72d7eec6d9031cb23a.jpg",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.2843,
+          "matchingFeatures": 13
+        },
+        {
+          "imageUrl": "https://cdn.bikedekho.com/processedimages/tvs/ntorq-125/source/ntorq-12568c3e5cae6ed8.jpg?impolicy=resize&imwidth=890",
+          "sourceUrl": "https://www.bikedekho.com/tvs/ntorq-125/amazing-red-colour",
+          "localPath": "/catalog/cat-mlm-1482/085bda8ab1c53ff37b.jpg",
+          "detectedText": "VS",
+          "dealerMarkDetected": false,
+          "score": 0.281,
+          "matchingFeatures": 15
+        }
+      ]
+    },
+    {
+      "code": "xp-do-den",
+      "name": "XP: Đỏ đen",
+      "oldImage": "/catalog/cat-mlm-1482/236f25089b3ecf07d0.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.bikedekho.com/processedimages/tvs/ntorq-125/source/ntorq-12568c3e5cae6ed8.jpg?impolicy=resize&imwidth=890",
+          "sourceUrl": "https://www.bikedekho.com/tvs/ntorq-125/amazing-red-colour",
+          "localPath": "/catalog/cat-mlm-1482/085bda8ab1c53ff37b.jpg",
+          "detectedText": "VS",
+          "dealerMarkDetected": false,
+          "score": 0.3835,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/223664/ntorq-125-right-side-view-2.png?isig=0&q=80",
+          "sourceUrl": "https://www.bikewale.com/tvs-bikes/ntorq-125/images/ntorq-right-side-view-779512/",
+          "localPath": "/catalog/cat-mlm-1482/dfe5407c1e7553596d.webp",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.2435,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://www.motorom.com.tr/storage/app/uploads/public/68c/813/632/68c813632e20a304657936.jpg",
+          "sourceUrl": "https://www.motorom.com.tr/urun/tvs-ntorq-125",
+          "localPath": "/catalog/cat-mlm-1482/867b1331ad3f954c58.jpg",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.226,
+          "matchingFeatures": 10
+        }
+      ]
+    },
+    {
+      "code": "xp-den",
+      "name": "XP: Đen",
+      "oldImage": "/catalog/cat-mlm-1482/5e9efdb041be3f2bcc.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.tvsmotor-italia.com/o/commerce-media/accounts/54068/images/2414523?download=true",
+          "sourceUrl": "https://www.tvsmotor-italia.com/it/p/models/tvs-ntorq-125",
+          "localPath": "/catalog/cat-mlm-1482/421a08637b6f4a66a4.webp",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.3598,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://www.motorom.com.tr/storage/app/uploads/public/68c/813/632/68c813632e20a304657936.jpg",
+          "sourceUrl": "https://www.motorom.com.tr/urun/tvs-ntorq-125",
+          "localPath": "/catalog/cat-mlm-1482/867b1331ad3f954c58.jpg",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.3411,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://cdn.bikedekho.com/processedimages/tvs/ntorq-125/source/ntorq-12568c3e6dac5d03.jpg?impolicy=resize&imwidth=890",
+          "sourceUrl": "https://www.bikedekho.com/tvs/ntorq-125/metallic-blue-colour",
+          "localPath": "/catalog/cat-mlm-1482/72d7eec6d9031cb23a.jpg",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.3192,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "xt-xanh-vang",
+      "name": "XT: Xanh vàng",
+      "oldImage": "/catalog/cat-mlm-1482/fd489e2fde68944e2b.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/223664/ntorq-125-right-side-view-2.png?isig=0&q=80",
+          "sourceUrl": "https://www.bikewale.com/tvs-bikes/ntorq-125/images/ntorq-right-side-view-779512/",
+          "localPath": "/catalog/cat-mlm-1482/dfe5407c1e7553596d.webp",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.3679,
+          "matchingFeatures": 17
+        },
+        {
+          "imageUrl": "https://www.tvsmotor-italia.com/o/commerce-media/accounts/54068/images/2414523?download=true",
+          "sourceUrl": "https://www.tvsmotor-italia.com/it/p/models/tvs-ntorq-125",
+          "localPath": "/catalog/cat-mlm-1482/421a08637b6f4a66a4.webp",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.3353,
+          "matchingFeatures": 19
+        },
+        {
+          "imageUrl": "https://cdn.bikedekho.com/processedimages/tvs/ntorq-125/source/ntorq-12568c3e6dac5d03.jpg?impolicy=resize&imwidth=890",
+          "sourceUrl": "https://www.bikedekho.com/tvs/ntorq-125/metallic-blue-colour",
+          "localPath": "/catalog/cat-mlm-1482/72d7eec6d9031cb23a.jpg",
+          "detectedText": "TVS",
+          "dealerMarkDetected": false,
+          "score": 0.3291,
+          "matchingFeatures": 10
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,74 @@
+MOTOSHOP — CHẠY TRỰC TIẾP TRÊN WINDOWS / INTELLIJ
+================================================
+
+Dự án: C:\Users\User\Downloads\jetjetmotoshop
+JDK: 21. Backend Spring Boot, frontend React/Vite.
+PostgreSQL 16.15 + pgvector chạy trực tiếp trên Windows.
+MongoDB dùng dịch vụ Windows đang có. Không dùng Docker.
+
+ĐANG CHẠY
+- Website: http://127.0.0.1:5173
+- Backend: http://127.0.0.1:8080
+- Kiểm tra backend: http://127.0.0.1:8080/actuator/health
+
+CHẠY BẰNG INTELLIJ
+1. Mở thư mục backend bằng IntelliJ, nạp Maven và chọn JDK 21.
+2. Từ thư mục dự án, chạy Start-Database.ps1 để mở PostgreSQL nếu chưa chạy.
+3. Chọn cấu hình "MotoShop local" rồi bấm Run.
+   Cấu hình có sẵn ở backend/.run/MotoShop local.run.xml.
+   Thư mục làm việc phải là backend để đọc ../.env.
+4. Chạy Start-Frontend.ps1 trong cửa sổ khác để mở giao diện.
+
+Nếu cổng 8080 đang được bản backend kiểm tra chiếm:
+chạy Stop-Backend.ps1 rồi bấm Run trong IntelliJ.
+Script chỉ dừng tiến trình Java của chính dự án này.
+
+Có thể chạy backend bằng Start-Backend.ps1 khi không mở IntelliJ.
+Nếu PowerShell chặn script mới tạo, dùng:
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Start-Database.ps1
+
+TÀI KHOẢN
+- Quản lý (ROLE_ADMIN): seller — giữ tên đăng nhập cũ để tiếp tục dùng tài khoản hiện có.
+- Khách hàng: customer
+- Mật khẩu được tạo riêng, xem .runtime/TAI-KHOAN-LOCAL.txt.
+- Cấu hình kết nối được lưu trong .env. Hai file này không đưa lên Git.
+
+DỮ LIỆU
+- 442 sản phẩm: 388 mẫu/phiên bản xe thuộc 19 thương hiệu xe, cùng 54 phụ kiện từ Shop2Banh.
+- 1.390 biến thể, 442 hồ sơ chi tiết MongoDB.
+- 1.960 ảnh gốc đã tải về; có bản ghi URL, kích thước và SHA-256 trong data/catalog/images.json.
+- 183 liên kết mẫu xe tương thích, chỉ lấy từ mục "Dùng cho xe" của nguồn.
+- Giá là giá được ghi nhận khi thu thập tại hãng hoặc đại lý, ghi rõ loại giá ở từng nguồn.
+- 95 biến thể nguồn không công bố giá: liên hệ báo giá, không đặt đơn giá 0.
+- Xem từng trang nguồn và thời điểm lấy tại data/catalog/SOURCES.csv.
+- Ảnh được giữ nguyên nội dung, bao gồm logo/watermark có sẵn.
+- Danh mục không sử dụng 70 sản phẩm hư cấu của bộ seed cũ.
+
+PHẦN ĐƯỢC TẠO ĐỂ CHẠY THỬ
+- Tồn kho nội bộ, số khung và số máy có tiền tố LOCALTEST.
+- Các tài khoản truy cập, địa chỉ, đơn hàng, phiếu thu/hoàn và hồ sơ bảo hành kiểm tra.
+- Số lượng hiện tại được đối soát trong data/catalog/readiness-report.json.
+Các bản ghi này không đại diện khách hàng, tồn kho hoặc giao dịch ngoài đời của cửa hàng.
+
+KIỂM TRA
+- data/catalog/readiness-report.json: số lượng, đối soát giá/tồn, tình trạng ứng dụng.
+- data/catalog/live-smoke-results.json: kiểm tra giao dịch qua backend thật, không dùng API giả lập.
+- data/catalog/verification/completion-browser-results.json: kiểm tra giao diện và xác nhận báo giá AI.
+- data/catalog/verification/expanded-browser-results.json: ảnh theo màu, báo giá và màn hình điện thoại.
+- 232 kiểm thử backend đạt, một công cụ dọn namespace không chạy vì không chỉ định manifest.
+- Các bộ tích hợp nghiệp vụ đã chạy trên PostgreSQL/MongoDB riêng, không dùng Docker.
+- 38 kiểm thử frontend đạt; frontend build thành công.
+
+LƯU TRỮ VÀ AI
+- Database PostgreSQL nằm tại .runtime/pgdata. Giữ thư mục này để giữ các thay đổi phát sinh.
+- Các file .runtime, .env được loại khỏi Git; không xóa khi muốn giữ database hiện tại.
+- Stop-Database.ps1 dừng PostgreSQL, không xóa dữ liệu.
+- Máy hiện tại đã có cấu hình Gemini trong .env; không chép API key lên Git hoặc báo cáo công khai.
+- Chat dùng Gemini, chỉ tạo báo giá. Khách phải tự xác nhận tạo đơn.
+- Đơn chat có xe hoặc từ 20 triệu đồng yêu cầu nhận tại cửa hàng, tối đa một xe/đơn chat.
+- Chỉ tiền mặt; admin ghi nhận đủ tiền và gán xe trước khi hoàn tất bàn giao.
+- LOCAL_EMBEDDING_PROVIDER và LOCAL_VECTOR_ENABLED trong .env điều khiển tìm kiếm ngữ nghĩa.
+- Nếu chưa cấu hình khóa AI trên máy khác, chat có thể tắt; tìm kiếm thường và nghiệp vụ vẫn dùng được.
+- Quyền và luồng chi tiết: backend/docs/NGHIEP-VU-HOAN-THIEN.md.
+- Có đúng ba nhóm sử dụng: chưa đăng nhập, khách đã đăng nhập và admin. Không có vai trò nhân viên riêng.
+

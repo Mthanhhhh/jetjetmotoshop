@@ -1,0 +1,75 @@
+{
+  "sku": "CAT-MLM-2694",
+  "name": "Zontes 350S",
+  "colors": [
+    {
+      "code": "den",
+      "name": "Đen",
+      "oldImage": "/catalog/cat-mlm-2694/5fab896c43482aa318.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://as.sobrenet.pt/s/image/tsr/brandm/product/1920x1280/duikdvcojqupdaffartjonj1ii2.jpg",
+          "sourceUrl": "https://www.andardemoto.pt/motos-novas/p-4122/zontes-350s/",
+          "localPath": "/catalog/cat-mlm-2694/223adc9329f446ddbf.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9917,
+          "matchingFeatures": 505
+        },
+        {
+          "imageUrl": "https://zontesvalencia.es/backend-images/product/360/xl/43c103f334168f1c0efa108b5fc12cfbfd737e658b397fa485bf7882f6a2b298/zontes-s350-verde-oliva-32.webp",
+          "sourceUrl": "https://zontesvalencia.es/motos/zontes/s350",
+          "localPath": "/catalog/cat-mlm-2694/77785239f7a3aed8f9.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5123,
+          "matchingFeatures": 35
+        },
+        {
+          "imageUrl": "https://as.sobrenet.pt/s/image/tsr/brandm/product/1920x1280/kyjwnd3sqtjd2aejbkho3lpzv22.jpg",
+          "sourceUrl": "https://www.andardemoto.pt/motos-novas/p-4122/zontes-350s/",
+          "localPath": "/catalog/cat-mlm-2694/2d57150d727b93eafd.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4079,
+          "matchingFeatures": 10
+        }
+      ]
+    },
+    {
+      "code": "xanh",
+      "name": "Xanh",
+      "oldImage": "/catalog/cat-mlm-2694/48da97256356e89662.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://as.sobrenet.pt/s/image/tsr/brandm/product/1920x1280/duikdvcojqupdaffartjonj1ii2.jpg",
+          "sourceUrl": "https://www.andardemoto.pt/motos-novas/p-4122/zontes-350s/",
+          "localPath": "/catalog/cat-mlm-2694/223adc9329f446ddbf.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9649,
+          "matchingFeatures": 245
+        },
+        {
+          "imageUrl": "https://zontesvalencia.es/backend-images/product/360/xl/43c103f334168f1c0efa108b5fc12cfbfd737e658b397fa485bf7882f6a2b298/zontes-s350-verde-oliva-32.webp",
+          "sourceUrl": "https://zontesvalencia.es/motos/zontes/s350",
+          "localPath": "/catalog/cat-mlm-2694/77785239f7a3aed8f9.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4742,
+          "matchingFeatures": 28
+        },
+        {
+          "imageUrl": "https://as.sobrenet.pt/s/image/tsr/brandm/product/1920x1280/kyjwnd3sqtjd2aejbkho3lpzv22.jpg",
+          "sourceUrl": "https://www.andardemoto.pt/motos-novas/p-4122/zontes-350s/",
+          "localPath": "/catalog/cat-mlm-2694/2d57150d727b93eafd.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3793,
+          "matchingFeatures": 8
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

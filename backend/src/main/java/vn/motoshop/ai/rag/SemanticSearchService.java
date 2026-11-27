@@ -1,0 +1,132 @@
+package vn.motoshop.ai.rag;
+
+import java.math.BigDecimal;
+import java.util.*;
+import org.springframework.ai.vectorstore.*;
+import org.springframework.ai.vectorstore.filter.FilterExpressionBuilder;
+import org.springframework.beans.factory.ObjectProvider;
+import org.springframework.stereotype.Service;
+import vn.motoshop.ai.config.VectorProperties;
+import vn.motoshop.document.ProductDetails;
+import vn.motoshop.dto.ProductDto;
+import vn.motoshop.entity.Product;
+import vn.motoshop.entity.ProductStatus;
+import vn.motoshop.entity.ProductType;
+import vn.motoshop.mongo.ProductDetailsRepository;
+import vn.motoshop.repository.ProductRepository;
+
+@Service
+public class SemanticSearchService {
+  private final ObjectProvider<VectorStore> stores;
+  private final ProductRepository products;
+  private final ProductDetailsRepository details;
+  private final VectorProperties properties;
+
+  public SemanticSearchService(
+      ObjectProvider<VectorStore> stores,
+      ProductRepository products,
+      ProductDetailsRepository details,
+      VectorProperties properties) {
+    this.stores = stores;
+    this.products = products;
+    this.details = details;
+    this.properties = properties;
+  }
+
+  public record Hit(ProductDto product, double similarity, String mode) {}
+
+  public List<Hit> search(String query, ProductType type, BigDecimal maxPrice) {
+    if (query == null || query.isBlank())
+      throw new IllegalArgumentException("Cần từ khóa tìm kiếm");
+    String q = query.strip();
+    if (q.length() < 3 || products.findBySku(q).isPresent()) return keyword(q, type, maxPrice);
+    var vector = stores.getIfAvailable();
+    if (vector == null) return keyword(q, type, maxPrice);
+    var b = new FilterExpressionBuilder();
+    var filter = b.and(b.eq("type", "PRODUCT"), b.eq("status", "ACTIVE"));
+    if (type != null) filter = b.and(filter, b.eq("productType", type.name()));
+    if (maxPrice != null) filter = b.and(filter, b.lte("price", maxPrice.doubleValue()));
+    var docs =
+        vector.similaritySearch(
+            SearchRequest.builder()
+                .query(q)
+                .topK(10)
+                .similarityThreshold(properties.getSemanticThreshold())
+                .filterExpression(filter.build())
+                .build());
+    var hits = compose(docs, type, maxPrice);
+    if (maxPrice != null && hits.size() < 10) {
+      b = new FilterExpressionBuilder();
+      var broad = b.and(b.eq("type", "PRODUCT"), b.eq("status", "ACTIVE"));
+      if (type != null) broad = b.and(broad, b.eq("productType", type.name()));
+      var more =
+          compose(
+              vector.similaritySearch(
+                  SearchRequest.builder()
+                      .query(q)
+                      .topK(30)
+                      .similarityThreshold(properties.getSemanticThreshold())
+                      .filterExpression(broad.build())
+                      .build()),
+              type,
+              maxPrice);
+      var ids = new HashSet<Long>();
+      hits.forEach(h -> ids.add(h.product().id()));
+      for (var h : more) if (ids.add(h.product().id()) && hits.size() < 10) hits.add(h);
+    }
+    return hits;
+  }
+
+  private List<Hit> compose(
+      List<org.springframework.ai.document.Document> docs, ProductType type, BigDecimal max) {
+    Map<Long, Double> scores = new LinkedHashMap<>();
+    for (var d : docs)
+      if (d.getMetadata().get("productId") instanceof Number n)
+        scores.merge(n.longValue(), d.getScore() == null ? 0 : d.getScore(), Math::max);
+    Map<Long, Product> core = new HashMap<>();
+    products.findAllById(scores.keySet()).forEach(p -> core.put(p.getId(), p));
+    Map<Long, ProductDetails> extra = new HashMap<>();
+    details.findByProductIdIn(scores.keySet()).forEach(d -> extra.put(d.getProductId(), d));
+    var result = new ArrayList<Hit>();
+    for (var entry : scores.entrySet()) {
+      var p = core.get(entry.getKey());
+      if (p != null
+          && p.getStatus() == ProductStatus.ACTIVE
+          && p.getStockQuantity() > 0
+          && (type == null || p.getProductType() == type)
+          && (max == null || p.getPrice().compareTo(max) <= 0))
+        result.add(new Hit(ProductDto.from(p, extra.get(p.getId())), entry.getValue(), "semantic"));
+    }
+    return result;
+  }
+
+  private List<Hit> keyword(String q, ProductType type, BigDecimal max) {
+    var page =
+        products.findAll(
+            (root, query, cb) -> {
+              var ps = new ArrayList<jakarta.persistence.criteria.Predicate>();
+              ps.add(cb.equal(root.get("status"), ProductStatus.ACTIVE));
+              ps.add(cb.greaterThan(root.get("stockQuantity"), 0));
+              if (type != null) ps.add(cb.equal(root.get("productType"), type));
+              if (max != null) ps.add(cb.lessThanOrEqualTo(root.get("price"), max));
+              String escaped =
+                  q.toLowerCase(Locale.ROOT)
+                      .replace("!", "!!")
+                      .replace("%", "!%")
+                      .replace("_", "!_");
+              ps.add(
+                  cb.or(
+                      cb.like(cb.lower(root.get("name")), "%" + escaped + "%", '!'),
+                      cb.equal(cb.lower(root.get("sku")), q.toLowerCase(Locale.ROOT))));
+              return cb.and(ps.toArray(jakarta.persistence.criteria.Predicate[]::new));
+            },
+            org.springframework.data.domain.PageRequest.of(0, 10));
+    Map<Long, ProductDetails> extra = new HashMap<>();
+    details
+        .findByProductIdIn(page.stream().map(Product::getId).toList())
+        .forEach(d -> extra.put(d.getProductId(), d));
+    return page.stream()
+        .map(p -> new Hit(ProductDto.from(p, extra.get(p.getId())), 0, "keyword"))
+        .toList();
+  }
+}

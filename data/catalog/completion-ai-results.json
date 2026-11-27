@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "realModel": true,
+  "provider": "Google Gemini",
+  "mockedApis": false,
+  "draftId": "705b8b04-9440-4f22-a75f-e3261eed9ea3",
+  "productId": 54,
+  "variantId": 54,
+  "confirmationRequired": true,
+  "events": [
+    "meta",
+    "delta",
+    "delta",
+    "delta",
+    "delta",
+    "delta",
+    "delta",
+    "delta",
+    "delta",
+    "delta",
+    "delta",
+    "delta",
+    "delta",
+    "delta",
+    "delta",
+    "order-draft",
+    "products",
+    "sources",
+    "done"
+  ]
+}

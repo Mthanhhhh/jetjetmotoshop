@@ -1,0 +1,75 @@
+{
+  "sku": "CAT-MLM-2362",
+  "name": "SYM HUSKY 125",
+  "colors": [
+    {
+      "code": "trang-bong",
+      "name": "Trắng bóng",
+      "oldImage": "/catalog/cat-mlm-2362/f9ad9338fee426bdf7.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2020/images/2020-11-13/sym-husky-1605256364-978-width660height660.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/mua-mo-to-nao-tot-nhat-trong-phan-khuc-duoi-175cc-c748a1198985.html",
+          "localPath": "/catalog/cat-mlm-2362/9c023b563ee66cd32b.jpg",
+          "detectedText": "WAS",
+          "dealerMarkDetected": false,
+          "score": 0.8831,
+          "matchingFeatures": 153
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/3-2023/images/2023-07-26/sym-1-1690357597-762-width740height484.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/sym-husky-125-mo-to-co-dien-gia-chi-339-trieu-dong-tai-viet-nam-c748a1487266.html",
+          "localPath": "/catalog/cat-mlm-2362/60b31eb551591d6598.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4084,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://images2.thanhnien.vn/528068263637045248/2023/7/29/edit-sym-husky-5-1690610455041979946241.png",
+          "sourceUrl": "https://thanhnien.vn/xe-con-tay-co-dien-sym-husky-125-tro-lai-viet-nam-tang-gia-ban-185230729130733228.htm",
+          "localPath": "/catalog/cat-mlm-2362/3c6b2dcfe64b1df9c8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3265,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "den-bong",
+      "name": "Đen bóng",
+      "oldImage": "/catalog/cat-mlm-2362/f9ad9338fee426bdf7.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2020/images/2020-11-13/sym-husky-1605256364-978-width660height660.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/mua-mo-to-nao-tot-nhat-trong-phan-khuc-duoi-175cc-c748a1198985.html",
+          "localPath": "/catalog/cat-mlm-2362/9c023b563ee66cd32b.jpg",
+          "detectedText": "WAS",
+          "dealerMarkDetected": false,
+          "score": 0.8831,
+          "matchingFeatures": 153
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/3-2023/images/2023-07-26/sym-1-1690357597-762-width740height484.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/sym-husky-125-mo-to-co-dien-gia-chi-339-trieu-dong-tai-viet-nam-c748a1487266.html",
+          "localPath": "/catalog/cat-mlm-2362/60b31eb551591d6598.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4084,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://images2.thanhnien.vn/528068263637045248/2023/7/29/edit-sym-husky-5-1690610455041979946241.png",
+          "sourceUrl": "https://thanhnien.vn/xe-con-tay-co-dien-sym-husky-125-tro-lai-viet-nam-tang-gia-ban-185230729130733228.htm",
+          "localPath": "/catalog/cat-mlm-2362/3c6b2dcfe64b1df9c8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3265,
+          "matchingFeatures": 6
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

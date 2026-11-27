@@ -1,0 +1,9098 @@
+[
+  {
+    "id": 1,
+    "sku": "CAT-S2B-2702",
+    "slug": "kinh-chieu-hau-u5-nhom-cnc",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 1,
+        "sku": "CAT-S2B-2702-STD"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "sku": "CAT-S2B-2640",
+    "slug": "nhot-castrol-activ-20w40-0-8l-danh-cho-xe-so",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 2,
+        "sku": "CAT-S2B-2640-STD"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "sku": "CAT-S2B-2641",
+    "slug": "nhot-castrol-activ-20w40-1l-danh-cho-xe-so",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 3,
+        "sku": "CAT-S2B-2641-STD"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "sku": "CAT-S2B-2643",
+    "slug": "nhot-castrol-activ-scooter-10w40-0-8l-danh-cho-xe-tay-ga",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 4,
+        "sku": "CAT-S2B-2643-STD"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "sku": "CAT-S2B-2642",
+    "slug": "nhot-castrol-activ-scooter-10w40-1l-danh-cho-xe-tay-ga",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 5,
+        "sku": "CAT-S2B-2642-STD"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "sku": "CAT-S2B-2639",
+    "slug": "nhot-castrol-power-1-10w40-1l-danh-cho-xe-so",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 6,
+        "sku": "CAT-S2B-2639-STD"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "sku": "CAT-S2B-920",
+    "slug": "bugi-denso-iridium-iuh24-danh-cho-sh-y-dylan-ps",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 7,
+        "sku": "CAT-S2B-920-STD"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "sku": "CAT-S2B-2608",
+    "slug": "bo-thang-dia-truoc-elig-cho-vinfast-feliz-evo-viper",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 8,
+        "sku": "CAT-S2B-2608-STD"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "sku": "CAT-S2B-1290",
+    "slug": "binh-ac-quy-gs-gt5a",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 9,
+        "sku": "CAT-S2B-1290-STD"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "sku": "CAT-S2B-1100",
+    "slug": "binh-ac-quy-gs-gt6a",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 10,
+        "sku": "CAT-S2B-1100-STD"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "sku": "CAT-S2B-950",
+    "slug": "binh-ac-quy-gs-gtz5s",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 11,
+        "sku": "CAT-S2B-950-STD"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "sku": "CAT-S2B-949",
+    "slug": "binh-ac-quy-gs-gtz6v",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 12,
+        "sku": "CAT-S2B-949-STD"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "sku": "CAT-S2B-865",
+    "slug": "nhot-liqui-moly-4t-synth-10w40-street-race-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 13,
+        "sku": "CAT-S2B-865-STD"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "sku": "CAT-S2B-2613",
+    "slug": "nhot-liqui-moly-motorbike-t400-10w40-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 14,
+        "sku": "CAT-S2B-2613-STD"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "sku": "CAT-S2B-817",
+    "slug": "nhot-liqui-moly-scooter-race-10w40-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 15,
+        "sku": "CAT-S2B-817-STD"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "sku": "CAT-S2B-2510",
+    "slug": "nhot-liqui-moly-t410-scooter-10w40-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 16,
+        "sku": "CAT-S2B-2510-STD"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "sku": "CAT-S2B-1974",
+    "slug": "nhot-liqui-molygen-scooter-10w40-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 17,
+        "sku": "CAT-S2B-1974-STD"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "sku": "CAT-S2B-1973",
+    "slug": "nhot-liqui-molygen-scooter-5w30-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 18,
+        "sku": "CAT-S2B-1973-STD"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "sku": "CAT-S2B-2548",
+    "slug": "vo-michelin-city-extra-120-80-16",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 19,
+        "sku": "CAT-S2B-2548-STD"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "sku": "CAT-S2B-2691",
+    "slug": "vo-michelin-m35-co-ruot-2-25-17",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 20,
+        "sku": "CAT-S2B-2691-STD"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "sku": "CAT-S2B-2692",
+    "slug": "vo-michelin-m35-co-ruot-2-50-17",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 21,
+        "sku": "CAT-S2B-2692-STD"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "sku": "CAT-S2B-2693",
+    "slug": "vo-michelin-m35-co-ruot-2-75-17",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 22,
+        "sku": "CAT-S2B-2693-STD"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "sku": "CAT-S2B-17",
+    "slug": "nhot-motul-300v-racing-road-10w40-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 23,
+        "sku": "CAT-S2B-17-STD"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "sku": "CAT-S2B-2357",
+    "slug": "nhot-motul-5100-4t-10w30-0-8l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 24,
+        "sku": "CAT-S2B-2357-STD"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "sku": "CAT-S2B-2358",
+    "slug": "nhot-motul-5100-4t-10w30-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 25,
+        "sku": "CAT-S2B-2358-STD"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "sku": "CAT-S2B-2421",
+    "slug": "nhot-motul-7000-4t-10w40-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 26,
+        "sku": "CAT-S2B-2421-STD"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "sku": "CAT-S2B-2347",
+    "slug": "nhot-motul-7100-10w40-1l2",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 27,
+        "sku": "CAT-S2B-2347-STD"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "sku": "CAT-S2B-34",
+    "slug": "nhot-motul-scooter-power-le-5w40-0-8l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 28,
+        "sku": "CAT-S2B-34-STD"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "sku": "CAT-S2B-2271",
+    "slug": "bugi-ngk-iridium-cpr7eaix-9-cho-wave-ab125-future",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 29,
+        "sku": "CAT-S2B-2271-STD"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "sku": "CAT-S2B-771",
+    "slug": "bugi-ngk-iridium-cpr9eaix-9-cho-winner-150-sonic-cbr150-moto-pkl",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 30,
+        "sku": "CAT-S2B-771-STD"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "sku": "CAT-S2B-898",
+    "slug": "bugi-ngk-iridium-cr6hix-chan-ngan-cho-wave-dream-axelo-sirius",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 31,
+        "sku": "CAT-S2B-898-STD"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "sku": "CAT-S2B-774",
+    "slug": "bugi-ngk-iridium-cr9ehix-danh-cho-sh-y-dylan-ps",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 32,
+        "sku": "CAT-S2B-774-STD"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "sku": "CAT-S2B-2710",
+    "slug": "phuoc-rcb-flow-pro-cho-air-blade-160",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 33,
+        "sku": "CAT-S2B-2710-STD"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "sku": "CAT-S2B-2711",
+    "slug": "phuoc-rcb-flow-s-cho-air-blade-160",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 34,
+        "sku": "CAT-S2B-2711-STD"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "sku": "CAT-S2B-2705",
+    "slug": "phuoc-rcb-flow-s-cho-air-blade-4val-mau-crom",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 35,
+        "sku": "CAT-S2B-2705-STD"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "sku": "CAT-S2B-2713",
+    "slug": "phuoc-rcb-flow-s-ty-vang-cho-air-blade-160",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 36,
+        "sku": "CAT-S2B-2713-STD"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "sku": "CAT-S2B-2580",
+    "slug": "dia-recto-52t-cho-datbike-quantum-s1-s0-chinh-hang",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 37,
+        "sku": "CAT-S2B-2580-STD"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "sku": "CAT-S2B-2687",
+    "slug": "dia-recto-60t-cho-datbike-quantum-s2-s3-chinh-hang",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 38,
+        "sku": "CAT-S2B-2687-STD"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "sku": "CAT-S2B-2579",
+    "slug": "sen-vang-recto-428sb-108l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 39,
+        "sku": "CAT-S2B-2579-STD"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "sku": "CAT-S2B-1297",
+    "slug": "nhot-repsol-mxr-platinum-10w40-0-8l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 40,
+        "sku": "CAT-S2B-1297-STD"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "sku": "CAT-S2B-1296",
+    "slug": "nhot-repsol-mxr-platinum-10w40-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 41,
+        "sku": "CAT-S2B-1296-STD"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "sku": "CAT-S2B-508",
+    "slug": "nhot-repsol-racing-10w40-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 42,
+        "sku": "CAT-S2B-508-STD"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "sku": "CAT-S2B-2680",
+    "slug": "nhot-repsol-smarter-sport-4t-10w-40-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 43,
+        "sku": "CAT-S2B-2680-STD"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "sku": "CAT-S2B-1796",
+    "slug": "nhot-repsol-smarter-synthetic-4t-10w-40-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 44,
+        "sku": "CAT-S2B-1796-STD"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "sku": "CAT-S2B-2485",
+    "slug": "nhot-shell-advance-city-10w40-0-8l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 45,
+        "sku": "CAT-S2B-2485-STD"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "sku": "CAT-S2B-2486",
+    "slug": "nhot-shell-advance-city-10w40-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 46,
+        "sku": "CAT-S2B-2486-STD"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "sku": "CAT-S2B-2484",
+    "slug": "nhot-shell-advance-city-scooter-10w30-0-8l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 47,
+        "sku": "CAT-S2B-2484-STD"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "sku": "CAT-S2B-28",
+    "slug": "nhot-shell-advance-ultra-10w40-1l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 48,
+        "sku": "CAT-S2B-28-STD"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "sku": "CAT-S2B-693",
+    "slug": "nhot-shell-advance-ultra-scooter-5w40-0-8l",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 49,
+        "sku": "CAT-S2B-693-STD"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "sku": "CAT-S2B-2685",
+    "slug": "kinh-chieu-hau-x1r-xm02-chinh-hang",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 50,
+        "sku": "CAT-S2B-2685-STD"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "sku": "CAT-S2B-2686",
+    "slug": "kinh-chieu-hau-x1r-xm04-chinh-hang",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 51,
+        "sku": "CAT-S2B-2686-STD"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "sku": "CAT-S2B-2703",
+    "slug": "phuoc-x1r-gt4-binh-dau-cho-shvn",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 52,
+        "sku": "CAT-S2B-2703-STD"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "sku": "CAT-S2B-2700",
+    "slug": "bo-nhong-sen-dia-pro-bike-cho-datbike-quantum-s0-s1-sen-vang-den",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 53,
+        "sku": "CAT-S2B-2700-STD"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "sku": "CAT-S2B-2701",
+    "slug": "bo-nhong-sen-dia-pro-bike-cho-datbike-quantum-s2-s3-sen-vang-den",
+    "type": "ACCESSORY",
+    "variants": [
+      {
+        "id": 54,
+        "sku": "CAT-S2B-2701-STD"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "sku": "CAT-BMW-C7FC83A95F",
+    "slug": "bmw-c-400-gt",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 100,
+        "sku": "CAT-BMW-C7FC83A95F-498CA87B"
+      },
+      {
+        "id": 101,
+        "sku": "CAT-BMW-C7FC83A95F-92BA96ED"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "sku": "CAT-BMW-90F8D85112",
+    "slug": "bmw-f-450-gs",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 102,
+        "sku": "CAT-BMW-90F8D85112-506199F4"
+      },
+      {
+        "id": 103,
+        "sku": "CAT-BMW-90F8D85112-AD166959"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "sku": "CAT-BMW-2CE2718F67",
+    "slug": "bmw-f-900-r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 104,
+        "sku": "CAT-BMW-2CE2718F67-F555197B"
+      },
+      {
+        "id": 105,
+        "sku": "CAT-BMW-2CE2718F67-15574713"
+      },
+      {
+        "id": 106,
+        "sku": "CAT-BMW-2CE2718F67-498CA87B"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "sku": "CAT-BMW-695F817F07",
+    "slug": "bmw-m-1000-r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 107,
+        "sku": "CAT-BMW-695F817F07-DBE25C66"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "sku": "CAT-BMW-DAC9B832F8",
+    "slug": "bmw-r-12-g-s",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 108,
+        "sku": "CAT-BMW-DAC9B832F8-0604814E"
+      },
+      {
+        "id": 109,
+        "sku": "CAT-BMW-DAC9B832F8-E093CBA3"
+      },
+      {
+        "id": 110,
+        "sku": "CAT-BMW-DAC9B832F8-19BD11FD"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "sku": "CAT-BMW-0BA8D10B6D",
+    "slug": "bmw-r-12-s",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 111,
+        "sku": "CAT-BMW-0BA8D10B6D-7218258E"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "sku": "CAT-BMW-3D7FC09D7C",
+    "slug": "bmw-r-12-ninet",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 112,
+        "sku": "CAT-BMW-3D7FC09D7C-498CA87B"
+      },
+      {
+        "id": 113,
+        "sku": "CAT-BMW-3D7FC09D7C-3240DB08"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "sku": "CAT-BMW-1028134D24",
+    "slug": "bmw-r-1250-rt",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 114,
+        "sku": "CAT-BMW-1028134D24-5466FEEA"
+      },
+      {
+        "id": 115,
+        "sku": "CAT-BMW-1028134D24-CB2A9068"
+      },
+      {
+        "id": 116,
+        "sku": "CAT-BMW-1028134D24-1DBA79A9"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "sku": "CAT-BMW-9CB3089A88",
+    "slug": "bmw-r-1300-gs",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 117,
+        "sku": "CAT-BMW-9CB3089A88-C2F8BC8C"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "sku": "CAT-BMW-91AE2D6CE9",
+    "slug": "bmw-r-1300-gs-adventure",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 118,
+        "sku": "CAT-BMW-91AE2D6CE9-506199F4"
+      },
+      {
+        "id": 119,
+        "sku": "CAT-BMW-91AE2D6CE9-498CA87B"
+      },
+      {
+        "id": 120,
+        "sku": "CAT-BMW-91AE2D6CE9-E3916369"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "sku": "CAT-BMW-824D50EDC6",
+    "slug": "bmw-r-18-b",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 121,
+        "sku": "CAT-BMW-824D50EDC6-89480AD8"
+      },
+      {
+        "id": 122,
+        "sku": "CAT-BMW-824D50EDC6-E9593230"
+      },
+      {
+        "id": 123,
+        "sku": "CAT-BMW-824D50EDC6-3450C21B"
+      },
+      {
+        "id": 124,
+        "sku": "CAT-BMW-824D50EDC6-C4B5E893"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "sku": "CAT-BMW-D7F81C555D",
+    "slug": "bmw-r-18-classic",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 125,
+        "sku": "CAT-BMW-D7F81C555D-B55C90F7"
+      },
+      {
+        "id": 126,
+        "sku": "CAT-BMW-D7F81C555D-28BF86B4"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "sku": "CAT-BMW-19FCBD3559",
+    "slug": "bmw-s-1000-r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 127,
+        "sku": "CAT-BMW-19FCBD3559-498CA87B"
+      },
+      {
+        "id": 128,
+        "sku": "CAT-BMW-19FCBD3559-C37AB41F"
+      },
+      {
+        "id": 129,
+        "sku": "CAT-BMW-19FCBD3559-9D34015D"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "sku": "CAT-BMW-697F3D56A4",
+    "slug": "bmw-s-1000-rr",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 130,
+        "sku": "CAT-BMW-697F3D56A4-C37AB41F"
+      },
+      {
+        "id": 131,
+        "sku": "CAT-BMW-697F3D56A4-C47E0FFA"
+      },
+      {
+        "id": 132,
+        "sku": "CAT-BMW-697F3D56A4-498CA87B"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "sku": "CAT-MLM-10078",
+    "slug": "dat-bike-era-e1",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 133,
+        "sku": "CAT-MLM-10078-V10079"
+      },
+      {
+        "id": 134,
+        "sku": "CAT-MLM-10078-V10080"
+      },
+      {
+        "id": 135,
+        "sku": "CAT-MLM-10078-V10081"
+      },
+      {
+        "id": 136,
+        "sku": "CAT-MLM-10078-V10082"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "sku": "CAT-MLM-10528",
+    "slug": "dat-bike-era-e2",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 137,
+        "sku": "CAT-MLM-10528-V10548"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "sku": "CAT-MLM-10089",
+    "slug": "dat-bike-quantum-s1",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 138,
+        "sku": "CAT-MLM-10089-V10096"
+      },
+      {
+        "id": 139,
+        "sku": "CAT-MLM-10089-V10097"
+      },
+      {
+        "id": 140,
+        "sku": "CAT-MLM-10089-V10095"
+      },
+      {
+        "id": 141,
+        "sku": "CAT-MLM-10089-V10098"
+      },
+      {
+        "id": 142,
+        "sku": "CAT-MLM-10089-V10099"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "sku": "CAT-MLM-10105",
+    "slug": "dat-bike-quantum-s2",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 143,
+        "sku": "CAT-MLM-10105-V10106"
+      },
+      {
+        "id": 144,
+        "sku": "CAT-MLM-10105-V10107"
+      },
+      {
+        "id": 145,
+        "sku": "CAT-MLM-10105-V10108"
+      },
+      {
+        "id": 146,
+        "sku": "CAT-MLM-10105-V10109"
+      },
+      {
+        "id": 147,
+        "sku": "CAT-MLM-10105-V10110"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "sku": "CAT-MLM-10116",
+    "slug": "dat-bike-quantum-s3",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 148,
+        "sku": "CAT-MLM-10116-V10117"
+      },
+      {
+        "id": 149,
+        "sku": "CAT-MLM-10116-V10118"
+      },
+      {
+        "id": 150,
+        "sku": "CAT-MLM-10116-V10119"
+      },
+      {
+        "id": 151,
+        "sku": "CAT-MLM-10116-V10120"
+      },
+      {
+        "id": 152,
+        "sku": "CAT-MLM-10116-V10121"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "sku": "CAT-MLM-10551",
+    "slug": "tesla-x",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 153,
+        "sku": "CAT-MLM-10551-V10737"
+      },
+      {
+        "id": 154,
+        "sku": "CAT-MLM-10551-V10738"
+      },
+      {
+        "id": 155,
+        "sku": "CAT-MLM-10551-V10739"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "sku": "CAT-MLM-10743",
+    "slug": "tesla-x1",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 156,
+        "sku": "CAT-MLM-10743-V10744"
+      },
+      {
+        "id": 157,
+        "sku": "CAT-MLM-10743-V10745"
+      },
+      {
+        "id": 158,
+        "sku": "CAT-MLM-10743-V10746"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "sku": "CAT-MLM-300",
+    "slug": "gpx-demon-150gn",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 159,
+        "sku": "CAT-MLM-300-V301"
+      },
+      {
+        "id": 160,
+        "sku": "CAT-MLM-300-V302"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "sku": "CAT-MLM-315",
+    "slug": "gpx-demon-150gr-fi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 161,
+        "sku": "CAT-MLM-315-V4430"
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "sku": "CAT-MLM-320",
+    "slug": "gpx-demon-gr200r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 162,
+        "sku": "CAT-MLM-320-V321"
+      },
+      {
+        "id": 163,
+        "sku": "CAT-MLM-320-V322"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "sku": "CAT-MLM-330",
+    "slug": "gpx-legend-150-fi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 164,
+        "sku": "CAT-MLM-330-V4124"
+      },
+      {
+        "id": 165,
+        "sku": "CAT-MLM-330-V3986"
+      },
+      {
+        "id": 166,
+        "sku": "CAT-MLM-330-V3985"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "sku": "CAT-MLM-2272",
+    "slug": "gpx-legend-twin-250-v3",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 167,
+        "sku": "CAT-MLM-2272-V2396"
+      },
+      {
+        "id": 168,
+        "sku": "CAT-MLM-2272-V2395"
+      },
+      {
+        "id": 169,
+        "sku": "CAT-MLM-2272-V2277"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "sku": "CAT-MLM-345",
+    "slug": "gpx-popz-110",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 170,
+        "sku": "CAT-MLM-345-V2093"
+      },
+      {
+        "id": 171,
+        "sku": "CAT-MLM-345-V2094"
+      },
+      {
+        "id": 172,
+        "sku": "CAT-MLM-345-V2095"
+      },
+      {
+        "id": 173,
+        "sku": "CAT-MLM-345-V2096"
+      },
+      {
+        "id": 174,
+        "sku": "CAT-MLM-345-V2097"
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "sku": "CAT-MLM-9973",
+    "slug": "gpx-popz-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 175,
+        "sku": "CAT-MLM-9973-V10443"
+      },
+      {
+        "id": 176,
+        "sku": "CAT-MLM-9973-V10444"
+      },
+      {
+        "id": 177,
+        "sku": "CAT-MLM-9973-V10445"
+      },
+      {
+        "id": 178,
+        "sku": "CAT-MLM-9973-V10446"
+      },
+      {
+        "id": 179,
+        "sku": "CAT-MLM-9973-V10447"
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "sku": "CAT-MLM-616",
+    "slug": "gpx-razer-220",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 180,
+        "sku": "CAT-MLM-616-V620"
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "sku": "CAT-MLM-350",
+    "slug": "gpx-rock-110",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 181,
+        "sku": "CAT-MLM-350-V2111"
+      },
+      {
+        "id": 182,
+        "sku": "CAT-MLM-350-V2112"
+      },
+      {
+        "id": 183,
+        "sku": "CAT-MLM-350-V2113"
+      },
+      {
+        "id": 184,
+        "sku": "CAT-MLM-350-V2114"
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "sku": "CAT-MLM-7531",
+    "slug": "halim-vespa-50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 185,
+        "sku": "CAT-MLM-7531-V7762"
+      },
+      {
+        "id": 186,
+        "sku": "CAT-MLM-7531-V7763"
+      },
+      {
+        "id": 187,
+        "sku": "CAT-MLM-7531-V7764"
+      },
+      {
+        "id": 188,
+        "sku": "CAT-MLM-7531-V7765"
+      },
+      {
+        "id": 189,
+        "sku": "CAT-MLM-7531-V7532"
+      },
+      {
+        "id": 190,
+        "sku": "CAT-MLM-7531-V7533"
+      },
+      {
+        "id": 191,
+        "sku": "CAT-MLM-7531-V7534"
+      },
+      {
+        "id": 192,
+        "sku": "CAT-MLM-7531-V7535"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "sku": "CAT-MLM-7526",
+    "slug": "halim-cub-86",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 193,
+        "sku": "CAT-MLM-7526-V7527"
+      },
+      {
+        "id": 194,
+        "sku": "CAT-MLM-7526-V7528"
+      },
+      {
+        "id": 195,
+        "sku": "CAT-MLM-7526-V7529"
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "sku": "CAT-MLM-85",
+    "slug": "honda-adv-160",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 196,
+        "sku": "CAT-MLM-85-V8500"
+      },
+      {
+        "id": 197,
+        "sku": "CAT-MLM-85-V8499"
+      },
+      {
+        "id": 198,
+        "sku": "CAT-MLM-85-V6560"
+      },
+      {
+        "id": 199,
+        "sku": "CAT-MLM-85-V5005"
+      },
+      {
+        "id": 200,
+        "sku": "CAT-MLM-85-V5006"
+      },
+      {
+        "id": 201,
+        "sku": "CAT-MLM-85-V4396"
+      },
+      {
+        "id": 202,
+        "sku": "CAT-MLM-85-V4398"
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "sku": "CAT-MLM-129",
+    "slug": "honda-beat-110",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 203,
+        "sku": "CAT-MLM-129-V4386"
+      },
+      {
+        "id": 204,
+        "sku": "CAT-MLM-129-V4387"
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "sku": "CAT-MLM-139",
+    "slug": "honda-cb150-verza",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 205,
+        "sku": "CAT-MLM-139-V944"
+      },
+      {
+        "id": 206,
+        "sku": "CAT-MLM-139-V945"
+      },
+      {
+        "id": 207,
+        "sku": "CAT-MLM-139-V946"
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "sku": "CAT-MLM-150",
+    "slug": "honda-cb150x",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 208,
+        "sku": "CAT-MLM-150-V938"
+      },
+      {
+        "id": 209,
+        "sku": "CAT-MLM-150-V939"
+      },
+      {
+        "id": 210,
+        "sku": "CAT-MLM-150-V940"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "sku": "CAT-MLM-1197",
+    "slug": "honda-cb300r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 211,
+        "sku": "CAT-MLM-1197-V4420"
+      },
+      {
+        "id": 212,
+        "sku": "CAT-MLM-1197-V4421"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "sku": "CAT-MLM-2259",
+    "slug": "honda-cbr250rr",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 213,
+        "sku": "CAT-MLM-2259-V2264"
+      },
+      {
+        "id": 214,
+        "sku": "CAT-MLM-2259-V2265"
+      },
+      {
+        "id": 215,
+        "sku": "CAT-MLM-2259-V2266"
+      },
+      {
+        "id": 216,
+        "sku": "CAT-MLM-2259-V2267"
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "sku": "CAT-MLM-1164",
+    "slug": "honda-click-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 217,
+        "sku": "CAT-MLM-1164-V1190"
+      },
+      {
+        "id": 218,
+        "sku": "CAT-MLM-1164-V1191"
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "sku": "CAT-MLM-1514",
+    "slug": "honda-click-160",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 219,
+        "sku": "CAT-MLM-1514-V1514"
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "sku": "CAT-MLM-7557",
+    "slug": "honda-cuv-e",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 220,
+        "sku": "CAT-MLM-7557-V7558"
+      },
+      {
+        "id": 221,
+        "sku": "CAT-MLM-7557-V7559"
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "sku": "CAT-MLM-164",
+    "slug": "honda-forza-350",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 222,
+        "sku": "CAT-MLM-164-V4441"
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "sku": "CAT-MLM-178",
+    "slug": "honda-genio-110",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 223,
+        "sku": "CAT-MLM-178-V916"
+      },
+      {
+        "id": 224,
+        "sku": "CAT-MLM-178-V917"
+      },
+      {
+        "id": 225,
+        "sku": "CAT-MLM-178-V919"
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "sku": "CAT-MLM-7252",
+    "slug": "honda-icon-e",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 226,
+        "sku": "CAT-MLM-7252-V7265"
+      },
+      {
+        "id": 227,
+        "sku": "CAT-MLM-7252-V7266"
+      },
+      {
+        "id": 228,
+        "sku": "CAT-MLM-7252-V7267"
+      },
+      {
+        "id": 229,
+        "sku": "CAT-MLM-7252-V7268"
+      },
+      {
+        "id": 230,
+        "sku": "CAT-MLM-7252-V7269"
+      },
+      {
+        "id": 231,
+        "sku": "CAT-MLM-7252-V7270"
+      },
+      {
+        "id": 232,
+        "sku": "CAT-MLM-7252-V8727"
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "sku": "CAT-MLM-206",
+    "slug": "honda-pcx-160",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 233,
+        "sku": "CAT-MLM-206-V9886"
+      },
+      {
+        "id": 234,
+        "sku": "CAT-MLM-206-V9885"
+      },
+      {
+        "id": 235,
+        "sku": "CAT-MLM-206-V9881"
+      },
+      {
+        "id": 236,
+        "sku": "CAT-MLM-206-V9880"
+      },
+      {
+        "id": 237,
+        "sku": "CAT-MLM-206-V9293"
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "sku": "CAT-MLM-1504",
+    "slug": "honda-rebel-300",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 238,
+        "sku": "CAT-MLM-1504-V4410"
+      },
+      {
+        "id": 239,
+        "sku": "CAT-MLM-1504-V4409"
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "sku": "CAT-MLM-221",
+    "slug": "honda-scoopy",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 240,
+        "sku": "CAT-MLM-221-V8733"
+      },
+      {
+        "id": 241,
+        "sku": "CAT-MLM-221-V8477"
+      },
+      {
+        "id": 242,
+        "sku": "CAT-MLM-221-V8478"
+      },
+      {
+        "id": 243,
+        "sku": "CAT-MLM-221-V8479"
+      },
+      {
+        "id": 244,
+        "sku": "CAT-MLM-221-V8480"
+      },
+      {
+        "id": 245,
+        "sku": "CAT-MLM-221-V8481"
+      },
+      {
+        "id": 246,
+        "sku": "CAT-MLM-221-V8482"
+      },
+      {
+        "id": 247,
+        "sku": "CAT-MLM-221-V8483"
+      },
+      {
+        "id": 248,
+        "sku": "CAT-MLM-221-V8484"
+      },
+      {
+        "id": 249,
+        "sku": "CAT-MLM-221-V8485"
+      },
+      {
+        "id": 250,
+        "sku": "CAT-MLM-221-V8486"
+      },
+      {
+        "id": 251,
+        "sku": "CAT-MLM-221-V6136"
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "sku": "CAT-MLM-231",
+    "slug": "honda-scoopy-thai-lan",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 252,
+        "sku": "CAT-MLM-231-V863"
+      },
+      {
+        "id": 253,
+        "sku": "CAT-MLM-231-V864"
+      },
+      {
+        "id": 254,
+        "sku": "CAT-MLM-231-V865"
+      },
+      {
+        "id": 255,
+        "sku": "CAT-MLM-231-V866"
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "sku": "CAT-MLM-1200",
+    "slug": "honda-sonic",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 256,
+        "sku": "CAT-MLM-1200-V1466"
+      },
+      {
+        "id": 257,
+        "sku": "CAT-MLM-1200-V1467"
+      },
+      {
+        "id": 258,
+        "sku": "CAT-MLM-1200-V1468"
+      },
+      {
+        "id": 259,
+        "sku": "CAT-MLM-1200-V1469"
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "sku": "CAT-MLM-4278",
+    "slug": "honda-stylo-160",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 260,
+        "sku": "CAT-MLM-4278-V10506"
+      },
+      {
+        "id": 261,
+        "sku": "CAT-MLM-4278-V10013"
+      },
+      {
+        "id": 262,
+        "sku": "CAT-MLM-4278-V9499"
+      },
+      {
+        "id": 263,
+        "sku": "CAT-MLM-4278-V4298"
+      },
+      {
+        "id": 264,
+        "sku": "CAT-MLM-4278-V10012"
+      },
+      {
+        "id": 265,
+        "sku": "CAT-MLM-4278-V10011"
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "sku": "CAT-MLM-185",
+    "slug": "honda-supra-gtr-150",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 266,
+        "sku": "CAT-MLM-185-V4439"
+      },
+      {
+        "id": 267,
+        "sku": "CAT-MLM-185-V4440"
+      },
+      {
+        "id": 268,
+        "sku": "CAT-MLM-185-V4438"
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "sku": "CAT-MLM-9767",
+    "slug": "honda-uc3",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 269,
+        "sku": "CAT-MLM-9767-V9770"
+      },
+      {
+        "id": 270,
+        "sku": "CAT-MLM-9767-V9771"
+      },
+      {
+        "id": 271,
+        "sku": "CAT-MLM-9767-V9772"
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "sku": "CAT-MLM-611",
+    "slug": "honda-wave-thai-110",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 272,
+        "sku": "CAT-MLM-611-V703"
+      },
+      {
+        "id": 273,
+        "sku": "CAT-MLM-611-V704"
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "sku": "CAT-MLM-275",
+    "slug": "honda-wave-thai-125i",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 274,
+        "sku": "CAT-MLM-275-V841"
+      },
+      {
+        "id": 275,
+        "sku": "CAT-MLM-275-V842"
+      },
+      {
+        "id": 276,
+        "sku": "CAT-MLM-275-V843"
+      },
+      {
+        "id": 277,
+        "sku": "CAT-MLM-275-V844"
+      },
+      {
+        "id": 278,
+        "sku": "CAT-MLM-275-V845"
+      },
+      {
+        "id": 279,
+        "sku": "CAT-MLM-275-V846"
+      },
+      {
+        "id": 280,
+        "sku": "CAT-MLM-275-V847"
+      },
+      {
+        "id": 281,
+        "sku": "CAT-MLM-275-V848"
+      },
+      {
+        "id": 282,
+        "sku": "CAT-MLM-275-V849"
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "sku": "CAT-MLM-290",
+    "slug": "honda-winner-x",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 283,
+        "sku": "CAT-MLM-290-V8859"
+      },
+      {
+        "id": 284,
+        "sku": "CAT-MLM-290-V8860"
+      },
+      {
+        "id": 285,
+        "sku": "CAT-MLM-290-V8861"
+      },
+      {
+        "id": 286,
+        "sku": "CAT-MLM-290-V8864"
+      },
+      {
+        "id": 287,
+        "sku": "CAT-MLM-290-V8862"
+      },
+      {
+        "id": 288,
+        "sku": "CAT-MLM-290-V8863"
+      },
+      {
+        "id": 289,
+        "sku": "CAT-MLM-290-V8865"
+      },
+      {
+        "id": 290,
+        "sku": "CAT-MLM-290-V5147"
+      },
+      {
+        "id": 291,
+        "sku": "CAT-MLM-290-V5146"
+      },
+      {
+        "id": 292,
+        "sku": "CAT-MLM-290-V5145"
+      },
+      {
+        "id": 293,
+        "sku": "CAT-MLM-290-V749"
+      },
+      {
+        "id": 294,
+        "sku": "CAT-MLM-290-V3075"
+      },
+      {
+        "id": 295,
+        "sku": "CAT-MLM-290-V4101"
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "sku": "CAT-MLM-423",
+    "slug": "honda-zoomer-x",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 296,
+        "sku": "CAT-MLM-423-V3801"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "sku": "CAT-HONDA-ADV350",
+    "slug": "honda-adv350",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 55,
+        "sku": "CAT-HONDA-ADV350-C1"
+      },
+      {
+        "id": 56,
+        "sku": "CAT-HONDA-ADV350-C2"
+      },
+      {
+        "id": 57,
+        "sku": "CAT-HONDA-ADV350-C3"
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "sku": "CAT-HONDA-AFRICA-TWIN-2026-BAN-ADVENTURE-SPORTS",
+    "slug": "honda-africa-twin-2026-ban-adventure-sports",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 297,
+        "sku": "CAT-HONDA-AFRICA-TWIN-2026-BAN-ADVENTURE-SPORTS-V26-B97E112"
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "sku": "CAT-HONDA-AFRICA-TWIN-2026-BAN-TIEU-CHUAN",
+    "slug": "honda-africa-twin-2026-ban-tieu-chuan",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 298,
+        "sku": "CAT-HONDA-AFRICA-TWIN-2026-BAN-TIEU-CHUAN-V28-6A500E7"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "sku": "CAT-HONDA-AIR-BLADE-160125",
+    "slug": "honda-air-blade-160125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 58,
+        "sku": "CAT-HONDA-AIR-BLADE-160125-C1"
+      },
+      {
+        "id": 299,
+        "sku": "CAT-HONDA-AIR-BLADE-160125-V86-9CFC9D8"
+      },
+      {
+        "id": 300,
+        "sku": "CAT-HONDA-AIR-BLADE-160125-V87-DE60566"
+      },
+      {
+        "id": 301,
+        "sku": "CAT-HONDA-AIR-BLADE-160125-V89-1D1F11A"
+      },
+      {
+        "id": 302,
+        "sku": "CAT-HONDA-AIR-BLADE-160125-V89-8EC75B4"
+      },
+      {
+        "id": 303,
+        "sku": "CAT-HONDA-AIR-BLADE-160125-V92-D415CEF"
+      },
+      {
+        "id": 304,
+        "sku": "CAT-HONDA-AIR-BLADE-160125-V92-0576076"
+      },
+      {
+        "id": 305,
+        "sku": "CAT-HONDA-AIR-BLADE-160125-V93-F46C50E"
+      },
+      {
+        "id": 306,
+        "sku": "CAT-HONDA-AIR-BLADE-160125-V93-9BD13FD"
+      },
+      {
+        "id": 307,
+        "sku": "CAT-HONDA-AIR-BLADE-160125-V109-1F25CC0"
+      },
+      {
+        "id": 308,
+        "sku": "CAT-HONDA-AIR-BLADE-160125-V111-0C918D4"
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "sku": "CAT-HONDA-BLADE",
+    "slug": "honda-blade",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 309,
+        "sku": "CAT-HONDA-BLADE-V22-00FDC53"
+      },
+      {
+        "id": 310,
+        "sku": "CAT-HONDA-BLADE-V22-0021F65"
+      },
+      {
+        "id": 311,
+        "sku": "CAT-HONDA-BLADE-V22-C0551E1"
+      },
+      {
+        "id": 312,
+        "sku": "CAT-HONDA-BLADE-V24-BBA7E96"
+      },
+      {
+        "id": 313,
+        "sku": "CAT-HONDA-BLADE-V25-97D7249"
+      },
+      {
+        "id": 314,
+        "sku": "CAT-HONDA-BLADE-V25-930F860"
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "sku": "CAT-HONDA-CB1000-HORNET",
+    "slug": "honda-cb1000-hornet",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 315,
+        "sku": "CAT-HONDA-CB1000-HORNET-V77-45DC460"
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "sku": "CAT-HONDA-CB500-HORNET-2026",
+    "slug": "honda-cb500-hornet-2026",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 316,
+        "sku": "CAT-HONDA-CB500-HORNET-2026-V118-75CE35A"
+      },
+      {
+        "id": 317,
+        "sku": "CAT-HONDA-CB500-HORNET-2026-V118-1B71595"
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "sku": "CAT-HONDA-CB650R-2026",
+    "slug": "honda-cb650r-2026",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 318,
+        "sku": "CAT-HONDA-CB650R-2026-V47-97D7249"
+      },
+      {
+        "id": 319,
+        "sku": "CAT-HONDA-CB650R-2026-V47-C67EDFB"
+      },
+      {
+        "id": 320,
+        "sku": "CAT-HONDA-CB650R-2026-V47-004DFE6"
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "sku": "CAT-HONDA-CBR1000RR-R-FIREBLADE-SP-2024",
+    "slug": "honda-cbr1000rr-r-fireblade-sp-2024",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 321,
+        "sku": "CAT-HONDA-CBR1000RR-R-FIREBLADE-SP-2024-V58-A899640"
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "sku": "CAT-HONDA-CBR150R",
+    "slug": "honda-cbr150r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 322,
+        "sku": "CAT-HONDA-CBR150R-V61-E966A79"
+      },
+      {
+        "id": 323,
+        "sku": "CAT-HONDA-CBR150R-V60-CD49C19"
+      },
+      {
+        "id": 324,
+        "sku": "CAT-HONDA-CBR150R-V63-97D7249"
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "sku": "CAT-HONDA-CBR500R-2026",
+    "slug": "honda-cbr500r-2026",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 325,
+        "sku": "CAT-HONDA-CBR500R-2026-V119-240E707"
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "sku": "CAT-HONDA-CBR650R-2026",
+    "slug": "honda-cbr650r-2026",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 326,
+        "sku": "CAT-HONDA-CBR650R-2026-V43-DEF61A3"
+      },
+      {
+        "id": 327,
+        "sku": "CAT-HONDA-CBR650R-2026-V43-C67EDFB"
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "sku": "CAT-HONDA-CL500",
+    "slug": "honda-cl500",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 328,
+        "sku": "CAT-HONDA-CL500-V78-C67EDFB"
+      },
+      {
+        "id": 329,
+        "sku": "CAT-HONDA-CL500-V78-AF24B46"
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "sku": "CAT-HONDA-CT125",
+    "slug": "honda-ct125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 330,
+        "sku": "CAT-HONDA-CT125-V84-3021EDC"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "sku": "CAT-HONDA-FUTURE-125-FI",
+    "slug": "honda-future-125-fi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 59,
+        "sku": "CAT-HONDA-FUTURE-125-FI-C1"
+      },
+      {
+        "id": 60,
+        "sku": "CAT-HONDA-FUTURE-125-FI-C2"
+      },
+      {
+        "id": 331,
+        "sku": "CAT-HONDA-FUTURE-125-FI-V64-FFE526D"
+      },
+      {
+        "id": 332,
+        "sku": "CAT-HONDA-FUTURE-125-FI-V64-479E0BD"
+      },
+      {
+        "id": 333,
+        "sku": "CAT-HONDA-FUTURE-125-FI-V64-4F484DB"
+      },
+      {
+        "id": 334,
+        "sku": "CAT-HONDA-FUTURE-125-FI-V65-004DFE6"
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "sku": "CAT-HONDA-GB350S",
+    "slug": "honda-gb350s",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 335,
+        "sku": "CAT-HONDA-GB350S-V116-98B9308"
+      },
+      {
+        "id": 336,
+        "sku": "CAT-HONDA-GB350S-V116-5A919C7"
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "sku": "CAT-HONDA-GOLD-WING-2025",
+    "slug": "honda-gold-wing-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 337,
+        "sku": "CAT-HONDA-GOLD-WING-2025-V14-8AEA976"
+      },
+      {
+        "id": 338,
+        "sku": "CAT-HONDA-GOLD-WING-2025-V14-6A500E7"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "sku": "CAT-HONDA-LEAD-ABS",
+    "slug": "honda-lead-abs",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 61,
+        "sku": "CAT-HONDA-LEAD-ABS-C1"
+      },
+      {
+        "id": 62,
+        "sku": "CAT-HONDA-LEAD-ABS-C2"
+      },
+      {
+        "id": 63,
+        "sku": "CAT-HONDA-LEAD-ABS-C3"
+      },
+      {
+        "id": 339,
+        "sku": "CAT-HONDA-LEAD-ABS-V90-34F3731"
+      },
+      {
+        "id": 340,
+        "sku": "CAT-HONDA-LEAD-ABS-V88-6A500E7"
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "sku": "CAT-HONDA-NX500-2026",
+    "slug": "honda-nx500-2026",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 341,
+        "sku": "CAT-HONDA-NX500-2026-V117-716B3BF"
+      },
+      {
+        "id": 342,
+        "sku": "CAT-HONDA-NX500-2026-V117-F21D53B"
+      },
+      {
+        "id": 343,
+        "sku": "CAT-HONDA-NX500-2026-V117-1C01D84"
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "sku": "CAT-HONDA-REBEL-1100-2025",
+    "slug": "honda-rebel-1100-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 344,
+        "sku": "CAT-HONDA-REBEL-1100-2025-V82-1AE6EF5"
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "sku": "CAT-HONDA-REBEL-500-2025",
+    "slug": "honda-rebel-500-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 345,
+        "sku": "CAT-HONDA-REBEL-500-2025-V20-9C43458"
+      },
+      {
+        "id": 346,
+        "sku": "CAT-HONDA-REBEL-500-2025-V20-A2159A9"
+      },
+      {
+        "id": 347,
+        "sku": "CAT-HONDA-REBEL-500-2025-V20-5DD82F3"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "sku": "CAT-HONDA-SH-160I125I",
+    "slug": "honda-sh-160i125i",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 66,
+        "sku": "CAT-HONDA-SH-160I125I-C1"
+      },
+      {
+        "id": 67,
+        "sku": "CAT-HONDA-SH-160I125I-C2"
+      },
+      {
+        "id": 348,
+        "sku": "CAT-HONDA-SH-160I125I-V121-4A08FA1"
+      },
+      {
+        "id": 349,
+        "sku": "CAT-HONDA-SH-160I125I-V122-4028260"
+      },
+      {
+        "id": 350,
+        "sku": "CAT-HONDA-SH-160I125I-V122-C0CD1E5"
+      },
+      {
+        "id": 351,
+        "sku": "CAT-HONDA-SH-160I125I-V123-B572D27"
+      },
+      {
+        "id": 352,
+        "sku": "CAT-HONDA-SH-160I125I-V123-62973D3"
+      },
+      {
+        "id": 353,
+        "sku": "CAT-HONDA-SH-160I125I-V124-88B57B3"
+      },
+      {
+        "id": 354,
+        "sku": "CAT-HONDA-SH-160I125I-V124-6B4F545"
+      },
+      {
+        "id": 355,
+        "sku": "CAT-HONDA-SH-160I125I-V125-A6A469F"
+      },
+      {
+        "id": 356,
+        "sku": "CAT-HONDA-SH-160I125I-V128-65D8801"
+      },
+      {
+        "id": 357,
+        "sku": "CAT-HONDA-SH-160I125I-V127-7C9FDCE"
+      },
+      {
+        "id": 358,
+        "sku": "CAT-HONDA-SH-160I125I-V127-EDA58C3"
+      },
+      {
+        "id": 359,
+        "sku": "CAT-HONDA-SH-160I125I-V127-4850849"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "sku": "CAT-HONDA-SH-MODE-125",
+    "slug": "honda-sh-mode-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 64,
+        "sku": "CAT-HONDA-SH-MODE-125-C1"
+      },
+      {
+        "id": 65,
+        "sku": "CAT-HONDA-SH-MODE-125-C2"
+      },
+      {
+        "id": 360,
+        "sku": "CAT-HONDA-SH-MODE-125-V114-E55462F"
+      },
+      {
+        "id": 361,
+        "sku": "CAT-HONDA-SH-MODE-125-V114-BBA7E96"
+      },
+      {
+        "id": 362,
+        "sku": "CAT-HONDA-SH-MODE-125-V114-5FCCC69"
+      },
+      {
+        "id": 363,
+        "sku": "CAT-HONDA-SH-MODE-125-V113-60F309D"
+      },
+      {
+        "id": 364,
+        "sku": "CAT-HONDA-SH-MODE-125-V112-16D40B9"
+      },
+      {
+        "id": 365,
+        "sku": "CAT-HONDA-SH-MODE-125-V112-6A500E7"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "sku": "CAT-HONDA-SH350I",
+    "slug": "honda-sh350i",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 68,
+        "sku": "CAT-HONDA-SH350I-C1"
+      },
+      {
+        "id": 69,
+        "sku": "CAT-HONDA-SH350I-C2"
+      },
+      {
+        "id": 366,
+        "sku": "CAT-HONDA-SH350I-V75-BAB0E54"
+      },
+      {
+        "id": 367,
+        "sku": "CAT-HONDA-SH350I-V74-34F3731"
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "sku": "CAT-HONDA-SUPER-CUB-C125",
+    "slug": "honda-super-cub-c125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 368,
+        "sku": "CAT-HONDA-SUPER-CUB-C125-V8-BBA7E96"
+      },
+      {
+        "id": 369,
+        "sku": "CAT-HONDA-SUPER-CUB-C125-V6-1D487CD"
+      },
+      {
+        "id": 370,
+        "sku": "CAT-HONDA-SUPER-CUB-C125-V6-526342D"
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "sku": "CAT-HONDA-TRANSALP-2025",
+    "slug": "honda-transalp-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 371,
+        "sku": "CAT-HONDA-TRANSALP-2025-V40-16D40B9"
+      },
+      {
+        "id": 372,
+        "sku": "CAT-HONDA-TRANSALP-2025-V40-C67EDFB"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "sku": "CAT-HONDA-VARIO-125",
+    "slug": "honda-vario-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 70,
+        "sku": "CAT-HONDA-VARIO-125-C1"
+      },
+      {
+        "id": 71,
+        "sku": "CAT-HONDA-VARIO-125-C2"
+      },
+      {
+        "id": 72,
+        "sku": "CAT-HONDA-VARIO-125-C3"
+      },
+      {
+        "id": 373,
+        "sku": "CAT-HONDA-VARIO-125-V18-6649575"
+      },
+      {
+        "id": 374,
+        "sku": "CAT-HONDA-VARIO-125-V18-ED166DE"
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "sku": "CAT-HONDA-VARIO-160",
+    "slug": "honda-vario-160",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 375,
+        "sku": "CAT-HONDA-VARIO-160-V46-670E80A"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "sku": "CAT-HONDA-VISION",
+    "slug": "honda-vision",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 73,
+        "sku": "CAT-HONDA-VISION-C1"
+      },
+      {
+        "id": 74,
+        "sku": "CAT-HONDA-VISION-C2"
+      },
+      {
+        "id": 75,
+        "sku": "CAT-HONDA-VISION-C3"
+      },
+      {
+        "id": 376,
+        "sku": "CAT-HONDA-VISION-V104-95CD32A"
+      },
+      {
+        "id": 377,
+        "sku": "CAT-HONDA-VISION-V105-FD701DD"
+      },
+      {
+        "id": 378,
+        "sku": "CAT-HONDA-VISION-V106-16D40B9"
+      }
+    ]
+  },
+  {
+    "id": 151,
+    "sku": "CAT-HONDA-WAVE-ALPHA-110",
+    "slug": "honda-wave-alpha-110",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 379,
+        "sku": "CAT-HONDA-WAVE-ALPHA-110-V5-CD4CD8D"
+      },
+      {
+        "id": 380,
+        "sku": "CAT-HONDA-WAVE-ALPHA-110-V7-0C36CEA"
+      },
+      {
+        "id": 381,
+        "sku": "CAT-HONDA-WAVE-ALPHA-110-V7-AAF6F40"
+      },
+      {
+        "id": 382,
+        "sku": "CAT-HONDA-WAVE-ALPHA-110-V7-DEF61A3"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "sku": "CAT-HONDA-WAVE-ALPHA-PHIEN-BAN-CO-DIEN",
+    "slug": "honda-wave-alpha-phien-ban-co-dien",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 383,
+        "sku": "CAT-HONDA-WAVE-ALPHA-PHIEN-BAN-CO-DIEN-V0-405E0C3"
+      },
+      {
+        "id": 384,
+        "sku": "CAT-HONDA-WAVE-ALPHA-PHIEN-BAN-CO-DIEN-V0-C072232"
+      },
+      {
+        "id": 76,
+        "sku": "CAT-HONDA-WAVE-ALPHA-PHIEN-BAN-CO-DIEN-C1"
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "sku": "CAT-HONDA-WAVE-RSX",
+    "slug": "honda-wave-rsx",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 385,
+        "sku": "CAT-HONDA-WAVE-RSX-V81-548D61F"
+      },
+      {
+        "id": 386,
+        "sku": "CAT-HONDA-WAVE-RSX-V81-C7E4ECB"
+      },
+      {
+        "id": 387,
+        "sku": "CAT-HONDA-WAVE-RSX-V81-A73ED95"
+      },
+      {
+        "id": 388,
+        "sku": "CAT-HONDA-WAVE-RSX-V80-BBA7E96"
+      },
+      {
+        "id": 389,
+        "sku": "CAT-HONDA-WAVE-RSX-V79-C67EDFB"
+      },
+      {
+        "id": 390,
+        "sku": "CAT-HONDA-WAVE-RSX-V79-6A500E7"
+      }
+    ]
+  },
+  {
+    "id": 153,
+    "sku": "CAT-HONDA-WINNER-R",
+    "slug": "honda-winner-r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 391,
+        "sku": "CAT-HONDA-WINNER-R-V37-C7E4ECB"
+      },
+      {
+        "id": 392,
+        "sku": "CAT-HONDA-WINNER-R-V35-E55462F"
+      },
+      {
+        "id": 393,
+        "sku": "CAT-HONDA-WINNER-R-V35-9A14CA3"
+      },
+      {
+        "id": 394,
+        "sku": "CAT-HONDA-WINNER-R-V35-BAB0E54"
+      },
+      {
+        "id": 395,
+        "sku": "CAT-HONDA-WINNER-R-V35-BBA7E96"
+      },
+      {
+        "id": 396,
+        "sku": "CAT-HONDA-WINNER-R-V39-6A500E7"
+      },
+      {
+        "id": 397,
+        "sku": "CAT-HONDA-WINNER-R-V39-2915610"
+      }
+    ]
+  },
+  {
+    "id": 154,
+    "sku": "CAT-KYMCO-938E40C096A6",
+    "slug": "kymco-hermosa-50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 398,
+        "sku": "CAT-KYMCO-938E40C096A6-D7B8920C"
+      },
+      {
+        "id": 399,
+        "sku": "CAT-KYMCO-938E40C096A6-838F461C"
+      },
+      {
+        "id": 400,
+        "sku": "CAT-KYMCO-938E40C096A6-F9D78447"
+      },
+      {
+        "id": 401,
+        "sku": "CAT-KYMCO-938E40C096A6-88EED3FB"
+      },
+      {
+        "id": 402,
+        "sku": "CAT-KYMCO-938E40C096A6-DC0B2649"
+      },
+      {
+        "id": 403,
+        "sku": "CAT-KYMCO-938E40C096A6-1040AE42"
+      },
+      {
+        "id": 404,
+        "sku": "CAT-KYMCO-938E40C096A6-167A26AB"
+      },
+      {
+        "id": 405,
+        "sku": "CAT-KYMCO-938E40C096A6-ED9CF3A7"
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "sku": "CAT-KYMCO-616FD9C954C2",
+    "slug": "kymco-hermosa-50fi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 406,
+        "sku": "CAT-KYMCO-616FD9C954C2-48139EFD"
+      },
+      {
+        "id": 407,
+        "sku": "CAT-KYMCO-616FD9C954C2-951249F8"
+      },
+      {
+        "id": 408,
+        "sku": "CAT-KYMCO-616FD9C954C2-73D99D49"
+      },
+      {
+        "id": 409,
+        "sku": "CAT-KYMCO-616FD9C954C2-94999E77"
+      }
+    ]
+  },
+  {
+    "id": 156,
+    "sku": "CAT-KYMCO-20A61989524E",
+    "slug": "kymco-kpipe-50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 410,
+        "sku": "CAT-KYMCO-20A61989524E-838F461C"
+      },
+      {
+        "id": 411,
+        "sku": "CAT-KYMCO-20A61989524E-0741CC6D"
+      },
+      {
+        "id": 412,
+        "sku": "CAT-KYMCO-20A61989524E-158DB2DA"
+      },
+      {
+        "id": 413,
+        "sku": "CAT-KYMCO-20A61989524E-829FBB28"
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "sku": "CAT-KYMCO-42E1E7084F89",
+    "slug": "kymco-like-50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 414,
+        "sku": "CAT-KYMCO-42E1E7084F89-838F461C"
+      },
+      {
+        "id": 415,
+        "sku": "CAT-KYMCO-42E1E7084F89-AB7C5542"
+      },
+      {
+        "id": 416,
+        "sku": "CAT-KYMCO-42E1E7084F89-4B100DD4"
+      },
+      {
+        "id": 417,
+        "sku": "CAT-KYMCO-42E1E7084F89-4B633C48"
+      },
+      {
+        "id": 418,
+        "sku": "CAT-KYMCO-42E1E7084F89-EC737B42"
+      },
+      {
+        "id": 419,
+        "sku": "CAT-KYMCO-42E1E7084F89-8AF603F5"
+      },
+      {
+        "id": 420,
+        "sku": "CAT-KYMCO-42E1E7084F89-0DC5AAAA"
+      },
+      {
+        "id": 421,
+        "sku": "CAT-KYMCO-42E1E7084F89-7B07EA00"
+      }
+    ]
+  },
+  {
+    "id": 158,
+    "sku": "CAT-KYMCO-7AC39140F2FD",
+    "slug": "kymco-like-50fi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 422,
+        "sku": "CAT-KYMCO-7AC39140F2FD-838F461C"
+      },
+      {
+        "id": 423,
+        "sku": "CAT-KYMCO-7AC39140F2FD-7F8ADA11"
+      },
+      {
+        "id": 424,
+        "sku": "CAT-KYMCO-7AC39140F2FD-8B117B8B"
+      },
+      {
+        "id": 425,
+        "sku": "CAT-KYMCO-7AC39140F2FD-47D21FB4"
+      },
+      {
+        "id": 426,
+        "sku": "CAT-KYMCO-7AC39140F2FD-50479AFA"
+      }
+    ]
+  },
+  {
+    "id": 159,
+    "sku": "CAT-KYMCO-AEB7E796B8B1",
+    "slug": "kymco-people-r-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 427,
+        "sku": "CAT-KYMCO-AEB7E796B8B1-268A6CB0"
+      },
+      {
+        "id": 428,
+        "sku": "CAT-KYMCO-AEB7E796B8B1-47D21FB4"
+      },
+      {
+        "id": 429,
+        "sku": "CAT-KYMCO-AEB7E796B8B1-ACB60AAD"
+      },
+      {
+        "id": 430,
+        "sku": "CAT-KYMCO-AEB7E796B8B1-50479AFA"
+      }
+    ]
+  },
+  {
+    "id": 160,
+    "sku": "CAT-KYMCO-406C753B9615",
+    "slug": "kymco-sky-town-150",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 431,
+        "sku": "CAT-KYMCO-406C753B9615-62AAA9E3"
+      },
+      {
+        "id": 432,
+        "sku": "CAT-KYMCO-406C753B9615-F99B1346"
+      },
+      {
+        "id": 433,
+        "sku": "CAT-KYMCO-406C753B9615-67316983"
+      }
+    ]
+  },
+  {
+    "id": 161,
+    "sku": "CAT-KYMCO-EB7D530F9D7A",
+    "slug": "kymco-visars-50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 434,
+        "sku": "CAT-KYMCO-EB7D530F9D7A-838F461C"
+      },
+      {
+        "id": 435,
+        "sku": "CAT-KYMCO-EB7D530F9D7A-ABA0E79D"
+      }
+    ]
+  },
+  {
+    "id": 162,
+    "sku": "CAT-KYMCO-F1504474D0D4",
+    "slug": "kymco-xciting-s350",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 436,
+        "sku": "CAT-KYMCO-F1504474D0D4-368FE350"
+      },
+      {
+        "id": 437,
+        "sku": "CAT-KYMCO-F1504474D0D4-1361BBCA"
+      },
+      {
+        "id": 438,
+        "sku": "CAT-KYMCO-F1504474D0D4-BE743E3E"
+      }
+    ]
+  },
+  {
+    "id": 163,
+    "sku": "CAT-KAWASAKI-F9B5888362",
+    "slug": "kawasaki-eliminator",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 439,
+        "sku": "CAT-KAWASAKI-F9B5888362-D718E0FB"
+      }
+    ]
+  },
+  {
+    "id": 164,
+    "sku": "CAT-KAWASAKI-5EA5D6E39A",
+    "slug": "kawasaki-kle500",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 440,
+        "sku": "CAT-KAWASAKI-5EA5D6E39A-C9DE6203"
+      },
+      {
+        "id": 441,
+        "sku": "CAT-KAWASAKI-5EA5D6E39A-79EF3D9B"
+      },
+      {
+        "id": 442,
+        "sku": "CAT-KAWASAKI-5EA5D6E39A-2E980418"
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "sku": "CAT-KAWASAKI-3C80EBDBEC",
+    "slug": "kawasaki-meguro-s1",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 443,
+        "sku": "CAT-KAWASAKI-3C80EBDBEC-2041C432"
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "sku": "CAT-KAWASAKI-79E09B9EEF",
+    "slug": "kawasaki-ninja-500",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 444,
+        "sku": "CAT-KAWASAKI-79E09B9EEF-C9A6AD2F"
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "sku": "CAT-KAWASAKI-7B90126074",
+    "slug": "kawasaki-ninja-650",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 445,
+        "sku": "CAT-KAWASAKI-7B90126074-05A5186F"
+      }
+    ]
+  },
+  {
+    "id": 168,
+    "sku": "CAT-KAWASAKI-2D7E1B6DC3",
+    "slug": "kawasaki-ninja-h2",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 446,
+        "sku": "CAT-KAWASAKI-2D7E1B6DC3-DD55F436"
+      }
+    ]
+  },
+  {
+    "id": 169,
+    "sku": "CAT-KAWASAKI-9D16A0BD6B",
+    "slug": "kawasaki-ninja-h2r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 447,
+        "sku": "CAT-KAWASAKI-9D16A0BD6B-A94CC5A8"
+      }
+    ]
+  },
+  {
+    "id": 170,
+    "sku": "CAT-KAWASAKI-94046837E1",
+    "slug": "kawasaki-ninja-zx-10r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 448,
+        "sku": "CAT-KAWASAKI-94046837E1-82270AE7"
+      },
+      {
+        "id": 449,
+        "sku": "CAT-KAWASAKI-94046837E1-41DCE730"
+      }
+    ]
+  },
+  {
+    "id": 171,
+    "sku": "CAT-KAWASAKI-65C654CC92",
+    "slug": "kawasaki-ninja-zx-4r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 450,
+        "sku": "CAT-KAWASAKI-65C654CC92-DA2113ED"
+      }
+    ]
+  },
+  {
+    "id": 172,
+    "sku": "CAT-KAWASAKI-EA551AE174",
+    "slug": "kawasaki-ninja-zx-6r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 451,
+        "sku": "CAT-KAWASAKI-EA551AE174-6212BD07"
+      },
+      {
+        "id": 452,
+        "sku": "CAT-KAWASAKI-EA551AE174-AC2606DF"
+      }
+    ]
+  },
+  {
+    "id": 173,
+    "sku": "CAT-KAWASAKI-1F52538D10",
+    "slug": "kawasaki-versys-650",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 453,
+        "sku": "CAT-KAWASAKI-1F52538D10-2C954AC1"
+      }
+    ]
+  },
+  {
+    "id": 174,
+    "sku": "CAT-KAWASAKI-8A6CF84079",
+    "slug": "kawasaki-vulcan-s",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 454,
+        "sku": "CAT-KAWASAKI-8A6CF84079-71CE85EC"
+      }
+    ]
+  },
+  {
+    "id": 175,
+    "sku": "CAT-KAWASAKI-7FD7100A09",
+    "slug": "kawasaki-w175",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 455,
+        "sku": "CAT-KAWASAKI-7FD7100A09-1510361A"
+      }
+    ]
+  },
+  {
+    "id": 176,
+    "sku": "CAT-KAWASAKI-07DD78150F",
+    "slug": "kawasaki-w230",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 456,
+        "sku": "CAT-KAWASAKI-07DD78150F-F29770BD"
+      }
+    ]
+  },
+  {
+    "id": 177,
+    "sku": "CAT-KAWASAKI-AE4F429789",
+    "slug": "kawasaki-w800",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 457,
+        "sku": "CAT-KAWASAKI-AE4F429789-562F9623"
+      }
+    ]
+  },
+  {
+    "id": 178,
+    "sku": "CAT-KAWASAKI-6A31F5B2ED",
+    "slug": "kawasaki-z1100",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 458,
+        "sku": "CAT-KAWASAKI-6A31F5B2ED-C0217770"
+      }
+    ]
+  },
+  {
+    "id": 179,
+    "sku": "CAT-KAWASAKI-6F154822C9",
+    "slug": "kawasaki-z500",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 459,
+        "sku": "CAT-KAWASAKI-6F154822C9-BF0B2BF5"
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "sku": "CAT-KAWASAKI-399EEBFE69",
+    "slug": "kawasaki-z650",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 460,
+        "sku": "CAT-KAWASAKI-399EEBFE69-E00330C5"
+      }
+    ]
+  },
+  {
+    "id": 181,
+    "sku": "CAT-KAWASAKI-BD880BF5C4",
+    "slug": "kawasaki-z650rs",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 461,
+        "sku": "CAT-KAWASAKI-BD880BF5C4-9FF2DAFD"
+      }
+    ]
+  },
+  {
+    "id": 182,
+    "sku": "CAT-KAWASAKI-9A59DD084F",
+    "slug": "kawasaki-z900",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 462,
+        "sku": "CAT-KAWASAKI-9A59DD084F-37DE2D8D"
+      },
+      {
+        "id": 463,
+        "sku": "CAT-KAWASAKI-9A59DD084F-14A00ABF"
+      }
+    ]
+  },
+  {
+    "id": 183,
+    "sku": "CAT-KAWASAKI-C23E58F1D3",
+    "slug": "kawasaki-z900rs",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 464,
+        "sku": "CAT-KAWASAKI-C23E58F1D3-68D717F1"
+      }
+    ]
+  },
+  {
+    "id": 184,
+    "sku": "CAT-MLM-11079",
+    "slug": "powelldd-dimoon",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 465,
+        "sku": "CAT-MLM-11079-V11103"
+      },
+      {
+        "id": 466,
+        "sku": "CAT-MLM-11079-V11102"
+      },
+      {
+        "id": 467,
+        "sku": "CAT-MLM-11079-V11101"
+      },
+      {
+        "id": 468,
+        "sku": "CAT-MLM-11079-V11081"
+      },
+      {
+        "id": 469,
+        "sku": "CAT-MLM-11079-V11082"
+      },
+      {
+        "id": 470,
+        "sku": "CAT-MLM-11079-V11083"
+      }
+    ]
+  },
+  {
+    "id": 185,
+    "sku": "CAT-MLM-11107",
+    "slug": "powelldd-shine",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 471,
+        "sku": "CAT-MLM-11107-V11132"
+      },
+      {
+        "id": 472,
+        "sku": "CAT-MLM-11107-V11133"
+      },
+      {
+        "id": 473,
+        "sku": "CAT-MLM-11107-V11134"
+      },
+      {
+        "id": 474,
+        "sku": "CAT-MLM-11107-V11136"
+      },
+      {
+        "id": 475,
+        "sku": "CAT-MLM-11107-V11135"
+      }
+    ]
+  },
+  {
+    "id": 186,
+    "sku": "CAT-MLM-11143",
+    "slug": "powelldd-shine-pro",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 476,
+        "sku": "CAT-MLM-11143-V11144"
+      },
+      {
+        "id": 477,
+        "sku": "CAT-MLM-11143-V11145"
+      },
+      {
+        "id": 478,
+        "sku": "CAT-MLM-11143-V11146"
+      },
+      {
+        "id": 479,
+        "sku": "CAT-MLM-11143-V11147"
+      },
+      {
+        "id": 480,
+        "sku": "CAT-MLM-11143-V11148"
+      },
+      {
+        "id": 481,
+        "sku": "CAT-MLM-11143-V11164"
+      }
+    ]
+  },
+  {
+    "id": 187,
+    "sku": "CAT-PIAGGIO-0601C6F5E7E",
+    "slug": "piaggio-liberty-z-urban-sand",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 482,
+        "sku": "CAT-PIAGGIO-0601C6F5E7E-777E99A6"
+      }
+    ]
+  },
+  {
+    "id": 188,
+    "sku": "CAT-PIAGGIO-2A2D37B5638",
+    "slug": "piaggio-beverly-400",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 483,
+        "sku": "CAT-PIAGGIO-2A2D37B5638-F4008A93"
+      }
+    ]
+  },
+  {
+    "id": 189,
+    "sku": "CAT-PIAGGIO-802B637B9AE",
+    "slug": "piaggio-liberty-s-blue-ardesia",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 484,
+        "sku": "CAT-PIAGGIO-802B637B9AE-BAE99871"
+      }
+    ]
+  },
+  {
+    "id": 190,
+    "sku": "CAT-PIAGGIO-AB9321097C1",
+    "slug": "piaggio-liberty-s-grigio-materia",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 485,
+        "sku": "CAT-PIAGGIO-AB9321097C1-3B12B249"
+      }
+    ]
+  },
+  {
+    "id": 191,
+    "sku": "CAT-PIAGGIO-8FFC6E914D4",
+    "slug": "piaggio-liberty-s-nero-meteora",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 486,
+        "sku": "CAT-PIAGGIO-8FFC6E914D4-80F5B346"
+      }
+    ]
+  },
+  {
+    "id": 192,
+    "sku": "CAT-PIAGGIO-5DAB4232C71",
+    "slug": "piaggio-liberty-s-white-luna",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 487,
+        "sku": "CAT-PIAGGIO-5DAB4232C71-2DBADCD2"
+      }
+    ]
+  },
+  {
+    "id": 193,
+    "sku": "CAT-PIAGGIO-AEB9B37D451",
+    "slug": "piaggio-liberty-z-blaze",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 488,
+        "sku": "CAT-PIAGGIO-AEB9B37D451-D9764B52"
+      }
+    ]
+  },
+  {
+    "id": 194,
+    "sku": "CAT-PIAGGIO-CF599876551",
+    "slug": "piaggio-liberty-z-urban-sky",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 489,
+        "sku": "CAT-PIAGGIO-CF599876551-484CBFBF"
+      }
+    ]
+  },
+  {
+    "id": 195,
+    "sku": "CAT-PIAGGIO-4D94460EAE4",
+    "slug": "piaggio-mp3-400",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 490,
+        "sku": "CAT-PIAGGIO-4D94460EAE4-DAF8AD4D"
+      }
+    ]
+  },
+  {
+    "id": 196,
+    "sku": "CAT-PIAGGIO-D4A49B78C74",
+    "slug": "piaggio-medley-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 491,
+        "sku": "CAT-PIAGGIO-D4A49B78C74-F6F35B47"
+      },
+      {
+        "id": 492,
+        "sku": "CAT-PIAGGIO-D4A49B78C74-A235C238"
+      },
+      {
+        "id": 493,
+        "sku": "CAT-PIAGGIO-D4A49B78C74-79EDCF27"
+      }
+    ]
+  },
+  {
+    "id": 197,
+    "sku": "CAT-PIAGGIO-223D2DA8CF5",
+    "slug": "piaggio-medley-150",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 494,
+        "sku": "CAT-PIAGGIO-223D2DA8CF5-9664001D"
+      }
+    ]
+  },
+  {
+    "id": 198,
+    "sku": "CAT-SYM-030304D0E590",
+    "slug": "sym-angel-110",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 495,
+        "sku": "CAT-SYM-030304D0E590-5C1CF853"
+      },
+      {
+        "id": 496,
+        "sku": "CAT-SYM-030304D0E590-8A8A1A9F"
+      },
+      {
+        "id": 497,
+        "sku": "CAT-SYM-030304D0E590-ACB60AAD"
+      }
+    ]
+  },
+  {
+    "id": 199,
+    "sku": "CAT-SYM-A137109D8953",
+    "slug": "sym-angela-50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 498,
+        "sku": "CAT-SYM-A137109D8953-1D76BEA6"
+      },
+      {
+        "id": 499,
+        "sku": "CAT-SYM-A137109D8953-EDB5B284"
+      },
+      {
+        "id": 500,
+        "sku": "CAT-SYM-A137109D8953-DC16171C"
+      },
+      {
+        "id": 501,
+        "sku": "CAT-SYM-A137109D8953-DB0927A5"
+      }
+    ]
+  },
+  {
+    "id": 200,
+    "sku": "CAT-SYM-C3872B920B8F",
+    "slug": "sym-angela-50-son-mo",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 502,
+        "sku": "CAT-SYM-C3872B920B8F-2CCEF611"
+      },
+      {
+        "id": 503,
+        "sku": "CAT-SYM-C3872B920B8F-A1DF6FE0"
+      }
+    ]
+  },
+  {
+    "id": 201,
+    "sku": "CAT-SYM-32E8875819C2",
+    "slug": "sym-attila-50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 504,
+        "sku": "CAT-SYM-32E8875819C2-EB2D67AB"
+      },
+      {
+        "id": 505,
+        "sku": "CAT-SYM-32E8875819C2-A1DF6FE0"
+      },
+      {
+        "id": 506,
+        "sku": "CAT-SYM-32E8875819C2-AF8D3DBA"
+      },
+      {
+        "id": 507,
+        "sku": "CAT-SYM-32E8875819C2-C92B3E48"
+      }
+    ]
+  },
+  {
+    "id": 202,
+    "sku": "CAT-SYM-E885955DC58A",
+    "slug": "sym-elegant-sport-50-banh-cam",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 508,
+        "sku": "CAT-SYM-E885955DC58A-EB2D67AB"
+      },
+      {
+        "id": 509,
+        "sku": "CAT-SYM-E885955DC58A-A1DF6FE0"
+      },
+      {
+        "id": 510,
+        "sku": "CAT-SYM-E885955DC58A-27DF6170"
+      },
+      {
+        "id": 511,
+        "sku": "CAT-SYM-E885955DC58A-CD8E422E"
+      },
+      {
+        "id": 512,
+        "sku": "CAT-SYM-E885955DC58A-8DA91902"
+      }
+    ]
+  },
+  {
+    "id": 203,
+    "sku": "CAT-SYM-5900EFC149B9",
+    "slug": "sym-elegant-sport-50-banh-mam",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 513,
+        "sku": "CAT-SYM-5900EFC149B9-30BFD054"
+      },
+      {
+        "id": 514,
+        "sku": "CAT-SYM-5900EFC149B9-9FCED819"
+      },
+      {
+        "id": 515,
+        "sku": "CAT-SYM-5900EFC149B9-540B5A27"
+      },
+      {
+        "id": 516,
+        "sku": "CAT-SYM-5900EFC149B9-EF9D96A0"
+      },
+      {
+        "id": 517,
+        "sku": "CAT-SYM-5900EFC149B9-60609749"
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "sku": "CAT-SYM-298B90DCBEB4",
+    "slug": "sym-elegant-50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 518,
+        "sku": "CAT-SYM-298B90DCBEB4-5E8C432B"
+      },
+      {
+        "id": 519,
+        "sku": "CAT-SYM-298B90DCBEB4-C92B3E48"
+      },
+      {
+        "id": 520,
+        "sku": "CAT-SYM-298B90DCBEB4-CB484136"
+      },
+      {
+        "id": 521,
+        "sku": "CAT-SYM-298B90DCBEB4-36D82239"
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "sku": "CAT-SYM-45BA301FE951",
+    "slug": "sym-elegant-50-banh-mam",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 522,
+        "sku": "CAT-SYM-45BA301FE951-30842142"
+      },
+      {
+        "id": 523,
+        "sku": "CAT-SYM-45BA301FE951-98F2DDF9"
+      },
+      {
+        "id": 524,
+        "sku": "CAT-SYM-45BA301FE951-86A64050"
+      },
+      {
+        "id": 525,
+        "sku": "CAT-SYM-45BA301FE951-B898C62C"
+      },
+      {
+        "id": 526,
+        "sku": "CAT-SYM-45BA301FE951-60609749"
+      },
+      {
+        "id": 527,
+        "sku": "CAT-SYM-45BA301FE951-EF9D96A0"
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "sku": "CAT-SYM-AC8AA8B8BD92",
+    "slug": "sym-elite-50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 528,
+        "sku": "CAT-SYM-AC8AA8B8BD92-2CCEF611"
+      },
+      {
+        "id": 529,
+        "sku": "CAT-SYM-AC8AA8B8BD92-A1DF6FE0"
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "sku": "CAT-SYM-8AB8B8321C86",
+    "slug": "sym-elite-50-phien-ban-dac-biet",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 530,
+        "sku": "CAT-SYM-8AB8B8321C86-C08A9485"
+      },
+      {
+        "id": 531,
+        "sku": "CAT-SYM-8AB8B8321C86-F65F1F7D"
+      },
+      {
+        "id": 532,
+        "sku": "CAT-SYM-8AB8B8321C86-921AC755"
+      },
+      {
+        "id": 533,
+        "sku": "CAT-SYM-8AB8B8321C86-C0BB9272"
+      }
+    ]
+  },
+  {
+    "id": 208,
+    "sku": "CAT-SYM-93A041EE041C",
+    "slug": "sym-galaxy-50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 534,
+        "sku": "CAT-SYM-93A041EE041C-27DF6170"
+      },
+      {
+        "id": 535,
+        "sku": "CAT-SYM-93A041EE041C-5E8C432B"
+      },
+      {
+        "id": 536,
+        "sku": "CAT-SYM-93A041EE041C-C8AC5449"
+      },
+      {
+        "id": 537,
+        "sku": "CAT-SYM-93A041EE041C-990145DB"
+      },
+      {
+        "id": 538,
+        "sku": "CAT-SYM-93A041EE041C-2CCEF611"
+      }
+    ]
+  },
+  {
+    "id": 209,
+    "sku": "CAT-SYM-E393769FB4B1",
+    "slug": "sym-galaxy-50-banh-mam",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 539,
+        "sku": "CAT-SYM-E393769FB4B1-2CCEF611"
+      },
+      {
+        "id": 540,
+        "sku": "CAT-SYM-E393769FB4B1-48E364AA"
+      },
+      {
+        "id": 541,
+        "sku": "CAT-SYM-E393769FB4B1-5E8C432B"
+      },
+      {
+        "id": 542,
+        "sku": "CAT-SYM-E393769FB4B1-8BFF5F7D"
+      },
+      {
+        "id": 543,
+        "sku": "CAT-SYM-E393769FB4B1-C92B3E48"
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "sku": "CAT-MLM-2362",
+    "slug": "sym-husky-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 544,
+        "sku": "CAT-MLM-2362-V4412"
+      },
+      {
+        "id": 545,
+        "sku": "CAT-MLM-2362-V4411"
+      }
+    ]
+  },
+  {
+    "id": 211,
+    "sku": "CAT-SYM-3EDBCC3FC80C",
+    "slug": "sym-naga-150",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 546,
+        "sku": "CAT-SYM-3EDBCC3FC80C-19484A90"
+      },
+      {
+        "id": 547,
+        "sku": "CAT-SYM-3EDBCC3FC80C-8A8A1A9F"
+      },
+      {
+        "id": 548,
+        "sku": "CAT-SYM-3EDBCC3FC80C-C0B753B3"
+      },
+      {
+        "id": 549,
+        "sku": "CAT-SYM-3EDBCC3FC80C-74BA155A"
+      }
+    ]
+  },
+  {
+    "id": 212,
+    "sku": "CAT-MLM-390",
+    "slug": "sym-passing-50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 550,
+        "sku": "CAT-MLM-390-V1703"
+      },
+      {
+        "id": 551,
+        "sku": "CAT-MLM-390-V1705"
+      },
+      {
+        "id": 552,
+        "sku": "CAT-MLM-390-V1704"
+      }
+    ]
+  },
+  {
+    "id": 213,
+    "sku": "CAT-SYM-10ADA7E43A46",
+    "slug": "sym-priti-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 553,
+        "sku": "CAT-SYM-10ADA7E43A46-1BADDA2A"
+      },
+      {
+        "id": 554,
+        "sku": "CAT-SYM-10ADA7E43A46-624FB9C3"
+      },
+      {
+        "id": 555,
+        "sku": "CAT-SYM-10ADA7E43A46-0A7461A2"
+      },
+      {
+        "id": 556,
+        "sku": "CAT-SYM-10ADA7E43A46-C0D19E44"
+      },
+      {
+        "id": 557,
+        "sku": "CAT-SYM-10ADA7E43A46-3AAFC0CA"
+      },
+      {
+        "id": 558,
+        "sku": "CAT-SYM-10ADA7E43A46-8A8A1A9F"
+      }
+    ]
+  },
+  {
+    "id": 214,
+    "sku": "CAT-SYM-DEDAF9C5C8D2",
+    "slug": "sym-priti-50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 559,
+        "sku": "CAT-SYM-DEDAF9C5C8D2-624FB9C3"
+      },
+      {
+        "id": 560,
+        "sku": "CAT-SYM-DEDAF9C5C8D2-1BADDA2A"
+      },
+      {
+        "id": 561,
+        "sku": "CAT-SYM-DEDAF9C5C8D2-0A7461A2"
+      },
+      {
+        "id": 562,
+        "sku": "CAT-SYM-DEDAF9C5C8D2-F5D6598E"
+      },
+      {
+        "id": 563,
+        "sku": "CAT-SYM-DEDAF9C5C8D2-8B117B8B"
+      },
+      {
+        "id": 564,
+        "sku": "CAT-SYM-DEDAF9C5C8D2-AC0B52A2"
+      },
+      {
+        "id": 565,
+        "sku": "CAT-SYM-DEDAF9C5C8D2-3AAFC0CA"
+      },
+      {
+        "id": 566,
+        "sku": "CAT-SYM-DEDAF9C5C8D2-8A8A1A9F"
+      }
+    ]
+  },
+  {
+    "id": 215,
+    "sku": "CAT-SYM-87460A0E9C81",
+    "slug": "sym-shark-efi-50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 567,
+        "sku": "CAT-SYM-87460A0E9C81-245CD526"
+      },
+      {
+        "id": 568,
+        "sku": "CAT-SYM-87460A0E9C81-74BA155A"
+      },
+      {
+        "id": 569,
+        "sku": "CAT-SYM-87460A0E9C81-19484A90"
+      },
+      {
+        "id": 570,
+        "sku": "CAT-SYM-87460A0E9C81-ACB60AAD"
+      },
+      {
+        "id": 571,
+        "sku": "CAT-SYM-87460A0E9C81-17EB38E1"
+      },
+      {
+        "id": 572,
+        "sku": "CAT-SYM-87460A0E9C81-B0A75CCE"
+      },
+      {
+        "id": 573,
+        "sku": "CAT-SYM-87460A0E9C81-AC0B52A2"
+      }
+    ]
+  },
+  {
+    "id": 216,
+    "sku": "CAT-SYM-812F467DF728",
+    "slug": "sym-shark-50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 574,
+        "sku": "CAT-SYM-812F467DF728-245CD526"
+      },
+      {
+        "id": 575,
+        "sku": "CAT-SYM-812F467DF728-74BA155A"
+      },
+      {
+        "id": 576,
+        "sku": "CAT-SYM-812F467DF728-ACB60AAD"
+      },
+      {
+        "id": 577,
+        "sku": "CAT-SYM-812F467DF728-19484A90"
+      }
+    ]
+  },
+  {
+    "id": 217,
+    "sku": "CAT-SYM-2B8A91FB2E0E",
+    "slug": "sym-tpbw-125-phien-ban-keyless",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 578,
+        "sku": "CAT-SYM-2B8A91FB2E0E-19484A90"
+      },
+      {
+        "id": 579,
+        "sku": "CAT-SYM-2B8A91FB2E0E-B0A75CCE"
+      },
+      {
+        "id": 580,
+        "sku": "CAT-SYM-2B8A91FB2E0E-8A8A1A9F"
+      },
+      {
+        "id": 581,
+        "sku": "CAT-SYM-2B8A91FB2E0E-74BA155A"
+      }
+    ]
+  },
+  {
+    "id": 218,
+    "sku": "CAT-SYM-A39B58AD0662",
+    "slug": "sym-tpbw-125-phien-ban-smartkey",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 582,
+        "sku": "CAT-SYM-A39B58AD0662-19484A90"
+      },
+      {
+        "id": 583,
+        "sku": "CAT-SYM-A39B58AD0662-B0A75CCE"
+      },
+      {
+        "id": 584,
+        "sku": "CAT-SYM-A39B58AD0662-8A8A1A9F"
+      },
+      {
+        "id": 585,
+        "sku": "CAT-SYM-A39B58AD0662-74BA155A"
+      },
+      {
+        "id": 586,
+        "sku": "CAT-SYM-A39B58AD0662-5C1CF853"
+      }
+    ]
+  },
+  {
+    "id": 219,
+    "sku": "CAT-SYM-911B0EB41616",
+    "slug": "sym-tuscany-150",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 587,
+        "sku": "CAT-SYM-911B0EB41616-8B117B8B"
+      },
+      {
+        "id": 588,
+        "sku": "CAT-SYM-911B0EB41616-47D21FB4"
+      }
+    ]
+  },
+  {
+    "id": 220,
+    "sku": "CAT-MLM-76",
+    "slug": "suzuki-burgman-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 589,
+        "sku": "CAT-MLM-76-V4442"
+      },
+      {
+        "id": 590,
+        "sku": "CAT-MLM-76-V4443"
+      },
+      {
+        "id": 591,
+        "sku": "CAT-MLM-76-V4444"
+      }
+    ]
+  },
+  {
+    "id": 221,
+    "sku": "CAT-MLM-1511",
+    "slug": "suzuki-gixxer-sf-250",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 592,
+        "sku": "CAT-MLM-1511-V4414"
+      }
+    ]
+  },
+  {
+    "id": 222,
+    "sku": "CAT-MLM-2289",
+    "slug": "suzuki-impulse-125-fi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 593,
+        "sku": "CAT-MLM-2289-V4405"
+      },
+      {
+        "id": 594,
+        "sku": "CAT-MLM-2289-V4406"
+      },
+      {
+        "id": 595,
+        "sku": "CAT-MLM-2289-V4407"
+      },
+      {
+        "id": 596,
+        "sku": "CAT-MLM-2289-V4408"
+      }
+    ]
+  },
+  {
+    "id": 223,
+    "sku": "CAT-MLM-97",
+    "slug": "suzuki-raider-150r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 597,
+        "sku": "CAT-MLM-97-V1772"
+      },
+      {
+        "id": 598,
+        "sku": "CAT-MLM-97-V1773"
+      },
+      {
+        "id": 599,
+        "sku": "CAT-MLM-97-V1774"
+      },
+      {
+        "id": 600,
+        "sku": "CAT-MLM-97-V1769"
+      },
+      {
+        "id": 601,
+        "sku": "CAT-MLM-97-V1775"
+      },
+      {
+        "id": 602,
+        "sku": "CAT-MLM-97-V1776"
+      }
+    ]
+  },
+  {
+    "id": 224,
+    "sku": "CAT-MLM-112",
+    "slug": "suzuki-satria-f150",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 603,
+        "sku": "CAT-MLM-112-V6602"
+      },
+      {
+        "id": 604,
+        "sku": "CAT-MLM-112-V6603"
+      },
+      {
+        "id": 605,
+        "sku": "CAT-MLM-112-V6604"
+      }
+    ]
+  },
+  {
+    "id": 225,
+    "sku": "CAT-MLM-3440",
+    "slug": "suzuki-v-strom-250sx",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 606,
+        "sku": "CAT-MLM-3440-V3474"
+      },
+      {
+        "id": 607,
+        "sku": "CAT-MLM-3440-V3475"
+      },
+      {
+        "id": 608,
+        "sku": "CAT-MLM-3440-V3476"
+      }
+    ]
+  },
+  {
+    "id": 226,
+    "sku": "CAT-MLM-1486",
+    "slug": "tvs-callisto-110",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 609,
+        "sku": "CAT-MLM-1486-V3710"
+      },
+      {
+        "id": 610,
+        "sku": "CAT-MLM-1486-V3711"
+      },
+      {
+        "id": 611,
+        "sku": "CAT-MLM-1486-V3712"
+      },
+      {
+        "id": 612,
+        "sku": "CAT-MLM-1486-V3713"
+      },
+      {
+        "id": 613,
+        "sku": "CAT-MLM-1486-V3714"
+      },
+      {
+        "id": 614,
+        "sku": "CAT-MLM-1486-V3715"
+      },
+      {
+        "id": 615,
+        "sku": "CAT-MLM-1486-V3716"
+      },
+      {
+        "id": 616,
+        "sku": "CAT-MLM-1486-V3717"
+      }
+    ]
+  },
+  {
+    "id": 227,
+    "sku": "CAT-MLM-3480",
+    "slug": "tvs-callisto-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 617,
+        "sku": "CAT-MLM-3480-V3692"
+      },
+      {
+        "id": 618,
+        "sku": "CAT-MLM-3480-V3508"
+      },
+      {
+        "id": 619,
+        "sku": "CAT-MLM-3480-V3693"
+      },
+      {
+        "id": 620,
+        "sku": "CAT-MLM-3480-V3694"
+      }
+    ]
+  },
+  {
+    "id": 228,
+    "sku": "CAT-MLM-1498",
+    "slug": "tvs-dazz-110",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 621,
+        "sku": "CAT-MLM-1498-V3678"
+      },
+      {
+        "id": 622,
+        "sku": "CAT-MLM-1498-V3679"
+      },
+      {
+        "id": 623,
+        "sku": "CAT-MLM-1498-V3680"
+      },
+      {
+        "id": 624,
+        "sku": "CAT-MLM-1498-V3682"
+      }
+    ]
+  },
+  {
+    "id": 229,
+    "sku": "CAT-MLM-1482",
+    "slug": "tvs-ntorq-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 625,
+        "sku": "CAT-MLM-1482-V3700"
+      },
+      {
+        "id": 626,
+        "sku": "CAT-MLM-1482-V3701"
+      },
+      {
+        "id": 627,
+        "sku": "CAT-MLM-1482-V3703"
+      },
+      {
+        "id": 628,
+        "sku": "CAT-MLM-1482-V3702"
+      },
+      {
+        "id": 629,
+        "sku": "CAT-MLM-1482-V3704"
+      }
+    ]
+  },
+  {
+    "id": 230,
+    "sku": "CAT-MLM-1476",
+    "slug": "tvs-rockz-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 630,
+        "sku": "CAT-MLM-1476-V3634"
+      },
+      {
+        "id": 631,
+        "sku": "CAT-MLM-1476-V3635"
+      },
+      {
+        "id": 632,
+        "sku": "CAT-MLM-1476-V3636"
+      },
+      {
+        "id": 633,
+        "sku": "CAT-MLM-1476-V3637"
+      },
+      {
+        "id": 634,
+        "sku": "CAT-MLM-1476-V3638"
+      }
+    ]
+  },
+  {
+    "id": 231,
+    "sku": "CAT-MLM-7548",
+    "slug": "tvs-ronin-225",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 635,
+        "sku": "CAT-MLM-7548-V9937"
+      },
+      {
+        "id": 636,
+        "sku": "CAT-MLM-7548-V9939"
+      }
+    ]
+  },
+  {
+    "id": 232,
+    "sku": "CAT-TRIUMPH-5BB0D016DC",
+    "slug": "triumph-bonneville-speedmaster",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 637,
+        "sku": "CAT-TRIUMPH-5BB0D016DC-E5AB789C"
+      },
+      {
+        "id": 638,
+        "sku": "CAT-TRIUMPH-5BB0D016DC-ADCE3557"
+      }
+    ]
+  },
+  {
+    "id": 233,
+    "sku": "CAT-TRIUMPH-A4D5E870D2",
+    "slug": "triumph-bonneville-t40",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 639,
+        "sku": "CAT-TRIUMPH-A4D5E870D2-9C452B35"
+      },
+      {
+        "id": 640,
+        "sku": "CAT-TRIUMPH-A4D5E870D2-DC611AFB"
+      },
+      {
+        "id": 641,
+        "sku": "CAT-TRIUMPH-A4D5E870D2-553DDA15"
+      }
+    ]
+  },
+  {
+    "id": 234,
+    "sku": "CAT-TRIUMPH-0FCD770C1C",
+    "slug": "triumph-rocket-3-gt",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 642,
+        "sku": "CAT-TRIUMPH-0FCD770C1C-29C8BAEE"
+      },
+      {
+        "id": 643,
+        "sku": "CAT-TRIUMPH-0FCD770C1C-13357B35"
+      },
+      {
+        "id": 644,
+        "sku": "CAT-TRIUMPH-0FCD770C1C-19484A90"
+      }
+    ]
+  },
+  {
+    "id": 235,
+    "sku": "CAT-TRIUMPH-97E1982D7B",
+    "slug": "triumph-rocket-3-r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 645,
+        "sku": "CAT-TRIUMPH-97E1982D7B-5C1CF853"
+      },
+      {
+        "id": 646,
+        "sku": "CAT-TRIUMPH-97E1982D7B-5D77DEEF"
+      },
+      {
+        "id": 647,
+        "sku": "CAT-TRIUMPH-97E1982D7B-19484A90"
+      }
+    ]
+  },
+  {
+    "id": 236,
+    "sku": "CAT-TRIUMPH-F9C17B9DE7",
+    "slug": "triumph-scrambler-1200-xe",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 648,
+        "sku": "CAT-TRIUMPH-F9C17B9DE7-5D77DEEF"
+      },
+      {
+        "id": 649,
+        "sku": "CAT-TRIUMPH-F9C17B9DE7-34A80E27"
+      },
+      {
+        "id": 650,
+        "sku": "CAT-TRIUMPH-F9C17B9DE7-86D0B5AD"
+      }
+    ]
+  },
+  {
+    "id": 237,
+    "sku": "CAT-TRIUMPH-4113538E7B",
+    "slug": "triumph-speed-twin-1200-rs",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 651,
+        "sku": "CAT-TRIUMPH-4113538E7B-707A3C64"
+      },
+      {
+        "id": 652,
+        "sku": "CAT-TRIUMPH-4113538E7B-34A80E27"
+      }
+    ]
+  },
+  {
+    "id": 238,
+    "sku": "CAT-TRIUMPH-16410E7C1E",
+    "slug": "triumph-speed-twin-900",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 653,
+        "sku": "CAT-TRIUMPH-16410E7C1E-950AF471"
+      },
+      {
+        "id": 654,
+        "sku": "CAT-TRIUMPH-16410E7C1E-8A8A1A9F"
+      },
+      {
+        "id": 655,
+        "sku": "CAT-TRIUMPH-16410E7C1E-47D21FB4"
+      }
+    ]
+  },
+  {
+    "id": 239,
+    "sku": "CAT-TRIUMPH-4ADC1B2AA0",
+    "slug": "triumph-scrambler-900",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 656,
+        "sku": "CAT-TRIUMPH-4ADC1B2AA0-8031A6B7"
+      },
+      {
+        "id": 657,
+        "sku": "CAT-TRIUMPH-4ADC1B2AA0-869911D6"
+      },
+      {
+        "id": 658,
+        "sku": "CAT-TRIUMPH-4ADC1B2AA0-EC8A9302"
+      }
+    ]
+  },
+  {
+    "id": 240,
+    "sku": "CAT-TRIUMPH-AF44910B3E",
+    "slug": "triumph-speed-triple-1200-rs",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 659,
+        "sku": "CAT-TRIUMPH-AF44910B3E-34A80E27"
+      },
+      {
+        "id": 660,
+        "sku": "CAT-TRIUMPH-AF44910B3E-AC0B52A2"
+      },
+      {
+        "id": 661,
+        "sku": "CAT-TRIUMPH-AF44910B3E-FA3F8470"
+      }
+    ]
+  },
+  {
+    "id": 241,
+    "sku": "CAT-TRIUMPH-8EA1A6D233",
+    "slug": "triumph-speed-twin-1200",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 662,
+        "sku": "CAT-TRIUMPH-8EA1A6D233-268A6CB0"
+      },
+      {
+        "id": 663,
+        "sku": "CAT-TRIUMPH-8EA1A6D233-5C1CF853"
+      },
+      {
+        "id": 664,
+        "sku": "CAT-TRIUMPH-8EA1A6D233-74BA155A"
+      }
+    ]
+  },
+  {
+    "id": 242,
+    "sku": "CAT-TRIUMPH-D35475B8C6",
+    "slug": "triumph-street-triple-765-r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 665,
+        "sku": "CAT-TRIUMPH-D35475B8C6-C5EA4465"
+      },
+      {
+        "id": 666,
+        "sku": "CAT-TRIUMPH-D35475B8C6-47D21FB4"
+      },
+      {
+        "id": 667,
+        "sku": "CAT-TRIUMPH-D35475B8C6-C7422FDC"
+      },
+      {
+        "id": 668,
+        "sku": "CAT-TRIUMPH-D35475B8C6-707A3C64"
+      }
+    ]
+  },
+  {
+    "id": 243,
+    "sku": "CAT-TRIUMPH-FA85F0E096",
+    "slug": "triumph-street-triple-765-rs",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 669,
+        "sku": "CAT-TRIUMPH-FA85F0E096-0FBC8CA9"
+      },
+      {
+        "id": 670,
+        "sku": "CAT-TRIUMPH-FA85F0E096-AC0B52A2"
+      },
+      {
+        "id": 671,
+        "sku": "CAT-TRIUMPH-FA85F0E096-950AF471"
+      },
+      {
+        "id": 672,
+        "sku": "CAT-TRIUMPH-FA85F0E096-8A8A1A9F"
+      }
+    ]
+  },
+  {
+    "id": 244,
+    "sku": "CAT-TRIUMPH-91D4471328",
+    "slug": "triumph-tiger-sport-800",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 673,
+        "sku": "CAT-TRIUMPH-91D4471328-C92B3E48"
+      },
+      {
+        "id": 674,
+        "sku": "CAT-TRIUMPH-91D4471328-74D62401"
+      },
+      {
+        "id": 675,
+        "sku": "CAT-TRIUMPH-91D4471328-5474DB26"
+      },
+      {
+        "id": 676,
+        "sku": "CAT-TRIUMPH-91D4471328-E8F0FA25"
+      }
+    ]
+  },
+  {
+    "id": 245,
+    "sku": "CAT-TRIUMPH-1CD059706A",
+    "slug": "triumph-tiger-1200-gt-explorer",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 677,
+        "sku": "CAT-TRIUMPH-1CD059706A-92E24D22"
+      },
+      {
+        "id": 678,
+        "sku": "CAT-TRIUMPH-1CD059706A-34A80E27"
+      },
+      {
+        "id": 679,
+        "sku": "CAT-TRIUMPH-1CD059706A-AC0B52A2"
+      }
+    ]
+  },
+  {
+    "id": 246,
+    "sku": "CAT-TRIUMPH-F0CB7D43A7",
+    "slug": "triumph-tiger-1200-gt-pro",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 680,
+        "sku": "CAT-TRIUMPH-F0CB7D43A7-92E24D22"
+      },
+      {
+        "id": 681,
+        "sku": "CAT-TRIUMPH-F0CB7D43A7-34A80E27"
+      },
+      {
+        "id": 682,
+        "sku": "CAT-TRIUMPH-F0CB7D43A7-35784D0F"
+      }
+    ]
+  },
+  {
+    "id": 247,
+    "sku": "CAT-TRIUMPH-5010BE8739",
+    "slug": "triumph-tiger-1200-rally-explorer",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 683,
+        "sku": "CAT-TRIUMPH-5010BE8739-3B6452A4"
+      },
+      {
+        "id": 684,
+        "sku": "CAT-TRIUMPH-5010BE8739-E25315D9"
+      },
+      {
+        "id": 685,
+        "sku": "CAT-TRIUMPH-5010BE8739-3A9785CD"
+      }
+    ]
+  },
+  {
+    "id": 248,
+    "sku": "CAT-TRIUMPH-C9A8CCED1F",
+    "slug": "triumph-tiger-1200-rally-pro",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 686,
+        "sku": "CAT-TRIUMPH-C9A8CCED1F-3A9785CD"
+      },
+      {
+        "id": 687,
+        "sku": "CAT-TRIUMPH-C9A8CCED1F-E25315D9"
+      },
+      {
+        "id": 688,
+        "sku": "CAT-TRIUMPH-C9A8CCED1F-3B6452A4"
+      }
+    ]
+  },
+  {
+    "id": 249,
+    "sku": "CAT-TRIUMPH-A334A3C69F",
+    "slug": "triumph-tiger-900-gt",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 689,
+        "sku": "CAT-TRIUMPH-A334A3C69F-47D21FB4"
+      },
+      {
+        "id": 690,
+        "sku": "CAT-TRIUMPH-A334A3C69F-8A8A1A9F"
+      },
+      {
+        "id": 691,
+        "sku": "CAT-TRIUMPH-A334A3C69F-E504A496"
+      }
+    ]
+  },
+  {
+    "id": 250,
+    "sku": "CAT-TRIUMPH-F948375F2C",
+    "slug": "triumph-tiger-900-gt-pro",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 692,
+        "sku": "CAT-TRIUMPH-F948375F2C-47D21FB4"
+      },
+      {
+        "id": 693,
+        "sku": "CAT-TRIUMPH-F948375F2C-950AF471"
+      },
+      {
+        "id": 694,
+        "sku": "CAT-TRIUMPH-F948375F2C-E504A496"
+      }
+    ]
+  },
+  {
+    "id": 251,
+    "sku": "CAT-TRIUMPH-BE5764DECB",
+    "slug": "triumph-tiger-900-rally-pro",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 695,
+        "sku": "CAT-TRIUMPH-BE5764DECB-2D3C6D64"
+      },
+      {
+        "id": 696,
+        "sku": "CAT-TRIUMPH-BE5764DECB-8A8A1A9F"
+      },
+      {
+        "id": 697,
+        "sku": "CAT-TRIUMPH-BE5764DECB-53A6FDF8"
+      }
+    ]
+  },
+  {
+    "id": 252,
+    "sku": "CAT-TRIUMPH-92CD5F406E",
+    "slug": "triumph-tiger-sport-660",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 698,
+        "sku": "CAT-TRIUMPH-92CD5F406E-73EE8286"
+      },
+      {
+        "id": 699,
+        "sku": "CAT-TRIUMPH-92CD5F406E-0BEA810D"
+      },
+      {
+        "id": 700,
+        "sku": "CAT-TRIUMPH-92CD5F406E-245CD526"
+      },
+      {
+        "id": 701,
+        "sku": "CAT-TRIUMPH-92CD5F406E-CA049B6E"
+      }
+    ]
+  },
+  {
+    "id": 253,
+    "sku": "CAT-TRIUMPH-4D7BB5A8DA",
+    "slug": "triumph-trident-660",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 702,
+        "sku": "CAT-TRIUMPH-4D7BB5A8DA-3B6452A4"
+      },
+      {
+        "id": 703,
+        "sku": "CAT-TRIUMPH-4D7BB5A8DA-706F077B"
+      },
+      {
+        "id": 704,
+        "sku": "CAT-TRIUMPH-4D7BB5A8DA-9A9EFB05"
+      },
+      {
+        "id": 705,
+        "sku": "CAT-TRIUMPH-4D7BB5A8DA-13A81929"
+      }
+    ]
+  },
+  {
+    "id": 254,
+    "sku": "CAT-TRIUMPH-A05F19ED4E",
+    "slug": "triumph-xe-mo-to-triumph-daytona-660",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 706,
+        "sku": "CAT-TRIUMPH-A05F19ED4E-950AF471"
+      },
+      {
+        "id": 707,
+        "sku": "CAT-TRIUMPH-A05F19ED4E-47D21FB4"
+      },
+      {
+        "id": 708,
+        "sku": "CAT-TRIUMPH-A05F19ED4E-AC0B52A2"
+      }
+    ]
+  },
+  {
+    "id": 255,
+    "sku": "CAT-TRIUMPH-FA989E484D",
+    "slug": "triumph-xe-mo-to-triumph-scrambler-1200-x",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 709,
+        "sku": "CAT-TRIUMPH-FA989E484D-34A80E27"
+      },
+      {
+        "id": 710,
+        "sku": "CAT-TRIUMPH-FA989E484D-FF1C1D0B"
+      },
+      {
+        "id": 711,
+        "sku": "CAT-TRIUMPH-FA989E484D-57B658B8"
+      }
+    ]
+  },
+  {
+    "id": 256,
+    "sku": "CAT-TRIUMPH-FDC5256793",
+    "slug": "triumph-xe-mo-to-triumph-scrambler-400-x",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 712,
+        "sku": "CAT-TRIUMPH-FDC5256793-4A22B007"
+      },
+      {
+        "id": 713,
+        "sku": "CAT-TRIUMPH-FDC5256793-BB6FCE28"
+      },
+      {
+        "id": 714,
+        "sku": "CAT-TRIUMPH-FDC5256793-3B091E8E"
+      },
+      {
+        "id": 715,
+        "sku": "CAT-TRIUMPH-FDC5256793-F3925211"
+      }
+    ]
+  },
+  {
+    "id": 257,
+    "sku": "CAT-TRIUMPH-06F1213AA6",
+    "slug": "triumph-xe-mo-to-triumph-speed-400",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 716,
+        "sku": "CAT-TRIUMPH-06F1213AA6-273C9E04"
+      },
+      {
+        "id": 717,
+        "sku": "CAT-TRIUMPH-06F1213AA6-B7B9D2CC"
+      },
+      {
+        "id": 718,
+        "sku": "CAT-TRIUMPH-06F1213AA6-8F4F2B2D"
+      }
+    ]
+  },
+  {
+    "id": 258,
+    "sku": "CAT-TRIUMPH-BF305F3049",
+    "slug": "triumph-xe-moto-triumph-bonneville-bobber-chinh-hang",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 719,
+        "sku": "CAT-TRIUMPH-BF305F3049-BB3EA46A"
+      },
+      {
+        "id": 720,
+        "sku": "CAT-TRIUMPH-BF305F3049-8DF7243C"
+      },
+      {
+        "id": 721,
+        "sku": "CAT-TRIUMPH-BF305F3049-389C955A"
+      }
+    ]
+  },
+  {
+    "id": 259,
+    "sku": "CAT-TRIUMPH-6D70ECE842",
+    "slug": "triumph-xe-moto-triumph-bonneville-t100",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 722,
+        "sku": "CAT-TRIUMPH-6D70ECE842-3212AD01"
+      },
+      {
+        "id": 723,
+        "sku": "CAT-TRIUMPH-6D70ECE842-03852B2B"
+      }
+    ]
+  },
+  {
+    "id": 260,
+    "sku": "CAT-TRIUMPH-485FDFF719",
+    "slug": "triumph-xe-moto-triumph-bonneville-t120-black-chinh-hang",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 724,
+        "sku": "CAT-TRIUMPH-485FDFF719-BB3EA46A"
+      },
+      {
+        "id": 725,
+        "sku": "CAT-TRIUMPH-485FDFF719-C1198106"
+      }
+    ]
+  },
+  {
+    "id": 261,
+    "sku": "CAT-TRIUMPH-FE27AF6B4A",
+    "slug": "triumph-xe-moto-triumph-bonneville-t120-chinh-hang",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 726,
+        "sku": "CAT-TRIUMPH-FE27AF6B4A-03852B2B"
+      },
+      {
+        "id": 727,
+        "sku": "CAT-TRIUMPH-FE27AF6B4A-2E375675"
+      }
+    ]
+  },
+  {
+    "id": 262,
+    "sku": "CAT-TRIUMPH-5CE7614614",
+    "slug": "triumph-xe-mo-to-triumph-tiger-850-sport",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 728,
+        "sku": "CAT-TRIUMPH-5CE7614614-3B6452A4"
+      },
+      {
+        "id": 729,
+        "sku": "CAT-TRIUMPH-5CE7614614-39E37AB0"
+      },
+      {
+        "id": 730,
+        "sku": "CAT-TRIUMPH-5CE7614614-0BEA810D"
+      },
+      {
+        "id": 731,
+        "sku": "CAT-TRIUMPH-5CE7614614-AC0B52A2"
+      }
+    ]
+  },
+  {
+    "id": 263,
+    "sku": "CAT-VESPA-6DDDFC963EF",
+    "slug": "vespa-gtv",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 732,
+        "sku": "CAT-VESPA-6DDDFC963EF-9EEB2E96"
+      }
+    ]
+  },
+  {
+    "id": 264,
+    "sku": "CAT-VESPA-A4BD61BAAA9",
+    "slug": "vespa-gtv-300",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 733,
+        "sku": "CAT-VESPA-A4BD61BAAA9-00D01159"
+      }
+    ]
+  },
+  {
+    "id": 265,
+    "sku": "CAT-VESPA-FFF475BBF6D",
+    "slug": "vespa-gtv-tenace",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 734,
+        "sku": "CAT-VESPA-FFF475BBF6D-7C475BFB"
+      }
+    ]
+  },
+  {
+    "id": 266,
+    "sku": "CAT-VESPA-87645769B0F",
+    "slug": "vespa-gtv-white-innoncenza-mau-trang",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 735,
+        "sku": "CAT-VESPA-87645769B0F-189D0E72"
+      }
+    ]
+  },
+  {
+    "id": 267,
+    "sku": "CAT-VESPA-323ED08E6F5",
+    "slug": "vespa-gts-150",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 736,
+        "sku": "CAT-VESPA-323ED08E6F5-7A89E1B2"
+      },
+      {
+        "id": 737,
+        "sku": "CAT-VESPA-323ED08E6F5-1A9613E3"
+      },
+      {
+        "id": 738,
+        "sku": "CAT-VESPA-323ED08E6F5-6096BA03"
+      },
+      {
+        "id": 739,
+        "sku": "CAT-VESPA-323ED08E6F5-8C81061A"
+      }
+    ]
+  },
+  {
+    "id": 268,
+    "sku": "CAT-VESPA-2D70E9F10C3",
+    "slug": "vespa-gts-300",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 740,
+        "sku": "CAT-VESPA-2D70E9F10C3-B20F0B57"
+      }
+    ]
+  },
+  {
+    "id": 269,
+    "sku": "CAT-VESPA-E4DE41445D8",
+    "slug": "vespa-gts-super-tech-300",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 741,
+        "sku": "CAT-VESPA-E4DE41445D8-D4DE8E4F"
+      },
+      {
+        "id": 742,
+        "sku": "CAT-VESPA-E4DE41445D8-CAEE4A28"
+      }
+    ]
+  },
+  {
+    "id": 270,
+    "sku": "CAT-VESPA-F371342EE81",
+    "slug": "vespa-primavera-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 743,
+        "sku": "CAT-VESPA-F371342EE81-FD62382E"
+      },
+      {
+        "id": 744,
+        "sku": "CAT-VESPA-F371342EE81-C211D476"
+      },
+      {
+        "id": 745,
+        "sku": "CAT-VESPA-F371342EE81-9EF1ACAA"
+      }
+    ]
+  },
+  {
+    "id": 271,
+    "sku": "CAT-VESPA-2BF20BD0989",
+    "slug": "vespa-primavera-red-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 746,
+        "sku": "CAT-VESPA-2BF20BD0989-5B0701C3"
+      }
+    ]
+  },
+  {
+    "id": 272,
+    "sku": "CAT-VESPA-D8CBA1D533E",
+    "slug": "vespa-primavera-s-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 747,
+        "sku": "CAT-VESPA-D8CBA1D533E-727084C7"
+      },
+      {
+        "id": 748,
+        "sku": "CAT-VESPA-D8CBA1D533E-26A53B54"
+      },
+      {
+        "id": 749,
+        "sku": "CAT-VESPA-D8CBA1D533E-4BB45A5D"
+      }
+    ]
+  },
+  {
+    "id": 273,
+    "sku": "CAT-VESPA-84745066FB6",
+    "slug": "vespa-sprint-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 750,
+        "sku": "CAT-VESPA-84745066FB6-B5392389"
+      }
+    ]
+  },
+  {
+    "id": 274,
+    "sku": "CAT-VESPA-2627922A4AB",
+    "slug": "vespa-sprint-officina-8-s-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 751,
+        "sku": "CAT-VESPA-2627922A4AB-3C420EC3"
+      }
+    ]
+  },
+  {
+    "id": 275,
+    "sku": "CAT-VESPA-80ED702AC07",
+    "slug": "vespa-sprint-officina-8-s-150",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 752,
+        "sku": "CAT-VESPA-80ED702AC07-8489D284"
+      }
+    ]
+  },
+  {
+    "id": 276,
+    "sku": "CAT-VESPA-77D59027BF1",
+    "slug": "vespa-sprint-s-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 753,
+        "sku": "CAT-VESPA-77D59027BF1-E7759C20"
+      }
+    ]
+  },
+  {
+    "id": 277,
+    "sku": "CAT-VESPA-E9DB07E6329",
+    "slug": "vespa-sprint-s-150",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 754,
+        "sku": "CAT-VESPA-E9DB07E6329-49DC08EE"
+      }
+    ]
+  },
+  {
+    "id": 278,
+    "sku": "CAT-VESPA-449771131EC",
+    "slug": "vespa-sprint-80-th-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 755,
+        "sku": "CAT-VESPA-449771131EC-B6714DEB"
+      }
+    ]
+  },
+  {
+    "id": 279,
+    "sku": "CAT-VESPA-C39D4699858",
+    "slug": "vespa-sprint-80th-180",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 756,
+        "sku": "CAT-VESPA-C39D4699858-7B174285"
+      }
+    ]
+  },
+  {
+    "id": 280,
+    "sku": "CAT-VESPA-7ABDFE731E2",
+    "slug": "vespa-sprint-tech-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 757,
+        "sku": "CAT-VESPA-7ABDFE731E2-C058924D"
+      },
+      {
+        "id": 758,
+        "sku": "CAT-VESPA-7ABDFE731E2-AF15AA37"
+      },
+      {
+        "id": 759,
+        "sku": "CAT-VESPA-7ABDFE731E2-6713F23B"
+      }
+    ]
+  },
+  {
+    "id": 281,
+    "sku": "CAT-VESPA-BCE654700FA",
+    "slug": "vespa-sprint-tech-150",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 760,
+        "sku": "CAT-VESPA-BCE654700FA-EAC68185"
+      },
+      {
+        "id": 761,
+        "sku": "CAT-VESPA-BCE654700FA-E7C3892C"
+      },
+      {
+        "id": 762,
+        "sku": "CAT-VESPA-BCE654700FA-54150FEE"
+      }
+    ]
+  },
+  {
+    "id": 282,
+    "sku": "CAT-MLM-9810",
+    "slug": "vinfast-amio",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 763,
+        "sku": "CAT-MLM-9810-V9811"
+      },
+      {
+        "id": 764,
+        "sku": "CAT-MLM-9810-V9812"
+      },
+      {
+        "id": 765,
+        "sku": "CAT-MLM-9810-V9813"
+      },
+      {
+        "id": 766,
+        "sku": "CAT-MLM-9810-V9814"
+      },
+      {
+        "id": 767,
+        "sku": "CAT-MLM-9810-V9815"
+      }
+    ]
+  },
+  {
+    "id": 283,
+    "sku": "CAT-MLM-10143",
+    "slug": "vinfast-amio-s",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 768,
+        "sku": "CAT-MLM-10143-V10144"
+      },
+      {
+        "id": 769,
+        "sku": "CAT-MLM-10143-V10145"
+      },
+      {
+        "id": 770,
+        "sku": "CAT-MLM-10143-V10146"
+      },
+      {
+        "id": 771,
+        "sku": "CAT-MLM-10143-V10147"
+      },
+      {
+        "id": 772,
+        "sku": "CAT-MLM-10143-V10148"
+      }
+    ]
+  },
+  {
+    "id": 284,
+    "sku": "CAT-MLM-10785",
+    "slug": "vinfast-amio-s2",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 773,
+        "sku": "CAT-MLM-10785-V10786"
+      },
+      {
+        "id": 774,
+        "sku": "CAT-MLM-10785-V10787"
+      },
+      {
+        "id": 775,
+        "sku": "CAT-MLM-10785-V10788"
+      },
+      {
+        "id": 776,
+        "sku": "CAT-MLM-10785-V10789"
+      },
+      {
+        "id": 777,
+        "sku": "CAT-MLM-10785-V10790"
+      }
+    ]
+  },
+  {
+    "id": 285,
+    "sku": "CAT-MLM-6778",
+    "slug": "vinfast-drgnfly",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 778,
+        "sku": "CAT-MLM-6778-V6782"
+      },
+      {
+        "id": 779,
+        "sku": "CAT-MLM-6778-V6783"
+      }
+    ]
+  },
+  {
+    "id": 286,
+    "sku": "CAT-MLM-6669",
+    "slug": "vinfast-evo-200",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 780,
+        "sku": "CAT-MLM-6669-V6670"
+      },
+      {
+        "id": 781,
+        "sku": "CAT-MLM-6669-V6671"
+      },
+      {
+        "id": 782,
+        "sku": "CAT-MLM-6669-V6672"
+      },
+      {
+        "id": 783,
+        "sku": "CAT-MLM-6669-V6673"
+      },
+      {
+        "id": 784,
+        "sku": "CAT-MLM-6669-V6674"
+      }
+    ]
+  },
+  {
+    "id": 287,
+    "sku": "CAT-MLM-7000",
+    "slug": "vinfast-evo-200-lite",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 785,
+        "sku": "CAT-MLM-7000-V7002"
+      },
+      {
+        "id": 786,
+        "sku": "CAT-MLM-7000-V7003"
+      },
+      {
+        "id": 787,
+        "sku": "CAT-MLM-7000-V7004"
+      },
+      {
+        "id": 788,
+        "sku": "CAT-MLM-7000-V7005"
+      },
+      {
+        "id": 789,
+        "sku": "CAT-MLM-7000-V7006"
+      }
+    ]
+  },
+  {
+    "id": 288,
+    "sku": "CAT-MLM-10767",
+    "slug": "vinfast-evo-grand-2-2-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 790,
+        "sku": "CAT-MLM-10767-V10768"
+      },
+      {
+        "id": 791,
+        "sku": "CAT-MLM-10767-V10769"
+      },
+      {
+        "id": 792,
+        "sku": "CAT-MLM-10767-V10770"
+      }
+    ]
+  },
+  {
+    "id": 289,
+    "sku": "CAT-MLM-10865",
+    "slug": "vinfast-evo-grand-limited-2-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 793,
+        "sku": "CAT-MLM-10865-V10866"
+      },
+      {
+        "id": 794,
+        "sku": "CAT-MLM-10865-V10867"
+      }
+    ]
+  },
+  {
+    "id": 290,
+    "sku": "CAT-MLM-7681",
+    "slug": "vinfast-evo-grand-lite-2-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 795,
+        "sku": "CAT-MLM-7681-V7717"
+      },
+      {
+        "id": 796,
+        "sku": "CAT-MLM-7681-V7682"
+      },
+      {
+        "id": 797,
+        "sku": "CAT-MLM-7681-V7683"
+      },
+      {
+        "id": 798,
+        "sku": "CAT-MLM-7681-V7684"
+      },
+      {
+        "id": 799,
+        "sku": "CAT-MLM-7681-V8725"
+      }
+    ]
+  },
+  {
+    "id": 291,
+    "sku": "CAT-MLM-10773",
+    "slug": "vinfast-evo-grand-premia-2-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 800,
+        "sku": "CAT-MLM-10773-V10774"
+      },
+      {
+        "id": 801,
+        "sku": "CAT-MLM-10773-V10775"
+      },
+      {
+        "id": 802,
+        "sku": "CAT-MLM-10773-V10776"
+      }
+    ]
+  },
+  {
+    "id": 292,
+    "sku": "CAT-MLM-7671",
+    "slug": "vinfast-evo-grand-2-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 803,
+        "sku": "CAT-MLM-7671-V7708"
+      },
+      {
+        "id": 804,
+        "sku": "CAT-MLM-7671-V7709"
+      },
+      {
+        "id": 805,
+        "sku": "CAT-MLM-7671-V7677"
+      },
+      {
+        "id": 806,
+        "sku": "CAT-MLM-7671-V7678"
+      },
+      {
+        "id": 807,
+        "sku": "CAT-MLM-7671-V7679"
+      },
+      {
+        "id": 808,
+        "sku": "CAT-MLM-7671-V8726"
+      }
+    ]
+  },
+  {
+    "id": 293,
+    "sku": "CAT-MLM-6744",
+    "slug": "vinfast-evo-lite-neo",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 809,
+        "sku": "CAT-MLM-6744-V6745"
+      },
+      {
+        "id": 810,
+        "sku": "CAT-MLM-6744-V6746"
+      },
+      {
+        "id": 811,
+        "sku": "CAT-MLM-6744-V6747"
+      },
+      {
+        "id": 812,
+        "sku": "CAT-MLM-6744-V6748"
+      },
+      {
+        "id": 813,
+        "sku": "CAT-MLM-6744-V6749"
+      }
+    ]
+  },
+  {
+    "id": 294,
+    "sku": "CAT-MLM-9916",
+    "slug": "vinfast-evo-lite-cho-doi-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 814,
+        "sku": "CAT-MLM-9916-V9917"
+      },
+      {
+        "id": 815,
+        "sku": "CAT-MLM-9916-V9918"
+      },
+      {
+        "id": 816,
+        "sku": "CAT-MLM-9916-V9919"
+      },
+      {
+        "id": 817,
+        "sku": "CAT-MLM-9916-V9920"
+      },
+      {
+        "id": 818,
+        "sku": "CAT-MLM-9916-V10033"
+      }
+    ]
+  },
+  {
+    "id": 295,
+    "sku": "CAT-MLM-6715",
+    "slug": "vinfast-evo-neo",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 819,
+        "sku": "CAT-MLM-6715-V6716"
+      },
+      {
+        "id": 820,
+        "sku": "CAT-MLM-6715-V6717"
+      },
+      {
+        "id": 821,
+        "sku": "CAT-MLM-6715-V6718"
+      },
+      {
+        "id": 822,
+        "sku": "CAT-MLM-6715-V6719"
+      },
+      {
+        "id": 823,
+        "sku": "CAT-MLM-6715-V6720"
+      }
+    ]
+  },
+  {
+    "id": 296,
+    "sku": "CAT-MLM-9064",
+    "slug": "vinfast-evo-cho-doi-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 824,
+        "sku": "CAT-MLM-9064-V9065"
+      },
+      {
+        "id": 825,
+        "sku": "CAT-MLM-9064-V9066"
+      },
+      {
+        "id": 826,
+        "sku": "CAT-MLM-9064-V9067"
+      },
+      {
+        "id": 827,
+        "sku": "CAT-MLM-9064-V9068"
+      },
+      {
+        "id": 828,
+        "sku": "CAT-MLM-9064-V9735"
+      }
+    ]
+  },
+  {
+    "id": 297,
+    "sku": "CAT-MLM-9168",
+    "slug": "vinfast-feliz-ii-cho-doi-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 829,
+        "sku": "CAT-MLM-9168-V9170"
+      },
+      {
+        "id": 830,
+        "sku": "CAT-MLM-9168-V9171"
+      },
+      {
+        "id": 831,
+        "sku": "CAT-MLM-9168-V9172"
+      },
+      {
+        "id": 832,
+        "sku": "CAT-MLM-9168-V9173"
+      },
+      {
+        "id": 833,
+        "sku": "CAT-MLM-9168-V10183"
+      }
+    ]
+  },
+  {
+    "id": 298,
+    "sku": "CAT-MLM-8160",
+    "slug": "vinfast-feliz-lite-2-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 834,
+        "sku": "CAT-MLM-8160-V8161"
+      },
+      {
+        "id": 835,
+        "sku": "CAT-MLM-8160-V8162"
+      },
+      {
+        "id": 836,
+        "sku": "CAT-MLM-8160-V8164"
+      },
+      {
+        "id": 837,
+        "sku": "CAT-MLM-8160-V8165"
+      },
+      {
+        "id": 838,
+        "sku": "CAT-MLM-8160-V8723"
+      }
+    ]
+  },
+  {
+    "id": 299,
+    "sku": "CAT-MLM-6761",
+    "slug": "vinfast-feliz-neo",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 839,
+        "sku": "CAT-MLM-6761-V6762"
+      },
+      {
+        "id": 840,
+        "sku": "CAT-MLM-6761-V6763"
+      },
+      {
+        "id": 841,
+        "sku": "CAT-MLM-6761-V6764"
+      },
+      {
+        "id": 842,
+        "sku": "CAT-MLM-6761-V6765"
+      },
+      {
+        "id": 843,
+        "sku": "CAT-MLM-6761-V6766"
+      }
+    ]
+  },
+  {
+    "id": 300,
+    "sku": "CAT-MLM-8035",
+    "slug": "vinfast-feliz-2-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 844,
+        "sku": "CAT-MLM-8035-V10913"
+      },
+      {
+        "id": 845,
+        "sku": "CAT-MLM-8035-V10914"
+      },
+      {
+        "id": 846,
+        "sku": "CAT-MLM-8035-V10915"
+      },
+      {
+        "id": 847,
+        "sku": "CAT-MLM-8035-V10916"
+      },
+      {
+        "id": 848,
+        "sku": "CAT-MLM-8035-V8046"
+      },
+      {
+        "id": 849,
+        "sku": "CAT-MLM-8035-V8047"
+      },
+      {
+        "id": 850,
+        "sku": "CAT-MLM-8035-V8048"
+      },
+      {
+        "id": 851,
+        "sku": "CAT-MLM-8035-V8049"
+      },
+      {
+        "id": 852,
+        "sku": "CAT-MLM-8035-V8050"
+      },
+      {
+        "id": 853,
+        "sku": "CAT-MLM-8035-V8724"
+      }
+    ]
+  },
+  {
+    "id": 301,
+    "sku": "CAT-MLM-10060",
+    "slug": "vinfast-flazz-max-cho-doi-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 854,
+        "sku": "CAT-MLM-10060-V10135"
+      },
+      {
+        "id": 855,
+        "sku": "CAT-MLM-10060-V10134"
+      },
+      {
+        "id": 856,
+        "sku": "CAT-MLM-10060-V10062"
+      },
+      {
+        "id": 857,
+        "sku": "CAT-MLM-10060-V10061"
+      },
+      {
+        "id": 858,
+        "sku": "CAT-MLM-10060-V10140"
+      }
+    ]
+  },
+  {
+    "id": 302,
+    "sku": "CAT-MLM-8433",
+    "slug": "vinfast-flazz-2-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 859,
+        "sku": "CAT-MLM-8433-V8434"
+      },
+      {
+        "id": 860,
+        "sku": "CAT-MLM-8433-V8435"
+      },
+      {
+        "id": 861,
+        "sku": "CAT-MLM-8433-V8436"
+      },
+      {
+        "id": 862,
+        "sku": "CAT-MLM-8433-V8437"
+      },
+      {
+        "id": 863,
+        "sku": "CAT-MLM-8433-V8720"
+      }
+    ]
+  },
+  {
+    "id": 303,
+    "sku": "CAT-MLM-10385",
+    "slug": "vinfast-kinet-cho-doi-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 864,
+        "sku": "CAT-MLM-10385-V10386"
+      },
+      {
+        "id": 865,
+        "sku": "CAT-MLM-10385-V10387"
+      },
+      {
+        "id": 866,
+        "sku": "CAT-MLM-10385-V10388"
+      },
+      {
+        "id": 867,
+        "sku": "CAT-MLM-10385-V10389"
+      },
+      {
+        "id": 868,
+        "sku": "CAT-MLM-10385-V10400"
+      }
+    ]
+  },
+  {
+    "id": 304,
+    "sku": "CAT-MLM-6823",
+    "slug": "vinfast-klara-neo",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 869,
+        "sku": "CAT-MLM-6823-V6824"
+      },
+      {
+        "id": 870,
+        "sku": "CAT-MLM-6823-V6825"
+      },
+      {
+        "id": 871,
+        "sku": "CAT-MLM-6823-V6826"
+      }
+    ]
+  },
+  {
+    "id": 305,
+    "sku": "CAT-MLM-10406",
+    "slug": "vinfast-kyo-cho-doi-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 872,
+        "sku": "CAT-MLM-10406-V10407"
+      },
+      {
+        "id": 873,
+        "sku": "CAT-MLM-10406-V10408"
+      },
+      {
+        "id": 874,
+        "sku": "CAT-MLM-10406-V10409"
+      },
+      {
+        "id": 875,
+        "sku": "CAT-MLM-10406-V10410"
+      },
+      {
+        "id": 876,
+        "sku": "CAT-MLM-10406-V10411"
+      }
+    ]
+  },
+  {
+    "id": 306,
+    "sku": "CAT-MLM-6632",
+    "slug": "vinfast-motio",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 877,
+        "sku": "CAT-MLM-6632-V6640"
+      },
+      {
+        "id": 878,
+        "sku": "CAT-MLM-6632-V6641"
+      },
+      {
+        "id": 879,
+        "sku": "CAT-MLM-6632-V6642"
+      },
+      {
+        "id": 880,
+        "sku": "CAT-MLM-6632-V6643"
+      },
+      {
+        "id": 881,
+        "sku": "CAT-MLM-6632-V6644"
+      }
+    ]
+  },
+  {
+    "id": 307,
+    "sku": "CAT-MLM-11047",
+    "slug": "vinfast-rasad",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 882,
+        "sku": "CAT-MLM-11047-V11048"
+      },
+      {
+        "id": 883,
+        "sku": "CAT-MLM-11047-V11049"
+      },
+      {
+        "id": 884,
+        "sku": "CAT-MLM-11047-V11050"
+      },
+      {
+        "id": 885,
+        "sku": "CAT-MLM-11047-V11051"
+      }
+    ]
+  },
+  {
+    "id": 308,
+    "sku": "CAT-MLM-11025",
+    "slug": "vinfast-sadie",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 886,
+        "sku": "CAT-MLM-11025-V11031"
+      },
+      {
+        "id": 887,
+        "sku": "CAT-MLM-11025-V11026"
+      },
+      {
+        "id": 888,
+        "sku": "CAT-MLM-11025-V11027"
+      },
+      {
+        "id": 889,
+        "sku": "CAT-MLM-11025-V11028"
+      },
+      {
+        "id": 890,
+        "sku": "CAT-MLM-11025-V11029"
+      },
+      {
+        "id": 891,
+        "sku": "CAT-MLM-11025-V11030"
+      }
+    ]
+  },
+  {
+    "id": 309,
+    "sku": "CAT-MLM-6675",
+    "slug": "vinfast-theon-s",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 892,
+        "sku": "CAT-MLM-6675-V6677"
+      },
+      {
+        "id": 893,
+        "sku": "CAT-MLM-6675-V6678"
+      },
+      {
+        "id": 894,
+        "sku": "CAT-MLM-6675-V6679"
+      }
+    ]
+  },
+  {
+    "id": 310,
+    "sku": "CAT-MLM-6801",
+    "slug": "vinfast-vento-neo",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 895,
+        "sku": "CAT-MLM-6801-V6802"
+      },
+      {
+        "id": 896,
+        "sku": "CAT-MLM-6801-V6803"
+      },
+      {
+        "id": 897,
+        "sku": "CAT-MLM-6801-V6804"
+      },
+      {
+        "id": 898,
+        "sku": "CAT-MLM-6801-V6805"
+      }
+    ]
+  },
+  {
+    "id": 311,
+    "sku": "CAT-MLM-8188",
+    "slug": "vinfast-vero-x-2-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 899,
+        "sku": "CAT-MLM-8188-V8189"
+      },
+      {
+        "id": 900,
+        "sku": "CAT-MLM-8188-V8190"
+      },
+      {
+        "id": 901,
+        "sku": "CAT-MLM-8188-V8191"
+      },
+      {
+        "id": 902,
+        "sku": "CAT-MLM-8188-V8192"
+      },
+      {
+        "id": 903,
+        "sku": "CAT-MLM-8188-V8722"
+      }
+    ]
+  },
+  {
+    "id": 312,
+    "sku": "CAT-MLM-9143",
+    "slug": "vinfast-viper-cho-doi-pin",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 904,
+        "sku": "CAT-MLM-9143-V9154"
+      },
+      {
+        "id": 905,
+        "sku": "CAT-MLM-9143-V9155"
+      },
+      {
+        "id": 906,
+        "sku": "CAT-MLM-9143-V9156"
+      },
+      {
+        "id": 907,
+        "sku": "CAT-MLM-9143-V9157"
+      },
+      {
+        "id": 908,
+        "sku": "CAT-MLM-9143-V9158"
+      },
+      {
+        "id": 909,
+        "sku": "CAT-MLM-9143-V10184"
+      }
+    ]
+  },
+  {
+    "id": 313,
+    "sku": "CAT-MLM-8451",
+    "slug": "vinfast-zgoo",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 910,
+        "sku": "CAT-MLM-8451-V8452"
+      },
+      {
+        "id": 911,
+        "sku": "CAT-MLM-8451-V8453"
+      },
+      {
+        "id": 912,
+        "sku": "CAT-MLM-8451-V8454"
+      },
+      {
+        "id": 913,
+        "sku": "CAT-MLM-8451-V8455"
+      }
+    ]
+  },
+  {
+    "id": 314,
+    "sku": "CAT-YADEA-A84F1302D123",
+    "slug": "xe-may-dien-yadea-odora-h",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 914,
+        "sku": "CAT-YADEA-A84F1302D123-B7E4064C"
+      },
+      {
+        "id": 915,
+        "sku": "CAT-YADEA-A84F1302D123-7254D2F7"
+      },
+      {
+        "id": 916,
+        "sku": "CAT-YADEA-A84F1302D123-F8ACA60D"
+      },
+      {
+        "id": 917,
+        "sku": "CAT-YADEA-A84F1302D123-82242B12"
+      },
+      {
+        "id": 918,
+        "sku": "CAT-YADEA-A84F1302D123-A724E69A"
+      },
+      {
+        "id": 919,
+        "sku": "CAT-YADEA-A84F1302D123-DB29F0EF"
+      }
+    ]
+  },
+  {
+    "id": 315,
+    "sku": "CAT-YADEA-58E18E4B8F12",
+    "slug": "xe-may-dien-yadea-odora-s2",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 920,
+        "sku": "CAT-YADEA-58E18E4B8F12-B7E4064C"
+      },
+      {
+        "id": 921,
+        "sku": "CAT-YADEA-58E18E4B8F12-DB29F0EF"
+      },
+      {
+        "id": 922,
+        "sku": "CAT-YADEA-58E18E4B8F12-F8ACA60D"
+      },
+      {
+        "id": 923,
+        "sku": "CAT-YADEA-58E18E4B8F12-63D747A6"
+      },
+      {
+        "id": 924,
+        "sku": "CAT-YADEA-58E18E4B8F12-816DC116"
+      }
+    ]
+  },
+  {
+    "id": 316,
+    "sku": "CAT-YADEA-906B35399DB5",
+    "slug": "xe-may-dien-yadea-omee",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 925,
+        "sku": "CAT-YADEA-906B35399DB5-438A69B0"
+      },
+      {
+        "id": 926,
+        "sku": "CAT-YADEA-906B35399DB5-6C82339B"
+      },
+      {
+        "id": 927,
+        "sku": "CAT-YADEA-906B35399DB5-DC16171C"
+      },
+      {
+        "id": 928,
+        "sku": "CAT-YADEA-906B35399DB5-82BD191D"
+      },
+      {
+        "id": 929,
+        "sku": "CAT-YADEA-906B35399DB5-E6E4BA89"
+      },
+      {
+        "id": 930,
+        "sku": "CAT-YADEA-906B35399DB5-4868E120"
+      },
+      {
+        "id": 931,
+        "sku": "CAT-YADEA-906B35399DB5-F3F359E5"
+      }
+    ]
+  },
+  {
+    "id": 317,
+    "sku": "CAT-YADEA-54BCC48B3CB4",
+    "slug": "xe-may-dien-yadea-oris-h",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 932,
+        "sku": "CAT-YADEA-54BCC48B3CB4-ACB60AAD"
+      },
+      {
+        "id": 933,
+        "sku": "CAT-YADEA-54BCC48B3CB4-8B117B8B"
+      },
+      {
+        "id": 934,
+        "sku": "CAT-YADEA-54BCC48B3CB4-950AF471"
+      },
+      {
+        "id": 935,
+        "sku": "CAT-YADEA-54BCC48B3CB4-46599C5B"
+      }
+    ]
+  },
+  {
+    "id": 318,
+    "sku": "CAT-YADEA-A020512D7087",
+    "slug": "xe-may-dien-yadea-orla-p",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 936,
+        "sku": "CAT-YADEA-A020512D7087-FAA3933A"
+      },
+      {
+        "id": 937,
+        "sku": "CAT-YADEA-A020512D7087-B4F0534E"
+      },
+      {
+        "id": 938,
+        "sku": "CAT-YADEA-A020512D7087-8A8A1A9F"
+      },
+      {
+        "id": 939,
+        "sku": "CAT-YADEA-A020512D7087-95BB45BE"
+      }
+    ]
+  },
+  {
+    "id": 319,
+    "sku": "CAT-YADEA-190435E19CB7",
+    "slug": "xe-may-dien-yadea-osta",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 940,
+        "sku": "CAT-YADEA-190435E19CB7-B7E4064C"
+      },
+      {
+        "id": 941,
+        "sku": "CAT-YADEA-190435E19CB7-DA86B394"
+      },
+      {
+        "id": 942,
+        "sku": "CAT-YADEA-190435E19CB7-6FDF01B8"
+      },
+      {
+        "id": 943,
+        "sku": "CAT-YADEA-190435E19CB7-5D4073EA"
+      },
+      {
+        "id": 944,
+        "sku": "CAT-YADEA-190435E19CB7-9D024427"
+      },
+      {
+        "id": 945,
+        "sku": "CAT-YADEA-190435E19CB7-34A80E27"
+      }
+    ]
+  },
+  {
+    "id": 320,
+    "sku": "CAT-YADEA-6505668D99E3",
+    "slug": "xe-may-dien-yadea-ova",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 946,
+        "sku": "CAT-YADEA-6505668D99E3-17EB38E1"
+      },
+      {
+        "id": 947,
+        "sku": "CAT-YADEA-6505668D99E3-E3E0661C"
+      },
+      {
+        "id": 948,
+        "sku": "CAT-YADEA-6505668D99E3-CA46ECA3"
+      },
+      {
+        "id": 949,
+        "sku": "CAT-YADEA-6505668D99E3-816DC116"
+      },
+      {
+        "id": 950,
+        "sku": "CAT-YADEA-6505668D99E3-F807628C"
+      }
+    ]
+  },
+  {
+    "id": 321,
+    "sku": "CAT-YADEA-777D10322F77",
+    "slug": "xe-may-dien-yadea-vekoo-h",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 951,
+        "sku": "CAT-YADEA-777D10322F77-5D4073EA"
+      },
+      {
+        "id": 952,
+        "sku": "CAT-YADEA-777D10322F77-215E0230"
+      },
+      {
+        "id": 953,
+        "sku": "CAT-YADEA-777D10322F77-266811AD"
+      }
+    ]
+  },
+  {
+    "id": 322,
+    "sku": "CAT-YADEA-F2B6F1A97013",
+    "slug": "xe-may-dien-yadea-velax",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 954,
+        "sku": "CAT-YADEA-F2B6F1A97013-E5358D30"
+      },
+      {
+        "id": 955,
+        "sku": "CAT-YADEA-F2B6F1A97013-C92B3E48"
+      },
+      {
+        "id": 956,
+        "sku": "CAT-YADEA-F2B6F1A97013-E8F0FA25"
+      }
+    ]
+  },
+  {
+    "id": 323,
+    "sku": "CAT-YADEA-FA811E4D8289",
+    "slug": "xe-may-dien-yadea-velax-h-plus",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 957,
+        "sku": "CAT-YADEA-FA811E4D8289-E8F0FA25"
+      },
+      {
+        "id": 958,
+        "sku": "CAT-YADEA-FA811E4D8289-C92B3E48"
+      },
+      {
+        "id": 959,
+        "sku": "CAT-YADEA-FA811E4D8289-E5358D30"
+      },
+      {
+        "id": 960,
+        "sku": "CAT-YADEA-FA811E4D8289-C08A9485"
+      }
+    ]
+  },
+  {
+    "id": 324,
+    "sku": "CAT-YADEA-71D5CA6C08C1",
+    "slug": "xe-may-dien-yadea-velax-p",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 961,
+        "sku": "CAT-YADEA-71D5CA6C08C1-A1DCF810"
+      },
+      {
+        "id": 962,
+        "sku": "CAT-YADEA-71D5CA6C08C1-B7E4064C"
+      },
+      {
+        "id": 963,
+        "sku": "CAT-YADEA-71D5CA6C08C1-0AF9AFB7"
+      },
+      {
+        "id": 964,
+        "sku": "CAT-YADEA-71D5CA6C08C1-215E0230"
+      }
+    ]
+  },
+  {
+    "id": 325,
+    "sku": "CAT-YADEA-3B6E3CC283CD",
+    "slug": "xe-may-dien-yadea-velax-u",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 965,
+        "sku": "CAT-YADEA-3B6E3CC283CD-E8F0FA25"
+      },
+      {
+        "id": 966,
+        "sku": "CAT-YADEA-3B6E3CC283CD-C08A9485"
+      },
+      {
+        "id": 967,
+        "sku": "CAT-YADEA-3B6E3CC283CD-E5358D30"
+      },
+      {
+        "id": 968,
+        "sku": "CAT-YADEA-3B6E3CC283CD-C92B3E48"
+      }
+    ]
+  },
+  {
+    "id": 326,
+    "sku": "CAT-YADEA-29A1A47BD10A",
+    "slug": "xe-may-dien-yadea-vigor-h",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 969,
+        "sku": "CAT-YADEA-29A1A47BD10A-2D3A351A"
+      },
+      {
+        "id": 970,
+        "sku": "CAT-YADEA-29A1A47BD10A-ACB60AAD"
+      },
+      {
+        "id": 971,
+        "sku": "CAT-YADEA-29A1A47BD10A-7254D2F7"
+      },
+      {
+        "id": 972,
+        "sku": "CAT-YADEA-29A1A47BD10A-098E465A"
+      }
+    ]
+  },
+  {
+    "id": 327,
+    "sku": "CAT-YADEA-CD482339E8DE",
+    "slug": "xe-may-dien-yadea-vigor-nang-cap",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 973,
+        "sku": "CAT-YADEA-CD482339E8DE-5441879B"
+      },
+      {
+        "id": 974,
+        "sku": "CAT-YADEA-CD482339E8DE-ACB60AAD"
+      },
+      {
+        "id": 975,
+        "sku": "CAT-YADEA-CD482339E8DE-63D747A6"
+      },
+      {
+        "id": 976,
+        "sku": "CAT-YADEA-CD482339E8DE-245CD526"
+      }
+    ]
+  },
+  {
+    "id": 328,
+    "sku": "CAT-YADEA-AAFDEB80DEFC",
+    "slug": "xe-may-dien-yadea-voltguard-p-l",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 977,
+        "sku": "CAT-YADEA-AAFDEB80DEFC-215E0230"
+      },
+      {
+        "id": 978,
+        "sku": "CAT-YADEA-AAFDEB80DEFC-27B9E3AB"
+      },
+      {
+        "id": 979,
+        "sku": "CAT-YADEA-AAFDEB80DEFC-B7E4064C"
+      },
+      {
+        "id": 980,
+        "sku": "CAT-YADEA-AAFDEB80DEFC-5D4073EA"
+      }
+    ]
+  },
+  {
+    "id": 329,
+    "sku": "CAT-YADEA-EF73FF1F990E",
+    "slug": "xe-may-dien-yadea-voltguard-u50",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 981,
+        "sku": "CAT-YADEA-EF73FF1F990E-5D4073EA"
+      },
+      {
+        "id": 982,
+        "sku": "CAT-YADEA-EF73FF1F990E-215E0230"
+      },
+      {
+        "id": 983,
+        "sku": "CAT-YADEA-EF73FF1F990E-27B9E3AB"
+      },
+      {
+        "id": 984,
+        "sku": "CAT-YADEA-EF73FF1F990E-ACB60AAD"
+      }
+    ]
+  },
+  {
+    "id": 330,
+    "sku": "CAT-YADEA-9E4EB38F2F9D",
+    "slug": "xe-may-dien-yadea-voltguard-u80",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 985,
+        "sku": "CAT-YADEA-9E4EB38F2F9D-5D4073EA"
+      },
+      {
+        "id": 986,
+        "sku": "CAT-YADEA-9E4EB38F2F9D-ACB60AAD"
+      },
+      {
+        "id": 987,
+        "sku": "CAT-YADEA-9E4EB38F2F9D-215E0230"
+      },
+      {
+        "id": 988,
+        "sku": "CAT-YADEA-9E4EB38F2F9D-27B9E3AB"
+      }
+    ]
+  },
+  {
+    "id": 331,
+    "sku": "CAT-YADEA-62BC9867D1F0",
+    "slug": "xe-may-dien-yadea-vora",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 989,
+        "sku": "CAT-YADEA-62BC9867D1F0-E8F0FA25"
+      },
+      {
+        "id": 990,
+        "sku": "CAT-YADEA-62BC9867D1F0-E5358D30"
+      },
+      {
+        "id": 991,
+        "sku": "CAT-YADEA-62BC9867D1F0-C92B3E48"
+      }
+    ]
+  },
+  {
+    "id": 332,
+    "sku": "CAT-YADEA-306DBE457900",
+    "slug": "xe-may-dien-yadea-x-zone",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 992,
+        "sku": "CAT-YADEA-306DBE457900-5D4073EA"
+      },
+      {
+        "id": 993,
+        "sku": "CAT-YADEA-306DBE457900-215E0230"
+      },
+      {
+        "id": 994,
+        "sku": "CAT-YADEA-306DBE457900-ACB60AAD"
+      }
+    ]
+  },
+  {
+    "id": 333,
+    "sku": "CAT-YADEA-90316182B827",
+    "slug": "xe-may-dien-yadea-xbull-h",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 995,
+        "sku": "CAT-YADEA-90316182B827-5D4073EA"
+      },
+      {
+        "id": 996,
+        "sku": "CAT-YADEA-90316182B827-ACB60AAD"
+      },
+      {
+        "id": 997,
+        "sku": "CAT-YADEA-90316182B827-6C533606"
+      },
+      {
+        "id": 998,
+        "sku": "CAT-YADEA-90316182B827-43F7F658"
+      }
+    ]
+  },
+  {
+    "id": 334,
+    "sku": "CAT-YADEA-A3D2DF409D7A",
+    "slug": "xe-may-dien-yadea-icandy",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 999,
+        "sku": "CAT-YADEA-A3D2DF409D7A-DB29F0EF"
+      },
+      {
+        "id": 1000,
+        "sku": "CAT-YADEA-A3D2DF409D7A-B7E4064C"
+      },
+      {
+        "id": 1001,
+        "sku": "CAT-YADEA-A3D2DF409D7A-992E7CC0"
+      },
+      {
+        "id": 1002,
+        "sku": "CAT-YADEA-A3D2DF409D7A-A724E69A"
+      },
+      {
+        "id": 1003,
+        "sku": "CAT-YADEA-A3D2DF409D7A-82242B12"
+      },
+      {
+        "id": 1004,
+        "sku": "CAT-YADEA-A3D2DF409D7A-F8ACA60D"
+      },
+      {
+        "id": 1005,
+        "sku": "CAT-YADEA-A3D2DF409D7A-7254D2F7"
+      },
+      {
+        "id": 1006,
+        "sku": "CAT-YADEA-A3D2DF409D7A-CA46ECA3"
+      }
+    ]
+  },
+  {
+    "id": 335,
+    "sku": "CAT-YADEA-00B7EB313623",
+    "slug": "xe-may-dien-yadea-icute-h",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1007,
+        "sku": "CAT-YADEA-00B7EB313623-E3E0661C"
+      },
+      {
+        "id": 1008,
+        "sku": "CAT-YADEA-00B7EB313623-CA46ECA3"
+      },
+      {
+        "id": 1009,
+        "sku": "CAT-YADEA-00B7EB313623-598B2BF7"
+      },
+      {
+        "id": 1010,
+        "sku": "CAT-YADEA-00B7EB313623-95BB45BE"
+      }
+    ]
+  },
+  {
+    "id": 336,
+    "sku": "CAT-YADEA-6EF7C16F2DC7",
+    "slug": "xe-may-dien-yadea-orla-h",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1011,
+        "sku": "CAT-YADEA-6EF7C16F2DC7-EA52B44B"
+      },
+      {
+        "id": 1012,
+        "sku": "CAT-YADEA-6EF7C16F2DC7-8A8A1A9F"
+      },
+      {
+        "id": 1013,
+        "sku": "CAT-YADEA-6EF7C16F2DC7-DB29F0EF"
+      },
+      {
+        "id": 1014,
+        "sku": "CAT-YADEA-6EF7C16F2DC7-1541A239"
+      },
+      {
+        "id": 1015,
+        "sku": "CAT-YADEA-6EF7C16F2DC7-7254D2F7"
+      }
+    ]
+  },
+  {
+    "id": 337,
+    "sku": "CAT-YADEA-E520A312D42D",
+    "slug": "xe-dap-tro-luc-dien-yadea-flit",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1016,
+        "sku": "CAT-YADEA-E520A312D42D-6C8C0DBB"
+      },
+      {
+        "id": 1017,
+        "sku": "CAT-YADEA-E520A312D42D-35575A80"
+      }
+    ]
+  },
+  {
+    "id": 338,
+    "sku": "CAT-YADEA-858DA9C0B00E",
+    "slug": "xe-dap-tro-luc-dien-yadea-vito",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1018,
+        "sku": "CAT-YADEA-858DA9C0B00E-C5EA4465"
+      },
+      {
+        "id": 1019,
+        "sku": "CAT-YADEA-858DA9C0B00E-F2817893"
+      }
+    ]
+  },
+  {
+    "id": 339,
+    "sku": "CAT-YADEA-C40E00BC6789",
+    "slug": "yadea-ocean",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1020,
+        "sku": "CAT-YADEA-C40E00BC6789-8B117B8B"
+      },
+      {
+        "id": 1021,
+        "sku": "CAT-YADEA-C40E00BC6789-9C2364BA"
+      },
+      {
+        "id": 1022,
+        "sku": "CAT-YADEA-C40E00BC6789-2080150A"
+      },
+      {
+        "id": 1023,
+        "sku": "CAT-YADEA-C40E00BC6789-C0D19E44"
+      }
+    ]
+  },
+  {
+    "id": 340,
+    "sku": "CAT-YADEA-824BF6719A97",
+    "slug": "yadea-ossy",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1024,
+        "sku": "CAT-YADEA-824BF6719A97-E5358D30"
+      },
+      {
+        "id": 1025,
+        "sku": "CAT-YADEA-824BF6719A97-9B74E90D"
+      },
+      {
+        "id": 1026,
+        "sku": "CAT-YADEA-824BF6719A97-5474DB26"
+      },
+      {
+        "id": 1027,
+        "sku": "CAT-YADEA-824BF6719A97-C92B3E48"
+      }
+    ]
+  },
+  {
+    "id": 341,
+    "sku": "CAT-YADEA-8AE70A2DB4D7",
+    "slug": "yadea-vekoo",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1028,
+        "sku": "CAT-YADEA-8AE70A2DB4D7-7FB95E6E"
+      },
+      {
+        "id": 1029,
+        "sku": "CAT-YADEA-8AE70A2DB4D7-ABC113C5"
+      },
+      {
+        "id": 1030,
+        "sku": "CAT-YADEA-8AE70A2DB4D7-96123090"
+      },
+      {
+        "id": 1031,
+        "sku": "CAT-YADEA-8AE70A2DB4D7-9C87DF8D"
+      },
+      {
+        "id": 1032,
+        "sku": "CAT-YADEA-8AE70A2DB4D7-2AC09D85"
+      },
+      {
+        "id": 1033,
+        "sku": "CAT-YADEA-8AE70A2DB4D7-FDE197D8"
+      },
+      {
+        "id": 1034,
+        "sku": "CAT-YADEA-8AE70A2DB4D7-7A394D25"
+      }
+    ]
+  },
+  {
+    "id": 342,
+    "sku": "CAT-YADEA-B6CE4A95AD9E",
+    "slug": "yadea-x-sky",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1035,
+        "sku": "CAT-YADEA-B6CE4A95AD9E-215E0230"
+      },
+      {
+        "id": 1036,
+        "sku": "CAT-YADEA-B6CE4A95AD9E-085B25D9"
+      },
+      {
+        "id": 1037,
+        "sku": "CAT-YADEA-B6CE4A95AD9E-ACB60AAD"
+      },
+      {
+        "id": 1038,
+        "sku": "CAT-YADEA-B6CE4A95AD9E-296F2DFF"
+      },
+      {
+        "id": 1039,
+        "sku": "CAT-YADEA-B6CE4A95AD9E-701595C9"
+      }
+    ]
+  },
+  {
+    "id": 343,
+    "sku": "CAT-YADEA-8B45B41FC988",
+    "slug": "yadea-x-sky-h",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1040,
+        "sku": "CAT-YADEA-8B45B41FC988-992E7CC0"
+      },
+      {
+        "id": 1041,
+        "sku": "CAT-YADEA-8B45B41FC988-25C14412"
+      },
+      {
+        "id": 1042,
+        "sku": "CAT-YADEA-8B45B41FC988-215E0230"
+      },
+      {
+        "id": 1043,
+        "sku": "CAT-YADEA-8B45B41FC988-B7E4064C"
+      }
+    ]
+  },
+  {
+    "id": 344,
+    "sku": "CAT-YADEA-9B0EAB520B25",
+    "slug": "yadea-x-sky-lite",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1044,
+        "sku": "CAT-YADEA-9B0EAB520B25-992E7CC0"
+      },
+      {
+        "id": 1045,
+        "sku": "CAT-YADEA-9B0EAB520B25-25C14412"
+      },
+      {
+        "id": 1046,
+        "sku": "CAT-YADEA-9B0EAB520B25-B7E4064C"
+      }
+    ]
+  },
+  {
+    "id": 345,
+    "sku": "CAT-YADEA-D2B9439070EA",
+    "slug": "yadea-xbull",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1047,
+        "sku": "CAT-YADEA-D2B9439070EA-D990BB8E"
+      },
+      {
+        "id": 1048,
+        "sku": "CAT-YADEA-D2B9439070EA-1A3DED21"
+      },
+      {
+        "id": 1049,
+        "sku": "CAT-YADEA-D2B9439070EA-950AF471"
+      },
+      {
+        "id": 1050,
+        "sku": "CAT-YADEA-D2B9439070EA-8A8A1A9F"
+      }
+    ]
+  },
+  {
+    "id": 346,
+    "sku": "CAT-YADEA-2F68731D7352",
+    "slug": "yadea-i8",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1051,
+        "sku": "CAT-YADEA-2F68731D7352-8B117B8B"
+      },
+      {
+        "id": 1052,
+        "sku": "CAT-YADEA-2F68731D7352-0FBC8CA9"
+      },
+      {
+        "id": 1053,
+        "sku": "CAT-YADEA-2F68731D7352-47D21FB4"
+      },
+      {
+        "id": 1054,
+        "sku": "CAT-YADEA-2F68731D7352-35784D0F"
+      },
+      {
+        "id": 1055,
+        "sku": "CAT-YADEA-2F68731D7352-40342F54"
+      }
+    ]
+  },
+  {
+    "id": 347,
+    "sku": "CAT-YADEA-766F3748D4A7",
+    "slug": "yadea-i8-h",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1056,
+        "sku": "CAT-YADEA-766F3748D4A7-CA46ECA3"
+      },
+      {
+        "id": 1057,
+        "sku": "CAT-YADEA-766F3748D4A7-5D4073EA"
+      },
+      {
+        "id": 1058,
+        "sku": "CAT-YADEA-766F3748D4A7-DB29F0EF"
+      },
+      {
+        "id": 1059,
+        "sku": "CAT-YADEA-766F3748D4A7-7254D2F7"
+      }
+    ]
+  },
+  {
+    "id": 348,
+    "sku": "CAT-YADEA-DDA789F22FEF",
+    "slug": "yadea-i8-vintage",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1060,
+        "sku": "CAT-YADEA-DDA789F22FEF-7FB95E6E"
+      }
+    ]
+  },
+  {
+    "id": 349,
+    "sku": "CAT-YADEA-ECD433D6ADFD",
+    "slug": "yadea-icandy-lite",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1061,
+        "sku": "CAT-YADEA-ECD433D6ADFD-82242B12"
+      },
+      {
+        "id": 1062,
+        "sku": "CAT-YADEA-ECD433D6ADFD-DB29F0EF"
+      },
+      {
+        "id": 1063,
+        "sku": "CAT-YADEA-ECD433D6ADFD-B7E4064C"
+      },
+      {
+        "id": 1064,
+        "sku": "CAT-YADEA-ECD433D6ADFD-992E7CC0"
+      },
+      {
+        "id": 1065,
+        "sku": "CAT-YADEA-ECD433D6ADFD-F8ACA60D"
+      },
+      {
+        "id": 1066,
+        "sku": "CAT-YADEA-ECD433D6ADFD-7254D2F7"
+      },
+      {
+        "id": 1067,
+        "sku": "CAT-YADEA-ECD433D6ADFD-CA46ECA3"
+      }
+    ]
+  },
+  {
+    "id": 350,
+    "sku": "CAT-YADEA-16B7C7859E9A",
+    "slug": "yadea-icute",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1068,
+        "sku": "CAT-YADEA-16B7C7859E9A-08DFB5D9"
+      },
+      {
+        "id": 1069,
+        "sku": "CAT-YADEA-16B7C7859E9A-68BB32B3"
+      },
+      {
+        "id": 1070,
+        "sku": "CAT-YADEA-16B7C7859E9A-C0D19E44"
+      },
+      {
+        "id": 1071,
+        "sku": "CAT-YADEA-16B7C7859E9A-47D21FB4"
+      }
+    ]
+  },
+  {
+    "id": 351,
+    "sku": "CAT-YADEA-F131A646E299",
+    "slug": "yadea-ifun",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1072,
+        "sku": "CAT-YADEA-F131A646E299-C54BB7B7"
+      },
+      {
+        "id": 1073,
+        "sku": "CAT-YADEA-F131A646E299-0E70A010"
+      }
+    ]
+  },
+  {
+    "id": 352,
+    "sku": "CAT-MLM-134",
+    "slug": "yamaha-aerox-155",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1074,
+        "sku": "CAT-MLM-134-V693"
+      },
+      {
+        "id": 1075,
+        "sku": "CAT-MLM-134-V694"
+      },
+      {
+        "id": 1076,
+        "sku": "CAT-MLM-134-V695"
+      }
+    ]
+  },
+  {
+    "id": 353,
+    "sku": "CAT-MLM-1391",
+    "slug": "yamaha-fazzio",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1077,
+        "sku": "CAT-MLM-1391-V10459"
+      },
+      {
+        "id": 1078,
+        "sku": "CAT-MLM-1391-V10461"
+      },
+      {
+        "id": 1079,
+        "sku": "CAT-MLM-1391-V10460"
+      },
+      {
+        "id": 1080,
+        "sku": "CAT-MLM-1391-V10458"
+      },
+      {
+        "id": 1081,
+        "sku": "CAT-MLM-1391-V6473"
+      },
+      {
+        "id": 1082,
+        "sku": "CAT-MLM-1391-V6471"
+      },
+      {
+        "id": 1083,
+        "sku": "CAT-MLM-1391-V6472"
+      },
+      {
+        "id": 1084,
+        "sku": "CAT-MLM-1391-V1914"
+      },
+      {
+        "id": 1085,
+        "sku": "CAT-MLM-1391-V1916"
+      }
+    ]
+  },
+  {
+    "id": 354,
+    "sku": "CAT-MLM-226",
+    "slug": "yamaha-fino-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1086,
+        "sku": "CAT-MLM-226-V4431"
+      },
+      {
+        "id": 1087,
+        "sku": "CAT-MLM-226-V4432"
+      },
+      {
+        "id": 1088,
+        "sku": "CAT-MLM-226-V4433"
+      },
+      {
+        "id": 1089,
+        "sku": "CAT-MLM-226-V4434"
+      },
+      {
+        "id": 1090,
+        "sku": "CAT-MLM-226-V4435"
+      },
+      {
+        "id": 1091,
+        "sku": "CAT-MLM-226-V4436"
+      },
+      {
+        "id": 1092,
+        "sku": "CAT-MLM-226-V4437"
+      }
+    ]
+  },
+  {
+    "id": 355,
+    "sku": "CAT-MLM-285",
+    "slug": "yamaha-jupiter-fi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1093,
+        "sku": "CAT-MLM-285-V2735"
+      },
+      {
+        "id": 1094,
+        "sku": "CAT-MLM-285-V2736"
+      },
+      {
+        "id": 1095,
+        "sku": "CAT-MLM-285-V2737"
+      },
+      {
+        "id": 1096,
+        "sku": "CAT-MLM-285-V2738"
+      }
+    ]
+  },
+  {
+    "id": 356,
+    "sku": "CAT-MLM-1430",
+    "slug": "yamaha-mio-m3",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1097,
+        "sku": "CAT-MLM-1430-V1828"
+      },
+      {
+        "id": 1098,
+        "sku": "CAT-MLM-1430-V1829"
+      },
+      {
+        "id": 1099,
+        "sku": "CAT-MLM-1430-V1830"
+      },
+      {
+        "id": 1100,
+        "sku": "CAT-MLM-1430-V1831"
+      }
+    ]
+  },
+  {
+    "id": 357,
+    "sku": "CAT-MLM-310",
+    "slug": "yamaha-mx-king",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1101,
+        "sku": "CAT-MLM-310-V429"
+      },
+      {
+        "id": 1102,
+        "sku": "CAT-MLM-310-V311"
+      },
+      {
+        "id": 1103,
+        "sku": "CAT-MLM-310-V312"
+      },
+      {
+        "id": 1104,
+        "sku": "CAT-MLM-310-V313"
+      },
+      {
+        "id": 1105,
+        "sku": "CAT-MLM-310-V314"
+      },
+      {
+        "id": 1106,
+        "sku": "CAT-MLM-310-V430"
+      }
+    ]
+  },
+  {
+    "id": 358,
+    "sku": "CAT-MLM-400",
+    "slug": "yamaha-r15v4",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1107,
+        "sku": "CAT-MLM-400-V8828"
+      },
+      {
+        "id": 1108,
+        "sku": "CAT-MLM-400-V8829"
+      },
+      {
+        "id": 1109,
+        "sku": "CAT-MLM-400-V699"
+      },
+      {
+        "id": 1110,
+        "sku": "CAT-MLM-400-V700"
+      },
+      {
+        "id": 1111,
+        "sku": "CAT-MLM-400-V3175"
+      }
+    ]
+  },
+  {
+    "id": 359,
+    "sku": "CAT-MLM-355",
+    "slug": "yamaha-x-ride-125",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1112,
+        "sku": "CAT-MLM-355-V4428"
+      }
+    ]
+  },
+  {
+    "id": 360,
+    "sku": "CAT-MLM-365",
+    "slug": "yamaha-xsr-155",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1113,
+        "sku": "CAT-MLM-365-V10975"
+      },
+      {
+        "id": 1114,
+        "sku": "CAT-MLM-365-V10977"
+      },
+      {
+        "id": 1115,
+        "sku": "CAT-MLM-365-V10976"
+      },
+      {
+        "id": 1116,
+        "sku": "CAT-MLM-365-V7341"
+      },
+      {
+        "id": 1117,
+        "sku": "CAT-MLM-365-V7225"
+      },
+      {
+        "id": 1118,
+        "sku": "CAT-MLM-365-V7340"
+      },
+      {
+        "id": 1119,
+        "sku": "CAT-MLM-365-V461"
+      },
+      {
+        "id": 1120,
+        "sku": "CAT-MLM-365-V8105"
+      },
+      {
+        "id": 1121,
+        "sku": "CAT-MLM-365-V462"
+      }
+    ]
+  },
+  {
+    "id": 361,
+    "sku": "CAT-YAMAHA-86BE01C6CB",
+    "slug": "yamaha-exciter-150-phien-ban-gioi-han",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1122,
+        "sku": "CAT-YAMAHA-86BE01C6CB-C1"
+      },
+      {
+        "id": 1123,
+        "sku": "CAT-YAMAHA-86BE01C6CB-C2"
+      },
+      {
+        "id": 1124,
+        "sku": "CAT-YAMAHA-86BE01C6CB-C3"
+      },
+      {
+        "id": 1125,
+        "sku": "CAT-YAMAHA-86BE01C6CB-C4"
+      }
+    ]
+  },
+  {
+    "id": 362,
+    "sku": "CAT-YAMAHA-A7EE2C16FE",
+    "slug": "yamaha-exciter-155-vva-phien-ban-cao-cap",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1126,
+        "sku": "CAT-YAMAHA-A7EE2C16FE-C1"
+      },
+      {
+        "id": 1127,
+        "sku": "CAT-YAMAHA-A7EE2C16FE-C2"
+      },
+      {
+        "id": 1128,
+        "sku": "CAT-YAMAHA-A7EE2C16FE-C3"
+      },
+      {
+        "id": 1129,
+        "sku": "CAT-YAMAHA-A7EE2C16FE-C4"
+      }
+    ]
+  },
+  {
+    "id": 363,
+    "sku": "CAT-YAMAHA-5860B49A22",
+    "slug": "yamaha-exciter-155-vva-phien-ban-tieu-chuan",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1130,
+        "sku": "CAT-YAMAHA-5860B49A22-C1"
+      },
+      {
+        "id": 1131,
+        "sku": "CAT-YAMAHA-5860B49A22-C2"
+      },
+      {
+        "id": 1132,
+        "sku": "CAT-YAMAHA-5860B49A22-C3"
+      },
+      {
+        "id": 1133,
+        "sku": "CAT-YAMAHA-5860B49A22-C4"
+      }
+    ]
+  },
+  {
+    "id": 364,
+    "sku": "CAT-YAMAHA-C6FFD4AB17",
+    "slug": "yamaha-exciter-155-vva-tcs-phien-ban-gioi-han",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1134,
+        "sku": "CAT-YAMAHA-C6FFD4AB17-C1"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "sku": "CAT-YAMAHA-0D2B285462",
+    "slug": "yamaha-exciter-155-vva-tcs-phien-ban-monster",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 77,
+        "sku": "CAT-YAMAHA-0D2B285462-C1"
+      }
+    ]
+  },
+  {
+    "id": 365,
+    "sku": "CAT-YAMAHA-1F27EE3047",
+    "slug": "yamaha-exciter-155-vva-tcs-phien-ban-sp",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1135,
+        "sku": "CAT-YAMAHA-1F27EE3047-C1"
+      },
+      {
+        "id": 1136,
+        "sku": "CAT-YAMAHA-1F27EE3047-C2"
+      },
+      {
+        "id": 1137,
+        "sku": "CAT-YAMAHA-1F27EE3047-C3"
+      },
+      {
+        "id": 1138,
+        "sku": "CAT-YAMAHA-1F27EE3047-C4"
+      }
+    ]
+  },
+  {
+    "id": 366,
+    "sku": "CAT-YAMAHA-E59721EE55",
+    "slug": "yamaha-exciter-155-vva-phien-ban-cao-cap-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1139,
+        "sku": "CAT-YAMAHA-E59721EE55-C1"
+      },
+      {
+        "id": 1140,
+        "sku": "CAT-YAMAHA-E59721EE55-C2"
+      },
+      {
+        "id": 1141,
+        "sku": "CAT-YAMAHA-E59721EE55-C3"
+      }
+    ]
+  },
+  {
+    "id": 367,
+    "sku": "CAT-YAMAHA-E41460B3B8",
+    "slug": "yamaha-exciter-155-vva-phien-ban-gioi-han-abs-gp-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1142,
+        "sku": "CAT-YAMAHA-E41460B3B8-C1"
+      }
+    ]
+  },
+  {
+    "id": 368,
+    "sku": "CAT-YAMAHA-257D419A12",
+    "slug": "yamaha-exciter-155-vva-phien-ban-gioi-han-abs-monster-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1143,
+        "sku": "CAT-YAMAHA-257D419A12-C1"
+      }
+    ]
+  },
+  {
+    "id": 369,
+    "sku": "CAT-YAMAHA-92E891412D",
+    "slug": "yamaha-exciter-155-vva-phien-ban-gioi-han-abs-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1144,
+        "sku": "CAT-YAMAHA-92E891412D-C1"
+      },
+      {
+        "id": 1145,
+        "sku": "CAT-YAMAHA-92E891412D-C2"
+      },
+      {
+        "id": 1146,
+        "sku": "CAT-YAMAHA-92E891412D-C3"
+      },
+      {
+        "id": 1147,
+        "sku": "CAT-YAMAHA-92E891412D-C4"
+      }
+    ]
+  },
+  {
+    "id": 370,
+    "sku": "CAT-YAMAHA-0CF4340E8C",
+    "slug": "yamaha-exciter-155-vva-phien-ban-tieu-chuan-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1148,
+        "sku": "CAT-YAMAHA-0CF4340E8C-C1"
+      },
+      {
+        "id": 1149,
+        "sku": "CAT-YAMAHA-0CF4340E8C-C2"
+      },
+      {
+        "id": 1150,
+        "sku": "CAT-YAMAHA-0CF4340E8C-C3"
+      }
+    ]
+  },
+  {
+    "id": 371,
+    "sku": "CAT-YAMAHA-3BBF8B2ECC",
+    "slug": "yamaha-freego-s-abs-phien-ban-dac-biet",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1151,
+        "sku": "CAT-YAMAHA-3BBF8B2ECC-C1"
+      },
+      {
+        "id": 1152,
+        "sku": "CAT-YAMAHA-3BBF8B2ECC-C2"
+      },
+      {
+        "id": 1153,
+        "sku": "CAT-YAMAHA-3BBF8B2ECC-C3"
+      },
+      {
+        "id": 1154,
+        "sku": "CAT-YAMAHA-3BBF8B2ECC-C4"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "sku": "CAT-YAMAHA-5E7931F194",
+    "slug": "yamaha-freego-s-abs-phien-ban-dac-biet-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 78,
+        "sku": "CAT-YAMAHA-5E7931F194-C1"
+      },
+      {
+        "id": 79,
+        "sku": "CAT-YAMAHA-5E7931F194-C2"
+      },
+      {
+        "id": 80,
+        "sku": "CAT-YAMAHA-5E7931F194-C3"
+      },
+      {
+        "id": 1155,
+        "sku": "CAT-YAMAHA-5E7931F194-C4"
+      }
+    ]
+  },
+  {
+    "id": 372,
+    "sku": "CAT-YAMAHA-FAD35A8E42",
+    "slug": "yamaha-freego-phien-ban-tieu-chuan",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1156,
+        "sku": "CAT-YAMAHA-FAD35A8E42-C1"
+      },
+      {
+        "id": 1157,
+        "sku": "CAT-YAMAHA-FAD35A8E42-C2"
+      },
+      {
+        "id": 1158,
+        "sku": "CAT-YAMAHA-FAD35A8E42-C3"
+      }
+    ]
+  },
+  {
+    "id": 373,
+    "sku": "CAT-YAMAHA-6E0648BCFC",
+    "slug": "yamaha-freego-phien-ban-tieu-chuan-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1159,
+        "sku": "CAT-YAMAHA-6E0648BCFC-C1"
+      },
+      {
+        "id": 1160,
+        "sku": "CAT-YAMAHA-6E0648BCFC-C2"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "sku": "CAT-YAMAHA-CEB88B4F34",
+    "slug": "yamaha-gear-125-hybrid-phien-ban-cao-cap",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 81,
+        "sku": "CAT-YAMAHA-CEB88B4F34-C1"
+      },
+      {
+        "id": 82,
+        "sku": "CAT-YAMAHA-CEB88B4F34-C2"
+      },
+      {
+        "id": 83,
+        "sku": "CAT-YAMAHA-CEB88B4F34-C3"
+      }
+    ]
+  },
+  {
+    "id": 374,
+    "sku": "CAT-YAMAHA-336F1550A0",
+    "slug": "yamaha-gear-125-hybrid-phien-ban-tieu-chuan",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1161,
+        "sku": "CAT-YAMAHA-336F1550A0-C1"
+      },
+      {
+        "id": 1162,
+        "sku": "CAT-YAMAHA-336F1550A0-C2"
+      },
+      {
+        "id": 1163,
+        "sku": "CAT-YAMAHA-336F1550A0-C3"
+      },
+      {
+        "id": 1164,
+        "sku": "CAT-YAMAHA-336F1550A0-C4"
+      }
+    ]
+  },
+  {
+    "id": 375,
+    "sku": "CAT-YAMAHA-6E55221118",
+    "slug": "yamaha-grande-phien-ban-gioi-han-mau-moi-2024",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1165,
+        "sku": "CAT-YAMAHA-6E55221118-C1"
+      },
+      {
+        "id": 1166,
+        "sku": "CAT-YAMAHA-6E55221118-C2"
+      },
+      {
+        "id": 1167,
+        "sku": "CAT-YAMAHA-6E55221118-C3"
+      },
+      {
+        "id": 1168,
+        "sku": "CAT-YAMAHA-6E55221118-C4"
+      },
+      {
+        "id": 1169,
+        "sku": "CAT-YAMAHA-6E55221118-C5"
+      }
+    ]
+  },
+  {
+    "id": 376,
+    "sku": "CAT-YAMAHA-8B7A637BD3",
+    "slug": "yamaha-grande-phien-ban-gioi-han-mau-moi-nhat-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1170,
+        "sku": "CAT-YAMAHA-8B7A637BD3-C1"
+      },
+      {
+        "id": 1171,
+        "sku": "CAT-YAMAHA-8B7A637BD3-C2"
+      },
+      {
+        "id": 1172,
+        "sku": "CAT-YAMAHA-8B7A637BD3-C3"
+      },
+      {
+        "id": 1173,
+        "sku": "CAT-YAMAHA-8B7A637BD3-C4"
+      },
+      {
+        "id": 1174,
+        "sku": "CAT-YAMAHA-8B7A637BD3-C5"
+      }
+    ]
+  },
+  {
+    "id": 377,
+    "sku": "CAT-YAMAHA-871C0379D9",
+    "slug": "yamaha-grande-phien-ban-tieu-chuan-mau-moi-2024",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1175,
+        "sku": "CAT-YAMAHA-871C0379D9-C1"
+      },
+      {
+        "id": 1176,
+        "sku": "CAT-YAMAHA-871C0379D9-C2"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "sku": "CAT-YAMAHA-B864B20AEE",
+    "slug": "yamaha-grande-phien-ban-tieu-chuan-mau-moi-nhat-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 84,
+        "sku": "CAT-YAMAHA-B864B20AEE-C1"
+      },
+      {
+        "id": 85,
+        "sku": "CAT-YAMAHA-B864B20AEE-C2"
+      }
+    ]
+  },
+  {
+    "id": 378,
+    "sku": "CAT-YAMAHA-9180683042",
+    "slug": "yamaha-grande-phien-ban-dac-biet-mau-moi-2024",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1177,
+        "sku": "CAT-YAMAHA-9180683042-C1"
+      },
+      {
+        "id": 1178,
+        "sku": "CAT-YAMAHA-9180683042-C2"
+      },
+      {
+        "id": 1179,
+        "sku": "CAT-YAMAHA-9180683042-C3"
+      },
+      {
+        "id": 1180,
+        "sku": "CAT-YAMAHA-9180683042-C4"
+      }
+    ]
+  },
+  {
+    "id": 379,
+    "sku": "CAT-YAMAHA-6E192C7F31",
+    "slug": "yamaha-grande-phien-ban-dac-biet-mau-moi-nhat-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1181,
+        "sku": "CAT-YAMAHA-6E192C7F31-C1"
+      },
+      {
+        "id": 1182,
+        "sku": "CAT-YAMAHA-6E192C7F31-C2"
+      },
+      {
+        "id": 1183,
+        "sku": "CAT-YAMAHA-6E192C7F31-C3"
+      },
+      {
+        "id": 1184,
+        "sku": "CAT-YAMAHA-6E192C7F31-C4"
+      }
+    ]
+  },
+  {
+    "id": 380,
+    "sku": "CAT-YAMAHA-9AA611602D",
+    "slug": "yamaha-janus-phien-ban-gioi-han-hoan-toan-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1185,
+        "sku": "CAT-YAMAHA-9AA611602D-C1"
+      },
+      {
+        "id": 1186,
+        "sku": "CAT-YAMAHA-9AA611602D-C2"
+      },
+      {
+        "id": 1187,
+        "sku": "CAT-YAMAHA-9AA611602D-C3"
+      },
+      {
+        "id": 1188,
+        "sku": "CAT-YAMAHA-9AA611602D-C4"
+      }
+    ]
+  },
+  {
+    "id": 381,
+    "sku": "CAT-YAMAHA-000F07E699",
+    "slug": "yamaha-janus-phien-ban-gioi-han-mau-moi-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1189,
+        "sku": "CAT-YAMAHA-000F07E699-C1"
+      },
+      {
+        "id": 1190,
+        "sku": "CAT-YAMAHA-000F07E699-C2"
+      },
+      {
+        "id": 1191,
+        "sku": "CAT-YAMAHA-000F07E699-C3"
+      },
+      {
+        "id": 1192,
+        "sku": "CAT-YAMAHA-000F07E699-C4"
+      },
+      {
+        "id": 1193,
+        "sku": "CAT-YAMAHA-000F07E699-C5"
+      }
+    ]
+  },
+  {
+    "id": 382,
+    "sku": "CAT-YAMAHA-916B4A6D0F",
+    "slug": "yamaha-janus-phien-ban-tieu-chuan-hoan-toan-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1194,
+        "sku": "CAT-YAMAHA-916B4A6D0F-C1"
+      },
+      {
+        "id": 1195,
+        "sku": "CAT-YAMAHA-916B4A6D0F-C2"
+      },
+      {
+        "id": 1196,
+        "sku": "CAT-YAMAHA-916B4A6D0F-C3"
+      }
+    ]
+  },
+  {
+    "id": 383,
+    "sku": "CAT-YAMAHA-4D59C14478",
+    "slug": "yamaha-janus-phien-ban-tieu-chuan-mau-moi-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1197,
+        "sku": "CAT-YAMAHA-4D59C14478-C1"
+      },
+      {
+        "id": 1198,
+        "sku": "CAT-YAMAHA-4D59C14478-C2"
+      },
+      {
+        "id": 1199,
+        "sku": "CAT-YAMAHA-4D59C14478-C3"
+      }
+    ]
+  },
+  {
+    "id": 384,
+    "sku": "CAT-YAMAHA-EF6C9A6C34",
+    "slug": "yamaha-janus-phien-ban-dac-biet-hoan-toan-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1200,
+        "sku": "CAT-YAMAHA-EF6C9A6C34-C1"
+      },
+      {
+        "id": 1201,
+        "sku": "CAT-YAMAHA-EF6C9A6C34-C2"
+      },
+      {
+        "id": 1202,
+        "sku": "CAT-YAMAHA-EF6C9A6C34-C3"
+      },
+      {
+        "id": 1203,
+        "sku": "CAT-YAMAHA-EF6C9A6C34-C4"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "sku": "CAT-YAMAHA-62AA31E6CA",
+    "slug": "yamaha-janus-phien-ban-dac-biet-mau-moi-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 86,
+        "sku": "CAT-YAMAHA-62AA31E6CA-C1"
+      },
+      {
+        "id": 87,
+        "sku": "CAT-YAMAHA-62AA31E6CA-C2"
+      },
+      {
+        "id": 88,
+        "sku": "CAT-YAMAHA-62AA31E6CA-C3"
+      }
+    ]
+  },
+  {
+    "id": 385,
+    "sku": "CAT-YAMAHA-268B30DDBF",
+    "slug": "yamaha-jupiter-finn-phien-ban-cao-cap-mau-moi-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1204,
+        "sku": "CAT-YAMAHA-268B30DDBF-C1"
+      },
+      {
+        "id": 1205,
+        "sku": "CAT-YAMAHA-268B30DDBF-C2"
+      },
+      {
+        "id": 1206,
+        "sku": "CAT-YAMAHA-268B30DDBF-C3"
+      },
+      {
+        "id": 1207,
+        "sku": "CAT-YAMAHA-268B30DDBF-C4"
+      }
+    ]
+  },
+  {
+    "id": 386,
+    "sku": "CAT-YAMAHA-A6760BD272",
+    "slug": "yamaha-jupiter-finn-phien-ban-tieu-chuan-mau-moi-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1208,
+        "sku": "CAT-YAMAHA-A6760BD272-C1"
+      },
+      {
+        "id": 1209,
+        "sku": "CAT-YAMAHA-A6760BD272-C2"
+      },
+      {
+        "id": 1210,
+        "sku": "CAT-YAMAHA-A6760BD272-C3"
+      }
+    ]
+  },
+  {
+    "id": 387,
+    "sku": "CAT-YAMAHA-500A1A62B4",
+    "slug": "yamaha-lexi-155-vva-abs-phien-ban-cao-cap",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1211,
+        "sku": "CAT-YAMAHA-500A1A62B4-C1"
+      },
+      {
+        "id": 1212,
+        "sku": "CAT-YAMAHA-500A1A62B4-C2"
+      },
+      {
+        "id": 1213,
+        "sku": "CAT-YAMAHA-500A1A62B4-C3"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "sku": "CAT-YAMAHA-DF8265C37F",
+    "slug": "yamaha-lexi-155-vva-abs-phien-ban-cao-cap-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 89,
+        "sku": "CAT-YAMAHA-DF8265C37F-C1"
+      },
+      {
+        "id": 90,
+        "sku": "CAT-YAMAHA-DF8265C37F-C2"
+      },
+      {
+        "id": 91,
+        "sku": "CAT-YAMAHA-DF8265C37F-C3"
+      }
+    ]
+  },
+  {
+    "id": 388,
+    "sku": "CAT-YAMAHA-46BC4939EF",
+    "slug": "yamaha-lexi-155-vva-abs-phien-ban-tieu-chuan",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1214,
+        "sku": "CAT-YAMAHA-46BC4939EF-C1"
+      },
+      {
+        "id": 1215,
+        "sku": "CAT-YAMAHA-46BC4939EF-C2"
+      },
+      {
+        "id": 1216,
+        "sku": "CAT-YAMAHA-46BC4939EF-C3"
+      }
+    ]
+  },
+  {
+    "id": 389,
+    "sku": "CAT-YAMAHA-DC50B420A0",
+    "slug": "yamaha-lexi-155-vva-abs-phien-ban-tieu-chuan-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1217,
+        "sku": "CAT-YAMAHA-DC50B420A0-C1"
+      },
+      {
+        "id": 1218,
+        "sku": "CAT-YAMAHA-DC50B420A0-C2"
+      },
+      {
+        "id": 1219,
+        "sku": "CAT-YAMAHA-DC50B420A0-C3"
+      }
+    ]
+  },
+  {
+    "id": 390,
+    "sku": "CAT-YAMAHA-E44F654AD5",
+    "slug": "yamaha-latte-phien-ban-gioi-han-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1220,
+        "sku": "CAT-YAMAHA-E44F654AD5-C1"
+      },
+      {
+        "id": 1221,
+        "sku": "CAT-YAMAHA-E44F654AD5-C2"
+      },
+      {
+        "id": 1222,
+        "sku": "CAT-YAMAHA-E44F654AD5-C3"
+      }
+    ]
+  },
+  {
+    "id": 391,
+    "sku": "CAT-YAMAHA-6D44AAECB6",
+    "slug": "yamaha-latte-phien-ban-gioi-han-mau-moi-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1223,
+        "sku": "CAT-YAMAHA-6D44AAECB6-C1"
+      },
+      {
+        "id": 1224,
+        "sku": "CAT-YAMAHA-6D44AAECB6-C2"
+      },
+      {
+        "id": 1225,
+        "sku": "CAT-YAMAHA-6D44AAECB6-C3"
+      },
+      {
+        "id": 1226,
+        "sku": "CAT-YAMAHA-6D44AAECB6-C4"
+      }
+    ]
+  },
+  {
+    "id": 392,
+    "sku": "CAT-YAMAHA-85F10081DE",
+    "slug": "yamaha-latte-phien-ban-tieu-chuan-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1227,
+        "sku": "CAT-YAMAHA-85F10081DE-C1"
+      },
+      {
+        "id": 1228,
+        "sku": "CAT-YAMAHA-85F10081DE-C2"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "sku": "CAT-YAMAHA-66F06933C2",
+    "slug": "yamaha-latte-phien-ban-tieu-chuan-mau-moi-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 92,
+        "sku": "CAT-YAMAHA-66F06933C2-C1"
+      },
+      {
+        "id": 93,
+        "sku": "CAT-YAMAHA-66F06933C2-C2"
+      }
+    ]
+  },
+  {
+    "id": 393,
+    "sku": "CAT-YAMAHA-61927150F7",
+    "slug": "yamaha-mt-03",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1229,
+        "sku": "CAT-YAMAHA-61927150F7-C1"
+      },
+      {
+        "id": 1230,
+        "sku": "CAT-YAMAHA-61927150F7-C2"
+      },
+      {
+        "id": 1231,
+        "sku": "CAT-YAMAHA-61927150F7-C3"
+      },
+      {
+        "id": 1232,
+        "sku": "CAT-YAMAHA-61927150F7-C4"
+      }
+    ]
+  },
+  {
+    "id": 394,
+    "sku": "CAT-YAMAHA-B17FBFFC0F",
+    "slug": "yamaha-mt-03-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1233,
+        "sku": "CAT-YAMAHA-B17FBFFC0F-C1"
+      },
+      {
+        "id": 1234,
+        "sku": "CAT-YAMAHA-B17FBFFC0F-C2"
+      },
+      {
+        "id": 1235,
+        "sku": "CAT-YAMAHA-B17FBFFC0F-C3"
+      }
+    ]
+  },
+  {
+    "id": 395,
+    "sku": "CAT-YAMAHA-0313A8BF41",
+    "slug": "yamaha-mt-15-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1236,
+        "sku": "CAT-YAMAHA-0313A8BF41-C1"
+      },
+      {
+        "id": 1237,
+        "sku": "CAT-YAMAHA-0313A8BF41-C2"
+      }
+    ]
+  },
+  {
+    "id": 396,
+    "sku": "CAT-YAMAHA-6BCB2165CE",
+    "slug": "yamaha-neo-s",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1238,
+        "sku": "CAT-YAMAHA-6BCB2165CE-C1"
+      },
+      {
+        "id": 1239,
+        "sku": "CAT-YAMAHA-6BCB2165CE-C2"
+      },
+      {
+        "id": 1240,
+        "sku": "CAT-YAMAHA-6BCB2165CE-C3"
+      }
+    ]
+  },
+  {
+    "id": 397,
+    "sku": "CAT-YAMAHA-D07A77D805",
+    "slug": "yamaha-neo-s-2026",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1241,
+        "sku": "CAT-YAMAHA-D07A77D805-C1"
+      },
+      {
+        "id": 1242,
+        "sku": "CAT-YAMAHA-D07A77D805-C2"
+      },
+      {
+        "id": 1243,
+        "sku": "CAT-YAMAHA-D07A77D805-C3"
+      },
+      {
+        "id": 1244,
+        "sku": "CAT-YAMAHA-D07A77D805-C4"
+      },
+      {
+        "id": 1245,
+        "sku": "CAT-YAMAHA-D07A77D805-C5"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "sku": "CAT-YAMAHA-6546DB7916",
+    "slug": "yamaha-nmax-phien-ban-tech-max",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 94,
+        "sku": "CAT-YAMAHA-6546DB7916-C1"
+      },
+      {
+        "id": 95,
+        "sku": "CAT-YAMAHA-6546DB7916-C2"
+      }
+    ]
+  },
+  {
+    "id": 398,
+    "sku": "CAT-YAMAHA-6E2CAC40E0",
+    "slug": "yamaha-nmax-phien-ban-tieu-chuan",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1246,
+        "sku": "CAT-YAMAHA-6E2CAC40E0-C1"
+      },
+      {
+        "id": 1247,
+        "sku": "CAT-YAMAHA-6E2CAC40E0-C2"
+      },
+      {
+        "id": 1248,
+        "sku": "CAT-YAMAHA-6E2CAC40E0-C3"
+      }
+    ]
+  },
+  {
+    "id": 399,
+    "sku": "CAT-YAMAHA-05D9A31457",
+    "slug": "yamaha-nvx-155-vva-abs-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1249,
+        "sku": "CAT-YAMAHA-05D9A31457-C1"
+      },
+      {
+        "id": 1250,
+        "sku": "CAT-YAMAHA-05D9A31457-C2"
+      },
+      {
+        "id": 1251,
+        "sku": "CAT-YAMAHA-05D9A31457-C3"
+      },
+      {
+        "id": 1252,
+        "sku": "CAT-YAMAHA-05D9A31457-C4"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "sku": "CAT-YAMAHA-78CA25873C",
+    "slug": "yamaha-nvx-155-phien-ban-gp-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 96,
+        "sku": "CAT-YAMAHA-78CA25873C-C1"
+      }
+    ]
+  },
+  {
+    "id": 400,
+    "sku": "CAT-YAMAHA-C8F9BEC17F",
+    "slug": "yamaha-nvx-155-phien-ban-the-thao-sp-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1253,
+        "sku": "CAT-YAMAHA-C8F9BEC17F-C1"
+      },
+      {
+        "id": 1254,
+        "sku": "CAT-YAMAHA-C8F9BEC17F-C2"
+      }
+    ]
+  },
+  {
+    "id": 401,
+    "sku": "CAT-YAMAHA-32BD9F294B",
+    "slug": "yamaha-nvx-155-phien-ban-tieu-chuan-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1255,
+        "sku": "CAT-YAMAHA-32BD9F294B-C1"
+      },
+      {
+        "id": 1256,
+        "sku": "CAT-YAMAHA-32BD9F294B-C2"
+      },
+      {
+        "id": 1257,
+        "sku": "CAT-YAMAHA-32BD9F294B-C3"
+      }
+    ]
+  },
+  {
+    "id": 402,
+    "sku": "CAT-YAMAHA-A06BC61074",
+    "slug": "yamaha-pg-1-abs-moi-phien-ban-cao-cap",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1258,
+        "sku": "CAT-YAMAHA-A06BC61074-C1"
+      },
+      {
+        "id": 1259,
+        "sku": "CAT-YAMAHA-A06BC61074-C2"
+      },
+      {
+        "id": 1260,
+        "sku": "CAT-YAMAHA-A06BC61074-C3"
+      }
+    ]
+  },
+  {
+    "id": 403,
+    "sku": "CAT-YAMAHA-B92C8F7465",
+    "slug": "yamaha-pg-1-abs-moi-phien-ban-cao-cap-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1261,
+        "sku": "CAT-YAMAHA-B92C8F7465-C1"
+      },
+      {
+        "id": 1262,
+        "sku": "CAT-YAMAHA-B92C8F7465-C2"
+      },
+      {
+        "id": 1263,
+        "sku": "CAT-YAMAHA-B92C8F7465-C3"
+      }
+    ]
+  },
+  {
+    "id": 404,
+    "sku": "CAT-YAMAHA-20845DBEE6",
+    "slug": "yamaha-pg-1-abs-moi-phien-ban-gioi-han",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1264,
+        "sku": "CAT-YAMAHA-20845DBEE6-C1"
+      }
+    ]
+  },
+  {
+    "id": 405,
+    "sku": "CAT-YAMAHA-229C2414C1",
+    "slug": "yamaha-pg-1-abs-moi-phien-ban-gioi-han-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1265,
+        "sku": "CAT-YAMAHA-229C2414C1-C1"
+      }
+    ]
+  },
+  {
+    "id": 406,
+    "sku": "CAT-YAMAHA-8C898CFEDF",
+    "slug": "yamaha-pg-1-phien-ban-tieu-chuan-moi-2026",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1266,
+        "sku": "CAT-YAMAHA-8C898CFEDF-C1"
+      },
+      {
+        "id": 1267,
+        "sku": "CAT-YAMAHA-8C898CFEDF-C2"
+      },
+      {
+        "id": 1268,
+        "sku": "CAT-YAMAHA-8C898CFEDF-C3"
+      },
+      {
+        "id": 1269,
+        "sku": "CAT-YAMAHA-8C898CFEDF-C4"
+      }
+    ]
+  },
+  {
+    "id": 407,
+    "sku": "CAT-YAMAHA-BC90E71E63",
+    "slug": "yamaha-pg-1-phien-ban-tieu-chuan-vanh-bac",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1270,
+        "sku": "CAT-YAMAHA-BC90E71E63-C1"
+      },
+      {
+        "id": 1271,
+        "sku": "CAT-YAMAHA-BC90E71E63-C2"
+      },
+      {
+        "id": 1272,
+        "sku": "CAT-YAMAHA-BC90E71E63-C3"
+      },
+      {
+        "id": 1273,
+        "sku": "CAT-YAMAHA-BC90E71E63-C4"
+      },
+      {
+        "id": 1274,
+        "sku": "CAT-YAMAHA-BC90E71E63-C5"
+      },
+      {
+        "id": 1275,
+        "sku": "CAT-YAMAHA-BC90E71E63-C6"
+      }
+    ]
+  },
+  {
+    "id": 408,
+    "sku": "CAT-YAMAHA-E217EF5917",
+    "slug": "yamaha-pg-1-phien-ban-tieu-chuan-vanh-den",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1276,
+        "sku": "CAT-YAMAHA-E217EF5917-C1"
+      },
+      {
+        "id": 1277,
+        "sku": "CAT-YAMAHA-E217EF5917-C2"
+      },
+      {
+        "id": 1278,
+        "sku": "CAT-YAMAHA-E217EF5917-C3"
+      },
+      {
+        "id": 1279,
+        "sku": "CAT-YAMAHA-E217EF5917-C4"
+      },
+      {
+        "id": 1280,
+        "sku": "CAT-YAMAHA-E217EF5917-C5"
+      },
+      {
+        "id": 1281,
+        "sku": "CAT-YAMAHA-E217EF5917-C6"
+      }
+    ]
+  },
+  {
+    "id": 409,
+    "sku": "CAT-YAMAHA-13EC416B00",
+    "slug": "yamaha-sirius-fi-phien-ban-phanh-co-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1282,
+        "sku": "CAT-YAMAHA-13EC416B00-C1"
+      },
+      {
+        "id": 1283,
+        "sku": "CAT-YAMAHA-13EC416B00-C2"
+      },
+      {
+        "id": 1284,
+        "sku": "CAT-YAMAHA-13EC416B00-C3"
+      },
+      {
+        "id": 1285,
+        "sku": "CAT-YAMAHA-13EC416B00-C4"
+      }
+    ]
+  },
+  {
+    "id": 410,
+    "sku": "CAT-YAMAHA-E17A5A903B",
+    "slug": "yamaha-sirius-fi-phien-ban-phanh-co-mau-moi-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1286,
+        "sku": "CAT-YAMAHA-E17A5A903B-C1"
+      },
+      {
+        "id": 1287,
+        "sku": "CAT-YAMAHA-E17A5A903B-C2"
+      },
+      {
+        "id": 1288,
+        "sku": "CAT-YAMAHA-E17A5A903B-C3"
+      },
+      {
+        "id": 1289,
+        "sku": "CAT-YAMAHA-E17A5A903B-C4"
+      }
+    ]
+  },
+  {
+    "id": 411,
+    "sku": "CAT-YAMAHA-8193EE3B17",
+    "slug": "yamaha-sirius-fi-phien-ban-phanh-dia-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1290,
+        "sku": "CAT-YAMAHA-8193EE3B17-C1"
+      },
+      {
+        "id": 1291,
+        "sku": "CAT-YAMAHA-8193EE3B17-C2"
+      },
+      {
+        "id": 1292,
+        "sku": "CAT-YAMAHA-8193EE3B17-C3"
+      },
+      {
+        "id": 1293,
+        "sku": "CAT-YAMAHA-8193EE3B17-C4"
+      }
+    ]
+  },
+  {
+    "id": 412,
+    "sku": "CAT-YAMAHA-EC1DA84525",
+    "slug": "yamaha-sirius-fi-phien-ban-phanh-dia-mau-moi-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1294,
+        "sku": "CAT-YAMAHA-EC1DA84525-C1"
+      },
+      {
+        "id": 1295,
+        "sku": "CAT-YAMAHA-EC1DA84525-C2"
+      },
+      {
+        "id": 1296,
+        "sku": "CAT-YAMAHA-EC1DA84525-C3"
+      },
+      {
+        "id": 1297,
+        "sku": "CAT-YAMAHA-EC1DA84525-C4"
+      }
+    ]
+  },
+  {
+    "id": 413,
+    "sku": "CAT-YAMAHA-6793CA3A52",
+    "slug": "yamaha-sirius-fi-phien-ban-vanh-duc-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1298,
+        "sku": "CAT-YAMAHA-6793CA3A52-C1"
+      },
+      {
+        "id": 1299,
+        "sku": "CAT-YAMAHA-6793CA3A52-C2"
+      },
+      {
+        "id": 1300,
+        "sku": "CAT-YAMAHA-6793CA3A52-C3"
+      }
+    ]
+  },
+  {
+    "id": 414,
+    "sku": "CAT-YAMAHA-3A12AB1F38",
+    "slug": "yamaha-sirius-fi-phien-ban-vanh-duc-mau-moi-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1301,
+        "sku": "CAT-YAMAHA-3A12AB1F38-C1"
+      },
+      {
+        "id": 1302,
+        "sku": "CAT-YAMAHA-3A12AB1F38-C2"
+      },
+      {
+        "id": 1303,
+        "sku": "CAT-YAMAHA-3A12AB1F38-C3"
+      }
+    ]
+  },
+  {
+    "id": 415,
+    "sku": "CAT-YAMAHA-D581225FC9",
+    "slug": "yamaha-sirius-rc-phien-ban-vanh-duc-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1304,
+        "sku": "CAT-YAMAHA-D581225FC9-C1"
+      },
+      {
+        "id": 1305,
+        "sku": "CAT-YAMAHA-D581225FC9-C2"
+      },
+      {
+        "id": 1306,
+        "sku": "CAT-YAMAHA-D581225FC9-C3"
+      },
+      {
+        "id": 1307,
+        "sku": "CAT-YAMAHA-D581225FC9-C4"
+      }
+    ]
+  },
+  {
+    "id": 416,
+    "sku": "CAT-YAMAHA-054E318B82",
+    "slug": "yamaha-sirius-rc-phien-ban-vanh-duc-mau-moi-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1308,
+        "sku": "CAT-YAMAHA-054E318B82-C1"
+      },
+      {
+        "id": 1309,
+        "sku": "CAT-YAMAHA-054E318B82-C2"
+      },
+      {
+        "id": 1310,
+        "sku": "CAT-YAMAHA-054E318B82-C3"
+      },
+      {
+        "id": 1311,
+        "sku": "CAT-YAMAHA-054E318B82-C4"
+      }
+    ]
+  },
+  {
+    "id": 417,
+    "sku": "CAT-YAMAHA-8D64B85480",
+    "slug": "yamaha-sirius-phien-ban-phanh-co-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1312,
+        "sku": "CAT-YAMAHA-8D64B85480-C1"
+      },
+      {
+        "id": 1313,
+        "sku": "CAT-YAMAHA-8D64B85480-C2"
+      },
+      {
+        "id": 1314,
+        "sku": "CAT-YAMAHA-8D64B85480-C3"
+      },
+      {
+        "id": 1315,
+        "sku": "CAT-YAMAHA-8D64B85480-C4"
+      }
+    ]
+  },
+  {
+    "id": 418,
+    "sku": "CAT-YAMAHA-E12649CB69",
+    "slug": "yamaha-sirius-phien-ban-phanh-co-mau-moi-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1316,
+        "sku": "CAT-YAMAHA-E12649CB69-C1"
+      },
+      {
+        "id": 1317,
+        "sku": "CAT-YAMAHA-E12649CB69-C2"
+      },
+      {
+        "id": 1318,
+        "sku": "CAT-YAMAHA-E12649CB69-C3"
+      },
+      {
+        "id": 1319,
+        "sku": "CAT-YAMAHA-E12649CB69-C4"
+      }
+    ]
+  },
+  {
+    "id": 419,
+    "sku": "CAT-YAMAHA-17A1B339B1",
+    "slug": "yamaha-sirius-phien-ban-phanh-dia-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1320,
+        "sku": "CAT-YAMAHA-17A1B339B1-C1"
+      },
+      {
+        "id": 1321,
+        "sku": "CAT-YAMAHA-17A1B339B1-C2"
+      },
+      {
+        "id": 1322,
+        "sku": "CAT-YAMAHA-17A1B339B1-C3"
+      },
+      {
+        "id": 1323,
+        "sku": "CAT-YAMAHA-17A1B339B1-C4"
+      }
+    ]
+  },
+  {
+    "id": 420,
+    "sku": "CAT-YAMAHA-3E76C895AE",
+    "slug": "yamaha-sirius-phien-ban-phanh-dia-mau-moi-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1324,
+        "sku": "CAT-YAMAHA-3E76C895AE-C1"
+      },
+      {
+        "id": 1325,
+        "sku": "CAT-YAMAHA-3E76C895AE-C2"
+      },
+      {
+        "id": 1326,
+        "sku": "CAT-YAMAHA-3E76C895AE-C3"
+      },
+      {
+        "id": 1327,
+        "sku": "CAT-YAMAHA-3E76C895AE-C4"
+      }
+    ]
+  },
+  {
+    "id": 421,
+    "sku": "CAT-YAMAHA-C551AF80FE",
+    "slug": "yamaha-wr155r",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1328,
+        "sku": "CAT-YAMAHA-C551AF80FE-C1"
+      },
+      {
+        "id": 1329,
+        "sku": "CAT-YAMAHA-C551AF80FE-C2"
+      }
+    ]
+  },
+  {
+    "id": 422,
+    "sku": "CAT-YAMAHA-6691B1C583",
+    "slug": "yamaha-xmax",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1330,
+        "sku": "CAT-YAMAHA-6691B1C583-C1"
+      },
+      {
+        "id": 1331,
+        "sku": "CAT-YAMAHA-6691B1C583-C2"
+      },
+      {
+        "id": 1332,
+        "sku": "CAT-YAMAHA-6691B1C583-C3"
+      },
+      {
+        "id": 1333,
+        "sku": "CAT-YAMAHA-6691B1C583-C4"
+      },
+      {
+        "id": 1334,
+        "sku": "CAT-YAMAHA-6691B1C583-C5"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "sku": "CAT-YAMAHA-720701C0A3",
+    "slug": "yamaha-xmax-mau-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 97,
+        "sku": "CAT-YAMAHA-720701C0A3-C1"
+      },
+      {
+        "id": 98,
+        "sku": "CAT-YAMAHA-720701C0A3-C2"
+      },
+      {
+        "id": 99,
+        "sku": "CAT-YAMAHA-720701C0A3-C3"
+      },
+      {
+        "id": 1335,
+        "sku": "CAT-YAMAHA-720701C0A3-C4"
+      },
+      {
+        "id": 1336,
+        "sku": "CAT-YAMAHA-720701C0A3-C5"
+      },
+      {
+        "id": 1337,
+        "sku": "CAT-YAMAHA-720701C0A3-C6"
+      }
+    ]
+  },
+  {
+    "id": 423,
+    "sku": "CAT-YAMAHA-22B099EB38",
+    "slug": "yamaha-xs155r-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1338,
+        "sku": "CAT-YAMAHA-22B099EB38-C1"
+      },
+      {
+        "id": 1339,
+        "sku": "CAT-YAMAHA-22B099EB38-C2"
+      },
+      {
+        "id": 1340,
+        "sku": "CAT-YAMAHA-22B099EB38-C3"
+      }
+    ]
+  },
+  {
+    "id": 424,
+    "sku": "CAT-YAMAHA-A2BF5E136F",
+    "slug": "yamaha-yzf-r15-hoan-toan-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1341,
+        "sku": "CAT-YAMAHA-A2BF5E136F-C1"
+      },
+      {
+        "id": 1342,
+        "sku": "CAT-YAMAHA-A2BF5E136F-C2"
+      }
+    ]
+  },
+  {
+    "id": 425,
+    "sku": "CAT-YAMAHA-8C93E0859E",
+    "slug": "yamaha-yzf-r15m-hoan-toan-moi",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1343,
+        "sku": "CAT-YAMAHA-8C93E0859E-C1"
+      }
+    ]
+  },
+  {
+    "id": 426,
+    "sku": "CAT-YAMAHA-7D91492410",
+    "slug": "yamaha-yzf-r3-2024",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1344,
+        "sku": "CAT-YAMAHA-7D91492410-C1"
+      },
+      {
+        "id": 1345,
+        "sku": "CAT-YAMAHA-7D91492410-C2"
+      },
+      {
+        "id": 1346,
+        "sku": "CAT-YAMAHA-7D91492410-C3"
+      }
+    ]
+  },
+  {
+    "id": 427,
+    "sku": "CAT-YAMAHA-FB90CF10F7",
+    "slug": "yamaha-yzf-r3-2025",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1347,
+        "sku": "CAT-YAMAHA-FB90CF10F7-C1"
+      },
+      {
+        "id": 1348,
+        "sku": "CAT-YAMAHA-FB90CF10F7-C2"
+      },
+      {
+        "id": 1349,
+        "sku": "CAT-YAMAHA-FB90CF10F7-C3"
+      }
+    ]
+  },
+  {
+    "id": 428,
+    "sku": "CAT-MLM-360",
+    "slug": "zontes-310x1",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1350,
+        "sku": "CAT-MLM-360-V4425"
+      },
+      {
+        "id": 1351,
+        "sku": "CAT-MLM-360-V4426"
+      },
+      {
+        "id": 1352,
+        "sku": "CAT-MLM-360-V4427"
+      }
+    ]
+  },
+  {
+    "id": 429,
+    "sku": "CAT-MLM-10453",
+    "slug": "zontes-368d",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1353,
+        "sku": "CAT-MLM-10453-V10454"
+      },
+      {
+        "id": 1354,
+        "sku": "CAT-MLM-10453-V10455"
+      },
+      {
+        "id": 1355,
+        "sku": "CAT-MLM-10453-V10456"
+      }
+    ]
+  },
+  {
+    "id": 430,
+    "sku": "CAT-MLM-8155",
+    "slug": "zontes-368e",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1356,
+        "sku": "CAT-MLM-8155-V8156"
+      },
+      {
+        "id": 1357,
+        "sku": "CAT-MLM-8155-V8157"
+      },
+      {
+        "id": 1358,
+        "sku": "CAT-MLM-8155-V8158"
+      },
+      {
+        "id": 1359,
+        "sku": "CAT-MLM-8155-V8159"
+      }
+    ]
+  },
+  {
+    "id": 431,
+    "sku": "CAT-MLM-7399",
+    "slug": "zontes-368g-v2",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1360,
+        "sku": "CAT-MLM-7399-V8875"
+      },
+      {
+        "id": 1361,
+        "sku": "CAT-MLM-7399-V8874"
+      },
+      {
+        "id": 1362,
+        "sku": "CAT-MLM-7399-V8873"
+      },
+      {
+        "id": 1363,
+        "sku": "CAT-MLM-7399-V7400"
+      }
+    ]
+  },
+  {
+    "id": 432,
+    "sku": "CAT-MLM-8148",
+    "slug": "zontes-368k",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1364,
+        "sku": "CAT-MLM-8148-V8149"
+      },
+      {
+        "id": 1365,
+        "sku": "CAT-MLM-8148-V8150"
+      }
+    ]
+  },
+  {
+    "id": 433,
+    "sku": "CAT-MLM-7436",
+    "slug": "zontes-703f",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1366,
+        "sku": "CAT-MLM-7436-V8731"
+      },
+      {
+        "id": 1367,
+        "sku": "CAT-MLM-7436-V7439"
+      }
+    ]
+  },
+  {
+    "id": 434,
+    "sku": "CAT-MLM-10439",
+    "slug": "zontes-703t",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1368,
+        "sku": "CAT-MLM-10439-V10440"
+      },
+      {
+        "id": 1369,
+        "sku": "CAT-MLM-10439-V10441"
+      }
+    ]
+  },
+  {
+    "id": 435,
+    "sku": "CAT-MLM-2642",
+    "slug": "zontes-350d",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1370,
+        "sku": "CAT-MLM-2642-V3989"
+      },
+      {
+        "id": 1371,
+        "sku": "CAT-MLM-2642-V3990"
+      },
+      {
+        "id": 1372,
+        "sku": "CAT-MLM-2642-V3991"
+      }
+    ]
+  },
+  {
+    "id": 436,
+    "sku": "CAT-MLM-2667",
+    "slug": "zontes-350e",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1373,
+        "sku": "CAT-MLM-2667-V3987"
+      }
+    ]
+  },
+  {
+    "id": 437,
+    "sku": "CAT-MLM-2692",
+    "slug": "zontes-350gk",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1374,
+        "sku": "CAT-MLM-2692-V3451"
+      },
+      {
+        "id": 1375,
+        "sku": "CAT-MLM-2692-V3452"
+      },
+      {
+        "id": 1376,
+        "sku": "CAT-MLM-2692-V3453"
+      }
+    ]
+  },
+  {
+    "id": 438,
+    "sku": "CAT-MLM-2693",
+    "slug": "zontes-350m",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1377,
+        "sku": "CAT-MLM-2693-V4088"
+      },
+      {
+        "id": 1378,
+        "sku": "CAT-MLM-2693-V3992"
+      },
+      {
+        "id": 1379,
+        "sku": "CAT-MLM-2693-V3993"
+      }
+    ]
+  },
+  {
+    "id": 439,
+    "sku": "CAT-MLM-2841",
+    "slug": "zontes-350r1",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1380,
+        "sku": "CAT-MLM-2841-V3471"
+      },
+      {
+        "id": 1381,
+        "sku": "CAT-MLM-2841-V3469"
+      },
+      {
+        "id": 1382,
+        "sku": "CAT-MLM-2841-V3470"
+      }
+    ]
+  },
+  {
+    "id": 440,
+    "sku": "CAT-MLM-2694",
+    "slug": "zontes-350s",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1383,
+        "sku": "CAT-MLM-2694-V3461"
+      },
+      {
+        "id": 1384,
+        "sku": "CAT-MLM-2694-V3462"
+      }
+    ]
+  },
+  {
+    "id": 441,
+    "sku": "CAT-MLM-2695",
+    "slug": "zontes-350v1",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1385,
+        "sku": "CAT-MLM-2695-V3463"
+      },
+      {
+        "id": 1386,
+        "sku": "CAT-MLM-2695-V3464"
+      },
+      {
+        "id": 1387,
+        "sku": "CAT-MLM-2695-V3465"
+      }
+    ]
+  },
+  {
+    "id": 442,
+    "sku": "CAT-MLM-2696",
+    "slug": "zontes-350vx",
+    "type": "MOTORBIKE",
+    "variants": [
+      {
+        "id": 1388,
+        "sku": "CAT-MLM-2696-V3466"
+      },
+      {
+        "id": 1389,
+        "sku": "CAT-MLM-2696-V3467"
+      },
+      {
+        "id": 1390,
+        "sku": "CAT-MLM-2696-V3468"
+      }
+    ]
+  }
+]

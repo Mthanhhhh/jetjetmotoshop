@@ -1,0 +1,379 @@
+{
+  "sku": "CAT-MLM-221",
+  "name": "HONDA SCOOPY",
+  "colors": [
+    {
+      "code": "2025-scoopy-hello-kitty",
+      "name": "2025 - Scoopy Hello Kitty",
+      "oldImage": "/catalog/cat-mlm-221/bd7bafcef66231f5b9.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.mpmhondajatim.com/assets/uploads/files/produk_foto/Sub_New%20Honda%20Scoopy%20-%20Variant%20Web%20-%20Prestige%20White.jpg",
+          "localPath": "/catalog/cat-mlm-221/5d2ce80c36afbe5663.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3554,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://motosport.id/new-honda-scoopy-makin-stylish-lewat-warna-baru-harga-rp-20-jutaan/ahm-scoopy-fashion-milky-cream/",
+          "localPath": "/catalog/cat-mlm-221/bec9f27f2e152876b8.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3465,
+          "matchingFeatures": 12
+        },
+        {
+          "imageUrl": "https://asset-3.tstatic.net/jualbeli/img/njajal/2025/8/Cek-Daftar-Harga-Motor-Bekas-Honda-Scoopy-Tahun-2017-2020-per-Agustus-2025-master-365375594.jpg",
+          "localPath": "/catalog/cat-mlm-221/c95c2a6a9299db8e7c.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.315,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "2026-fashion-khoa-co-xanh-mint",
+      "name": "2026 - Fashion (Khóa cơ) - Xanh mint",
+      "oldImage": "/catalog/cat-mlm-221/b4a17e6b05f2310325.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.hondanatatasik.com/images/products/251023090536_176336635913695.jpeg",
+          "localPath": "/catalog/cat-mlm-221/cf92c66107d80b3e76.jpg",
+          "detectedText": "NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.9862,
+          "matchingFeatures": 504
+        },
+        {
+          "imageUrl": "https://radartasik.disway.id/upload/0036ce6e0cc48dae3842e88928896eb6.png",
+          "localPath": "/catalog/cat-mlm-221/1090c440014e1b1745.png",
+          "detectedText": "HONDA SCOOPY NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.9847,
+          "matchingFeatures": 514
+        },
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-8224s-ml0trdv5hgqvd8",
+          "localPath": "/catalog/cat-mlm-221/cd89a81d8f2e10b62e.jpg",
+          "detectedText": "TAHIUN GARANSI RANGKA IShopee Stylish Beige NEW! CICILAN HINGGA 24BULAN",
+          "dealerMarkDetected": false,
+          "score": 0.7334,
+          "matchingFeatures": 155
+        }
+      ]
+    },
+    {
+      "code": "2026-fashion-khoa-co-kem",
+      "name": "2026 - Fashion (Khóa cơ) - Kem",
+      "oldImage": "/catalog/cat-mlm-221/18d1839a563641efa0.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-8224s-ml0trdv5hgqvd8",
+          "localPath": "/catalog/cat-mlm-221/cd89a81d8f2e10b62e.jpg",
+          "detectedText": "TAHIUN GARANSI RANGKA IShopee Stylish Beige NEW! CICILAN HINGGA 24BULAN",
+          "dealerMarkDetected": false,
+          "score": 0.8897,
+          "matchingFeatures": 225
+        },
+        {
+          "imageUrl": "https://www.hondanatatasik.com/images/products/251023090536_176336635913695.jpeg",
+          "localPath": "/catalog/cat-mlm-221/cf92c66107d80b3e76.jpg",
+          "detectedText": "NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.8777,
+          "matchingFeatures": 309
+        },
+        {
+          "imageUrl": "https://radartasik.disway.id/upload/0036ce6e0cc48dae3842e88928896eb6.png",
+          "localPath": "/catalog/cat-mlm-221/1090c440014e1b1745.png",
+          "detectedText": "HONDA SCOOPY NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.8713,
+          "matchingFeatures": 317
+        }
+      ]
+    },
+    {
+      "code": "2026-fashion-khoa-co-do",
+      "name": "2026 - Fashion (Khóa cơ) - Đỏ",
+      "oldImage": "/catalog/cat-mlm-221/e35fe26ebf1258068f.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://radartasik.disway.id/upload/0036ce6e0cc48dae3842e88928896eb6.png",
+          "localPath": "/catalog/cat-mlm-221/1090c440014e1b1745.png",
+          "detectedText": "HONDA SCOOPY NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.7688,
+          "matchingFeatures": 248
+        },
+        {
+          "imageUrl": "https://www.hondanatatasik.com/images/products/251023090536_176336635913695.jpeg",
+          "localPath": "/catalog/cat-mlm-221/cf92c66107d80b3e76.jpg",
+          "detectedText": "NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.7686,
+          "matchingFeatures": 237
+        },
+        {
+          "imageUrl": "https://asset-3.tstatic.net/jualbeli/img/njajal/2025/8/Cek-Daftar-Harga-Motor-Bekas-Honda-Scoopy-Tahun-2017-2020-per-Agustus-2025-master-365375594.jpg",
+          "localPath": "/catalog/cat-mlm-221/c95c2a6a9299db8e7c.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4506,
+          "matchingFeatures": 35
+        }
+      ]
+    },
+    {
+      "code": "2026-fashion-khoa-co-den",
+      "name": "2026 - Fashion (Khóa cơ) - Đen",
+      "oldImage": "/catalog/cat-mlm-221/000a1937fffac1cbc0.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://radartasik.disway.id/upload/0036ce6e0cc48dae3842e88928896eb6.png",
+          "localPath": "/catalog/cat-mlm-221/1090c440014e1b1745.png",
+          "detectedText": "HONDA SCOOPY NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.8517,
+          "matchingFeatures": 176
+        },
+        {
+          "imageUrl": "https://www.hondanatatasik.com/images/products/251023090536_176336635913695.jpeg",
+          "localPath": "/catalog/cat-mlm-221/cf92c66107d80b3e76.jpg",
+          "detectedText": "NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.7676,
+          "matchingFeatures": 140
+        },
+        {
+          "imageUrl": "https://motosport.id/new-honda-scoopy-makin-stylish-lewat-warna-baru-harga-rp-20-jutaan/ahm-scoopy-fashion-milky-cream/",
+          "localPath": "/catalog/cat-mlm-221/bec9f27f2e152876b8.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4816,
+          "matchingFeatures": 34
+        }
+      ]
+    },
+    {
+      "code": "2026-stylish-smartkey-xanh",
+      "name": "2026 - Stylish (Smartkey) - Xanh",
+      "oldImage": "/catalog/cat-mlm-221/eba72bfe10b727171d.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-8224s-ml0trdv5hgqvd8",
+          "localPath": "/catalog/cat-mlm-221/cd89a81d8f2e10b62e.jpg",
+          "detectedText": "TAHIUN GARANSI RANGKA IShopee Stylish Beige NEW! CICILAN HINGGA 24BULAN",
+          "dealerMarkDetected": false,
+          "score": 0.797,
+          "matchingFeatures": 216
+        },
+        {
+          "imageUrl": "https://asset-3.tstatic.net/jualbeli/img/njajal/2025/8/Cek-Daftar-Harga-Motor-Bekas-Honda-Scoopy-Tahun-2017-2020-per-Agustus-2025-master-365375594.jpg",
+          "localPath": "/catalog/cat-mlm-221/c95c2a6a9299db8e7c.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6456,
+          "matchingFeatures": 109
+        },
+        {
+          "imageUrl": "https://radartasik.disway.id/upload/0036ce6e0cc48dae3842e88928896eb6.png",
+          "localPath": "/catalog/cat-mlm-221/1090c440014e1b1745.png",
+          "detectedText": "HONDA SCOOPY NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.5349,
+          "matchingFeatures": 61
+        }
+      ]
+    },
+    {
+      "code": "2026-stylish-smartkey-xam-bac",
+      "name": "2026 - Stylish (Smartkey) - Xám bạc",
+      "oldImage": "/catalog/cat-mlm-221/08c5378bf55f0603cb.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-8224s-ml0trdv5hgqvd8",
+          "localPath": "/catalog/cat-mlm-221/cd89a81d8f2e10b62e.jpg",
+          "detectedText": "TAHIUN GARANSI RANGKA IShopee Stylish Beige NEW! CICILAN HINGGA 24BULAN",
+          "dealerMarkDetected": false,
+          "score": 0.8178,
+          "matchingFeatures": 330
+        },
+        {
+          "imageUrl": "https://radartasik.disway.id/upload/0036ce6e0cc48dae3842e88928896eb6.png",
+          "localPath": "/catalog/cat-mlm-221/1090c440014e1b1745.png",
+          "detectedText": "HONDA SCOOPY NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.766,
+          "matchingFeatures": 166
+        },
+        {
+          "imageUrl": "https://www.hondanatatasik.com/images/products/251023090536_176336635913695.jpeg",
+          "localPath": "/catalog/cat-mlm-221/cf92c66107d80b3e76.jpg",
+          "detectedText": "NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.6732,
+          "matchingFeatures": 141
+        }
+      ]
+    },
+    {
+      "code": "2026-stylish-smartkey-be",
+      "name": "2026 - Stylish (Smartkey) - Be",
+      "oldImage": "/catalog/cat-mlm-221/6452354599f026ee55.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-8224s-ml0trdv5hgqvd8",
+          "localPath": "/catalog/cat-mlm-221/cd89a81d8f2e10b62e.jpg",
+          "detectedText": "TAHIUN GARANSI RANGKA IShopee Stylish Beige NEW! CICILAN HINGGA 24BULAN",
+          "dealerMarkDetected": false,
+          "score": 0.9636,
+          "matchingFeatures": 537
+        },
+        {
+          "imageUrl": "https://radartasik.disway.id/upload/0036ce6e0cc48dae3842e88928896eb6.png",
+          "localPath": "/catalog/cat-mlm-221/1090c440014e1b1745.png",
+          "detectedText": "HONDA SCOOPY NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.7692,
+          "matchingFeatures": 167
+        },
+        {
+          "imageUrl": "https://www.hondanatatasik.com/images/products/251023090536_176336635913695.jpeg",
+          "localPath": "/catalog/cat-mlm-221/cf92c66107d80b3e76.jpg",
+          "detectedText": "NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.7123,
+          "matchingFeatures": 148
+        }
+      ]
+    },
+    {
+      "code": "2026-prestige-smartkey-trang",
+      "name": "2026 - Prestige (Smartkey) - Trắng",
+      "oldImage": "/catalog/cat-mlm-221/a477ad935847200b8c.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-8224s-ml0trdv5hgqvd8",
+          "localPath": "/catalog/cat-mlm-221/cd89a81d8f2e10b62e.jpg",
+          "detectedText": "TAHIUN GARANSI RANGKA IShopee Stylish Beige NEW! CICILAN HINGGA 24BULAN",
+          "dealerMarkDetected": false,
+          "score": 0.8334,
+          "matchingFeatures": 295
+        },
+        {
+          "imageUrl": "https://radartasik.disway.id/upload/0036ce6e0cc48dae3842e88928896eb6.png",
+          "localPath": "/catalog/cat-mlm-221/1090c440014e1b1745.png",
+          "detectedText": "HONDA SCOOPY NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.7766,
+          "matchingFeatures": 239
+        },
+        {
+          "imageUrl": "https://www.hondanatatasik.com/images/products/251023090536_176336635913695.jpeg",
+          "localPath": "/catalog/cat-mlm-221/cf92c66107d80b3e76.jpg",
+          "detectedText": "NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.7763,
+          "matchingFeatures": 193
+        }
+      ]
+    },
+    {
+      "code": "2026-prestige-smartkey-do",
+      "name": "2026 - Prestige (Smartkey) - Đỏ",
+      "oldImage": "/catalog/cat-mlm-221/73294c402409405fba.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://radartasik.disway.id/upload/0036ce6e0cc48dae3842e88928896eb6.png",
+          "localPath": "/catalog/cat-mlm-221/1090c440014e1b1745.png",
+          "detectedText": "HONDA SCOOPY NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.6588,
+          "matchingFeatures": 129
+        },
+        {
+          "imageUrl": "https://asset-3.tstatic.net/jualbeli/img/njajal/2025/8/Cek-Daftar-Harga-Motor-Bekas-Honda-Scoopy-Tahun-2017-2020-per-Agustus-2025-master-365375594.jpg",
+          "localPath": "/catalog/cat-mlm-221/c95c2a6a9299db8e7c.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6309,
+          "matchingFeatures": 60
+        },
+        {
+          "imageUrl": "https://www.hondanatatasik.com/images/products/251023090536_176336635913695.jpeg",
+          "localPath": "/catalog/cat-mlm-221/cf92c66107d80b3e76.jpg",
+          "detectedText": "NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.6063,
+          "matchingFeatures": 116
+        }
+      ]
+    },
+    {
+      "code": "2026-prestige-smartkey-den",
+      "name": "2026 - Prestige (Smartkey) - Đen",
+      "oldImage": "/catalog/cat-mlm-221/6371cc49735a954de0.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://radartasik.disway.id/upload/0036ce6e0cc48dae3842e88928896eb6.png",
+          "localPath": "/catalog/cat-mlm-221/1090c440014e1b1745.png",
+          "detectedText": "HONDA SCOOPY NEW! FashionMint",
+          "dealerMarkDetected": false,
+          "score": 0.6541,
+          "matchingFeatures": 129
+        },
+        {
+          "imageUrl": "https://asset-3.tstatic.net/jualbeli/img/njajal/2025/8/Cek-Daftar-Harga-Motor-Bekas-Honda-Scoopy-Tahun-2017-2020-per-Agustus-2025-master-365375594.jpg",
+          "localPath": "/catalog/cat-mlm-221/c95c2a6a9299db8e7c.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5627,
+          "matchingFeatures": 78
+        },
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-8224s-ml0trdv5hgqvd8",
+          "localPath": "/catalog/cat-mlm-221/cd89a81d8f2e10b62e.jpg",
+          "detectedText": "TAHIUN GARANSI RANGKA IShopee Stylish Beige NEW! CICILAN HINGGA 24BULAN",
+          "dealerMarkDetected": false,
+          "score": 0.5299,
+          "matchingFeatures": 76
+        }
+      ]
+    },
+    {
+      "code": "2025-smartkey-do-nham",
+      "name": "2025 - Smartkey - Đỏ nhám",
+      "oldImage": "/catalog/cat-mlm-221/d56ec155be0be8f319.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://radarbanyumas.disway.id/upload/d7356ad005f443b29523981812e142f2.png",
+          "localPath": "/catalog/cat-mlm-221/a5aa5666a79aa30b7a.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4724,
+          "matchingFeatures": 76
+        },
+        {
+          "imageUrl": "https://asset-3.tstatic.net/jualbeli/img/njajal/2025/8/Cek-Daftar-Harga-Motor-Bekas-Honda-Scoopy-Tahun-2017-2020-per-Agustus-2025-master-365375594.jpg",
+          "localPath": "/catalog/cat-mlm-221/c95c2a6a9299db8e7c.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3534,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://www.mpmhondajatim.com/assets/uploads/files/produk_foto/Sub_New%20Honda%20Scoopy%20-%20Variant%20Web%20-%20Prestige%20White.jpg",
+          "localPath": "/catalog/cat-mlm-221/5d2ce80c36afbe5663.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2746,
+          "matchingFeatures": 20
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

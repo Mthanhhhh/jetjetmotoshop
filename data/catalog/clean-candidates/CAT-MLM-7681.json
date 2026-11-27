@@ -1,0 +1,177 @@
+{
+  "sku": "CAT-MLM-7681",
+  "name": "VINFAST EVO GRAND LITE – 2 PIN",
+  "colors": [
+    {
+      "code": "lavender-sua",
+      "name": "Lavender sữa",
+      "oldImage": "/catalog/cat-mlm-7681/7a2a8f8320c6fdb156.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/388/493/products/anh-1-vinfast-evo-grande-lite-lavender.png?v=1766887731917",
+          "sourceUrl": "https://xemaysaigon.vn/xe-may-dien-vinfast-evo-grand-lite",
+          "localPath": "/catalog/cat-mlm-7681/e52ec89901e28ef589.png",
+          "detectedText": "PHUＣ TIEN PHAT",
+          "dealerMarkDetected": false,
+          "score": 0.9841,
+          "matchingFeatures": 408
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwc108963c/landingpage/lp-xmd/evo-grand-lite/banner-2.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-evo-grand-lite.html",
+          "localPath": "/catalog/cat-mlm-7681/cc0dd8bff254991314.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.8689,
+          "matchingFeatures": 140
+        },
+        {
+          "imageUrl": "https://pub-502b1d9264c646eb9b38cbfcc5830041.r2.dev/uploads/content/1774932817430-545iyn3bntr.png",
+          "sourceUrl": "https://vinfastviethung.com/products/vinfast-evo-grand-lite",
+          "localPath": "/catalog/cat-mlm-7681/cf565e567e7c57c4fe.png",
+          "detectedText": "VVINFAST VIET HUNG XE MAY DIEN EVO GRANDLITE MAU TiM",
+          "dealerMarkDetected": false,
+          "score": 0.3816,
+          "matchingFeatures": 29
+        }
+      ]
+    },
+    {
+      "code": "vang-tuoi",
+      "name": "Vàng tươi",
+      "oldImage": "/catalog/cat-mlm-7681/6fcd9ae89ee71c9f60.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/388/493/products/anh-1-vinfast-evo-grande-lite-lavender.png?v=1766887731917",
+          "sourceUrl": "https://xemaysaigon.vn/xe-may-dien-vinfast-evo-grand-lite",
+          "localPath": "/catalog/cat-mlm-7681/e52ec89901e28ef589.png",
+          "detectedText": "PHUＣ TIEN PHAT",
+          "dealerMarkDetected": false,
+          "score": 0.8696,
+          "matchingFeatures": 362
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwc108963c/landingpage/lp-xmd/evo-grand-lite/banner-2.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-evo-grand-lite.html",
+          "localPath": "/catalog/cat-mlm-7681/cc0dd8bff254991314.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.7678,
+          "matchingFeatures": 139
+        },
+        {
+          "imageUrl": "https://pub-502b1d9264c646eb9b38cbfcc5830041.r2.dev/uploads/content/1774932856519-z3dgcf61y2b.png",
+          "sourceUrl": "https://vinfastviethung.com/products/vinfast-evo-grand-lite",
+          "localPath": "/catalog/cat-mlm-7681/4f8afe5d41de63ba8c.png",
+          "detectedText": "VVINFAST VIET HUNG XE MAY DIEN EVO GRANDLITE MAU VANG 48KM/H* Toc do toi da 7OKM/1 LAN SAC* Qudngduongdichuyen1pin 35 LiT Do rong cop xe 198KM/1 LAN SAC* Qudngduongdi chuyen2pin *Theodieukien thu nghiemtieu chudn cua Vinfast",
+          "dealerMarkDetected": false,
+          "score": 0.2724,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "den-nham",
+      "name": "Đen nhám",
+      "oldImage": "/catalog/cat-mlm-7681/d351dc9a661cb17fb6.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/388/493/products/anh-1-vinfast-evo-grande-lite-lavender.png?v=1766887731917",
+          "sourceUrl": "https://xemaysaigon.vn/xe-may-dien-vinfast-evo-grand-lite",
+          "localPath": "/catalog/cat-mlm-7681/e52ec89901e28ef589.png",
+          "detectedText": "PHUＣ TIEN PHAT",
+          "dealerMarkDetected": false,
+          "score": 0.8006,
+          "matchingFeatures": 106
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwc108963c/landingpage/lp-xmd/evo-grand-lite/banner-2.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-evo-grand-lite.html",
+          "localPath": "/catalog/cat-mlm-7681/cc0dd8bff254991314.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.4571,
+          "matchingFeatures": 19
+        },
+        {
+          "imageUrl": "https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mifbljnqzsawdf",
+          "sourceUrl": "https://shopee.vn/vinfast_official",
+          "localPath": "/catalog/cat-mlm-7681/6e5e1fe763721985c6.jpg",
+          "detectedText": "EVOGRANDLITE EVOGRANDLITE QUANG DUONG 198KM* TOC DO 4BKM/H BAO HANH XEENAM PINBNAM vd cdc gidi phdp sac do VinFarst cung cop. Hinh anh chi mong tinh chdt minh hoo",
+          "dealerMarkDetected": false,
+          "score": 0.3489,
+          "matchingFeatures": 9
+        }
+      ]
+    },
+    {
+      "code": "trang-ngoc-trai",
+      "name": "Trắng ngọc trai",
+      "oldImage": "/catalog/cat-mlm-7681/c78dfd8991c7d5a3f4.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/388/493/products/anh-1-vinfast-evo-grande-lite-lavender.png?v=1766887731917",
+          "sourceUrl": "https://xemaysaigon.vn/xe-may-dien-vinfast-evo-grand-lite",
+          "localPath": "/catalog/cat-mlm-7681/e52ec89901e28ef589.png",
+          "detectedText": "PHUＣ TIEN PHAT",
+          "dealerMarkDetected": false,
+          "score": 0.9681,
+          "matchingFeatures": 217
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwc108963c/landingpage/lp-xmd/evo-grand-lite/banner-2.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-evo-grand-lite.html",
+          "localPath": "/catalog/cat-mlm-7681/cc0dd8bff254991314.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.6359,
+          "matchingFeatures": 78
+        },
+        {
+          "imageUrl": "https://pub-502b1d9264c646eb9b38cbfcc5830041.r2.dev/uploads/content/1774932847392-nb40lpr9bxb.png",
+          "sourceUrl": "https://vinfastviethung.com/products/vinfast-evo-grand-lite",
+          "localPath": "/catalog/cat-mlm-7681/7f1c51914bea3c1592.png",
+          "detectedText": "VVINFAST VIET HUNG XE MAY DIEN EVO GRANDLITE MAU TRANG",
+          "dealerMarkDetected": false,
+          "score": 0.4057,
+          "matchingFeatures": 29
+        }
+      ]
+    },
+    {
+      "code": "pin-phu",
+      "name": "Pin phụ",
+      "oldImage": "/catalog/cat-mlm-7681/d70246bb37bae2f13e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/388/493/products/anh-1-vinfast-evo-grande-lite-lavender.png?v=1766887731917",
+          "sourceUrl": "https://xemaysaigon.vn/xe-may-dien-vinfast-evo-grand-lite",
+          "localPath": "/catalog/cat-mlm-7681/e52ec89901e28ef589.png",
+          "detectedText": "PHUＣ TIEN PHAT",
+          "dealerMarkDetected": false,
+          "score": 0.4026,
+          "matchingFeatures": 5
+        },
+        {
+          "imageUrl": "https://pub-502b1d9264c646eb9b38cbfcc5830041.r2.dev/uploads/content/1774932850245-bnidh716onu.png",
+          "sourceUrl": "https://vinfastviethung.com/products/vinfast-evo-grand-lite",
+          "localPath": "/catalog/cat-mlm-7681/e57e98acf780b90e11.png",
+          "detectedText": "VVINFAST VIET HUNG XE MAY DIEN EVO GRANDLITE MAU TRANG",
+          "dealerMarkDetected": false,
+          "score": 0.3593,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwc108963c/landingpage/lp-xmd/evo-grand-lite/banner-2.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-evo-grand-lite.html",
+          "localPath": "/catalog/cat-mlm-7681/cc0dd8bff254991314.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.3459,
+          "matchingFeatures": 2
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

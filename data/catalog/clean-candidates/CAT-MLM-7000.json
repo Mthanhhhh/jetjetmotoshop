@@ -1,0 +1,177 @@
+{
+  "sku": "CAT-MLM-7000",
+  "name": "VINFAST EVO 200 LITE",
+  "colors": [
+    {
+      "code": "xanh-tim-than",
+      "name": "Xanh tím than",
+      "oldImage": "/catalog/cat-mlm-7000/63d6ac2fbbcc743693.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dw6313d097/images/PDP-XMD/evo200-lite/img-evo-blue.png",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_en/xe-may-dien-evo200-lite.html",
+          "localPath": "/catalog/cat-mlm-7000/a2b4a353130c9202bb.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.9701,
+          "matchingFeatures": 401
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/xe-may-dien-vinfast-evo-200-lite-vang.jpg",
+          "sourceUrl": "https://tapdoanxedien.com/xe-may-dien-vinfast-evo-200-lite.htm",
+          "localPath": "/catalog/cat-mlm-7000/e9fa6171699e865a07.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4471,
+          "matchingFeatures": 69
+        },
+        {
+          "imageUrl": "https://dienxanh.net/wp-content/uploads/2023/07/xe-may-dien-vinfast-evo-200-life-2.jpg",
+          "sourceUrl": "https://dienxanh.net/san-pham/xe-may-dien-vinfast-evo-200-lite-thoi-thuong-an-toan/",
+          "localPath": "/catalog/cat-mlm-7000/881c42a4a1ee9c9110.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.436,
+          "matchingFeatures": 66
+        }
+      ]
+    },
+    {
+      "code": "vang",
+      "name": "Vàng",
+      "oldImage": "/catalog/cat-mlm-7000/c9a4dc317f005df262.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/xe-may-dien-vinfast-evo-200-lite-vang.jpg",
+          "sourceUrl": "https://tapdoanxedien.com/xe-may-dien-vinfast-evo-200-lite.htm",
+          "localPath": "/catalog/cat-mlm-7000/e9fa6171699e865a07.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.989,
+          "matchingFeatures": 444
+        },
+        {
+          "imageUrl": "https://dienxanh.net/wp-content/uploads/2023/07/xe-may-dien-vinfast-evo-200-life-2.jpg",
+          "sourceUrl": "https://dienxanh.net/san-pham/xe-may-dien-vinfast-evo-200-lite-thoi-thuong-an-toan/",
+          "localPath": "/catalog/cat-mlm-7000/881c42a4a1ee9c9110.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9811,
+          "matchingFeatures": 430
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dw6313d097/images/PDP-XMD/evo200-lite/img-evo-blue.png",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_en/xe-may-dien-evo200-lite.html",
+          "localPath": "/catalog/cat-mlm-7000/a2b4a353130c9202bb.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.4314,
+          "matchingFeatures": 65
+        }
+      ]
+    },
+    {
+      "code": "trang-ngoc-trai",
+      "name": "Trắng ngọc trai",
+      "oldImage": "/catalog/cat-mlm-7000/09bd5c5dc7a89cdd0c.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://dienxanh.net/wp-content/uploads/2023/07/xe-may-dien-vinfast-evo-200-life-2.jpg",
+          "sourceUrl": "https://dienxanh.net/san-pham/xe-may-dien-vinfast-evo-200-lite-thoi-thuong-an-toan/",
+          "localPath": "/catalog/cat-mlm-7000/881c42a4a1ee9c9110.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8515,
+          "matchingFeatures": 225
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/xe-may-dien-vinfast-evo-200-lite-vang.jpg",
+          "sourceUrl": "https://tapdoanxedien.com/xe-may-dien-vinfast-evo-200-lite.htm",
+          "localPath": "/catalog/cat-mlm-7000/e9fa6171699e865a07.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8501,
+          "matchingFeatures": 236
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dw6313d097/images/PDP-XMD/evo200-lite/img-evo-blue.png",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_en/xe-may-dien-evo200-lite.html",
+          "localPath": "/catalog/cat-mlm-7000/a2b4a353130c9202bb.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.5355,
+          "matchingFeatures": 63
+        }
+      ]
+    },
+    {
+      "code": "do-tuoi",
+      "name": "Đỏ tươi",
+      "oldImage": "/catalog/cat-mlm-7000/0e35ff2b68f305540d.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dw6313d097/images/PDP-XMD/evo200-lite/img-evo-blue.png",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_en/xe-may-dien-evo200-lite.html",
+          "localPath": "/catalog/cat-mlm-7000/a2b4a353130c9202bb.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.7771,
+          "matchingFeatures": 204
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/xe-may-dien-vinfast-evo-200-lite-vang.jpg",
+          "sourceUrl": "https://tapdoanxedien.com/xe-may-dien-vinfast-evo-200-lite.htm",
+          "localPath": "/catalog/cat-mlm-7000/e9fa6171699e865a07.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5632,
+          "matchingFeatures": 93
+        },
+        {
+          "imageUrl": "https://dienxanh.net/wp-content/uploads/2023/07/xe-may-dien-vinfast-evo-200-life-2.jpg",
+          "sourceUrl": "https://dienxanh.net/san-pham/xe-may-dien-vinfast-evo-200-lite-thoi-thuong-an-toan/",
+          "localPath": "/catalog/cat-mlm-7000/881c42a4a1ee9c9110.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5557,
+          "matchingFeatures": 91
+        }
+      ]
+    },
+    {
+      "code": "den-nham",
+      "name": "Đen nhám",
+      "oldImage": "/catalog/cat-mlm-7000/c6d4185263af806c55.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dw6313d097/images/PDP-XMD/evo200-lite/img-evo-blue.png",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_en/xe-may-dien-evo200-lite.html",
+          "localPath": "/catalog/cat-mlm-7000/a2b4a353130c9202bb.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.92,
+          "matchingFeatures": 195
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/xe-may-dien-vinfast-evo-200-lite-vang.jpg",
+          "sourceUrl": "https://tapdoanxedien.com/xe-may-dien-vinfast-evo-200-lite.htm",
+          "localPath": "/catalog/cat-mlm-7000/e9fa6171699e865a07.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6335,
+          "matchingFeatures": 94
+        },
+        {
+          "imageUrl": "https://dienxanh.net/wp-content/uploads/2023/07/xe-may-dien-vinfast-evo-200-life-2.jpg",
+          "sourceUrl": "https://dienxanh.net/san-pham/xe-may-dien-vinfast-evo-200-lite-thoi-thuong-an-toan/",
+          "localPath": "/catalog/cat-mlm-7000/881c42a4a1ee9c9110.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.562,
+          "matchingFeatures": 79
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

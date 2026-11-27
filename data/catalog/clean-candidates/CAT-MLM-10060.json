@@ -1,0 +1,185 @@
+{
+  "sku": "CAT-MLM-10060",
+  "name": "VINFAST FLAZZ MAX – CHO ĐỔI PIN",
+  "colors": [
+    {
+      "code": "trang-cam",
+      "name": "Trắng cam",
+      "oldImage": "/catalog/cat-mlm-10060/8d91c32163a55e4ca0.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://pub-502b1d9264c646eb9b38cbfcc5830041.r2.dev/uploads/content/1779953027571-zs9np0zgr49.png",
+          "sourceUrl": "https://vinfastviethung.com/",
+          "localPath": "/catalog/cat-mlm-10060/1f1bc4fafb3a91e820.png",
+          "detectedText": "VVINFAST VIET HUNG XE MAY DIEN Flazz Max MAU TRANG, VANG 48KM/H* Tocdotoida 85KM/1 LAN SAC* Qudngduongdichuyen1pin FLAZ 14LiT Do rong cop xe(khi lap 2 pin) CO THE DOI PIN TAI TRAM SAC *Theodieukienthunghiemtieuchudncua Vinfast",
+          "dealerMarkDetected": false,
+          "score": 0.4474,
+          "matchingFeatures": 67
+        },
+        {
+          "imageUrl": "https://cdn2.fptshop.com.vn/unsafe/vinfast_flazz_max_731e70c5f2.png",
+          "sourceUrl": "https://fptshop.com.vn/tin-tuc/for-gamers/vinfast-flazz-max-207605",
+          "localPath": "/catalog/cat-mlm-10060/c22d7676c78b338b8c.png",
+          "detectedText": "LAZZ",
+          "dealerMarkDetected": false,
+          "score": 0.4331,
+          "matchingFeatures": 55
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000281285/flazz_max__2__552df9ccad7f4da899271284565f3910.png",
+          "sourceUrl": "https://hoangcau.com/products/vinfast-flazz-max",
+          "localPath": "/catalog/cat-mlm-10060/e960178e4d8bc6d394.png",
+          "detectedText": "HUUX 365 HOANG CAU Ban duong tin cay Flazz Max FLAZZ VINFAST SPORTS",
+          "dealerMarkDetected": false,
+          "score": 0.374,
+          "matchingFeatures": 17
+        }
+      ]
+    },
+    {
+      "code": "xanh",
+      "name": "Xanh",
+      "oldImage": "/catalog/cat-mlm-10060/5f6a98a1688e2abf58.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn2.fptshop.com.vn/unsafe/vinfast_flazz_max_731e70c5f2.png",
+          "sourceUrl": "https://fptshop.com.vn/tin-tuc/for-gamers/vinfast-flazz-max-207605",
+          "localPath": "/catalog/cat-mlm-10060/c22d7676c78b338b8c.png",
+          "detectedText": "LAZZ",
+          "dealerMarkDetected": false,
+          "score": 0.6106,
+          "matchingFeatures": 130
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000281285/flazz_max_6880fd9494e64a77955e1225b5693a2b.png",
+          "sourceUrl": "https://hoangcau.com/products/vinfast-flazz-max",
+          "localPath": "/catalog/cat-mlm-10060/ea202604bc2e9a4f54.png",
+          "detectedText": "HUUX 365 HOANG CAU Ban duong tin cay Flazz Max FLAZ VINFAST SPORTS",
+          "dealerMarkDetected": false,
+          "score": 0.3957,
+          "matchingFeatures": 15
+        },
+        {
+          "imageUrl": "https://media.auto5.vn/resize_1920x1280/files/quynhtrangauto5/2026/06/18/vinfast%20flazz%20max%20%287%29-110823.jpg",
+          "sourceUrl": "https://auto5.vn/344-muc-so-thi-vinfast-flazz-max-tai-dai-ly-pin-lfp-thao-roi-tam-van-hanh-85-km-toc-do-toi-da-48-km-h-d183293.html",
+          "localPath": "/catalog/cat-mlm-10060/3e566e515651a9b7d6.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.279,
+          "matchingFeatures": 8
+        }
+      ]
+    },
+    {
+      "code": "den",
+      "name": "Đen",
+      "oldImage": "/catalog/cat-mlm-10060/59ca463a875221636d.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn2.fptshop.com.vn/unsafe/vinfast_flazz_max_731e70c5f2.png",
+          "sourceUrl": "https://fptshop.com.vn/tin-tuc/for-gamers/vinfast-flazz-max-207605",
+          "localPath": "/catalog/cat-mlm-10060/c22d7676c78b338b8c.png",
+          "detectedText": "LAZZ",
+          "dealerMarkDetected": false,
+          "score": 0.8949,
+          "matchingFeatures": 186
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000281285/flazz_max__2__552df9ccad7f4da899271284565f3910.png",
+          "sourceUrl": "https://hoangcau.com/products/vinfast-flazz-max",
+          "localPath": "/catalog/cat-mlm-10060/e960178e4d8bc6d394.png",
+          "detectedText": "HUUX 365 HOANG CAU Ban duong tin cay Flazz Max FLAZZ VINFAST SPORTS",
+          "dealerMarkDetected": false,
+          "score": 0.3575,
+          "matchingFeatures": 12
+        },
+        {
+          "imageUrl": "https://autopro8.mediacdn.vn/134505113543774208/2026/6/18/vinfast-flazz-max-5-1781745797191-17817457974431338322880.jpg",
+          "sourceUrl": "https://autopro.com.vn/can-canh-xe-may-dien-vinfast-flazz-max-vua-ra-mat-nhin-thuc-te-noi-bat-hon-khoi-pin-12-kg-co-the-doi-de-dang-gia-re-hon-wave-alpha-177260618082813894.chn",
+          "localPath": "/catalog/cat-mlm-10060/2acfff43e5ecc599bf.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3313,
+          "matchingFeatures": 12
+        }
+      ]
+    },
+    {
+      "code": "do-den",
+      "name": "Đỏ đen",
+      "oldImage": "/catalog/cat-mlm-10060/50bc7c50e1dba10687.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn2.fptshop.com.vn/unsafe/vinfast_flazz_max_731e70c5f2.png",
+          "sourceUrl": "https://fptshop.com.vn/tin-tuc/for-gamers/vinfast-flazz-max-207605",
+          "localPath": "/catalog/cat-mlm-10060/c22d7676c78b338b8c.png",
+          "detectedText": "LAZZ",
+          "dealerMarkDetected": false,
+          "score": 0.924,
+          "matchingFeatures": 245
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000281285/flazz_max__2__552df9ccad7f4da899271284565f3910.png",
+          "sourceUrl": "https://hoangcau.com/products/vinfast-flazz-max",
+          "localPath": "/catalog/cat-mlm-10060/e960178e4d8bc6d394.png",
+          "detectedText": "HUUX 365 HOANG CAU Ban duong tin cay Flazz Max FLAZZ VINFAST SPORTS",
+          "dealerMarkDetected": false,
+          "score": 0.2533,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://images2.thanhnien.vn/528068263637045248/2026/5/29/xe-may-dien-vinfast-flazz-max-thanhnien-2-17800430145481437704983.jpg",
+          "sourceUrl": "https://thanhnien.vn/xe-may-dien-vinfast-flazz-them-ban-moi-gia-1499-trieu-co-the-doi-pin-185260529153012198.htm",
+          "localPath": "/catalog/cat-mlm-10060/6d47f10c3c96457d7f.jpg",
+          "detectedText": "VINFAST FLAZZMAX SPECIALEDITION",
+          "dealerMarkDetected": false,
+          "score": 0.2169,
+          "matchingFeatures": 5
+        }
+      ]
+    },
+    {
+      "code": "pin-phu",
+      "name": "Pin phụ",
+      "oldImage": "/catalog/cat-mlm-10060/d70246bb37bae2f13e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000281285/flazz_max__2__552df9ccad7f4da899271284565f3910.png",
+          "sourceUrl": "https://hoangcau.com/products/vinfast-flazz-max",
+          "localPath": "/catalog/cat-mlm-10060/e960178e4d8bc6d394.png",
+          "detectedText": "HUUX 365 HOANG CAU Ban duong tin cay Flazz Max FLAZZ VINFAST SPORTS",
+          "dealerMarkDetected": false,
+          "score": 0.3544,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://cdn2.fptshop.com.vn/unsafe/vinfast_flazz_max_731e70c5f2.png",
+          "sourceUrl": "https://fptshop.com.vn/tin-tuc/for-gamers/vinfast-flazz-max-207605",
+          "localPath": "/catalog/cat-mlm-10060/c22d7676c78b338b8c.png",
+          "detectedText": "LAZZ",
+          "dealerMarkDetected": false,
+          "score": 0.3436,
+          "matchingFeatures": 5
+        },
+        {
+          "imageUrl": "https://baoquocte.vn/stores/news_dataimages/2026/062026/22/16/714823895-122181948764906755-5407799816417333242-n2026061816283220260622163638.webp?rt=202607020949",
+          "sourceUrl": "https://baoquocte.vn/can-canh-xe-may-dien-vinfast-flazz-max-doi-pin-gia-tu-13-trieu-dong-409485.html",
+          "localPath": "/catalog/cat-mlm-10060/e87f9b35cc8b259818.webp",
+          "detectedText": "VVISFAST",
+          "dealerMarkDetected": false,
+          "score": 0.3172,
+          "matchingFeatures": 5
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "imageUrl": "https://cdn.hstatic.net/files/200001005978/article/so-sanh-vinfast-flazz-va-flazz-max_fd5cbd85dd15492980c024de873a62b6.jpg",
+      "sourceUrl": "https://vinfastgiahuy.vn/blogs/news/vinfast-flazz-max-co-gi-khac-so-voi-vinfast-flazz-thuong",
+      "localPath": "/catalog/cat-mlm-10060/8136fd4c7b34020211.jpg",
+      "detectedText": "SOSANH SIA.HUY VINFAST FLAZZ FLAZZMAX FLAZZ FLAZZ MA TIET KIEM SAC NHANH BENBi BAO HANH TIEN LOI TOIUU VUOTTROI CHINHHANG VinFast Gia Huy Th D(ic: 0384589 599 VinFast Gia Huy Bien Hoa: 0367 693 699 VinFast Gia Huy Binh Thanh: 0357 666 499",
+      "dealerMarkDetected": true
+    }
+  ]
+}

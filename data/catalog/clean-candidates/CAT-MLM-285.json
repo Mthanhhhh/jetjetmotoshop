@@ -1,0 +1,317 @@
+{
+  "sku": "CAT-MLM-285",
+  "name": "YAMAHA JUPITER FI",
+  "targetedQuery": "Yamaha Jupiter FI Việt Nam đỏ 2020",
+  "colors": [
+    {
+      "code": "mau-moi-2vph-xam",
+      "name": "Màu mới 2VPH - Xám",
+      "oldImage": "/catalog/cat-mlm-285/a8cb30fe7a1a4a0157.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://yamaha-motor.com.vn/wp/wp-content/uploads/2018/11/Jupiter-Trang-Do-001.png",
+          "sourceUrl": "https://yamaha-motor.com.vn/tin-tuc/khoi-dau-mot-hanh-trinh-moi-voi-xe-sirius-va-jupiter/",
+          "localPath": "/catalog/cat-mlm-285/786d141fd8f69b90f8.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.3837,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://cdn.okxe.vn/content_news/364/90-content-news-gia-xe-jupiter-2022-moi-nhat-3-20220716100437-dgymm06o_o.jpg",
+          "sourceUrl": "https://www.okxe.vn/blog/bang-gia/gia-xe-jupiter-2022-moi-nhat-phien-ban-tieu-chuan-tang-len-30-trieu",
+          "localPath": "/catalog/cat-mlm-285/ab6aea0cb3dc80903a.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.3059,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://img.websosanh.vn/v2/users/review/images/qzn04ou5xbff1.jpg?compress=85",
+          "sourceUrl": "https://websosanh.vn/tin-tuc/danh-gia-chi-tiet-xe-may-yamaha-jupiter-2020-xe-so-dang-gia-c84-20201020093736479.htm",
+          "localPath": "/catalog/cat-mlm-285/30eafd41a1eb83bd6f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3058,
+          "matchingFeatures": 13
+        },
+        {
+          "imageUrl": "https://xemaynamtien.vn/contents/H%C3%ACnh%20%E1%BA%A3nh%20s%E1%BA%A3n%20ph%E1%BA%A9m/jupiter/%C4%90%E1%BB%8E-2.png",
+          "sourceUrl": "https://xemaynamtien.vn/yamaha-jupiter-fi",
+          "localPath": "/catalog/cat-mlm-285/212d4f133b3c44b92d.png",
+          "detectedText": "NAM TIEN",
+          "dealerMarkDetected": false,
+          "score": 0.2967,
+          "matchingFeatures": 19
+        },
+        {
+          "imageUrl": "https://xemayhuyhoang.com/upload/images/jupiter-fi-mau-do.jpg",
+          "sourceUrl": "https://xemayhuyhoang.com/xe-may/jupiter-fi-phien-ban-moi-321.html",
+          "localPath": "/catalog/cat-mlm-285/9f121ca8b9eca668f4.jpg",
+          "detectedText": "HuyI Nos cong cop cic ioal xe miy chinh hang",
+          "dealerMarkDetected": false,
+          "score": 0.2882,
+          "matchingFeatures": 17
+        },
+        {
+          "imageUrl": "https://cdn.baogialai.com.vn/images/c06c75203f4474a93704de75c9b2d6973b5e1a9ded45b41e4b8c4fa6f67f8c55ffb811d573839d11f41775710bce1f96cf254144a484f8f64f81eb57d15356a7956fb31ab2c101e698da3762c49f9073ab25f8d7e88ad4b7e57cb178b0374a02/jupiter-dark-red-metallic-005-1024x860-2945-4901.jpeg",
+          "sourceUrl": "https://baogialai.com.vn/gia-xe-jupiter-fi-thang-10-tren-32-trieu-dong-post296727.html",
+          "localPath": "/catalog/cat-mlm-285/4f9b29595800a3685a.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2711,
+          "matchingFeatures": 5
+        }
+      ]
+    },
+    {
+      "code": "mau-moi-2vph-do",
+      "name": "Màu mới 2VPH - Đỏ",
+      "oldImage": "/catalog/cat-mlm-285/3fb9276adb2725c64c.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://yamaha-motor.com.vn/wp/wp-content/uploads/2018/11/Jupiter-Trang-Do-001.png",
+          "sourceUrl": "https://yamaha-motor.com.vn/tin-tuc/khoi-dau-mot-hanh-trinh-moi-voi-xe-sirius-va-jupiter/",
+          "localPath": "/catalog/cat-mlm-285/786d141fd8f69b90f8.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.3928,
+          "matchingFeatures": 13
+        },
+        {
+          "imageUrl": "https://xemayyamahanamtien.com/img/upload/images/2023/10/yamaha-jupiter-fi-tieu-chuan-231045117-1.png",
+          "sourceUrl": "https://xemayyamahanamtien.com/yamaha-jupiter-fi-tieu-chuan-c62.html",
+          "localPath": "/catalog/cat-mlm-285/07bc9f525a5a3235a9.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3674,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://img.websosanh.vn/v2/users/review/images/qzn04ou5xbff1.jpg?compress=85",
+          "sourceUrl": "https://websosanh.vn/tin-tuc/danh-gia-chi-tiet-xe-may-yamaha-jupiter-2020-xe-so-dang-gia-c84-20201020093736479.htm",
+          "localPath": "/catalog/cat-mlm-285/30eafd41a1eb83bd6f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3648,
+          "matchingFeatures": 19
+        },
+        {
+          "imageUrl": "https://xemayhuyhoang.com/upload/images/jupiter-fi-mau-do.jpg",
+          "sourceUrl": "https://xemayhuyhoang.com/xe-may/jupiter-fi-phien-ban-moi-321.html",
+          "localPath": "/catalog/cat-mlm-285/9f121ca8b9eca668f4.jpg",
+          "detectedText": "HuyI Nos cong cop cic ioal xe miy chinh hang",
+          "dealerMarkDetected": false,
+          "score": 0.345,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://cdn.okxe.vn/content_news/364/90-content-news-gia-xe-jupiter-2022-moi-nhat-3-20220716100437-dgymm06o_o.jpg",
+          "sourceUrl": "https://www.okxe.vn/blog/bang-gia/gia-xe-jupiter-2022-moi-nhat-phien-ban-tieu-chuan-tang-len-30-trieu",
+          "localPath": "/catalog/cat-mlm-285/ab6aea0cb3dc80903a.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.3389,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://xemaynamtien.vn/contents/H%C3%ACnh%20%E1%BA%A3nh%20s%E1%BA%A3n%20ph%E1%BA%A9m/jupiter/%C4%90%E1%BB%8E-2.png",
+          "sourceUrl": "https://xemaynamtien.vn/yamaha-jupiter-fi",
+          "localPath": "/catalog/cat-mlm-285/212d4f133b3c44b92d.png",
+          "detectedText": "NAM TIEN",
+          "dealerMarkDetected": false,
+          "score": 0.3352,
+          "matchingFeatures": 11
+        }
+      ]
+    },
+    {
+      "code": "mau-moi-2vph-den",
+      "name": "Màu mới 2VPH - Đen",
+      "oldImage": "/catalog/cat-mlm-285/ec508a690217537709.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://yamaha-motor.com.vn/wp/wp-content/uploads/2018/11/Jupiter-Trang-Do-001.png",
+          "sourceUrl": "https://yamaha-motor.com.vn/tin-tuc/khoi-dau-mot-hanh-trinh-moi-voi-xe-sirius-va-jupiter/",
+          "localPath": "/catalog/cat-mlm-285/786d141fd8f69b90f8.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.3884,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://img.websosanh.vn/v2/users/review/images/qzn04ou5xbff1.jpg?compress=85",
+          "sourceUrl": "https://websosanh.vn/tin-tuc/danh-gia-chi-tiet-xe-may-yamaha-jupiter-2020-xe-so-dang-gia-c84-20201020093736479.htm",
+          "localPath": "/catalog/cat-mlm-285/30eafd41a1eb83bd6f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3184,
+          "matchingFeatures": 17
+        },
+        {
+          "imageUrl": "https://cdn.okxe.vn/content_news/364/90-content-news-gia-xe-jupiter-2022-moi-nhat-3-20220716100437-dgymm06o_o.jpg",
+          "sourceUrl": "https://www.okxe.vn/blog/bang-gia/gia-xe-jupiter-2022-moi-nhat-phien-ban-tieu-chuan-tang-len-30-trieu",
+          "localPath": "/catalog/cat-mlm-285/ab6aea0cb3dc80903a.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.3156,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://xemayyamahanamtien.com/img/upload/images/2023/10/yamaha-jupiter-fi-tieu-chuan-231045117-1.png",
+          "sourceUrl": "https://xemayyamahanamtien.com/yamaha-jupiter-fi-tieu-chuan-c62.html",
+          "localPath": "/catalog/cat-mlm-285/07bc9f525a5a3235a9.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3033,
+          "matchingFeatures": 18
+        },
+        {
+          "imageUrl": "https://xemayhuyhoang.com/upload/images/jupiter-fi-mau-do.jpg",
+          "sourceUrl": "https://xemayhuyhoang.com/xe-may/jupiter-fi-phien-ban-moi-321.html",
+          "localPath": "/catalog/cat-mlm-285/9f121ca8b9eca668f4.jpg",
+          "detectedText": "HuyI Nos cong cop cic ioal xe miy chinh hang",
+          "dealerMarkDetected": false,
+          "score": 0.2945,
+          "matchingFeatures": 19
+        },
+        {
+          "imageUrl": "https://xemaynamtien.vn/contents/H%C3%ACnh%20%E1%BA%A3nh%20s%E1%BA%A3n%20ph%E1%BA%A9m/jupiter/%C4%90%E1%BB%8E-2.png",
+          "sourceUrl": "https://xemaynamtien.vn/yamaha-jupiter-fi",
+          "localPath": "/catalog/cat-mlm-285/212d4f133b3c44b92d.png",
+          "detectedText": "NAM TIEN",
+          "dealerMarkDetected": false,
+          "score": 0.2839,
+          "matchingFeatures": 15
+        }
+      ]
+    },
+    {
+      "code": "mau-moi-2vph-bac",
+      "name": "Màu mới 2VPH - Bạc",
+      "oldImage": "/catalog/cat-mlm-285/e0b96b4ec174cf82db.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://yamaha-motor.com.vn/wp/wp-content/uploads/2018/11/Jupiter-Trang-Do-001.png",
+          "sourceUrl": "https://yamaha-motor.com.vn/tin-tuc/khoi-dau-mot-hanh-trinh-moi-voi-xe-sirius-va-jupiter/",
+          "localPath": "/catalog/cat-mlm-285/786d141fd8f69b90f8.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.38,
+          "matchingFeatures": 12
+        },
+        {
+          "imageUrl": "https://img.websosanh.vn/v2/users/review/images/qzn04ou5xbff1.jpg?compress=85",
+          "sourceUrl": "https://websosanh.vn/tin-tuc/danh-gia-chi-tiet-xe-may-yamaha-jupiter-2020-xe-so-dang-gia-c84-20201020093736479.htm",
+          "localPath": "/catalog/cat-mlm-285/30eafd41a1eb83bd6f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3214,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://cdn.okxe.vn/content_news/364/90-content-news-gia-xe-jupiter-2022-moi-nhat-3-20220716100437-dgymm06o_o.jpg",
+          "sourceUrl": "https://www.okxe.vn/blog/bang-gia/gia-xe-jupiter-2022-moi-nhat-phien-ban-tieu-chuan-tang-len-30-trieu",
+          "localPath": "/catalog/cat-mlm-285/ab6aea0cb3dc80903a.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.3198,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://xemayyamahanamtien.com/img/upload/images/2023/10/yamaha-jupiter-fi-tieu-chuan-231045117-1.png",
+          "sourceUrl": "https://xemayyamahanamtien.com/yamaha-jupiter-fi-tieu-chuan-c62.html",
+          "localPath": "/catalog/cat-mlm-285/07bc9f525a5a3235a9.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2935,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://cdn.baogialai.com.vn/images/c06c75203f4474a93704de75c9b2d6973b5e1a9ded45b41e4b8c4fa6f67f8c55ffb811d573839d11f41775710bce1f96cf254144a484f8f64f81eb57d15356a7956fb31ab2c101e698da3762c49f9073ab25f8d7e88ad4b7e57cb178b0374a02/jupiter-dark-red-metallic-005-1024x860-2945-4901.jpeg",
+          "sourceUrl": "https://baogialai.com.vn/gia-xe-jupiter-fi-thang-10-tren-32-trieu-dong-post296727.html",
+          "localPath": "/catalog/cat-mlm-285/4f9b29595800a3685a.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2868,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://xemaynamtien.vn/contents/H%C3%ACnh%20%E1%BA%A3nh%20s%E1%BA%A3n%20ph%E1%BA%A9m/jupiter/%C4%90%E1%BB%8E-2.png",
+          "sourceUrl": "https://xemaynamtien.vn/yamaha-jupiter-fi",
+          "localPath": "/catalog/cat-mlm-285/212d4f133b3c44b92d.png",
+          "detectedText": "NAM TIEN",
+          "dealerMarkDetected": false,
+          "score": 0.2725,
+          "matchingFeatures": 10
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "allCandidates": [
+    {
+      "imageUrl": "https://img.websosanh.vn/v2/users/review/images/qzn04ou5xbff1.jpg?compress=85",
+      "sourceUrl": "https://websosanh.vn/tin-tuc/danh-gia-chi-tiet-xe-may-yamaha-jupiter-2020-xe-so-dang-gia-c84-20201020093736479.htm",
+      "localPath": "/catalog/cat-mlm-285/30eafd41a1eb83bd6f.jpg",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://yamaha-motor.com.vn/wp/wp-content/uploads/2018/11/Jupiter-Trang-Do-001.png",
+      "sourceUrl": "https://yamaha-motor.com.vn/tin-tuc/khoi-dau-mot-hanh-trinh-moi-voi-xe-sirius-va-jupiter/",
+      "localPath": "/catalog/cat-mlm-285/786d141fd8f69b90f8.png",
+      "detectedText": "Verified manufacturer domain",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://cdn.24h.com.vn/upload/1-2024/images/2024-01-02/Top-3-xe-so-tam-trung-dang-mua-nhat-de-choi-Tet-Giap-Thin-2024-xe-so3-1704158533-649-width740height667.jpg",
+      "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/top-3-xe-so-tam-trung-dang-mua-nhat-de-choi-tet-giap-thin-2024-c748a1532164.html",
+      "localPath": "/catalog/cat-mlm-285/079b63f408de8b82a9.jpg",
+      "detectedText": "F&JUPITERR YAMAHA",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://xemayyamahanamtien.com/img/upload/images/2023/10/yamaha-jupiter-fi-tieu-chuan-231045117-1.png",
+      "sourceUrl": "https://xemayyamahanamtien.com/yamaha-jupiter-fi-tieu-chuan-c62.html",
+      "localPath": "/catalog/cat-mlm-285/07bc9f525a5a3235a9.png",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://cdn.baogialai.com.vn/images/c06c75203f4474a93704de75c9b2d6973b5e1a9ded45b41e4b8c4fa6f67f8c55ffb811d573839d11f41775710bce1f96cf254144a484f8f64f81eb57d15356a7956fb31ab2c101e698da3762c49f9073ab25f8d7e88ad4b7e57cb178b0374a02/jupiter-dark-red-metallic-005-1024x860-2945-4901.jpeg",
+      "sourceUrl": "https://baogialai.com.vn/gia-xe-jupiter-fi-thang-10-tren-32-trieu-dong-post296727.html",
+      "localPath": "/catalog/cat-mlm-285/4f9b29595800a3685a.jpg",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://xemaynamtien.vn/contents/H%C3%ACnh%20%E1%BA%A3nh%20s%E1%BA%A3n%20ph%E1%BA%A9m/jupiter/%C4%90%E1%BB%8E-2.png",
+      "sourceUrl": "https://xemaynamtien.vn/yamaha-jupiter-fi",
+      "localPath": "/catalog/cat-mlm-285/212d4f133b3c44b92d.png",
+      "detectedText": "NAM TIEN",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://xemayhuyhoang.com/upload/images/jupiter-fi-mau-do.jpg",
+      "sourceUrl": "https://xemayhuyhoang.com/xe-may/jupiter-fi-phien-ban-moi-321.html",
+      "localPath": "/catalog/cat-mlm-285/9f121ca8b9eca668f4.jpg",
+      "detectedText": "HuyI Nos cong cop cic ioal xe miy chinh hang",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://gcs.tripi.vn/public-tripi/tripi-feed/img/474259LPJ/p0o2llt01oev2.jpg",
+      "sourceUrl": "https://mytour.vn/vi/blog/bai-viet/ban-muon-biet-jupiter-fi-co-kha-nang-chay-toi-toc-do-toi-da-bao-nhieu-km-h-khong.html",
+      "localPath": "/catalog/cat-mlm-285/d1976473d778235f61.jpg",
+      "detectedText": "Rule THE ROADS YAMAHA",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://cdn.okxe.vn/content_news/364/90-content-news-gia-xe-jupiter-2022-moi-nhat-3-20220716100437-dgymm06o_o.jpg",
+      "sourceUrl": "https://www.okxe.vn/blog/bang-gia/gia-xe-jupiter-2022-moi-nhat-phien-ban-tieu-chuan-tang-len-30-trieu",
+      "localPath": "/catalog/cat-mlm-285/ab6aea0cb3dc80903a.jpg",
+      "detectedText": "YAMAHA",
+      "dealerMarkDetected": false
+    }
+  ]
+}

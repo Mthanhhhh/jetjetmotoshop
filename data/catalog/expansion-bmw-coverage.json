@@ -1,0 +1,91 @@
+{
+  "sourcePages": 14,
+  "completedPages": 14,
+  "coverage": [
+    {
+      "brand": "BMW Motorrad",
+      "url": "https://www.bmw-motorcycles.vn/vi/models/m/m1000r.html",
+      "sourceColors": 1,
+      "importedColors": 1
+    },
+    {
+      "brand": "BMW Motorrad",
+      "url": "https://www.bmw-motorcycles.vn/vi/models/adventure/r1300gs.html",
+      "sourceColors": 1,
+      "importedColors": 1
+    },
+    {
+      "brand": "BMW Motorrad",
+      "url": "https://www.bmw-motorcycles.vn/vi/models/sport/s1000rr.html",
+      "sourceColors": 3,
+      "importedColors": 3
+    },
+    {
+      "brand": "BMW Motorrad",
+      "url": "https://www.bmw-motorcycles.vn/vi/models/adventure/r1300gs-adventure.html",
+      "sourceColors": 3,
+      "importedColors": 3
+    },
+    {
+      "brand": "BMW Motorrad",
+      "url": "https://www.bmw-motorcycles.vn/vi/models/adventure/f450gs.html",
+      "sourceColors": 2,
+      "importedColors": 2
+    },
+    {
+      "brand": "BMW Motorrad",
+      "url": "https://www.bmw-motorcycles.vn/vi/models/tour/r1250rt.html",
+      "sourceColors": 3,
+      "importedColors": 3
+    },
+    {
+      "brand": "BMW Motorrad",
+      "url": "https://www.bmw-motorcycles.vn/vi/models/heritage/r18-classic.html",
+      "sourceColors": 2,
+      "importedColors": 2
+    },
+    {
+      "brand": "BMW Motorrad",
+      "url": "https://www.bmw-motorcycles.vn/vi/models/roadster/s1000r.html",
+      "sourceColors": 3,
+      "importedColors": 3
+    },
+    {
+      "brand": "BMW Motorrad",
+      "url": "https://www.bmw-motorcycles.vn/vi/models/roadster/f900r.html",
+      "sourceColors": 3,
+      "importedColors": 3
+    },
+    {
+      "brand": "BMW Motorrad",
+      "url": "https://www.bmw-motorcycles.vn/vi/models/heritage/r18-b.html",
+      "sourceColors": 4,
+      "importedColors": 4
+    },
+    {
+      "brand": "BMW Motorrad",
+      "url": "https://www.bmw-motorcycles.vn/vi/models/heritage/r12-ninet.html",
+      "sourceColors": 2,
+      "importedColors": 2
+    },
+    {
+      "brand": "BMW Motorrad",
+      "url": "https://www.bmw-motorcycles.vn/vi/models/urban_mobility/c400gt.html",
+      "sourceColors": 2,
+      "importedColors": 2
+    },
+    {
+      "brand": "BMW Motorrad",
+      "url": "https://www.bmw-motorcycles.vn/vi/models/heritage/r12gs.html",
+      "sourceColors": 3,
+      "importedColors": 3
+    },
+    {
+      "brand": "BMW Motorrad",
+      "url": "https://www.bmw-motorcycles.vn/vi/models/heritage/r12-s.html",
+      "sourceColors": 1,
+      "importedColors": 1
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,643 @@
+{
+  "products": 442,
+  "motorbikes": 388,
+  "accessories": 54,
+  "variants": 1390,
+  "brands": {
+    "BMW Motorrad": 14,
+    "CNC": 1,
+    "Castrol": 5,
+    "Dat Bike": 5,
+    "Denso": 1,
+    "Dibao": 2,
+    "Elig": 1,
+    "GPX": 9,
+    "GS": 4,
+    "Halim": 2,
+    "Honda": 57,
+    "KYMCO": 9,
+    "Kawasaki": 21,
+    "Liqui Moly": 6,
+    "Michelin": 4,
+    "Motul": 6,
+    "NGK": 4,
+    "POWELLDD": 3,
+    "Piaggio": 11,
+    "RCB": 4,
+    "Recto": 3,
+    "Repsol": 5,
+    "SYM": 22,
+    "Shell": 5,
+    "Suzuki": 6,
+    "TVS": 6,
+    "Triumph": 31,
+    "Vespa": 19,
+    "VinFast": 32,
+    "X1R": 3,
+    "YADEA": 38,
+    "Yamaha": 86,
+    "Zontes": 15,
+    "pro-bike": 2
+  },
+  "images": 1730,
+  "nativeImagesBelow600px": [
+    {
+      "productSku": "CAT-HONDA-BLADE",
+      "role": "angle:phien-ban-the-thao-den-xanh",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729582788/2.png",
+      "localPath": "/catalog/cat-honda-blade/0127b6212a1b4d7613.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 159931,
+      "sha256": "0127b6212a1b4d76138fe2bc15a8462f118e15cb3c9b10247d1bea15782fd6d5",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-BLADE",
+      "role": "angle:phien-ban-tieu-chuan-den-do",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729582867/2.png",
+      "localPath": "/catalog/cat-honda-blade/130c4cee6ee0450e42.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 174258,
+      "sha256": "130c4cee6ee0450e428a8eac4f2023202d89d06dff8caf6d023f0132fdcbfb82",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-BLADE",
+      "role": "angle:phien-ban-the-thao-den",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729582594/2.png",
+      "localPath": "/catalog/cat-honda-blade/48073d00d2083cb024.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 147530,
+      "sha256": "48073d00d2083cb0247e71f6b8129ec8675e6986a6aca1d45f6da1d2bdc43c2f",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-BLADE",
+      "role": "angle:phien-ban-tieu-chuan-den-xanh",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729582959/2.png",
+      "localPath": "/catalog/cat-honda-blade/6128e6933a4fe090f2.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 176726,
+      "sha256": "6128e6933a4fe090f28d8c1289880740efee844be3f9f9def15d21cae00f620c",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-BLADE",
+      "role": "color:phien-ban-the-thao-den-xanh",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729582788/0.png",
+      "localPath": "/catalog/cat-honda-blade/62593507a7ec13a71b.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 68547,
+      "sha256": "62593507a7ec13a71b7d53560a50bcbf8ba5c297c9d30030c8af146910b437ad",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-BLADE",
+      "role": "color:phien-ban-tieu-chuan-den-do",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729582867/0.png",
+      "localPath": "/catalog/cat-honda-blade/7df19d6371b81020d1.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 67666,
+      "sha256": "7df19d6371b81020d16454730a1463c9df3fc4a0205085b791f4f1a7483b6d2e",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-BLADE",
+      "role": "color:phien-ban-the-thao-den-do",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729582707/0.png",
+      "localPath": "/catalog/cat-honda-blade/81b7e6a82029b1d1ab.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 69278,
+      "sha256": "81b7e6a82029b1d1ab1b649948ecde385d0cac967b9e098647d28254607f28c1",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-BLADE",
+      "role": "angle:phien-ban-dac-biet-den",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729582421/2.png",
+      "localPath": "/catalog/cat-honda-blade/bb635c11a2a40fa89a.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 159099,
+      "sha256": "bb635c11a2a40fa89a1452f4a5798d1eabe7188d4fa553ee559dab9232fc612b",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-BLADE",
+      "role": "color:phien-ban-tieu-chuan-den-xanh",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729582959/0.png",
+      "localPath": "/catalog/cat-honda-blade/c42995748a086b6f6e.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 68909,
+      "sha256": "c42995748a086b6f6eadc818ba73692904882d31bc5518954a3e0f8ec8982358",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-BLADE",
+      "role": "color:phien-ban-dac-biet-den",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729582421/0.png",
+      "localPath": "/catalog/cat-honda-blade/e1c607d96320578d64.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 62474,
+      "sha256": "e1c607d96320578d64f8c94982978079e42b37ae8b5a38f394227a226e6918c5",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-BLADE",
+      "role": "color:phien-ban-the-thao-den",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729582594/0.png",
+      "localPath": "/catalog/cat-honda-blade/e6c8a297de35650e9a.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 63915,
+      "sha256": "e6c8a297de35650e9accf4f01c37439e6c4c8e0fd652a7c4c874b44e3271dcb1",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-BLADE",
+      "role": "angle:phien-ban-the-thao-den-do",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729582707/2.png",
+      "localPath": "/catalog/cat-honda-blade/f16a131705898a8dbd.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 159588,
+      "sha256": "f16a131705898a8dbdd05a22bcd529228372c4ec8f416983983fc4d53087078e",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-CBR1000RR-R-FIREBLADE-SP-2024",
+      "role": "angle:phien-ban-sp-do-xanh-trang",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729823404/2.png",
+      "localPath": "/catalog/cat-honda-cbr1000rr-r-fireblade-sp-2024/831602bda855be4fd4.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 157534,
+      "sha256": "831602bda855be4fd43ec8a1ed61e3aaa01b0345da7555b37a9fef4c89632ed8",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-CBR1000RR-R-FIREBLADE-SP-2024",
+      "role": "color:phien-ban-sp-do-xanh-trang",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729823404/0.png",
+      "localPath": "/catalog/cat-honda-cbr1000rr-r-fireblade-sp-2024/fee61fd08e44889a9b.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 139569,
+      "sha256": "fee61fd08e44889a9b3611726dbc0fa45d8a94bddd35e63d0972eba6d150f59a",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-GB350S",
+      "role": "angle:gb350s-xam-den",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/September2026/f3K9o1opzQqDczjJOzEl.png",
+      "localPath": "/catalog/cat-honda-gb350s/6cdd9d8d5af337437a.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 167339,
+      "sha256": "6cdd9d8d5af337437afcaeb7a66a5dbcd1574fce9d930f58960192f90ba8aa5a",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-GB350S",
+      "role": "angle:gb350s-bac-den",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/September2026/7jMBY1RSpFnKDhkhES6k.png",
+      "localPath": "/catalog/cat-honda-gb350s/bd26585a1000b9861f.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 165871,
+      "sha256": "bd26585a1000b9861ff3b469e7d1ca429d1f69aa14a132f69baa4c2d29519d5b",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-GOLD-WING-2025",
+      "role": "color:phien-ban-tieu-chuan-vang-bac-den",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/June2025/1749021902/0.png",
+      "localPath": "/catalog/cat-honda-gold-wing-2025/77763e8f2802b4f42b.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 197965,
+      "sha256": "77763e8f2802b4f42bd807c07c20f8c8c89fc51fa69e7d1658613532701054b7",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-GOLD-WING-2025",
+      "role": "angle:phien-ban-tieu-chuan-vang-bac-den",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/June2025/1749021902/2.png",
+      "localPath": "/catalog/cat-honda-gold-wing-2025/88e2624917c2643e29.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 186212,
+      "sha256": "88e2624917c2643e29226dac4293ffa9964908e0cc129c52ee8c328e8a847ec9",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-GOLD-WING-2025",
+      "role": "color:phien-ban-tieu-chuan-do-den",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/June2025/1749021611/0.png",
+      "localPath": "/catalog/cat-honda-gold-wing-2025/96fc7df1eabec1e7c8.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 182691,
+      "sha256": "96fc7df1eabec1e7c8697117890c6e930038295d3310927df0339d3f671a3a08",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-GOLD-WING-2025",
+      "role": "angle:phien-ban-tieu-chuan-do-den",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/June2025/1749021611/2.png",
+      "localPath": "/catalog/cat-honda-gold-wing-2025/d31ec741a7400f6846.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 170974,
+      "sha256": "d31ec741a7400f6846440928d2e71dbce56c059a3edc80f6e1d4a7714ff1284d",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-REBEL-1100-2025",
+      "role": "color:phien-ban-dct-den",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/September2025/1757727453/0.png",
+      "localPath": "/catalog/cat-honda-rebel-1100-2025/7c05953f3e52a0a39b.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 151851,
+      "sha256": "7c05953f3e52a0a39b504870670855e6e2f7f2037df2dfae0d29dcd5a175da4d",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-REBEL-1100-2025",
+      "role": "angle:phien-ban-dct-den",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/September2025/1757727453/2.png",
+      "localPath": "/catalog/cat-honda-rebel-1100-2025/f27c0513955ceda6ce.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 143246,
+      "sha256": "f27c0513955ceda6cee2fd0359507c56a1483ad308e039912cd5884aca99aba8",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-TRANSALP-2025",
+      "role": "angle:phien-ban-tieu-chuan-trang-den",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729591808/0.png",
+      "localPath": "/catalog/cat-honda-transalp-2025/5bd0501dc19044f2bd.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 171499,
+      "sha256": "5bd0501dc19044f2bd3d7934226c3f6263af9f1cefbe1fd2300cab81d26df592",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-TRANSALP-2025",
+      "role": "angle:phien-ban-tieu-chuan-den",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729591926/0.png",
+      "localPath": "/catalog/cat-honda-transalp-2025/c8a2e837dca8d1d601.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 150381,
+      "sha256": "c8a2e837dca8d1d601e2442e1020c6539d46dc2c9d294f6cdb66c1b2e0f7ab43",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-VARIO-160",
+      "role": "color:the-thao-xam-den-bac",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729588421/0.png",
+      "localPath": "/catalog/cat-honda-vario-160/56e01bfad4fc4222fe.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 76543,
+      "sha256": "56e01bfad4fc4222fe0649008713f45ee85f8b3da8a62f41fc11f87aedb4c20a",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-VARIO-160",
+      "role": "angle:the-thao-xam-den-bac",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729588421/2.png",
+      "localPath": "/catalog/cat-honda-vario-160/e3ed58cef35d0db6f8.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 194070,
+      "sha256": "e3ed58cef35d0db6f83cac24915b95ddfff0f2c6df40618f6a04dc422d16ffa6",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-WAVE-ALPHA-PHIEN-BAN-CO-DIEN",
+      "role": "angle:phien-ban-co-dien-xanh",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729593508/2.png",
+      "localPath": "/catalog/cat-honda-wave-alpha-phien-ban-co-dien/2575949d2269b319c8.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 202492,
+      "sha256": "2575949d2269b319c8f622c02a56f755eb7d73fe0c53f5e9a0904c0be4fe3c7b",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-HONDA-WAVE-ALPHA-PHIEN-BAN-CO-DIEN",
+      "role": "angle:phien-ban-co-dien-xam",
+      "sourceUrl": "https://cdn.honda.com.vn/motorbike-versions/Image360/October2024/1729593444/2.png",
+      "localPath": "/catalog/cat-honda-wave-alpha-phien-ban-co-dien/eb92796a19a82c6996.png",
+      "width": 540,
+      "height": 405,
+      "bytes": 198947,
+      "sha256": "eb92796a19a82c6996b35160351cc7538e616b9b82d892cbbd75f44e955e1778",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-YADEA-F2B6F1A97013",
+      "role": "color:mau-xam",
+      "sourceUrl": "https://www.yadea.com.vn/wp-content/uploads/2025/05/画板-1-拷贝-3-2.png",
+      "localPath": "/catalog/cat-yadea-f2b6f1a97013/551e88dfa4155646ca.png",
+      "width": 551,
+      "height": 372,
+      "bytes": 185769,
+      "sha256": "551e88dfa4155646ca214444ebec7b1ec55a423ee478572b0ce1e31e4f49ea0d",
+      "qualityNote": "Native official original; no upscaling"
+    },
+    {
+      "productSku": "CAT-YADEA-F2B6F1A97013",
+      "role": "color:mau-den",
+      "sourceUrl": "https://www.yadea.com.vn/wp-content/uploads/2025/05/画板-1-拷贝.png",
+      "localPath": "/catalog/cat-yadea-f2b6f1a97013/782af29acf31d1217c.png",
+      "width": 552,
+      "height": 372,
+      "bytes": 170218,
+      "sha256": "782af29acf31d1217cbc23414c6defc5d69245a5c894ceffcd5249cecfdf19b0",
+      "qualityNote": "Native official original; no upscaling"
+    },
+    {
+      "productSku": "CAT-YADEA-F2B6F1A97013",
+      "role": "color:mau-trang",
+      "sourceUrl": "https://www.yadea.com.vn/wp-content/uploads/2025/05/111.png",
+      "localPath": "/catalog/cat-yadea-f2b6f1a97013/c063e64f76c17d3204.png",
+      "width": 552,
+      "height": 372,
+      "bytes": 177417,
+      "sha256": "c063e64f76c17d32046345f13160231e5c66d68dfa4660436d69acf345452c23",
+      "qualityNote": "Native official original; no upscaling"
+    },
+    {
+      "productSku": "CAT-YAMAHA-61927150F7",
+      "role": "angle:xanh-den",
+      "sourceUrl": "https://yamaha-motor.com.vn/wp/wp-content/uploads/2022/03/17ceba682b94727d61004135d7047e07.png",
+      "localPath": "/catalog/cat-yamaha-61927150f7/91a6d3a21cc42fe74e.webp",
+      "width": 500,
+      "height": 400,
+      "bytes": 32870,
+      "sha256": "91a6d3a21cc42fe74e46131f1ecde06c12792265e5ffa8b6e798d4c5dc0acefb",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-YAMAHA-61927150F7",
+      "role": "color:xanh-den",
+      "sourceUrl": "https://yamaha-motor.com.vn/wp/wp-content/uploads/2022/03/84544a682e5f214912200c79fdb17d29.png",
+      "localPath": "/catalog/cat-yamaha-61927150f7/99ab7cfb3d8df84e03.webp",
+      "width": 500,
+      "height": 400,
+      "bytes": 39686,
+      "sha256": "99ab7cfb3d8df84e0377a77c6bc3b386a4119d90bf561d0a0e4f741fea2ca66d",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-YAMAHA-61927150F7",
+      "role": "angle:den",
+      "sourceUrl": "https://yamaha-motor.com.vn/wp/wp-content/uploads/2023/05/7ce4743a1d17a1b2df000225298f0e71.png",
+      "localPath": "/catalog/cat-yamaha-61927150f7/b3811710110cdf45ff.webp",
+      "width": 500,
+      "height": 400,
+      "bytes": 30902,
+      "sha256": "b3811710110cdf45ff5d80cc62b59fdce59feae6968bfef2ea7409280e033b33",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-YAMAHA-61927150F7",
+      "role": "angle:xanh-xam",
+      "sourceUrl": "https://yamaha-motor.com.vn/wp/wp-content/uploads/2022/03/2021_MTN320_DPBMC_THA_STU_005_03-2.png",
+      "localPath": "/catalog/cat-yamaha-61927150f7/c0b7c5437bf1078d56.webp",
+      "width": 500,
+      "height": 400,
+      "bytes": 31162,
+      "sha256": "c0b7c5437bf1078d563f096c9cdcebf5ea4ab6f26e95254b0087791eb1c669d0",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-YAMAHA-61927150F7",
+      "role": "color:den",
+      "sourceUrl": "https://yamaha-motor.com.vn/wp/wp-content/uploads/2023/05/d39cea4d320990fda739c9295b07c6cb.png",
+      "localPath": "/catalog/cat-yamaha-61927150f7/c4340f2391c4d21961.webp",
+      "width": 500,
+      "height": 400,
+      "bytes": 36654,
+      "sha256": "c4340f2391c4d2196146eff273242e447f419e85350877cafe8a709c40ee222e",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-YAMAHA-61927150F7",
+      "role": "color:xanh-xam",
+      "sourceUrl": "https://yamaha-motor.com.vn/wp/wp-content/uploads/2022/03/2021_MTN320_DPBMC_THA_STU_001_03.png",
+      "localPath": "/catalog/cat-yamaha-61927150f7/e30420a6d4a29a738c.webp",
+      "width": 500,
+      "height": 400,
+      "bytes": 31410,
+      "sha256": "e30420a6d4a29a738c9d6b323ac02295853b8bfa5a2240d01225ab304b5cc260",
+      "qualityNote": "Native original from a legacy official page; resolution preserved, no upscaling"
+    },
+    {
+      "productSku": "CAT-MLM-11025",
+      "role": "clean-manufacturer-color:Đen bóng",
+      "sourceUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-den-bong-v3.webp",
+      "localPath": "/catalog/cat-mlm-11025/5276cea93226d4772b.webp",
+      "width": 587,
+      "height": 330,
+      "bytes": 37842,
+      "sha256": "5276cea93226d4772bbf443bd72d63a259ac1da17bafae85ed1b5397e47f0f1b",
+      "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+    },
+    {
+      "productSku": "CAT-MLM-11025",
+      "role": "clean-manufacturer-color:Nâu Titanium",
+      "sourceUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-nau-titanium-v3.webp",
+      "localPath": "/catalog/cat-mlm-11025/c9dfe51fab47c3b27a.webp",
+      "width": 587,
+      "height": 330,
+      "bytes": 37084,
+      "sha256": "c9dfe51fab47c3b27ae44c3296a5cbeb8a3cb2444d0807ea8204db95fe79b2a1",
+      "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+    },
+    {
+      "productSku": "CAT-MLM-11025",
+      "role": "clean-manufacturer-color:Đỏ tươi",
+      "sourceUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-do-tuoi-v3.webp",
+      "localPath": "/catalog/cat-mlm-11025/8b697fb002bcbf3fca.webp",
+      "width": 587,
+      "height": 330,
+      "bytes": 38528,
+      "sha256": "8b697fb002bcbf3fca7e98b7bfecf6d987a06faa1cc4e8526012773cf8bf1765",
+      "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+    },
+    {
+      "productSku": "CAT-MLM-11025",
+      "role": "clean-manufacturer-color:Trắng sữa",
+      "sourceUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-trang-sua-v3.webp",
+      "localPath": "/catalog/cat-mlm-11025/a325a5fb3404ef8a9a.webp",
+      "width": 587,
+      "height": 330,
+      "bytes": 37806,
+      "sha256": "a325a5fb3404ef8a9a9611bb9e22dcbabeb32e45b06d22a4fd2e7d1e1e882392",
+      "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+    },
+    {
+      "productSku": "CAT-MLM-11025",
+      "role": "clean-manufacturer-color:Xanh cẩm thạch",
+      "sourceUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-xanh-cam-thach-v3.webp",
+      "localPath": "/catalog/cat-mlm-11025/9df88e50c2464ff789.webp",
+      "width": 587,
+      "height": 330,
+      "bytes": 37462,
+      "sha256": "9df88e50c2464ff789a02ac147175e8904ac1b98331cece06ed25149b8aaa9b9",
+      "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+    },
+    {
+      "productSku": "CAT-MLM-11025",
+      "role": "clean-manufacturer-color:Xám xi măng",
+      "sourceUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-xam-xi-mang-v3.webp",
+      "localPath": "/catalog/cat-mlm-11025/604f23b8fee26a35d6.webp",
+      "width": 587,
+      "height": 330,
+      "bytes": 37768,
+      "sha256": "604f23b8fee26a35d6f47e90930e90cfbc09c20bd39ef2900f785a8a4abac133",
+      "qualityNote": "Native manufacturer original, no upscaling; larger original unavailable at this source"
+    }
+  ],
+  "unpublishedPriceVariants": 95,
+  "excludedDealerDuplicates": [
+    {
+      "sku": "CAT-MLM-8212",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/sym/tpbw-125/",
+      "coveredBySku": "CAT-SYM-2B8A91FB2E0E"
+    },
+    {
+      "sku": "CAT-MLM-7299",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/honda/vario-160/",
+      "coveredBySku": "CAT-HONDA-VARIO-160"
+    },
+    {
+      "sku": "CAT-MLM-7208",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/sym/shark-50-fi/",
+      "coveredBySku": "CAT-SYM-87460A0E9C81"
+    },
+    {
+      "sku": "CAT-MLM-1346",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/yamaha/r3/",
+      "coveredBySku": "CAT-YAMAHA-7D91492410"
+    },
+    {
+      "sku": "CAT-MLM-6561",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/sym/naga-150/",
+      "coveredBySku": "CAT-SYM-3EDBCC3FC80C"
+    },
+    {
+      "sku": "CAT-MLM-5198",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/sym/priti-125/",
+      "coveredBySku": "CAT-SYM-10ADA7E43A46"
+    },
+    {
+      "sku": "CAT-MLM-4602",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/sym/priti-50/",
+      "coveredBySku": "CAT-SYM-DEDAF9C5C8D2"
+    },
+    {
+      "sku": "CAT-MLM-4574",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/yamaha/lexi-155/",
+      "coveredBySku": "CAT-YAMAHA-500A1A62B4"
+    },
+    {
+      "sku": "CAT-MLM-3844",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/yamaha/pg1/",
+      "coveredBySku": "CAT-YAMAHA-8C898CFEDF"
+    },
+    {
+      "sku": "CAT-MLM-3363",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/sym/tuscany-150/",
+      "coveredBySku": "CAT-SYM-911B0EB41616"
+    },
+    {
+      "sku": "CAT-MLM-2599",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/sym/shark-50/",
+      "coveredBySku": "CAT-SYM-812F467DF728"
+    },
+    {
+      "sku": "CAT-MLM-1231",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/honda/sh160i/",
+      "coveredBySku": "CAT-HONDA-SH-160I125I"
+    },
+    {
+      "sku": "CAT-MLM-1216",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/honda/sh125/",
+      "coveredBySku": "CAT-HONDA-SH-160I125I"
+    },
+    {
+      "sku": "CAT-MLM-1207",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/honda/sh-mode-125/",
+      "coveredBySku": "CAT-HONDA-SH-MODE-125"
+    },
+    {
+      "sku": "CAT-MLM-418",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/honda/blade-110/",
+      "coveredBySku": "CAT-HONDA-BLADE"
+    },
+    {
+      "sku": "CAT-MLM-395",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/sym/angela-50/",
+      "coveredBySku": "CAT-SYM-A137109D8953"
+    },
+    {
+      "sku": "CAT-MLM-380",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/sym/galaxy-50/",
+      "coveredBySku": "CAT-SYM-93A041EE041C"
+    },
+    {
+      "sku": "CAT-MLM-375",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/sym/elite-50/",
+      "coveredBySku": "CAT-SYM-AC8AA8B8BD92"
+    },
+    {
+      "sku": "CAT-MLM-370",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/sym/elegant-50/",
+      "coveredBySku": "CAT-SYM-298B90DCBEB4"
+    },
+    {
+      "sku": "CAT-MLM-340",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/yamaha/wr155/",
+      "coveredBySku": "CAT-YAMAHA-C551AF80FE"
+    },
+    {
+      "sku": "CAT-MLM-198",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/honda/lead/",
+      "coveredBySku": "CAT-HONDA-LEAD-ABS"
+    },
+    {
+      "sku": "CAT-MLM-190",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/yamaha/exciter-155/",
+      "coveredBySku": "CAT-YAMAHA-A7EE2C16FE"
+    },
+    {
+      "sku": "CAT-MLM-171",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/honda/future/",
+      "coveredBySku": "CAT-HONDA-FUTURE-125-FI"
+    },
+    {
+      "sku": "CAT-MLM-2308",
+      "sourceUrl": "https://muaxe.minhlongmoto.com/sym/attila-50/",
+      "coveredBySku": "CAT-SYM-32E8875819C2"
+    }
+  ],
+  "scope": "All discovered product/color pages in the recorded sources; not every historical model worldwide.",
+  "cleanMediaReport": "clean-media-report.json"
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "model": "VINFAST RASAD",
+    "ref": "turn143view0",
+    "id": 102,
+    "label": "Đen bóng",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-rasad",
+    "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/rasad/hinh-anh-vinfast-rasad-color-den-bong-hq-20261118.webp"
+  },
+  {
+    "model": "VINFAST RASAD",
+    "ref": "turn143view0",
+    "id": 103,
+    "label": "Xanh cẩm thạch",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-rasad",
+    "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/rasad/hinh-anh-vinfast-rasad-color-xanh-cam-thach-hq-20261118.webp"
+  },
+  {
+    "model": "VINFAST RASAD",
+    "ref": "turn143view0",
+    "id": 104,
+    "label": "Trắng sữa",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-rasad",
+    "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/rasad/hinh-anh-vinfast-rasad-color-trang-sua-hq-20261118.webp"
+  },
+  {
+    "model": "VINFAST RASAD",
+    "ref": "turn143view0",
+    "id": 105,
+    "label": "Nâu Titanium",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-rasad",
+    "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/rasad/hinh-anh-vinfast-rasad-color-nau-titanium-hq-20261118.webp"
+  },
+  {
+    "model": "VINFAST SADIE",
+    "ref": "turn143view1",
+    "id": 101,
+    "label": "Nâu Titanium",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-sadie",
+    "imageUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-nau-titanium-v3.webp"
+  },
+  {
+    "model": "VINFAST SADIE",
+    "ref": "turn143view1",
+    "id": 102,
+    "label": "Đen bóng",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-sadie",
+    "imageUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-den-bong-v3.webp"
+  },
+  {
+    "model": "VINFAST SADIE",
+    "ref": "turn143view1",
+    "id": 103,
+    "label": "Đỏ tươi",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-sadie",
+    "imageUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-do-tuoi-v3.webp"
+  },
+  {
+    "model": "VINFAST SADIE",
+    "ref": "turn143view1",
+    "id": 104,
+    "label": "Trắng sữa",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-sadie",
+    "imageUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-trang-sua-v3.webp"
+  },
+  {
+    "model": "VINFAST SADIE",
+    "ref": "turn143view1",
+    "id": 105,
+    "label": "Xanh cẩm thạch",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-sadie",
+    "imageUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-xanh-cam-thach-v3.webp"
+  },
+  {
+    "model": "VINFAST SADIE",
+    "ref": "turn143view1",
+    "id": 106,
+    "label": "Xám xi măng",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-sadie",
+    "imageUrl": "https://static-cms-dev.vinfastauto.com/vinfast-sadie-color-xam-xi-mang-v3.webp"
+  },
+  {
+    "model": "VINFAST EVO GRAND 2 – 2 PIN",
+    "ref": "turn143view2",
+    "id": 98,
+    "label": "Đỏ tươi",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-evo-grand-ii",
+    "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/hinh-anh-vinfast-evo-grand-ii-mau-do-mobile.webp"
+  },
+  {
+    "model": "VINFAST EVO GRAND 2 – 2 PIN",
+    "ref": "turn143view2",
+    "id": 100,
+    "label": "Xanh rêu",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-evo-grand-ii",
+    "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/hinh-anh-vinfast-evo-grand-ii-mau-xanh-la-mobile.webp"
+  },
+  {
+    "model": "VINFAST EVO GRAND 2 – 2 PIN",
+    "ref": "turn143view2",
+    "id": 102,
+    "label": "Trắng ngọc trai",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-evo-grand-ii",
+    "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/hinh-anh-vinfast-evo-grand-ii-mau-trang-mobile.webp"
+  },
+  {
+    "model": "VINFAST EVO GRAND PREMIA – 2 PIN",
+    "ref": "turn143view3",
+    "id": 99,
+    "label": "Nâu Titanium",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-premia",
+    "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-premia/hinh-anh-vinfast-evo-grand-premia-mau-nau-mobile.webp"
+  },
+  {
+    "model": "VINFAST EVO GRAND PREMIA – 2 PIN",
+    "ref": "turn143view3",
+    "id": 101,
+    "label": "Xanh oliu",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-premia",
+    "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-premia/hinh-anh-vinfast-evo-grand-premia-mau-xanh-mint-mobile.webp"
+  },
+  {
+    "model": "VINFAST EVO GRAND PREMIA – 2 PIN",
+    "ref": "turn143view3",
+    "id": 103,
+    "label": "Đen bóng mới",
+    "page": "https://vinfastauto.com/vn_vi/xe-may-dien-evo-grand-premia",
+    "imageUrl": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-premia/hinh-anh-vinfast-evo-grand-premia-mau-den-mobile.webp"
+  }
+]

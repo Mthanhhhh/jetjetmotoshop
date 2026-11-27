@@ -1,0 +1,181 @@
+{
+  "sku": "CAT-MLM-345",
+  "name": "GPX POPZ 110",
+  "colors": [
+    {
+      "code": "cam",
+      "name": "Cam",
+      "oldImage": "/catalog/cat-mlm-345/ceab54d6b62616d20b.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://asset.kompas.com/crops/I7tyDvr7Epu3Kd4xpO3iGJxFc5Q%3D/0x371%3A2048x1736/1200x800/data/photo/2021/09/14/613fa755b1e79.jpg",
+          "localPath": "/catalog/cat-mlm-345/e180934a5e1db17fe3.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8177,
+          "matchingFeatures": 146
+        },
+        {
+          "imageUrl": "https://s359.thaicdn.net/pagebuilder/5be7d1e9-4a16-4616-a792-1b5d5fb1a143.jpg",
+          "localPath": "/catalog/cat-mlm-345/944d2f475bcd510826.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5645,
+          "matchingFeatures": 116
+        },
+        {
+          "imageUrl": "https://www.gpxmalaysia.my/wp-content/uploads/2021/03/Popz-1-1024x1024.jpg",
+          "localPath": "/catalog/cat-mlm-345/5bb010641e7b381aa1.jpg",
+          "detectedText": "WWW.GPXMALAYSIA.MY",
+          "dealerMarkDetected": false,
+          "score": 0.1772,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "den",
+      "name": "Đen",
+      "oldImage": "/catalog/cat-mlm-345/e395a31f66f80d371e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://asset.kompas.com/crops/I7tyDvr7Epu3Kd4xpO3iGJxFc5Q%3D/0x371%3A2048x1736/1200x800/data/photo/2021/09/14/613fa755b1e79.jpg",
+          "localPath": "/catalog/cat-mlm-345/e180934a5e1db17fe3.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7365,
+          "matchingFeatures": 244
+        },
+        {
+          "imageUrl": "https://s359.thaicdn.net/pagebuilder/5be7d1e9-4a16-4616-a792-1b5d5fb1a143.jpg",
+          "localPath": "/catalog/cat-mlm-345/944d2f475bcd510826.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7317,
+          "matchingFeatures": 330
+        },
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2025/06/24/8fd60c03ce81cca9b56c734f956a56cc12ff7e27_xlarge.jpg",
+          "localPath": "/catalog/cat-mlm-345/836139c03bf67a12a2.jpg",
+          "detectedText": "mod",
+          "dealerMarkDetected": false,
+          "score": 0.3102,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "do",
+      "name": "Đỏ",
+      "oldImage": "/catalog/cat-mlm-345/4eb72c8132e1b19821.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://asset.kompas.com/crops/I7tyDvr7Epu3Kd4xpO3iGJxFc5Q%3D/0x371%3A2048x1736/1200x800/data/photo/2021/09/14/613fa755b1e79.jpg",
+          "localPath": "/catalog/cat-mlm-345/e180934a5e1db17fe3.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9349,
+          "matchingFeatures": 294
+        },
+        {
+          "imageUrl": "https://s359.thaicdn.net/pagebuilder/5be7d1e9-4a16-4616-a792-1b5d5fb1a143.jpg",
+          "localPath": "/catalog/cat-mlm-345/944d2f475bcd510826.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7514,
+          "matchingFeatures": 290
+        },
+        {
+          "imageUrl": "https://www.gpxmalaysia.my/wp-content/uploads/2021/03/Popz-1-1024x1024.jpg",
+          "localPath": "/catalog/cat-mlm-345/5bb010641e7b381aa1.jpg",
+          "detectedText": "WWW.GPXMALAYSIA.MY",
+          "dealerMarkDetected": false,
+          "score": 0.1843,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "xam",
+      "name": "Xám",
+      "oldImage": "/catalog/cat-mlm-345/086de22c88546f30b2.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://asset.kompas.com/crops/I7tyDvr7Epu3Kd4xpO3iGJxFc5Q%3D/0x371%3A2048x1736/1200x800/data/photo/2021/09/14/613fa755b1e79.jpg",
+          "localPath": "/catalog/cat-mlm-345/e180934a5e1db17fe3.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7444,
+          "matchingFeatures": 213
+        },
+        {
+          "imageUrl": "https://s359.thaicdn.net/pagebuilder/5be7d1e9-4a16-4616-a792-1b5d5fb1a143.jpg",
+          "localPath": "/catalog/cat-mlm-345/944d2f475bcd510826.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7217,
+          "matchingFeatures": 172
+        },
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2025/06/24/8fd60c03ce81cca9b56c734f956a56cc12ff7e27_xlarge.jpg",
+          "localPath": "/catalog/cat-mlm-345/836139c03bf67a12a2.jpg",
+          "detectedText": "mod",
+          "dealerMarkDetected": false,
+          "score": 0.3088,
+          "matchingFeatures": 4
+        }
+      ]
+    },
+    {
+      "code": "xanh-reu",
+      "name": "Xanh rêu",
+      "oldImage": "/catalog/cat-mlm-345/3e0d566280a0c11d04.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://s359.thaicdn.net/pagebuilder/5be7d1e9-4a16-4616-a792-1b5d5fb1a143.jpg",
+          "localPath": "/catalog/cat-mlm-345/944d2f475bcd510826.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9488,
+          "matchingFeatures": 323
+        },
+        {
+          "imageUrl": "https://asset.kompas.com/crops/I7tyDvr7Epu3Kd4xpO3iGJxFc5Q%3D/0x371%3A2048x1736/1200x800/data/photo/2021/09/14/613fa755b1e79.jpg",
+          "localPath": "/catalog/cat-mlm-345/e180934a5e1db17fe3.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7594,
+          "matchingFeatures": 263
+        },
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2025/06/24/8fd60c03ce81cca9b56c734f956a56cc12ff7e27_xlarge.jpg",
+          "localPath": "/catalog/cat-mlm-345/836139c03bf67a12a2.jpg",
+          "detectedText": "mod",
+          "dealerMarkDetected": false,
+          "score": 0.1502,
+          "matchingFeatures": 9
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "imageUrl": "https://f.lnwfile.com/_/f/_raw/dj/yd/9m.png",
+      "localPath": "/catalog/cat-mlm-345/d87c9d78e5258f3086.png",
+      "detectedText": "MOIORBIKE POPz 110 LINE @BJLmotor 02-5870038-40",
+      "dealerMarkDetected": true
+    },
+    {
+      "imageUrl": "https://f.lnwfile.com/_/f/_raw/s9/aa/g3.png",
+      "localPath": "/catalog/cat-mlm-345/4ca37c55aa974e8dae.png",
+      "detectedText": "MOIORBIKE POPz 110 LINE @BJLmotor 02-5870038-40",
+      "dealerMarkDetected": true
+    },
+    {
+      "imageUrl": "https://f.lnwfile.com/_/f/_raw/4e/ub/gg.png",
+      "localPath": "/catalog/cat-mlm-345/e3071df642633fbb3c.png",
+      "detectedText": "MOIORBIKE POPz 110 LINE @BJLmotor 02-5870038-40",
+      "dealerMarkDetected": true
+    }
+  ]
+}

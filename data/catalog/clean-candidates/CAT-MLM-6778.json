@@ -1,0 +1,75 @@
+{
+  "sku": "CAT-MLM-6778",
+  "name": "VINFAST DRGNFLY",
+  "colors": [
+    {
+      "code": "den-bong",
+      "name": "Đen bóng",
+      "oldImage": "/catalog/cat-mlm-6778/f4d99873fa9a9b6017.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/thumb/1024x1024/100/511/549/products/black.webp?v=1741514122763",
+          "sourceUrl": "https://thegioixedienhoanganh.vn/xe-dap-dien-vinfast-drgnfly",
+          "localPath": "/catalog/cat-mlm-6778/59eec85514274aedde.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 1.0,
+          "matchingFeatures": 497
+        },
+        {
+          "imageUrl": "https://product.hstatic.net/200000281285/product/66c5b309e429a709666935_dbba481be91641cf9019e205b53d89ce_1024x1024.jpg",
+          "sourceUrl": "https://hoangcau.com/products/vinfast-drgnfly",
+          "localPath": "/catalog/cat-mlm-6778/e8e6d48cda671c88c8.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9921,
+          "matchingFeatures": 515
+        },
+        {
+          "imageUrl": "https://static.chotot.com/storage/chotot-kinhnghiem/xe/2025/11/6dabf7de-vinfast-drgnfly-mau-den-bong.webp",
+          "sourceUrl": "https://xe.chotot.com/xe-may-dien-vinfast-drgnfly-sd6a0e",
+          "localPath": "/catalog/cat-mlm-6778/f2825f0643b2084de8.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9921,
+          "matchingFeatures": 459
+        }
+      ]
+    },
+    {
+      "code": "xam-decal-vang",
+      "name": "Xám Decal Vàng",
+      "oldImage": "/catalog/cat-mlm-6778/1336d6cd44184bc401.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://product.hstatic.net/200000960063/product/getl_8d6ce2fc68ef44d3abf780348926ff66_master.png",
+          "sourceUrl": "https://www.vinfasthungson.com/products/vinfast-drgnfly",
+          "localPath": "/catalog/cat-mlm-6778/f3d43e973de8582b96.png",
+          "detectedText": "JNIA",
+          "dealerMarkDetected": false,
+          "score": 0.992,
+          "matchingFeatures": 516
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/557/616/products/drgnfly-den-2.png?v=1744883433263",
+          "sourceUrl": "https://vinfasttaysaigon.vn/xe-dap-tro-luc-dien-vinfast-dragon-fly",
+          "localPath": "/catalog/cat-mlm-6778/d1a67439c03ddf23b2.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.992,
+          "matchingFeatures": 490
+        },
+        {
+          "imageUrl": "https://product.hstatic.net/200000281285/product/66c5b309e429a709666935_dbba481be91641cf9019e205b53d89ce_1024x1024.jpg",
+          "sourceUrl": "https://hoangcau.com/products/vinfast-drgnfly",
+          "localPath": "/catalog/cat-mlm-6778/e8e6d48cda671c88c8.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9905,
+          "matchingFeatures": 372
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

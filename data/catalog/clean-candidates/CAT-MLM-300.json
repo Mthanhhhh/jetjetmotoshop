@@ -1,0 +1,69 @@
+{
+  "sku": "CAT-MLM-300",
+  "name": "GPX DEMON 150GN",
+  "colors": [
+    {
+      "code": "xanh",
+      "name": "Xanh",
+      "oldImage": "/catalog/cat-mlm-300/f8a3028c6e05e34e61.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.imc.co.th/img/model/640_2020110619063416.jpg",
+          "localPath": "/catalog/cat-mlm-300/2388bc5dbff174cdbc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9885,
+          "matchingFeatures": 582
+        },
+        {
+          "imageUrl": "https://www.motomalaysia.com/wp-content/uploads/2020/01/gpx-demon-150gn-2019-price-malaysia-1.jpg",
+          "localPath": "/catalog/cat-mlm-300/3b8420b1f67e60cd11.jpg",
+          "detectedText": "GPXDemon150GN(2019) MotoMalaysia.Com",
+          "dealerMarkDetected": false,
+          "score": 0.9723,
+          "matchingFeatures": 515
+        },
+        {
+          "imageUrl": "https://img.autofun.co.th/file/1777ec31824b426aa876f7d7c480cdd8.jpg",
+          "localPath": "/catalog/cat-mlm-300/5e997368f83bb91948.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8245,
+          "matchingFeatures": 370
+        }
+      ]
+    },
+    {
+      "code": "cam",
+      "name": "Cam",
+      "oldImage": "/catalog/cat-mlm-300/79d7810482ccf4901e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.imc.co.th/img/model/640_2020110619063416.jpg",
+          "localPath": "/catalog/cat-mlm-300/2388bc5dbff174cdbc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9306,
+          "matchingFeatures": 495
+        },
+        {
+          "imageUrl": "https://www.motomalaysia.com/wp-content/uploads/2020/01/gpx-demon-150gn-2019-price-malaysia-1.jpg",
+          "localPath": "/catalog/cat-mlm-300/3b8420b1f67e60cd11.jpg",
+          "detectedText": "GPXDemon150GN(2019) MotoMalaysia.Com",
+          "dealerMarkDetected": false,
+          "score": 0.9188,
+          "matchingFeatures": 456
+        },
+        {
+          "imageUrl": "https://img.autofun.co.th/file/1777ec31824b426aa876f7d7c480cdd8.jpg",
+          "localPath": "/catalog/cat-mlm-300/5e997368f83bb91948.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8525,
+          "matchingFeatures": 377
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

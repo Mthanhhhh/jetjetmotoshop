@@ -1,0 +1,561 @@
+{
+  "sku": "CAT-MLM-7531",
+  "name": "HALIM VESPA 50",
+  "targetedQuery": "Halim Vespa 50cc",
+  "colors": [
+    {
+      "code": "trang",
+      "name": "Trắng",
+      "oldImage": "/catalog/cat-mlm-7531/c36699b69678e3b056.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://product.hstatic.net/200000694643/product/z6713089140045_92a0058238a95e11326e3ad3e968d731_cf1b9af44eae4312a4d313d377e493e2_master.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/collections/xe-may-50cc",
+          "localPath": "/catalog/cat-mlm-7531/c67b62a2e5512f79fc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.379,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://www.homecredit.vn/upload/4_halim_vespa_50cc_noi_bat_voi_thiet_ke_the_thao_hien_dai_dong_co_ben_bi_3158850ee2.webp",
+          "sourceUrl": "https://www.homecredit.vn/blog/top-mau-xe-vespa-50cc-cho-hoc-sinh-sinh-vien-tw",
+          "localPath": "/catalog/cat-mlm-7531/dba2af14fe21d5775c.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3344,
+          "matchingFeatures": 19
+        },
+        {
+          "imageUrl": "https://file.hstatic.net/200000694643/file/xe-may-50cc-cho-hoc-sinh-nu-halim-vespa-g50_10c93497238349dc9a7c3c8ea56e91b9.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/xe-may-50cc-cho-hoc-sinh-nu",
+          "localPath": "/catalog/cat-mlm-7531/d4031aa7824b3e074a.jpg",
+          "detectedText": "HALIM VESPAG5O",
+          "dealerMarkDetected": false,
+          "score": 0.2899,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/vespa/halim/xe-ga-50cc-vespa-halim-den-2.JPG",
+          "sourceUrl": "https://tapdoanxedien.com/xe-ga-50cc-vespa-halim.htm",
+          "localPath": "/catalog/cat-mlm-7531/c8899f9ac0d234378d.jpg",
+          "detectedText": "XE DIEN VIET THANH",
+          "dealerMarkDetected": false,
+          "score": 0.2854,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://xedienvietthanh.com/wp-content/uploads/2021/04/xe-ga-50cc-vespa-halim-xam-2.jpg",
+          "sourceUrl": "https://xedienvietthanh.com/xe-ga-50cc-halim/",
+          "localPath": "/catalog/cat-mlm-7531/48fa17e29968d60941.webp",
+          "detectedText": "ZXEDIEN VIETTHANH",
+          "dealerMarkDetected": false,
+          "score": 0.2793,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/vespa/halim/xe-ga-50cc-vespa-halim-trang-1.JPG",
+          "sourceUrl": "https://tapdoanxedien.com/xe-ga-50cc-vespa-halim.htm",
+          "localPath": "/catalog/cat-mlm-7531/4ec3cab24a648d0ea6.jpg",
+          "detectedText": "XE HIEN VIET THANH",
+          "dealerMarkDetected": false,
+          "score": 0.2749,
+          "matchingFeatures": 13
+        }
+      ]
+    },
+    {
+      "code": "do",
+      "name": "Đỏ",
+      "oldImage": "/catalog/cat-mlm-7531/f786d2e07713875cca.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://product.hstatic.net/200000694643/product/z6713089140045_92a0058238a95e11326e3ad3e968d731_cf1b9af44eae4312a4d313d377e493e2_master.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/collections/xe-may-50cc",
+          "localPath": "/catalog/cat-mlm-7531/c67b62a2e5512f79fc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3054,
+          "matchingFeatures": 13
+        },
+        {
+          "imageUrl": "https://xedienvietthanh.com/wp-content/uploads/2021/04/xe-ga-50cc-vespa-halim-cam-1.jpg",
+          "sourceUrl": "https://xedienvietthanh.com/xe-ga-50cc-halim/",
+          "localPath": "/catalog/cat-mlm-7531/3bf513090b5a35db6c.webp",
+          "detectedText": "XEDIEN VIETTHANH",
+          "dealerMarkDetected": false,
+          "score": 0.2674,
+          "matchingFeatures": 13
+        },
+        {
+          "imageUrl": "https://file.hstatic.net/200000694643/file/xe-may-50cc-cho-hoc-sinh-nu-halim-vespa-g50_10c93497238349dc9a7c3c8ea56e91b9.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/xe-may-50cc-cho-hoc-sinh-nu",
+          "localPath": "/catalog/cat-mlm-7531/d4031aa7824b3e074a.jpg",
+          "detectedText": "HALIM VESPAG5O",
+          "dealerMarkDetected": false,
+          "score": 0.2218,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://www.homecredit.vn/upload/4_halim_vespa_50cc_noi_bat_voi_thiet_ke_the_thao_hien_dai_dong_co_ben_bi_3158850ee2.webp",
+          "sourceUrl": "https://www.homecredit.vn/blog/top-mau-xe-vespa-50cc-cho-hoc-sinh-sinh-vien-tw",
+          "localPath": "/catalog/cat-mlm-7531/dba2af14fe21d5775c.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2028,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/vespa/halim/xe-ga-50cc-vespa-halim-den-2.JPG",
+          "sourceUrl": "https://tapdoanxedien.com/xe-ga-50cc-vespa-halim.htm",
+          "localPath": "/catalog/cat-mlm-7531/c8899f9ac0d234378d.jpg",
+          "detectedText": "XE DIEN VIET THANH",
+          "dealerMarkDetected": false,
+          "score": 0.1933,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://xedienvietthanh.com/wp-content/uploads/2021/04/xe-ga-50cc-vespa-halim-xam-2.jpg",
+          "sourceUrl": "https://xedienvietthanh.com/xe-ga-50cc-halim/",
+          "localPath": "/catalog/cat-mlm-7531/48fa17e29968d60941.webp",
+          "detectedText": "ZXEDIEN VIETTHANH",
+          "dealerMarkDetected": false,
+          "score": 0.179,
+          "matchingFeatures": 8
+        }
+      ]
+    },
+    {
+      "code": "xanh-xi-mang",
+      "name": "Xanh xi măng",
+      "oldImage": "/catalog/cat-mlm-7531/55614b478799240b79.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://product.hstatic.net/200000694643/product/z6713089140045_92a0058238a95e11326e3ad3e968d731_cf1b9af44eae4312a4d313d377e493e2_master.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/collections/xe-may-50cc",
+          "localPath": "/catalog/cat-mlm-7531/c67b62a2e5512f79fc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4238,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://www.homecredit.vn/upload/4_halim_vespa_50cc_noi_bat_voi_thiet_ke_the_thao_hien_dai_dong_co_ben_bi_3158850ee2.webp",
+          "sourceUrl": "https://www.homecredit.vn/blog/top-mau-xe-vespa-50cc-cho-hoc-sinh-sinh-vien-tw",
+          "localPath": "/catalog/cat-mlm-7531/dba2af14fe21d5775c.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3031,
+          "matchingFeatures": 5
+        },
+        {
+          "imageUrl": "https://file.hstatic.net/200000694643/file/xe-may-50cc-cho-hoc-sinh-nu-halim-vespa-g50_10c93497238349dc9a7c3c8ea56e91b9.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/xe-may-50cc-cho-hoc-sinh-nu",
+          "localPath": "/catalog/cat-mlm-7531/d4031aa7824b3e074a.jpg",
+          "detectedText": "HALIM VESPAG5O",
+          "dealerMarkDetected": false,
+          "score": 0.2942,
+          "matchingFeatures": 3
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/vespa/halim/xe-ga-50cc-vespa-halim-den-2.JPG",
+          "sourceUrl": "https://tapdoanxedien.com/xe-ga-50cc-vespa-halim.htm",
+          "localPath": "/catalog/cat-mlm-7531/c8899f9ac0d234378d.jpg",
+          "detectedText": "XE DIEN VIET THANH",
+          "dealerMarkDetected": false,
+          "score": 0.2772,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://xedienvietthanh.com/wp-content/uploads/2021/04/xe-ga-50cc-vespa-halim-xam-2.jpg",
+          "sourceUrl": "https://xedienvietthanh.com/xe-ga-50cc-halim/",
+          "localPath": "/catalog/cat-mlm-7531/48fa17e29968d60941.webp",
+          "detectedText": "ZXEDIEN VIETTHANH",
+          "dealerMarkDetected": false,
+          "score": 0.2712,
+          "matchingFeatures": 5
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/vespa/halim/xe-ga-50cc-vespa-halim-trang-1.JPG",
+          "sourceUrl": "https://tapdoanxedien.com/xe-ga-50cc-vespa-halim.htm",
+          "localPath": "/catalog/cat-mlm-7531/4ec3cab24a648d0ea6.jpg",
+          "detectedText": "XE HIEN VIET THANH",
+          "dealerMarkDetected": false,
+          "score": 0.256,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "xanh-meta",
+      "name": "Xanh meta",
+      "oldImage": "/catalog/cat-mlm-7531/1f46b2a7a4ebbe4fea.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://product.hstatic.net/200000694643/product/z6713089140045_92a0058238a95e11326e3ad3e968d731_cf1b9af44eae4312a4d313d377e493e2_master.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/collections/xe-may-50cc",
+          "localPath": "/catalog/cat-mlm-7531/c67b62a2e5512f79fc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3068,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/200000694643/file/xe-50cc-tiet-kiem-xang-halim-vespa_db5443226b2f4aeb81127482c23368fe.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/xe-50cc-tiet-kiem-xang",
+          "localPath": "/catalog/cat-mlm-7531/6fff3b37108fe0d527.jpg",
+          "detectedText": "HALIMVESPA",
+          "dealerMarkDetected": false,
+          "score": 0.2662,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://xedienvietthanh.com/wp-content/uploads/2021/04/xe-ga-50cc-vespa-halim-cam-1.jpg",
+          "sourceUrl": "https://xedienvietthanh.com/xe-ga-50cc-halim/",
+          "localPath": "/catalog/cat-mlm-7531/3bf513090b5a35db6c.webp",
+          "detectedText": "XEDIEN VIETTHANH",
+          "dealerMarkDetected": false,
+          "score": 0.2149,
+          "matchingFeatures": 12
+        },
+        {
+          "imageUrl": "https://file.hstatic.net/200000694643/file/xe-may-50cc-cho-hoc-sinh-nu-halim-vespa-g50_10c93497238349dc9a7c3c8ea56e91b9.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/xe-may-50cc-cho-hoc-sinh-nu",
+          "localPath": "/catalog/cat-mlm-7531/d4031aa7824b3e074a.jpg",
+          "detectedText": "HALIM VESPAG5O",
+          "dealerMarkDetected": false,
+          "score": 0.1917,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://www.homecredit.vn/upload/4_halim_vespa_50cc_noi_bat_voi_thiet_ke_the_thao_hien_dai_dong_co_ben_bi_3158850ee2.webp",
+          "sourceUrl": "https://www.homecredit.vn/blog/top-mau-xe-vespa-50cc-cho-hoc-sinh-sinh-vien-tw",
+          "localPath": "/catalog/cat-mlm-7531/dba2af14fe21d5775c.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.19,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/vespa/halim/xe-ga-50cc-vespa-halim-den-2.JPG",
+          "sourceUrl": "https://tapdoanxedien.com/xe-ga-50cc-vespa-halim.htm",
+          "localPath": "/catalog/cat-mlm-7531/c8899f9ac0d234378d.jpg",
+          "detectedText": "XE DIEN VIET THANH",
+          "dealerMarkDetected": false,
+          "score": 0.1828,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "xam-den",
+      "name": "Xám đen",
+      "oldImage": "/catalog/cat-mlm-7531/fb08469dc1130cf6ea.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://product.hstatic.net/200000694643/product/z6713089140045_92a0058238a95e11326e3ad3e968d731_cf1b9af44eae4312a4d313d377e493e2_master.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/collections/xe-may-50cc",
+          "localPath": "/catalog/cat-mlm-7531/c67b62a2e5512f79fc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4333,
+          "matchingFeatures": 13
+        },
+        {
+          "imageUrl": "https://www.homecredit.vn/upload/4_halim_vespa_50cc_noi_bat_voi_thiet_ke_the_thao_hien_dai_dong_co_ben_bi_3158850ee2.webp",
+          "sourceUrl": "https://www.homecredit.vn/blog/top-mau-xe-vespa-50cc-cho-hoc-sinh-sinh-vien-tw",
+          "localPath": "/catalog/cat-mlm-7531/dba2af14fe21d5775c.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.324,
+          "matchingFeatures": 12
+        },
+        {
+          "imageUrl": "https://file.hstatic.net/200000694643/file/xe-may-50cc-cho-hoc-sinh-nu-halim-vespa-g50_10c93497238349dc9a7c3c8ea56e91b9.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/xe-may-50cc-cho-hoc-sinh-nu",
+          "localPath": "/catalog/cat-mlm-7531/d4031aa7824b3e074a.jpg",
+          "detectedText": "HALIM VESPAG5O",
+          "dealerMarkDetected": false,
+          "score": 0.3095,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/vespa/halim/xe-ga-50cc-vespa-halim-den-2.JPG",
+          "sourceUrl": "https://tapdoanxedien.com/xe-ga-50cc-vespa-halim.htm",
+          "localPath": "/catalog/cat-mlm-7531/c8899f9ac0d234378d.jpg",
+          "detectedText": "XE DIEN VIET THANH",
+          "dealerMarkDetected": false,
+          "score": 0.2809,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://xedienvietthanh.com/wp-content/uploads/2021/04/xe-ga-50cc-vespa-halim-xam-2.jpg",
+          "sourceUrl": "https://xedienvietthanh.com/xe-ga-50cc-halim/",
+          "localPath": "/catalog/cat-mlm-7531/48fa17e29968d60941.webp",
+          "detectedText": "ZXEDIEN VIETTHANH",
+          "dealerMarkDetected": false,
+          "score": 0.2671,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/vespa/halim/xe-ga-50cc-vespa-halim-trang-1.JPG",
+          "sourceUrl": "https://tapdoanxedien.com/xe-ga-50cc-vespa-halim.htm",
+          "localPath": "/catalog/cat-mlm-7531/4ec3cab24a648d0ea6.jpg",
+          "detectedText": "XE HIEN VIET THANH",
+          "dealerMarkDetected": false,
+          "score": 0.2563,
+          "matchingFeatures": 8
+        }
+      ]
+    },
+    {
+      "code": "cam",
+      "name": "Cam",
+      "oldImage": "/catalog/cat-mlm-7531/10d7c2d9359ad960d3.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://product.hstatic.net/200000694643/product/z6713089140045_92a0058238a95e11326e3ad3e968d731_cf1b9af44eae4312a4d313d377e493e2_master.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/collections/xe-may-50cc",
+          "localPath": "/catalog/cat-mlm-7531/c67b62a2e5512f79fc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2664,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://xedienvietthanh.com/wp-content/uploads/2021/04/xe-ga-50cc-vespa-halim-cam-1.jpg",
+          "sourceUrl": "https://xedienvietthanh.com/xe-ga-50cc-halim/",
+          "localPath": "/catalog/cat-mlm-7531/3bf513090b5a35db6c.webp",
+          "detectedText": "XEDIEN VIETTHANH",
+          "dealerMarkDetected": false,
+          "score": 0.2223,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://file.hstatic.net/200000694643/file/xe-may-50cc-cho-hoc-sinh-nu-halim-vespa-g50_10c93497238349dc9a7c3c8ea56e91b9.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/xe-may-50cc-cho-hoc-sinh-nu",
+          "localPath": "/catalog/cat-mlm-7531/d4031aa7824b3e074a.jpg",
+          "detectedText": "HALIM VESPAG5O",
+          "dealerMarkDetected": false,
+          "score": 0.1921,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/vespa/halim/xe-ga-50cc-vespa-halim-den-2.JPG",
+          "sourceUrl": "https://tapdoanxedien.com/xe-ga-50cc-vespa-halim.htm",
+          "localPath": "/catalog/cat-mlm-7531/c8899f9ac0d234378d.jpg",
+          "detectedText": "XE DIEN VIET THANH",
+          "dealerMarkDetected": false,
+          "score": 0.1869,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://xedienvietthanh.com/wp-content/uploads/2021/04/xe-ga-50cc-vespa-halim-xam-2.jpg",
+          "sourceUrl": "https://xedienvietthanh.com/xe-ga-50cc-halim/",
+          "localPath": "/catalog/cat-mlm-7531/48fa17e29968d60941.webp",
+          "detectedText": "ZXEDIEN VIETTHANH",
+          "dealerMarkDetected": false,
+          "score": 0.1824,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://www.homecredit.vn/upload/4_halim_vespa_50cc_noi_bat_voi_thiet_ke_the_thao_hien_dai_dong_co_ben_bi_3158850ee2.webp",
+          "sourceUrl": "https://www.homecredit.vn/blog/top-mau-xe-vespa-50cc-cho-hoc-sinh-sinh-vien-tw",
+          "localPath": "/catalog/cat-mlm-7531/dba2af14fe21d5775c.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.1806,
+          "matchingFeatures": 5
+        }
+      ]
+    },
+    {
+      "code": "den-mo",
+      "name": "Đen mờ",
+      "oldImage": "/catalog/cat-mlm-7531/bd358a796169119559.png",
+      "candidates": [
+        {
+          "imageUrl": "https://product.hstatic.net/200000694643/product/z6713089140045_92a0058238a95e11326e3ad3e968d731_cf1b9af44eae4312a4d313d377e493e2_master.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/collections/xe-may-50cc",
+          "localPath": "/catalog/cat-mlm-7531/c67b62a2e5512f79fc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4148,
+          "matchingFeatures": 21
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/200000694643/file/xe-50cc-tiet-kiem-xang-halim-vespa_db5443226b2f4aeb81127482c23368fe.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/xe-50cc-tiet-kiem-xang",
+          "localPath": "/catalog/cat-mlm-7531/6fff3b37108fe0d527.jpg",
+          "detectedText": "HALIMVESPA",
+          "dealerMarkDetected": false,
+          "score": 0.2889,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://file.hstatic.net/200000694643/file/xe-may-50cc-cho-hoc-sinh-nu-halim-vespa-g50_10c93497238349dc9a7c3c8ea56e91b9.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/xe-may-50cc-cho-hoc-sinh-nu",
+          "localPath": "/catalog/cat-mlm-7531/d4031aa7824b3e074a.jpg",
+          "detectedText": "HALIM VESPAG5O",
+          "dealerMarkDetected": false,
+          "score": 0.2502,
+          "matchingFeatures": 26
+        },
+        {
+          "imageUrl": "https://www.homecredit.vn/upload/4_halim_vespa_50cc_noi_bat_voi_thiet_ke_the_thao_hien_dai_dong_co_ben_bi_3158850ee2.webp",
+          "sourceUrl": "https://www.homecredit.vn/blog/top-mau-xe-vespa-50cc-cho-hoc-sinh-sinh-vien-tw",
+          "localPath": "/catalog/cat-mlm-7531/dba2af14fe21d5775c.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2071,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/vespa/halim/xe-ga-50cc-vespa-halim-trang-1.JPG",
+          "sourceUrl": "https://tapdoanxedien.com/xe-ga-50cc-vespa-halim.htm",
+          "localPath": "/catalog/cat-mlm-7531/4ec3cab24a648d0ea6.jpg",
+          "detectedText": "XE HIEN VIET THANH",
+          "dealerMarkDetected": false,
+          "score": 0.1985,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://xedienvietthanh.com/wp-content/uploads/2021/04/xe-ga-50cc-vespa-halim-xam-2.jpg",
+          "sourceUrl": "https://xedienvietthanh.com/xe-ga-50cc-halim/",
+          "localPath": "/catalog/cat-mlm-7531/48fa17e29968d60941.webp",
+          "detectedText": "ZXEDIEN VIETTHANH",
+          "dealerMarkDetected": false,
+          "score": 0.1731,
+          "matchingFeatures": 4
+        }
+      ]
+    },
+    {
+      "code": "xam-xi-mang",
+      "name": "Xám xi măng",
+      "oldImage": "/catalog/cat-mlm-7531/da60d4a88ae2cb4354.png",
+      "candidates": [
+        {
+          "imageUrl": "https://product.hstatic.net/200000694643/product/z6713089140045_92a0058238a95e11326e3ad3e968d731_cf1b9af44eae4312a4d313d377e493e2_master.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/collections/xe-may-50cc",
+          "localPath": "/catalog/cat-mlm-7531/c67b62a2e5512f79fc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4296,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/200000694643/file/xe-50cc-tiet-kiem-xang-halim-vespa_db5443226b2f4aeb81127482c23368fe.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/xe-50cc-tiet-kiem-xang",
+          "localPath": "/catalog/cat-mlm-7531/6fff3b37108fe0d527.jpg",
+          "detectedText": "HALIMVESPA",
+          "dealerMarkDetected": false,
+          "score": 0.2963,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://www.homecredit.vn/upload/4_halim_vespa_50cc_noi_bat_voi_thiet_ke_the_thao_hien_dai_dong_co_ben_bi_3158850ee2.webp",
+          "sourceUrl": "https://www.homecredit.vn/blog/top-mau-xe-vespa-50cc-cho-hoc-sinh-sinh-vien-tw",
+          "localPath": "/catalog/cat-mlm-7531/dba2af14fe21d5775c.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2164,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://tapdoanxedien.com/upimages/articles/vespa/halim/xe-ga-50cc-vespa-halim-den-2.JPG",
+          "sourceUrl": "https://tapdoanxedien.com/xe-ga-50cc-vespa-halim.htm",
+          "localPath": "/catalog/cat-mlm-7531/c8899f9ac0d234378d.jpg",
+          "detectedText": "XE DIEN VIET THANH",
+          "dealerMarkDetected": false,
+          "score": 0.1879,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://xedienvietthanh.com/wp-content/uploads/2021/04/xe-ga-50cc-vespa-halim-xam-2.jpg",
+          "sourceUrl": "https://xedienvietthanh.com/xe-ga-50cc-halim/",
+          "localPath": "/catalog/cat-mlm-7531/48fa17e29968d60941.webp",
+          "detectedText": "ZXEDIEN VIETTHANH",
+          "dealerMarkDetected": false,
+          "score": 0.1813,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://thegioixedien.com.vn/datafiles/setone/1589828510_xe-ga-50cc-halim-14.jpg",
+          "sourceUrl": "https://www.tusuaxedien.com/nhung-mau-xe-ga-50cc-gia-re-dang-mua-nhat-cho-hoc-sinh-nam-2020-c44a617.html",
+          "localPath": "/catalog/cat-mlm-7531/12ed803aaf5fc07708.jpg",
+          "detectedText": "THE GIOI XE DIEN ingche.lumgcao",
+          "dealerMarkDetected": false,
+          "score": 0.1792,
+          "matchingFeatures": 13
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "allCandidates": [
+    {
+      "imageUrl": "https://tapdoanxedien.com/upimages/articles/vespa/halim/xe-ga-50cc-vespa-halim-trang-1.JPG",
+      "sourceUrl": "https://tapdoanxedien.com/xe-ga-50cc-vespa-halim.htm",
+      "localPath": "/catalog/cat-mlm-7531/4ec3cab24a648d0ea6.jpg",
+      "detectedText": "XE HIEN VIET THANH",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://xedienvietthanh.com/wp-content/uploads/2021/04/xe-ga-50cc-vespa-halim-cam-1.jpg",
+      "sourceUrl": "https://xedienvietthanh.com/xe-ga-50cc-halim/",
+      "localPath": "/catalog/cat-mlm-7531/3bf513090b5a35db6c.webp",
+      "detectedText": "XEDIEN VIETTHANH",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://www.homecredit.vn/upload/4_halim_vespa_50cc_noi_bat_voi_thiet_ke_the_thao_hien_dai_dong_co_ben_bi_3158850ee2.webp",
+      "sourceUrl": "https://www.homecredit.vn/blog/top-mau-xe-vespa-50cc-cho-hoc-sinh-sinh-vien-tw",
+      "localPath": "/catalog/cat-mlm-7531/dba2af14fe21d5775c.webp",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://file.hstatic.net/200000694643/file/xe-may-50cc-cho-hoc-sinh-nu-halim-vespa-g50_10c93497238349dc9a7c3c8ea56e91b9.jpg",
+      "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/xe-may-50cc-cho-hoc-sinh-nu",
+      "localPath": "/catalog/cat-mlm-7531/d4031aa7824b3e074a.jpg",
+      "detectedText": "HALIM VESPAG5O",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://cdn.hstatic.net/200000694643/file/xe-50cc-tiet-kiem-xang-halim-vespa_db5443226b2f4aeb81127482c23368fe.jpg",
+      "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/xe-50cc-tiet-kiem-xang",
+      "localPath": "/catalog/cat-mlm-7531/6fff3b37108fe0d527.jpg",
+      "detectedText": "HALIMVESPA",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://tapdoanxedien.com/upimages/articles/vespa/halim/xe-ga-50cc-vespa-halim-den-2.JPG",
+      "sourceUrl": "https://tapdoanxedien.com/xe-ga-50cc-vespa-halim.htm",
+      "localPath": "/catalog/cat-mlm-7531/c8899f9ac0d234378d.jpg",
+      "detectedText": "XE DIEN VIET THANH",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://xedienvietthanh.com/wp-content/uploads/2021/04/xe-ga-50cc-vespa-halim-xam-2.jpg",
+      "sourceUrl": "https://xedienvietthanh.com/xe-ga-50cc-halim/",
+      "localPath": "/catalog/cat-mlm-7531/48fa17e29968d60941.webp",
+      "detectedText": "ZXEDIEN VIETTHANH",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://product.hstatic.net/200000694643/product/z6713089140045_92a0058238a95e11326e3ad3e968d731_cf1b9af44eae4312a4d313d377e493e2_master.jpg",
+      "sourceUrl": "https://xedienxanhsaigon.com/collections/xe-may-50cc",
+      "localPath": "/catalog/cat-mlm-7531/c67b62a2e5512f79fc.jpg",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://thegioixedien.com.vn/datafiles/setone/1589828510_xe-ga-50cc-halim-14.jpg",
+      "sourceUrl": "https://www.tusuaxedien.com/nhung-mau-xe-ga-50cc-gia-re-dang-mua-nhat-cho-hoc-sinh-nam-2020-c44a617.html",
+      "localPath": "/catalog/cat-mlm-7531/12ed803aaf5fc07708.jpg",
+      "detectedText": "THE GIOI XE DIEN ingche.lumgcao",
+      "dealerMarkDetected": false
+    }
+  ]
+}

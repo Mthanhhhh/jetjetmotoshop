@@ -1,0 +1,143 @@
+{
+  "sku": "CAT-MLM-7399",
+  "name": "ZONTES 368G V2",
+  "colors": [
+    {
+      "code": "den-xam",
+      "name": "ĐEN XÁM",
+      "oldImage": "/catalog/cat-mlm-7399/8b7b361944285ea5c0.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cityrider.pl/img/products/44/45/27/1_max.jpg",
+          "sourceUrl": "https://cityrider.pl/skuter-zontes-368g-v2-2026%2Cid444527.html",
+          "localPath": "/catalog/cat-mlm-7399/9cec6bbae7e03085bf.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.424,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://cityrider.pl/img/products/44/45/26/1_max.jpg",
+          "sourceUrl": "https://cityrider.pl/skuter-zontes-368g-v2-2026%2Cid444526.html",
+          "localPath": "/catalog/cat-mlm-7399/5b73fdc86373368df3.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.414,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://www.mudah.my/29/2967286789701665967.jpg",
+          "sourceUrl": "https://www.mudah.my/malaysia/motorcycles/zontes?srsltid=AfmBOopbCtRroVM2DRqS_AXgnxDdZ-h38lEhmAoLE_SBPFdaWv2jwyf4",
+          "localPath": "/catalog/cat-mlm-7399/6675a13641709831eb.jpg",
+          "detectedText": "Z0NTES368G-V2",
+          "dealerMarkDetected": false,
+          "score": 0.3504,
+          "matchingFeatures": 5
+        }
+      ]
+    },
+    {
+      "code": "nau-den",
+      "name": "NÂU ĐEN",
+      "oldImage": "/catalog/cat-mlm-7399/20614bc35f2ebc9b6b.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cityrider.pl/img/products/44/45/26/1_max.jpg",
+          "sourceUrl": "https://cityrider.pl/skuter-zontes-368g-v2-2026%2Cid444526.html",
+          "localPath": "/catalog/cat-mlm-7399/5b73fdc86373368df3.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4287,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://cityrider.pl/img/products/44/45/27/1_max.jpg",
+          "sourceUrl": "https://cityrider.pl/skuter-zontes-368g-v2-2026%2Cid444527.html",
+          "localPath": "/catalog/cat-mlm-7399/9cec6bbae7e03085bf.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.419,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://www.mudah.my/29/2967286789701665967.jpg",
+          "sourceUrl": "https://www.mudah.my/malaysia/motorcycles/zontes?srsltid=AfmBOopbCtRroVM2DRqS_AXgnxDdZ-h38lEhmAoLE_SBPFdaWv2jwyf4",
+          "localPath": "/catalog/cat-mlm-7399/6675a13641709831eb.jpg",
+          "detectedText": "Z0NTES368G-V2",
+          "dealerMarkDetected": false,
+          "score": 0.3307,
+          "matchingFeatures": 4
+        }
+      ]
+    },
+    {
+      "code": "xam-den",
+      "name": "XÁM ĐEN",
+      "oldImage": "/catalog/cat-mlm-7399/9022694f2cb5b6ed25.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cityrider.pl/img/products/44/45/27/1_max.jpg",
+          "sourceUrl": "https://cityrider.pl/skuter-zontes-368g-v2-2026%2Cid444527.html",
+          "localPath": "/catalog/cat-mlm-7399/9cec6bbae7e03085bf.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4088,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://cityrider.pl/img/products/44/45/26/1_max.jpg",
+          "sourceUrl": "https://cityrider.pl/skuter-zontes-368g-v2-2026%2Cid444526.html",
+          "localPath": "/catalog/cat-mlm-7399/5b73fdc86373368df3.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4037,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://www.mudah.my/29/2967286789701665967.jpg",
+          "sourceUrl": "https://www.mudah.my/malaysia/motorcycles/zontes?srsltid=AfmBOopbCtRroVM2DRqS_AXgnxDdZ-h38lEhmAoLE_SBPFdaWv2jwyf4",
+          "localPath": "/catalog/cat-mlm-7399/6675a13641709831eb.jpg",
+          "detectedText": "Z0NTES368G-V2",
+          "dealerMarkDetected": false,
+          "score": 0.3285,
+          "matchingFeatures": 3
+        }
+      ]
+    },
+    {
+      "code": "xanh-den",
+      "name": "XANH ĐEN",
+      "oldImage": "/catalog/cat-mlm-7399/bda672d322f403a53e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cityrider.pl/img/products/44/45/26/1_max.jpg",
+          "sourceUrl": "https://cityrider.pl/skuter-zontes-368g-v2-2026%2Cid444526.html",
+          "localPath": "/catalog/cat-mlm-7399/5b73fdc86373368df3.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.435,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://cityrider.pl/img/products/44/45/27/1_max.jpg",
+          "sourceUrl": "https://cityrider.pl/skuter-zontes-368g-v2-2026%2Cid444527.html",
+          "localPath": "/catalog/cat-mlm-7399/9cec6bbae7e03085bf.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4175,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://www.mudah.my/29/2967286789701665967.jpg",
+          "sourceUrl": "https://www.mudah.my/malaysia/motorcycles/zontes?srsltid=AfmBOopbCtRroVM2DRqS_AXgnxDdZ-h38lEhmAoLE_SBPFdaWv2jwyf4",
+          "localPath": "/catalog/cat-mlm-7399/6675a13641709831eb.jpg",
+          "detectedText": "Z0NTES368G-V2",
+          "dealerMarkDetected": false,
+          "score": 0.3563,
+          "matchingFeatures": 9
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

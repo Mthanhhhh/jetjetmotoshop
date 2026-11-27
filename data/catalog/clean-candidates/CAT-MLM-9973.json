@@ -1,0 +1,162 @@
+{
+  "sku": "CAT-MLM-9973",
+  "name": "GPX POPZ 125",
+  "colors": [
+    {
+      "code": "trang",
+      "name": "Trắng",
+      "oldImage": "/catalog/cat-mlm-9973/2865204d2ee92ef4f9.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://s359.kapook.com/pagebuilder/3b2a6278-0fd4-422b-af77-dcce19b33d57.jpg",
+          "localPath": "/catalog/cat-mlm-9973/59a19d506caf8e210b.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9903,
+          "matchingFeatures": 496
+        },
+        {
+          "imageUrl": "https://a.storyblok.com/f/149270/800x578/00fb4959bd/popz-white.webp",
+          "localPath": "/catalog/cat-mlm-9973/c512362dc233771972.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9804,
+          "matchingFeatures": 510
+        },
+        {
+          "imageUrl": "https://img.autofun.co.th/file/cf8a8b43b5b44e7b9973a891324def30.jpg",
+          "localPath": "/catalog/cat-mlm-9973/f3f5e1e6cc57e11b45.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7927,
+          "matchingFeatures": 220
+        }
+      ]
+    },
+    {
+      "code": "do",
+      "name": "Đỏ",
+      "oldImage": "/catalog/cat-mlm-9973/dcc1b24722102813cb.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://image.bikebros.co.jp/bike_img/1/14730/4_l.jpg",
+          "localPath": "/catalog/cat-mlm-9973/2b71845441f6ce680c.jpg",
+          "detectedText": "GPX",
+          "dealerMarkDetected": false,
+          "score": 0.9657,
+          "matchingFeatures": 492
+        },
+        {
+          "imageUrl": "https://img.autofun.co.th/file/cf8a8b43b5b44e7b9973a891324def30.jpg",
+          "localPath": "/catalog/cat-mlm-9973/f3f5e1e6cc57e11b45.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9073,
+          "matchingFeatures": 459
+        },
+        {
+          "imageUrl": "https://a.storyblok.com/f/149270/800x578/00fb4959bd/popz-white.webp",
+          "localPath": "/catalog/cat-mlm-9973/c512362dc233771972.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7948,
+          "matchingFeatures": 233
+        }
+      ]
+    },
+    {
+      "code": "den",
+      "name": "Đen",
+      "oldImage": "/catalog/cat-mlm-9973/a7e6f53cd0e90d6de6.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://s359.kapook.com/pagebuilder/3b2a6278-0fd4-422b-af77-dcce19b33d57.jpg",
+          "localPath": "/catalog/cat-mlm-9973/59a19d506caf8e210b.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4556,
+          "matchingFeatures": 24
+        },
+        {
+          "imageUrl": "https://a.storyblok.com/f/149270/800x578/00fb4959bd/popz-white.webp",
+          "localPath": "/catalog/cat-mlm-9973/c512362dc233771972.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4343,
+          "matchingFeatures": 20
+        },
+        {
+          "imageUrl": "https://img.autofun.co.th/file/cf8a8b43b5b44e7b9973a891324def30.jpg",
+          "localPath": "/catalog/cat-mlm-9973/f3f5e1e6cc57e11b45.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3589,
+          "matchingFeatures": 41
+        }
+      ]
+    },
+    {
+      "code": "xam",
+      "name": "Xám",
+      "oldImage": "/catalog/cat-mlm-9973/85512b0c25623eaf5c.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://a.storyblok.com/f/149270/800x578/00fb4959bd/popz-white.webp",
+          "localPath": "/catalog/cat-mlm-9973/c512362dc233771972.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5078,
+          "matchingFeatures": 38
+        },
+        {
+          "imageUrl": "https://s359.kapook.com/pagebuilder/3b2a6278-0fd4-422b-af77-dcce19b33d57.jpg",
+          "localPath": "/catalog/cat-mlm-9973/59a19d506caf8e210b.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5022,
+          "matchingFeatures": 34
+        },
+        {
+          "imageUrl": "https://img.autofun.co.th/file/cf8a8b43b5b44e7b9973a891324def30.jpg",
+          "localPath": "/catalog/cat-mlm-9973/f3f5e1e6cc57e11b45.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3167,
+          "matchingFeatures": 26
+        }
+      ]
+    },
+    {
+      "code": "cam",
+      "name": "Cam",
+      "oldImage": "/catalog/cat-mlm-9973/6f0b8f20d2f1f24fe0.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://s359.kapook.com/pagebuilder/3b2a6278-0fd4-422b-af77-dcce19b33d57.jpg",
+          "localPath": "/catalog/cat-mlm-9973/59a19d506caf8e210b.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9542,
+          "matchingFeatures": 250
+        },
+        {
+          "imageUrl": "https://a.storyblok.com/f/149270/800x578/00fb4959bd/popz-white.webp",
+          "localPath": "/catalog/cat-mlm-9973/c512362dc233771972.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9449,
+          "matchingFeatures": 279
+        },
+        {
+          "imageUrl": "https://img.autofun.co.th/file/cf8a8b43b5b44e7b9973a891324def30.jpg",
+          "localPath": "/catalog/cat-mlm-9973/f3f5e1e6cc57e11b45.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7971,
+          "matchingFeatures": 262
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,177 @@
+{
+  "sku": "CAT-MLM-6669",
+  "name": "VINFAST EVO 200",
+  "colors": [
+    {
+      "code": "xanh-tim-than",
+      "name": "Xanh tím than",
+      "oldImage": "/catalog/cat-mlm-6669/61973edda9cb891389.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://newcdn.onshop.asia/images/xe-may-dien-quang-ngai/w_2000%2Ch_2000/img-evo-blue.png",
+          "sourceUrl": "https://xemaydienquangngai.com/vinfast-evo-200",
+          "localPath": "/catalog/cat-mlm-6669/29c5877bf3b8c5cab6.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.263,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/471/881/products/vinfast-evo-200-3.jpg?v=1738735012250",
+          "sourceUrl": "https://xediensmile.com/xe-may-dien-vinfast-evo-200",
+          "localPath": "/catalog/cat-mlm-6669/e51c84cbc3f0d7d227.jpg",
+          "detectedText": "SMILE BIKE&EBIKE Vinfast Evo200",
+          "dealerMarkDetected": false,
+          "score": 0.2505,
+          "matchingFeatures": 5
+        },
+        {
+          "imageUrl": "https://static.chotot.com/storage/chotot-kinhnghiem/xe/2025/06/5c8ba66b-vinfast-evo-200-xanh-1024x583.webp",
+          "sourceUrl": "https://xe.chotot.com/kinh-nghiem/vinfast-evo-200-di-duoc-bao-nhieu-km.html",
+          "localPath": "/catalog/cat-mlm-6669/ad8bc47876ee6bf4f8.webp",
+          "detectedText": "EVCecc",
+          "dealerMarkDetected": false,
+          "score": 0.2469,
+          "matchingFeatures": 8
+        }
+      ]
+    },
+    {
+      "code": "vang",
+      "name": "Vàng",
+      "oldImage": "/catalog/cat-mlm-6669/27e0be1cbc09018fe9.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://product.hstatic.net/200000281285/product/evo200_lite__transparent__sideview__5__1_375bc101c8324fa285b6b11967d55c6f_1024x1024.png",
+          "sourceUrl": "https://hoangcau.com/products/evo200",
+          "localPath": "/catalog/cat-mlm-6669/583be339540507c5c8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3803,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/thumb/1024x1024/100/479/079/products/untitled.png",
+          "sourceUrl": "https://sieuxedien.vn/vinfast-evo200-can-bang-a1",
+          "localPath": "/catalog/cat-mlm-6669/f4208543ce209485d3.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3755,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://newcdn.onshop.asia/images/xe-may-dien-quang-ngai/w_2000%2Ch_2000/img-evo-yellow.png",
+          "sourceUrl": "https://xemaydienquangngai.com/vinfast-evo-200",
+          "localPath": "/catalog/cat-mlm-6669/cb6e058d7a0e963b0d.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3735,
+          "matchingFeatures": 8
+        }
+      ]
+    },
+    {
+      "code": "trang-ngoc-trai",
+      "name": "Trắng ngọc trai",
+      "oldImage": "/catalog/cat-mlm-6669/766df53318fcb16e09.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://xedienmove.vn/storage/blogs/mau-xe-may-dien-vinfat-evo200.jpg",
+          "sourceUrl": "https://xedienmove.vn/cac-mau-xe-may-dien",
+          "localPath": "/catalog/cat-mlm-6669/8d25f3155e9243c24e.jpg",
+          "detectedText": "MMOVE VINFAST EV.0200",
+          "dealerMarkDetected": false,
+          "score": 0.3423,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://static.chotot.com/storage/chotot-kinhnghiem/xe/2025/06/5c8ba66b-vinfast-evo-200-xanh-1024x583.webp",
+          "sourceUrl": "https://xe.chotot.com/kinh-nghiem/vinfast-evo-200-di-duoc-bao-nhieu-km.html",
+          "localPath": "/catalog/cat-mlm-6669/ad8bc47876ee6bf4f8.webp",
+          "detectedText": "EVCecc",
+          "dealerMarkDetected": false,
+          "score": 0.2838,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/thumb/1024x1024/100/479/079/products/untitled.png",
+          "sourceUrl": "https://sieuxedien.vn/vinfast-evo200-can-bang-a1",
+          "localPath": "/catalog/cat-mlm-6669/f4208543ce209485d3.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2761,
+          "matchingFeatures": 11
+        }
+      ]
+    },
+    {
+      "code": "do-tuoi",
+      "name": "Đỏ tươi",
+      "oldImage": "/catalog/cat-mlm-6669/bc3155c66cbcb82c4b.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://product.hstatic.net/200000960063/product/evo200_lite__transparent__sideview__8__24a08fb1921a46d7a5d0f87386c83c0c_master.png",
+          "sourceUrl": "https://www.vinfasthungson.com/products/vinfast-evo200",
+          "localPath": "/catalog/cat-mlm-6669/0598df712c59e6a1e4.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3485,
+          "matchingFeatures": 12
+        },
+        {
+          "imageUrl": "https://www.tapdoanxedien.com/upimages/articles/xe-may-dien-vinfast-evo-200-2.jpg",
+          "sourceUrl": "https://www.tapdoanxedien.com/xe-may-dien-vinfast-evo-200.htm",
+          "localPath": "/catalog/cat-mlm-6669/c1a0aed0fc6d920886.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3257,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/471/881/products/vinfast-evo-200-3.jpg?v=1738735012250",
+          "sourceUrl": "https://xediensmile.com/xe-may-dien-vinfast-evo-200",
+          "localPath": "/catalog/cat-mlm-6669/e51c84cbc3f0d7d227.jpg",
+          "detectedText": "SMILE BIKE&EBIKE Vinfast Evo200",
+          "dealerMarkDetected": false,
+          "score": 0.2002,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "den-nham",
+      "name": "Đen nhám",
+      "oldImage": "/catalog/cat-mlm-6669/b5b5c8ac0019fe587b.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://xedienmove.vn/storage/blogs/mau-xe-may-dien-vinfat-evo200.jpg",
+          "sourceUrl": "https://xedienmove.vn/cac-mau-xe-may-dien",
+          "localPath": "/catalog/cat-mlm-6669/8d25f3155e9243c24e.jpg",
+          "detectedText": "MMOVE VINFAST EV.0200",
+          "dealerMarkDetected": false,
+          "score": 0.3128,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://static.chotot.com/storage/chotot-kinhnghiem/xe/2025/06/5c8ba66b-vinfast-evo-200-xanh-1024x583.webp",
+          "sourceUrl": "https://xe.chotot.com/kinh-nghiem/vinfast-evo-200-di-duoc-bao-nhieu-km.html",
+          "localPath": "/catalog/cat-mlm-6669/ad8bc47876ee6bf4f8.webp",
+          "detectedText": "EVCecc",
+          "dealerMarkDetected": false,
+          "score": 0.261,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://newcdn.onshop.asia/images/xe-may-dien-quang-ngai/w_2000%2Ch_2000/img-evo-yellow.png",
+          "sourceUrl": "https://xemaydienquangngai.com/vinfast-evo-200",
+          "localPath": "/catalog/cat-mlm-6669/cb6e058d7a0e963b0d.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2609,
+          "matchingFeatures": 11
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

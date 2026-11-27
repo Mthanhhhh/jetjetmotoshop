@@ -1,0 +1,2509 @@
+{
+  "model": {
+    "Address": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "User",
+          "user"
+        ],
+        [
+          "String",
+          "receiverName"
+        ],
+        [
+          "String",
+          "receiverPhone"
+        ],
+        [
+          "String",
+          "fullAddress"
+        ],
+        [
+          "boolean",
+          "defaultAddress"
+        ]
+      ],
+      "table": "address"
+    },
+    "AppliedPromotion": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "OrderItem",
+          "orderItem"
+        ],
+        [
+          "Promotion",
+          "promotion"
+        ],
+        [
+          "String",
+          "nameSnapshot"
+        ],
+        [
+          "String",
+          "typeSnapshot"
+        ],
+        [
+          "BigDecimal",
+          "discountValueSnapshot"
+        ],
+        [
+          "BigDecimal",
+          "unitDiscount"
+        ],
+        [
+          "String",
+          "giftSkuSnapshot"
+        ],
+        [
+          "Integer",
+          "giftQuantitySnapshot"
+        ],
+        [
+          "Instant",
+          "appliedAt"
+        ]
+      ],
+      "table": "applied_promotion"
+    },
+    "Brand": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "String",
+          "name"
+        ],
+        [
+          "String",
+          "slug"
+        ]
+      ],
+      "table": "brand"
+    },
+    "CashAdjustment": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Payment",
+          "payment"
+        ],
+        [
+          "Refund",
+          "refund"
+        ],
+        [
+          "Payment",
+          "replacementPayment"
+        ],
+        [
+          "Refund",
+          "replacementRefund"
+        ],
+        [
+          "Order",
+          "order"
+        ],
+        [
+          "User",
+          "actor"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "String",
+          "requestKey"
+        ],
+        [
+          "BigDecimal",
+          "replacementAmount"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "table": "cash_adjustment"
+    },
+    "Category": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "String",
+          "name"
+        ],
+        [
+          "String",
+          "slug"
+        ]
+      ],
+      "table": "category"
+    },
+    "ConsultationRequest": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "User",
+          "user"
+        ],
+        [
+          "Product",
+          "product"
+        ],
+        [
+          "String",
+          "requestType"
+        ],
+        [
+          "String",
+          "customerName"
+        ],
+        [
+          "String",
+          "phone"
+        ],
+        [
+          "String",
+          "note"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "table": "consultation_request"
+    },
+    "FulfillmentEvent": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Order",
+          "order"
+        ],
+        [
+          "User",
+          "actor"
+        ],
+        [
+          "String",
+          "type"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "table": "fulfillment_event"
+    },
+    "InventoryCheck": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Product",
+          "product"
+        ],
+        [
+          "ProductVariant",
+          "variant"
+        ],
+        [
+          "User",
+          "actor"
+        ],
+        [
+          "int",
+          "beforeQuantity"
+        ],
+        [
+          "int",
+          "countedQuantity"
+        ],
+        [
+          "int",
+          "productBefore"
+        ],
+        [
+          "int",
+          "productAfter"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "table": "inventory_check"
+    },
+    "Order": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "User",
+          "user"
+        ],
+        [
+          "java.util.UUID",
+          "checkoutKey"
+        ],
+        [
+          "String",
+          "orderType"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "String",
+          "paymentMethod"
+        ],
+        [
+          "String",
+          "customerName"
+        ],
+        [
+          "String",
+          "phone"
+        ],
+        [
+          "String",
+          "address"
+        ],
+        [
+          "String",
+          "note"
+        ],
+        [
+          "BigDecimal",
+          "totalAmount"
+        ],
+        [
+          "BigDecimal",
+          "depositAmount"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ],
+        [
+          "String",
+          "fulfillmentMethod"
+        ],
+        [
+          "BigDecimal",
+          "shippingFee"
+        ],
+        [
+          "String",
+          "trackingNumber"
+        ],
+        [
+          "Instant",
+          "pickupAt"
+        ],
+        [
+          "Instant",
+          "deliveredAt"
+        ],
+        [
+          "boolean",
+          "paymentReview"
+        ]
+      ],
+      "table": "orders"
+    },
+    "OrderItem": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Order",
+          "order"
+        ],
+        [
+          "Product",
+          "product"
+        ],
+        [
+          "String",
+          "productNameSnapshot"
+        ],
+        [
+          "String",
+          "colorCode"
+        ],
+        [
+          "String",
+          "colorName"
+        ],
+        [
+          "BigDecimal",
+          "unitPrice"
+        ],
+        [
+          "Integer",
+          "quantity"
+        ],
+        [
+          "ProductVariant",
+          "variant"
+        ],
+        [
+          "String",
+          "skuSnapshot"
+        ],
+        [
+          "String",
+          "sizeSnapshot"
+        ],
+        [
+          "int",
+          "warrantyMonths"
+        ],
+        [
+          "boolean",
+          "gift"
+        ],
+        [
+          "OrderItem",
+          "giftSource"
+        ],
+        [
+          "BigDecimal",
+          "discountApplied"
+        ]
+      ],
+      "table": "order_item"
+    },
+    "OrderReturnInspection": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "OrderItem",
+          "orderItem"
+        ],
+        [
+          "User",
+          "inspectedBy"
+        ],
+        [
+          "String",
+          "decision"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "Instant",
+          "inspectedAt"
+        ]
+      ],
+      "table": "order_return_inspection"
+    },
+    "OrderStatusHistory": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Order",
+          "order"
+        ],
+        [
+          "User",
+          "changedBy"
+        ],
+        [
+          "String",
+          "previousStatus"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "Instant",
+          "changedAt"
+        ]
+      ],
+      "table": "order_status_history"
+    },
+    "OutboxEvent": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "String",
+          "type"
+        ],
+        [
+          "Long",
+          "orderId"
+        ],
+        [
+          "String",
+          "payload"
+        ],
+        [
+          "int",
+          "attempts"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ],
+        [
+          "Instant",
+          "completedAt"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "Instant",
+          "nextAttemptAt"
+        ],
+        [
+          "String",
+          "lastError"
+        ],
+        [
+          "User",
+          "lastRetriedBy"
+        ],
+        [
+          "Instant",
+          "lastRetriedAt"
+        ],
+        [
+          "String",
+          "retryReason"
+        ]
+      ],
+      "table": "outbox_event"
+    },
+    "Payment": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Order",
+          "order"
+        ],
+        [
+          "User",
+          "collectedBy"
+        ],
+        [
+          "BigDecimal",
+          "amount"
+        ],
+        [
+          "String",
+          "method"
+        ],
+        [
+          "String",
+          "receiptKey"
+        ],
+        [
+          "Instant",
+          "collectedAt"
+        ]
+      ],
+      "table": "payment"
+    },
+    "PriceHistory": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Product",
+          "product"
+        ],
+        [
+          "ProductVariant",
+          "variant"
+        ],
+        [
+          "User",
+          "changedBy"
+        ],
+        [
+          "BigDecimal",
+          "oldPrice"
+        ],
+        [
+          "BigDecimal",
+          "newPrice"
+        ],
+        [
+          "Instant",
+          "changedAt"
+        ]
+      ],
+      "table": "price_history"
+    },
+    "Product": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "String",
+          "sku"
+        ],
+        [
+          "String",
+          "name"
+        ],
+        [
+          "String",
+          "slug"
+        ],
+        [
+          "ProductType",
+          "productType"
+        ],
+        [
+          "Brand",
+          "brand"
+        ],
+        [
+          "Category",
+          "category"
+        ],
+        [
+          "BigDecimal",
+          "price"
+        ],
+        [
+          "Integer",
+          "stockQuantity"
+        ],
+        [
+          "ProductStatus",
+          "status"
+        ],
+        [
+          "String",
+          "thumbnailUrl"
+        ],
+        [
+          "Long",
+          "version"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ],
+        [
+          "Instant",
+          "updatedAt"
+        ],
+        [
+          "java.util.Set<ProductVariant>",
+          "variants"
+        ]
+      ],
+      "table": "product"
+    },
+    "ProductVariant": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Product",
+          "product"
+        ],
+        [
+          "String",
+          "sku"
+        ],
+        [
+          "String",
+          "name"
+        ],
+        [
+          "String",
+          "colorCode"
+        ],
+        [
+          "String",
+          "colorName"
+        ],
+        [
+          "String",
+          "size"
+        ],
+        [
+          "BigDecimal",
+          "price"
+        ],
+        [
+          "int",
+          "stockQuantity"
+        ],
+        [
+          "int",
+          "warrantyMonths"
+        ],
+        [
+          "boolean",
+          "active"
+        ],
+        [
+          "Long",
+          "version"
+        ]
+      ],
+      "table": "product_variant"
+    },
+    "Promotion": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Product",
+          "product"
+        ],
+        [
+          "String",
+          "name"
+        ],
+        [
+          "String",
+          "type"
+        ],
+        [
+          "BigDecimal",
+          "discountValue"
+        ],
+        [
+          "Instant",
+          "startAt"
+        ],
+        [
+          "Instant",
+          "endAt"
+        ],
+        [
+          "boolean",
+          "active"
+        ],
+        [
+          "ProductVariant",
+          "giftVariant"
+        ],
+        [
+          "Integer",
+          "giftQuantity"
+        ]
+      ],
+      "table": "promotion"
+    },
+    "RefreshToken": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "User",
+          "user"
+        ],
+        [
+          "String",
+          "tokenHash"
+        ],
+        [
+          "Instant",
+          "expiresAt"
+        ],
+        [
+          "Instant",
+          "revokedAt"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "table": "refresh_token"
+    },
+    "Refund": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Order",
+          "order"
+        ],
+        [
+          "User",
+          "refundedBy"
+        ],
+        [
+          "BigDecimal",
+          "amount"
+        ],
+        [
+          "String",
+          "receiptKey"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "ReturnRequest",
+          "returnRequest"
+        ],
+        [
+          "Instant",
+          "refundedAt"
+        ]
+      ],
+      "table": "refund"
+    },
+    "ReturnRequest": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "OrderItem",
+          "orderItem"
+        ],
+        [
+          "java.util.Set<VehicleUnit>",
+          "vehicleUnits"
+        ],
+        [
+          "int",
+          "quantity"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "boolean",
+          "restocked"
+        ],
+        [
+          "boolean",
+          "refundReview"
+        ],
+        [
+          "BigDecimal",
+          "refundAmount"
+        ],
+        [
+          "Instant",
+          "requestedAt"
+        ],
+        [
+          "Instant",
+          "resolvedAt"
+        ]
+      ],
+      "table": "return_request"
+    },
+    "StockMovement": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Product",
+          "product"
+        ],
+        [
+          "ProductVariant",
+          "variant"
+        ],
+        [
+          "User",
+          "actor"
+        ],
+        [
+          "int",
+          "quantity"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "Long",
+          "orderId"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "table": "stock_movement"
+    },
+    "User": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "String",
+          "username"
+        ],
+        [
+          "String",
+          "email"
+        ],
+        [
+          "String",
+          "passwordHash"
+        ],
+        [
+          "String",
+          "fullName"
+        ],
+        [
+          "String",
+          "phone"
+        ],
+        [
+          "String",
+          "address"
+        ],
+        [
+          "String",
+          "role"
+        ],
+        [
+          "boolean",
+          "enabled"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "table": "users"
+    },
+    "VehicleAssignment": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "VehicleUnit",
+          "vehicleUnit"
+        ],
+        [
+          "OrderItem",
+          "orderItem"
+        ],
+        [
+          "Instant",
+          "assignedAt"
+        ],
+        [
+          "Instant",
+          "returnedAt"
+        ],
+        [
+          "Instant",
+          "cancelledAt"
+        ]
+      ],
+      "table": "vehicle_assignment"
+    },
+    "VehicleInspection": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "VehicleUnit",
+          "vehicleUnit"
+        ],
+        [
+          "User",
+          "inspectedBy"
+        ],
+        [
+          "String",
+          "previousStatus"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "Instant",
+          "inspectedAt"
+        ]
+      ],
+      "table": "vehicle_inspection"
+    },
+    "VehicleUnit": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "ProductVariant",
+          "variant"
+        ],
+        [
+          "String",
+          "chassisNumber"
+        ],
+        [
+          "String",
+          "engineNumber"
+        ],
+        [
+          "OrderItem",
+          "orderItem"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "Instant",
+          "receivedAt"
+        ]
+      ],
+      "table": "vehicle_unit"
+    },
+    "WarrantyClaim": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "OrderItem",
+          "orderItem"
+        ],
+        [
+          "VehicleUnit",
+          "vehicleUnit"
+        ],
+        [
+          "String",
+          "issue"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "String",
+          "resolution"
+        ],
+        [
+          "Instant",
+          "requestedAt"
+        ],
+        [
+          "Instant",
+          "resolvedAt"
+        ],
+        [
+          "Instant",
+          "receivedAt"
+        ],
+        [
+          "Instant",
+          "repairStartedAt"
+        ],
+        [
+          "Instant",
+          "waitingPartsAt"
+        ],
+        [
+          "Instant",
+          "repairedAt"
+        ],
+        [
+          "Instant",
+          "handedBackAt"
+        ]
+      ],
+      "table": "warranty_claim"
+    },
+    "WarrantyHistory": {
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "WarrantyClaim",
+          "claim"
+        ],
+        [
+          "User",
+          "actor"
+        ],
+        [
+          "String",
+          "previousStatus"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "String",
+          "note"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "table": "warranty_history"
+    },
+    "AiAuditLog": {
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "String",
+          "conversationId"
+        ],
+        [
+          "List<String>",
+          "tools"
+        ],
+        [
+          "long",
+          "latencyMs"
+        ],
+        [
+          "String",
+          "outcome"
+        ],
+        [
+          "Instant",
+          "ts"
+        ],
+        [
+          "Instant",
+          "expiresAt"
+        ]
+      ],
+      "table": "ai_audit_log"
+    },
+    "Article": {
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "String",
+          "slug"
+        ],
+        [
+          "String",
+          "title"
+        ],
+        [
+          "String",
+          "type"
+        ],
+        [
+          "String",
+          "content"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "table": "articles"
+    },
+    "Cart": {
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "Long",
+          "userId"
+        ],
+        [
+          "Long",
+          "revision"
+        ],
+        [
+          "Instant",
+          "updatedAt"
+        ],
+        [
+          "List<Line>",
+          "items"
+        ]
+      ],
+      "table": "carts"
+    },
+    "ChatConversation": {
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "String",
+          "owner"
+        ],
+        [
+          "Instant",
+          "updatedAt"
+        ],
+        [
+          "Instant",
+          "expiresAt"
+        ],
+        [
+          "Instant",
+          "busyUntil"
+        ],
+        [
+          "String",
+          "lease"
+        ],
+        [
+          "List<StoredMessage>",
+          "messages"
+        ]
+      ],
+      "table": "chat_conversations"
+    },
+    "ChatGuest": {
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "String",
+          "proofHash"
+        ],
+        [
+          "Instant",
+          "expiresAt"
+        ]
+      ],
+      "table": "chat_guests"
+    },
+    "ProductDetails": {
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "Long",
+          "productId"
+        ],
+        [
+          "Long",
+          "syncVersion"
+        ],
+        [
+          "Long",
+          "revision"
+        ],
+        [
+          "String",
+          "description"
+        ],
+        [
+          "Map<String, String>",
+          "specs"
+        ],
+        [
+          "List<String>",
+          "features"
+        ],
+        [
+          "List<String>",
+          "gallery"
+        ],
+        [
+          "List<ProductColor>",
+          "colors"
+        ],
+        [
+          "List<Long>",
+          "compatibleModels"
+        ],
+        [
+          "List<Fitment>",
+          "fitments"
+        ],
+        [
+          "List<String>",
+          "tags"
+        ],
+        [
+          "String",
+          "seoTitle"
+        ],
+        [
+          "String",
+          "seoDescription"
+        ],
+        [
+          "long",
+          "reviewCount"
+        ],
+        [
+          "double",
+          "avgRating"
+        ]
+      ],
+      "table": "product_details"
+    },
+    "Review": {
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "Long",
+          "userId"
+        ],
+        [
+          "Long",
+          "productId"
+        ],
+        [
+          "int",
+          "rating"
+        ],
+        [
+          "String",
+          "content"
+        ],
+        [
+          "List<String>",
+          "images"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "table": "reviews"
+    },
+    "TrackingIdentity": {
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "String",
+          "proofHash"
+        ],
+        [
+          "boolean",
+          "consent"
+        ],
+        [
+          "Long",
+          "userId"
+        ],
+        [
+          "String",
+          "sessionId"
+        ],
+        [
+          "Instant",
+          "updatedAt"
+        ]
+      ],
+      "table": "tracking_identities"
+    },
+    "TrackingState": {
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "Long",
+          "userId"
+        ],
+        [
+          "boolean",
+          "consent"
+        ],
+        [
+          "boolean",
+          "dirty"
+        ],
+        [
+          "String",
+          "anonymousId"
+        ],
+        [
+          "String",
+          "sessionId"
+        ],
+        [
+          "Instant",
+          "updatedAt"
+        ]
+      ],
+      "table": "tracking_states"
+    },
+    "UserEvent": {
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "EventType",
+          "eventType"
+        ],
+        [
+          "Instant",
+          "ts"
+        ],
+        [
+          "Long",
+          "userId"
+        ],
+        [
+          "String",
+          "anonymousId"
+        ],
+        [
+          "String",
+          "sessionId"
+        ],
+        [
+          "Long",
+          "productId"
+        ],
+        [
+          "String",
+          "colorCode"
+        ],
+        [
+          "Long",
+          "categoryId"
+        ],
+        [
+          "Long",
+          "brandId"
+        ],
+        [
+          "String",
+          "productType"
+        ],
+        [
+          "String",
+          "keyword"
+        ],
+        [
+          "BigDecimal",
+          "price"
+        ],
+        [
+          "Integer",
+          "quantity"
+        ],
+        [
+          "Long",
+          "dwellMs"
+        ],
+        [
+          "String",
+          "source"
+        ],
+        [
+          "String",
+          "page"
+        ],
+        [
+          "String",
+          "referrer"
+        ],
+        [
+          "String",
+          "device"
+        ],
+        [
+          "String",
+          "userAgent"
+        ]
+      ],
+      "table": "user_events"
+    },
+    "UserProfile": {
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "Long",
+          "userId"
+        ],
+        [
+          "Instant",
+          "computedAt"
+        ],
+        [
+          "Map<String, Double>",
+          "categoryScores"
+        ],
+        [
+          "PriceRange",
+          "priceRange"
+        ],
+        [
+          "List<String>",
+          "topKeywords"
+        ],
+        [
+          "List<Long>",
+          "recentProductIds"
+        ]
+      ],
+      "table": "user_profiles"
+    },
+    "WishlistItem": {
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "Long",
+          "userId"
+        ],
+        [
+          "Long",
+          "productId"
+        ],
+        [
+          "Long",
+          "variantId"
+        ],
+        [
+          "Instant",
+          "addedAt"
+        ]
+      ],
+      "table": "wishlist_items"
+    }
+  },
+  "selected": {
+    "User": [
+      "id",
+      "username",
+      "fullName",
+      "email",
+      "role",
+      "enabled"
+    ],
+    "Address": [
+      "id",
+      "user",
+      "receiverName",
+      "receiverPhone",
+      "fullAddress",
+      "defaultAddress"
+    ],
+    "RefreshToken": [
+      "id",
+      "user",
+      "tokenHash",
+      "expiresAt",
+      "revokedAt"
+    ],
+    "ConsultationRequest": [
+      "id",
+      "user",
+      "product",
+      "requestType",
+      "customerName",
+      "phone",
+      "status"
+    ],
+    "Brand": [
+      "id",
+      "name",
+      "slug"
+    ],
+    "Category": [
+      "id",
+      "name",
+      "slug"
+    ],
+    "Product": [
+      "id",
+      "sku",
+      "name",
+      "productType",
+      "brand",
+      "category",
+      "price",
+      "stockQuantity",
+      "status",
+      "variants"
+    ],
+    "ProductVariant": [
+      "id",
+      "product",
+      "sku",
+      "name",
+      "colorCode",
+      "colorName",
+      "size",
+      "price",
+      "stockQuantity",
+      "warrantyMonths",
+      "active"
+    ],
+    "Promotion": [
+      "id",
+      "product",
+      "name",
+      "type",
+      "discountValue",
+      "startAt",
+      "endAt",
+      "giftVariant",
+      "giftQuantity",
+      "active"
+    ],
+    "PriceHistory": [
+      "id",
+      "product",
+      "variant",
+      "changedBy",
+      "oldPrice",
+      "newPrice",
+      "changedAt"
+    ],
+    "Order": [
+      "id",
+      "user",
+      "checkoutKey",
+      "status",
+      "customerName",
+      "phone",
+      "address",
+      "totalAmount",
+      "paymentMethod",
+      "fulfillmentMethod",
+      "pickupAt",
+      "deliveredAt",
+      "paymentReview"
+    ],
+    "OrderItem": [
+      "id",
+      "order",
+      "product",
+      "variant",
+      "productNameSnapshot",
+      "skuSnapshot",
+      "unitPrice",
+      "quantity",
+      "discountApplied",
+      "warrantyMonths",
+      "gift",
+      "giftSource"
+    ],
+    "AppliedPromotion": [
+      "id",
+      "orderItem",
+      "promotion",
+      "nameSnapshot",
+      "typeSnapshot",
+      "discountValueSnapshot",
+      "unitDiscount",
+      "giftSkuSnapshot",
+      "giftQuantitySnapshot",
+      "appliedAt"
+    ],
+    "OrderStatusHistory": [
+      "id",
+      "order",
+      "changedBy",
+      "previousStatus",
+      "status",
+      "reason",
+      "changedAt"
+    ],
+    "VehicleUnit": [
+      "id",
+      "variant",
+      "chassisNumber",
+      "engineNumber",
+      "orderItem",
+      "status",
+      "receivedAt"
+    ],
+    "VehicleAssignment": [
+      "id",
+      "vehicleUnit",
+      "orderItem",
+      "assignedAt",
+      "returnedAt",
+      "cancelledAt"
+    ],
+    "VehicleInspection": [
+      "id",
+      "vehicleUnit",
+      "inspectedBy",
+      "previousStatus",
+      "status",
+      "reason",
+      "inspectedAt"
+    ],
+    "StockMovement": [
+      "id",
+      "product",
+      "variant",
+      "actor",
+      "quantity",
+      "reason",
+      "orderId",
+      "createdAt"
+    ],
+    "InventoryCheck": [
+      "id",
+      "product",
+      "variant",
+      "actor",
+      "beforeQuantity",
+      "countedQuantity",
+      "productBefore",
+      "productAfter",
+      "reason",
+      "createdAt"
+    ],
+    "Payment": [
+      "id",
+      "order",
+      "collectedBy",
+      "amount",
+      "method",
+      "receiptKey",
+      "collectedAt"
+    ],
+    "Refund": [
+      "id",
+      "order",
+      "refundedBy",
+      "amount",
+      "returnRequest",
+      "reason",
+      "receiptKey",
+      "refundedAt"
+    ],
+    "CashAdjustment": [
+      "id",
+      "order",
+      "actor",
+      "payment",
+      "refund",
+      "replacementPayment",
+      "replacementRefund",
+      "replacementAmount",
+      "reason",
+      "requestKey",
+      "createdAt"
+    ],
+    "OutboxEvent": [
+      "id",
+      "orderId",
+      "type",
+      "status",
+      "attempts",
+      "nextAttemptAt",
+      "lastError",
+      "lastRetriedBy",
+      "lastRetriedAt",
+      "retryReason"
+    ],
+    "FulfillmentEvent": [
+      "id",
+      "order",
+      "actor",
+      "type",
+      "reason",
+      "createdAt"
+    ],
+    "OrderReturnInspection": [
+      "id",
+      "orderItem",
+      "inspectedBy",
+      "decision",
+      "reason",
+      "inspectedAt"
+    ],
+    "ReturnRequest": [
+      "id",
+      "orderItem",
+      "vehicleUnits",
+      "quantity",
+      "reason",
+      "status",
+      "refundAmount",
+      "restocked",
+      "refundReview"
+    ],
+    "WarrantyClaim": [
+      "id",
+      "orderItem",
+      "vehicleUnit",
+      "issue",
+      "status",
+      "receivedAt",
+      "repairStartedAt",
+      "waitingPartsAt",
+      "repairedAt",
+      "handedBackAt",
+      "resolution"
+    ],
+    "WarrantyHistory": [
+      "id",
+      "claim",
+      "actor",
+      "previousStatus",
+      "status",
+      "note",
+      "createdAt"
+    ],
+    "ProductDetails": [
+      "id",
+      "productId",
+      "description",
+      "specs",
+      "colors",
+      "gallery",
+      "fitments",
+      "avgRating"
+    ],
+    "Cart": [
+      "id",
+      "userId",
+      "revision",
+      "updatedAt",
+      "items"
+    ],
+    "UserEvent": [
+      "id",
+      "eventType",
+      "ts",
+      "userId",
+      "anonymousId",
+      "productId",
+      "categoryId",
+      "brandId",
+      "quantity"
+    ],
+    "UserProfile": [
+      "id",
+      "userId",
+      "categoryScores",
+      "priceRange",
+      "computedAt"
+    ]
+  },
+  "groups": [
+    [
+      "01 · Tài khoản và tư vấn",
+      [
+        "User",
+        "Address",
+        "RefreshToken",
+        "ConsultationRequest"
+      ]
+    ],
+    [
+      "02 · Danh mục, biến thể và giá",
+      [
+        "Brand",
+        "Category",
+        "Product",
+        "ProductVariant",
+        "Promotion",
+        "PriceHistory"
+      ]
+    ],
+    [
+      "03 · Đơn hàng và ưu đãi",
+      [
+        "Order",
+        "OrderItem",
+        "AppliedPromotion",
+        "OrderStatusHistory"
+      ]
+    ],
+    [
+      "04 · Kho và từng chiếc xe",
+      [
+        "VehicleUnit",
+        "VehicleAssignment",
+        "VehicleInspection",
+        "StockMovement",
+        "InventoryCheck"
+      ]
+    ],
+    [
+      "05 · Tiền mặt và đồng bộ",
+      [
+        "Payment",
+        "Refund",
+        "CashAdjustment",
+        "OutboxEvent"
+      ]
+    ],
+    [
+      "06 · Giao nhận, trả hàng, bảo hành",
+      [
+        "FulfillmentEvent",
+        "OrderReturnInspection",
+        "ReturnRequest",
+        "WarrantyClaim",
+        "WarrantyHistory",
+        "ReturnVehicleLink"
+      ]
+    ]
+  ],
+  "mongoGroups": [
+    [
+      "07 · Mua sắm và nội dung sản phẩm",
+      [
+        "ProductDetails",
+        "Cart",
+        "WishlistItem",
+        "Review",
+        "CartLine"
+      ]
+    ],
+    [
+      "08 · Theo dõi và cá nhân hóa",
+      [
+        "TrackingIdentity",
+        "TrackingState",
+        "UserEvent",
+        "UserProfile"
+      ]
+    ],
+    [
+      "09 · Hội thoại và bài viết",
+      [
+        "ChatConversation",
+        "ChatGuest",
+        "AiAuditLog",
+        "Article"
+      ]
+    ]
+  ],
+  "relations": [
+    {
+      "from": "Address",
+      "to": "User",
+      "field": "user",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "AppliedPromotion",
+      "to": "OrderItem",
+      "field": "orderItem",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "AppliedPromotion",
+      "to": "Promotion",
+      "field": "promotion",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "CashAdjustment",
+      "to": "Payment",
+      "field": "payment",
+      "head": "0..1",
+      "tail": "0..1",
+      "audit": false
+    },
+    {
+      "from": "CashAdjustment",
+      "to": "Refund",
+      "field": "refund",
+      "head": "0..1",
+      "tail": "0..1",
+      "audit": false
+    },
+    {
+      "from": "CashAdjustment",
+      "to": "Payment",
+      "field": "replacementPayment",
+      "head": "0..1",
+      "tail": "0..1",
+      "audit": false
+    },
+    {
+      "from": "CashAdjustment",
+      "to": "Refund",
+      "field": "replacementRefund",
+      "head": "0..1",
+      "tail": "0..1",
+      "audit": false
+    },
+    {
+      "from": "CashAdjustment",
+      "to": "Order",
+      "field": "order",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "CashAdjustment",
+      "to": "User",
+      "field": "actor",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "ConsultationRequest",
+      "to": "User",
+      "field": "user",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "ConsultationRequest",
+      "to": "Product",
+      "field": "product",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "FulfillmentEvent",
+      "to": "Order",
+      "field": "order",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "FulfillmentEvent",
+      "to": "User",
+      "field": "actor",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "InventoryCheck",
+      "to": "Product",
+      "field": "product",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "InventoryCheck",
+      "to": "ProductVariant",
+      "field": "variant",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "InventoryCheck",
+      "to": "User",
+      "field": "actor",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "Order",
+      "to": "User",
+      "field": "user",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "OrderItem",
+      "to": "Order",
+      "field": "order",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "OrderItem",
+      "to": "Product",
+      "field": "product",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "OrderItem",
+      "to": "ProductVariant",
+      "field": "variant",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "OrderItem",
+      "to": "OrderItem",
+      "field": "giftSource",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "OrderReturnInspection",
+      "to": "OrderItem",
+      "field": "orderItem",
+      "head": "1",
+      "tail": "0..1",
+      "audit": false
+    },
+    {
+      "from": "OrderReturnInspection",
+      "to": "User",
+      "field": "inspectedBy",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "OrderStatusHistory",
+      "to": "Order",
+      "field": "order",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "OrderStatusHistory",
+      "to": "User",
+      "field": "changedBy",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "OutboxEvent",
+      "to": "User",
+      "field": "lastRetriedBy",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "Payment",
+      "to": "Order",
+      "field": "order",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "Payment",
+      "to": "User",
+      "field": "collectedBy",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "PriceHistory",
+      "to": "Product",
+      "field": "product",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "PriceHistory",
+      "to": "ProductVariant",
+      "field": "variant",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "PriceHistory",
+      "to": "User",
+      "field": "changedBy",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "Product",
+      "to": "Brand",
+      "field": "brand",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "Product",
+      "to": "Category",
+      "field": "category",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "ProductVariant",
+      "to": "Product",
+      "field": "product",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "Promotion",
+      "to": "Product",
+      "field": "product",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "Promotion",
+      "to": "ProductVariant",
+      "field": "giftVariant",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "RefreshToken",
+      "to": "User",
+      "field": "user",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "Refund",
+      "to": "Order",
+      "field": "order",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "Refund",
+      "to": "User",
+      "field": "refundedBy",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "Refund",
+      "to": "ReturnRequest",
+      "field": "returnRequest",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "ReturnRequest",
+      "to": "OrderItem",
+      "field": "orderItem",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "StockMovement",
+      "to": "Product",
+      "field": "product",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "StockMovement",
+      "to": "ProductVariant",
+      "field": "variant",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "StockMovement",
+      "to": "User",
+      "field": "actor",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "VehicleAssignment",
+      "to": "VehicleUnit",
+      "field": "vehicleUnit",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "VehicleAssignment",
+      "to": "OrderItem",
+      "field": "orderItem",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "VehicleInspection",
+      "to": "VehicleUnit",
+      "field": "vehicleUnit",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "VehicleInspection",
+      "to": "User",
+      "field": "inspectedBy",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "VehicleUnit",
+      "to": "ProductVariant",
+      "field": "variant",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "VehicleUnit",
+      "to": "OrderItem",
+      "field": "orderItem",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "WarrantyClaim",
+      "to": "OrderItem",
+      "field": "orderItem",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "WarrantyClaim",
+      "to": "VehicleUnit",
+      "field": "vehicleUnit",
+      "head": "0..1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "WarrantyHistory",
+      "to": "WarrantyClaim",
+      "field": "claim",
+      "head": "1",
+      "tail": "0..*",
+      "audit": false
+    },
+    {
+      "from": "WarrantyHistory",
+      "to": "User",
+      "field": "actor",
+      "head": "1",
+      "tail": "0..*",
+      "audit": true
+    },
+    {
+      "from": "OutboxEvent",
+      "to": "Order",
+      "field": "orderId",
+      "head": "0..1",
+      "tail": "0..*"
+    },
+    {
+      "from": "StockMovement",
+      "to": "Order",
+      "field": "orderId",
+      "head": "0..1",
+      "tail": "0..*"
+    },
+    {
+      "from": "ReturnVehicleLink",
+      "to": "ReturnRequest",
+      "field": "return_request_id",
+      "head": "1",
+      "tail": "0..*"
+    },
+    {
+      "from": "ReturnVehicleLink",
+      "to": "VehicleUnit",
+      "field": "vehicle_unit_id",
+      "head": "1",
+      "tail": "0..*"
+    }
+  ]
+}

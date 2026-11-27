@@ -1,0 +1,177 @@
+{
+  "sku": "CAT-MLM-9168",
+  "name": "VINFAST FELIZ II – CHO ĐỔI PIN",
+  "colors": [
+    {
+      "code": "xanh-oliu",
+      "name": "Xanh oliu",
+      "oldImage": "/catalog/cat-mlm-9168/152477e32b8e3237bf.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://khpt.1cdn.vn/2026/03/02/vinfast-feliz-ii-7.jpg",
+          "sourceUrl": "https://khoahocphothong.vn/vinfast-nhan-dat-coc-xe-may-dien-doi-pin-feliz-ii-va-viper-264260.html",
+          "localPath": "/catalog/cat-mlm-9168/e7853b55a78ad25899.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3832,
+          "matchingFeatures": 24
+        },
+        {
+          "imageUrl": "https://thuongtruong-fileserver.nvcms.net/IMAGES/2026/03/05/20260305155119-12a01.jpg",
+          "sourceUrl": "https://thuongtruong.com.vn/news/vinfast-feliz-ii-mau-xe-doi-pin-dep-tu-trong-ra-ngoai-uu-dai-lon-cho-khach-hang-dat-coc-truoc-153-161030.html",
+          "localPath": "/catalog/cat-mlm-9168/a1cbfe3dc7cfe1cd91.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3785,
+          "matchingFeatures": 25
+        },
+        {
+          "imageUrl": "https://cdnphoto.dantri.com.vn/VVPvNbt5HlkBa6GnUeyCosmN1QY%3D/thumb_w/1920/2026/03/19/dscf5008-1773927341666.jpg?watermark=v1",
+          "sourceUrl": "https://dantri.com.vn/o-to-xe-may/anh-chi-tiet-vinfast-feliz-ii-vua-ve-dai-ly-tphcm-gia-tu-249-trieu-dong-20260319205800774.htm",
+          "localPath": "/catalog/cat-mlm-9168/502e8c309d21a9979e.jpg",
+          "detectedText": "DANTRI",
+          "dealerMarkDetected": false,
+          "score": 0.2885,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "trang",
+      "name": "Trắng",
+      "oldImage": "/catalog/cat-mlm-9168/1578cf9d2c7339d1f5.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://thuongtruong-fileserver.nvcms.net/IMAGES/2026/03/05/20260305155119-12a01.jpg",
+          "sourceUrl": "https://thuongtruong.com.vn/news/vinfast-feliz-ii-mau-xe-doi-pin-dep-tu-trong-ra-ngoai-uu-dai-lon-cho-khach-hang-dat-coc-truoc-153-161030.html",
+          "localPath": "/catalog/cat-mlm-9168/a1cbfe3dc7cfe1cd91.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3799,
+          "matchingFeatures": 23
+        },
+        {
+          "imageUrl": "https://khpt.1cdn.vn/2026/03/02/vinfast-feliz-ii-7.jpg",
+          "sourceUrl": "https://khoahocphothong.vn/vinfast-nhan-dat-coc-xe-may-dien-doi-pin-feliz-ii-va-viper-264260.html",
+          "localPath": "/catalog/cat-mlm-9168/e7853b55a78ad25899.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3705,
+          "matchingFeatures": 18
+        },
+        {
+          "imageUrl": "https://cdnphoto.dantri.com.vn/VVPvNbt5HlkBa6GnUeyCosmN1QY%3D/thumb_w/1920/2026/03/19/dscf5008-1773927341666.jpg?watermark=v1",
+          "sourceUrl": "https://dantri.com.vn/o-to-xe-may/anh-chi-tiet-vinfast-feliz-ii-vua-ve-dai-ly-tphcm-gia-tu-249-trieu-dong-20260319205800774.htm",
+          "localPath": "/catalog/cat-mlm-9168/502e8c309d21a9979e.jpg",
+          "detectedText": "DANTRI",
+          "dealerMarkDetected": false,
+          "score": 0.2861,
+          "matchingFeatures": 3
+        }
+      ]
+    },
+    {
+      "code": "do-den",
+      "name": "Đỏ đen",
+      "oldImage": "/catalog/cat-mlm-9168/bbff98af5459941382.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://khpt.1cdn.vn/2026/03/02/vinfast-feliz-ii-7.jpg",
+          "sourceUrl": "https://khoahocphothong.vn/vinfast-nhan-dat-coc-xe-may-dien-doi-pin-feliz-ii-va-viper-264260.html",
+          "localPath": "/catalog/cat-mlm-9168/e7853b55a78ad25899.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.343,
+          "matchingFeatures": 23
+        },
+        {
+          "imageUrl": "https://thuongtruong-fileserver.nvcms.net/IMAGES/2026/03/05/20260305155119-12a01.jpg",
+          "sourceUrl": "https://thuongtruong.com.vn/news/vinfast-feliz-ii-mau-xe-doi-pin-dep-tu-trong-ra-ngoai-uu-dai-lon-cho-khach-hang-dat-coc-truoc-153-161030.html",
+          "localPath": "/catalog/cat-mlm-9168/a1cbfe3dc7cfe1cd91.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.317,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/463/502/files/vinfast-feliz-ii-4_73278974-df92-4043-93f6-f20e86aafcef.jpg?v=1773383441196",
+          "sourceUrl": "https://xeminhnhat.com/xe-may-dien-vinfast-feliz-ii",
+          "localPath": "/catalog/cat-mlm-9168/750c8b238d8da159a3.jpg",
+          "detectedText": "Vifast UUDAIDATCOCSOM* DOIPINMIEN PHI 1TRIEU KHONG GIOIHAN MOI VINFAS",
+          "dealerMarkDetected": false,
+          "score": 0.2864,
+          "matchingFeatures": 9
+        }
+      ]
+    },
+    {
+      "code": "den",
+      "name": "Đen",
+      "oldImage": "/catalog/cat-mlm-9168/97e4c365e813dec5d2.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://khpt.1cdn.vn/2026/03/02/vinfast-feliz-ii-7.jpg",
+          "sourceUrl": "https://khoahocphothong.vn/vinfast-nhan-dat-coc-xe-may-dien-doi-pin-feliz-ii-va-viper-264260.html",
+          "localPath": "/catalog/cat-mlm-9168/e7853b55a78ad25899.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3803,
+          "matchingFeatures": 20
+        },
+        {
+          "imageUrl": "https://thuongtruong-fileserver.nvcms.net/IMAGES/2026/03/05/20260305155119-12a01.jpg",
+          "sourceUrl": "https://thuongtruong.com.vn/news/vinfast-feliz-ii-mau-xe-doi-pin-dep-tu-trong-ra-ngoai-uu-dai-lon-cho-khach-hang-dat-coc-truoc-153-161030.html",
+          "localPath": "/catalog/cat-mlm-9168/a1cbfe3dc7cfe1cd91.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3654,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/463/502/files/vinfast-feliz-ii-4_73278974-df92-4043-93f6-f20e86aafcef.jpg?v=1773383441196",
+          "sourceUrl": "https://xeminhnhat.com/xe-may-dien-vinfast-feliz-ii",
+          "localPath": "/catalog/cat-mlm-9168/750c8b238d8da159a3.jpg",
+          "detectedText": "Vifast UUDAIDATCOCSOM* DOIPINMIEN PHI 1TRIEU KHONG GIOIHAN MOI VINFAS",
+          "dealerMarkDetected": false,
+          "score": 0.2792,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "pin-phu",
+      "name": "Pin phụ",
+      "oldImage": "/catalog/cat-mlm-9168/d70246bb37bae2f13e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://khpt.1cdn.vn/2026/03/02/vinfast-feliz-ii-7.jpg",
+          "sourceUrl": "https://khoahocphothong.vn/vinfast-nhan-dat-coc-xe-may-dien-doi-pin-feliz-ii-va-viper-264260.html",
+          "localPath": "/catalog/cat-mlm-9168/e7853b55a78ad25899.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3747,
+          "matchingFeatures": 3
+        },
+        {
+          "imageUrl": "https://thuongtruong-fileserver.nvcms.net/IMAGES/2026/03/05/20260305155119-12a01.jpg",
+          "sourceUrl": "https://thuongtruong.com.vn/news/vinfast-feliz-ii-mau-xe-doi-pin-dep-tu-trong-ra-ngoai-uu-dai-lon-cho-khach-hang-dat-coc-truoc-153-161030.html",
+          "localPath": "/catalog/cat-mlm-9168/a1cbfe3dc7cfe1cd91.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3671,
+          "matchingFeatures": 3
+        },
+        {
+          "imageUrl": "https://cdnphoto.dantri.com.vn/VVPvNbt5HlkBa6GnUeyCosmN1QY%3D/thumb_w/1920/2026/03/19/dscf5008-1773927341666.jpg?watermark=v1",
+          "sourceUrl": "https://dantri.com.vn/o-to-xe-may/anh-chi-tiet-vinfast-feliz-ii-vua-ve-dai-ly-tphcm-gia-tu-249-trieu-dong-20260319205800774.htm",
+          "localPath": "/catalog/cat-mlm-9168/502e8c309d21a9979e.jpg",
+          "detectedText": "DANTRI",
+          "dealerMarkDetected": false,
+          "score": 0.3067,
+          "matchingFeatures": 5
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

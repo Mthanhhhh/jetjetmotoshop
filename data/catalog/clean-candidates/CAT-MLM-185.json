@@ -1,0 +1,100 @@
+{
+  "sku": "CAT-MLM-185",
+  "name": "HONDA SUPRA GTR 150",
+  "colors": [
+    {
+      "code": "bac-nham",
+      "name": "Bạc nhám",
+      "oldImage": "/catalog/cat-mlm-185/530bcac0917906737a.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://paultan.org/image/2019/09/Honda-Supra-GTR150-2020-Indo-2-1200x1200.jpg",
+          "localPath": "/catalog/cat-mlm-185/4f0b041305a1c9d9fc.jpg",
+          "detectedText": "HONDE",
+          "dealerMarkDetected": false,
+          "score": 0.9717,
+          "matchingFeatures": 484
+        },
+        {
+          "imageUrl": "https://cdn.tmcblog.com/2019/09/supraGTR-4.jpg",
+          "localPath": "/catalog/cat-mlm-185/427491196844fbd4b6.jpg",
+          "detectedText": "SPORTYGUNBLACK",
+          "dealerMarkDetected": false,
+          "score": 0.9422,
+          "matchingFeatures": 453
+        },
+        {
+          "imageUrl": "https://cms-i.autodaily.vn/du-lieu/2019/09/25/honda-supra-gtr-150-2019-7.jpg",
+          "localPath": "/catalog/cat-mlm-185/3fc8542c0c621729ad.jpg",
+          "detectedText": "SPORTYGUNBLACK",
+          "dealerMarkDetected": false,
+          "score": 0.9347,
+          "matchingFeatures": 436
+        }
+      ]
+    },
+    {
+      "code": "do-den",
+      "name": "Đỏ đen",
+      "oldImage": "/catalog/cat-mlm-185/530bcac0917906737a.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://paultan.org/image/2019/09/Honda-Supra-GTR150-2020-Indo-2-1200x1200.jpg",
+          "localPath": "/catalog/cat-mlm-185/4f0b041305a1c9d9fc.jpg",
+          "detectedText": "HONDE",
+          "dealerMarkDetected": false,
+          "score": 0.9717,
+          "matchingFeatures": 484
+        },
+        {
+          "imageUrl": "https://cdn.tmcblog.com/2019/09/supraGTR-4.jpg",
+          "localPath": "/catalog/cat-mlm-185/427491196844fbd4b6.jpg",
+          "detectedText": "SPORTYGUNBLACK",
+          "dealerMarkDetected": false,
+          "score": 0.9422,
+          "matchingFeatures": 453
+        },
+        {
+          "imageUrl": "https://cms-i.autodaily.vn/du-lieu/2019/09/25/honda-supra-gtr-150-2019-7.jpg",
+          "localPath": "/catalog/cat-mlm-185/3fc8542c0c621729ad.jpg",
+          "detectedText": "SPORTYGUNBLACK",
+          "dealerMarkDetected": false,
+          "score": 0.9347,
+          "matchingFeatures": 436
+        }
+      ]
+    },
+    {
+      "code": "do-nham",
+      "name": "Đỏ nhám",
+      "oldImage": "/catalog/cat-mlm-185/530bcac0917906737a.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://paultan.org/image/2019/09/Honda-Supra-GTR150-2020-Indo-2-1200x1200.jpg",
+          "localPath": "/catalog/cat-mlm-185/4f0b041305a1c9d9fc.jpg",
+          "detectedText": "HONDE",
+          "dealerMarkDetected": false,
+          "score": 0.9717,
+          "matchingFeatures": 484
+        },
+        {
+          "imageUrl": "https://cdn.tmcblog.com/2019/09/supraGTR-4.jpg",
+          "localPath": "/catalog/cat-mlm-185/427491196844fbd4b6.jpg",
+          "detectedText": "SPORTYGUNBLACK",
+          "dealerMarkDetected": false,
+          "score": 0.9422,
+          "matchingFeatures": 453
+        },
+        {
+          "imageUrl": "https://cms-i.autodaily.vn/du-lieu/2019/09/25/honda-supra-gtr-150-2019-7.jpg",
+          "localPath": "/catalog/cat-mlm-185/3fc8542c0c621729ad.jpg",
+          "detectedText": "SPORTYGUNBLACK",
+          "dealerMarkDetected": false,
+          "score": 0.9347,
+          "matchingFeatures": 436
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,313 @@
+{
+  "sku": "CAT-MLM-365",
+  "name": "YAMAHA XSR 155",
+  "colors": [
+    {
+      "code": "2027-yamaha-vn-den",
+      "name": "2027 - Yamaha VN - Đen",
+      "oldImage": "/catalog/cat-mlm-365/13417d05b610e681ec.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://mc.bajajfinserv.in/media/catalog/product/y/a/yamahaxsr155metallicblue_base_1.jpeg",
+          "sourceUrl": "https://www.bajajfinserv.in/bmall/yamaha-xsr-155-metallic-blue/p/35482",
+          "localPath": "/catalog/cat-mlm-365/9764169c9d57ba4289.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.5979,
+          "matchingFeatures": 107
+        },
+        {
+          "imageUrl": "https://cs-a.ecimg.tw/items/DXBK3TA900IFUIA/000007_1772781665.jpg",
+          "sourceUrl": "https://24h.pchome.com.tw/prod/DXBK3T-A900IFUIA",
+          "localPath": "/catalog/cat-mlm-365/ae23fcdeb3997df5c5.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5743,
+          "matchingFeatures": 102
+        },
+        {
+          "imageUrl": "https://etimg.etb2bimg.com/photo/125250722.cms",
+          "sourceUrl": "https://auto.economictimes.indiatimes.com/news/two-wheelers/yamaha-unveils-xsr155-aerox-e-and-ec-06-electric-bikes-in-india/125250614",
+          "localPath": "/catalog/cat-mlm-365/16e27d961e4b88ed38.jpg",
+          "detectedText": "YAMAHAG",
+          "dealerMarkDetected": false,
+          "score": 0.5451,
+          "matchingFeatures": 90
+        }
+      ]
+    },
+    {
+      "code": "2027-yamaha-vn-bac-den",
+      "name": "2027 - Yamaha VN - Bạc đen",
+      "oldImage": "/catalog/cat-mlm-365/c95c9fcc37261b8388.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://asset.autocarindia.com/static/models/colors/20260604_094646_9de563ce.webp?fm=auto&q=75&w=728",
+          "sourceUrl": "https://www.autocarindia.com/bikes/yamaha/xsr-155/images/front-right-three-quarter",
+          "localPath": "/catalog/cat-mlm-365/77c4809ec8e7ff3a14.webp",
+          "detectedText": "YAMAKA",
+          "dealerMarkDetected": false,
+          "score": 0.7367,
+          "matchingFeatures": 107
+        },
+        {
+          "imageUrl": "https://cs-a.ecimg.tw/items/DXBK3TA900IFUIA/000007_1772781665.jpg",
+          "sourceUrl": "https://24h.pchome.com.tw/prod/DXBK3T-A900IFUIA",
+          "localPath": "/catalog/cat-mlm-365/ae23fcdeb3997df5c5.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6952,
+          "matchingFeatures": 101
+        },
+        {
+          "imageUrl": "https://www.ratlammotors.com/web/image/1566-d0242d12/red.webp",
+          "sourceUrl": "https://www.ratlammotors.com/xsr155",
+          "localPath": "/catalog/cat-mlm-365/eb6afd874073c326cb.webp",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.6817,
+          "matchingFeatures": 89
+        }
+      ]
+    },
+    {
+      "code": "2027-yamaha-vn-xanh-den",
+      "name": "2027 - Yamaha VN - Xanh đen",
+      "oldImage": "/catalog/cat-mlm-365/bf620e1a7adc045c0d.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cs-a.ecimg.tw/items/DXBK3TA900IFUIA/000007_1772781665.jpg",
+          "sourceUrl": "https://24h.pchome.com.tw/prod/DXBK3T-A900IFUIA",
+          "localPath": "/catalog/cat-mlm-365/ae23fcdeb3997df5c5.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5431,
+          "matchingFeatures": 96
+        },
+        {
+          "imageUrl": "https://mc.bajajfinserv.in/media/catalog/product/y/a/yamahaxsr155metallicblue_base_1.jpeg",
+          "sourceUrl": "https://www.bajajfinserv.in/bmall/yamaha-xsr-155-metallic-blue/p/35482",
+          "localPath": "/catalog/cat-mlm-365/9764169c9d57ba4289.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.5406,
+          "matchingFeatures": 93
+        },
+        {
+          "imageUrl": "https://etimg.etb2bimg.com/photo/125250722.cms",
+          "sourceUrl": "https://auto.economictimes.indiatimes.com/news/two-wheelers/yamaha-unveils-xsr155-aerox-e-and-ec-06-electric-bikes-in-india/125250614",
+          "localPath": "/catalog/cat-mlm-365/16e27d961e4b88ed38.jpg",
+          "detectedText": "YAMAHAG",
+          "dealerMarkDetected": false,
+          "score": 0.503,
+          "matchingFeatures": 79
+        }
+      ]
+    },
+    {
+      "code": "2025-yamaha-vn-bac-den",
+      "name": "2025 - Yamaha VN - Bạc đen",
+      "oldImage": "/catalog/cat-mlm-365/e295c3f597386455c1.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://etimg.etb2bimg.com/photo/125250722.cms",
+          "sourceUrl": "https://auto.economictimes.indiatimes.com/news/two-wheelers/yamaha-unveils-xsr155-aerox-e-and-ec-06-electric-bikes-in-india/125250614",
+          "localPath": "/catalog/cat-mlm-365/16e27d961e4b88ed38.jpg",
+          "detectedText": "YAMAHAG",
+          "dealerMarkDetected": false,
+          "score": 0.4208,
+          "matchingFeatures": 23
+        },
+        {
+          "imageUrl": "https://asset.autocarindia.com/static/models/colors/20260604_094646_9de563ce.webp?fm=auto&q=75&w=728",
+          "sourceUrl": "https://www.autocarindia.com/bikes/yamaha/xsr-155/images/front-right-three-quarter",
+          "localPath": "/catalog/cat-mlm-365/77c4809ec8e7ff3a14.webp",
+          "detectedText": "YAMAKA",
+          "dealerMarkDetected": false,
+          "score": 0.4192,
+          "matchingFeatures": 18
+        },
+        {
+          "imageUrl": "https://mc.bajajfinserv.in/media/catalog/product/y/a/yamahaxsr155metallicblue_base_1.jpeg",
+          "sourceUrl": "https://www.bajajfinserv.in/bmall/yamaha-xsr-155-metallic-blue/p/35482",
+          "localPath": "/catalog/cat-mlm-365/9764169c9d57ba4289.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.4159,
+          "matchingFeatures": 22
+        }
+      ]
+    },
+    {
+      "code": "2025-yamaha-vn-nau-den",
+      "name": "2025 - Yamaha VN - Nâu đen",
+      "oldImage": "/catalog/cat-mlm-365/d6b277bd200b756d8b.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.ratlammotors.com/web/image/1566-d0242d12/red.webp",
+          "sourceUrl": "https://www.ratlammotors.com/xsr155",
+          "localPath": "/catalog/cat-mlm-365/eb6afd874073c326cb.webp",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.4419,
+          "matchingFeatures": 19
+        },
+        {
+          "imageUrl": "https://asset.autocarindia.com/static/models/colors/20260604_094646_9de563ce.webp?fm=auto&q=75&w=728",
+          "sourceUrl": "https://www.autocarindia.com/bikes/yamaha/xsr-155/images/front-right-three-quarter",
+          "localPath": "/catalog/cat-mlm-365/77c4809ec8e7ff3a14.webp",
+          "detectedText": "YAMAKA",
+          "dealerMarkDetected": false,
+          "score": 0.4378,
+          "matchingFeatures": 18
+        },
+        {
+          "imageUrl": "https://etimg.etb2bimg.com/photo/125250722.cms",
+          "sourceUrl": "https://auto.economictimes.indiatimes.com/news/two-wheelers/yamaha-unveils-xsr155-aerox-e-and-ec-06-electric-bikes-in-india/125250614",
+          "localPath": "/catalog/cat-mlm-365/16e27d961e4b88ed38.jpg",
+          "detectedText": "YAMAHAG",
+          "dealerMarkDetected": false,
+          "score": 0.433,
+          "matchingFeatures": 21
+        }
+      ]
+    },
+    {
+      "code": "2025-yamaha-vn-den",
+      "name": "2025 - Yamaha VN - Đen",
+      "oldImage": "/catalog/cat-mlm-365/780cf15cc2c43a78fb.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.ratlammotors.com/web/image/1566-d0242d12/red.webp",
+          "sourceUrl": "https://www.ratlammotors.com/xsr155",
+          "localPath": "/catalog/cat-mlm-365/eb6afd874073c326cb.webp",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.4422,
+          "matchingFeatures": 21
+        },
+        {
+          "imageUrl": "https://mc.bajajfinserv.in/media/catalog/product/y/a/yamahaxsr155metallicblue_base_1.jpeg",
+          "sourceUrl": "https://www.bajajfinserv.in/bmall/yamaha-xsr-155-metallic-blue/p/35482",
+          "localPath": "/catalog/cat-mlm-365/9764169c9d57ba4289.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.441,
+          "matchingFeatures": 26
+        },
+        {
+          "imageUrl": "https://asset.autocarindia.com/static/models/colors/20260604_094646_9de563ce.webp?fm=auto&q=75&w=728",
+          "sourceUrl": "https://www.autocarindia.com/bikes/yamaha/xsr-155/images/front-right-three-quarter",
+          "localPath": "/catalog/cat-mlm-365/77c4809ec8e7ff3a14.webp",
+          "detectedText": "YAMAKA",
+          "dealerMarkDetected": false,
+          "score": 0.438,
+          "matchingFeatures": 20
+        }
+      ]
+    },
+    {
+      "code": "indonesia-bac-den",
+      "name": "Indonesia - Bạc đen",
+      "oldImage": "/catalog/cat-mlm-365/2940457c84e8737954.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://mbtech.info/asset/uploads/2019/12/yamaha-xsr-155.jpg",
+          "sourceUrl": "https://www.mbtech.info/ini-spesifikasi-yamaha-retro-xsr-155",
+          "localPath": "/catalog/cat-mlm-365/b3dbe18d5fe6f4216e.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.796,
+          "matchingFeatures": 117
+        },
+        {
+          "imageUrl": "https://asset.autocarindia.com/static/models/colors/20260604_094646_9de563ce.webp?fm=auto&q=75&w=728",
+          "sourceUrl": "https://www.autocarindia.com/bikes/yamaha/xsr-155/images/front-right-three-quarter",
+          "localPath": "/catalog/cat-mlm-365/77c4809ec8e7ff3a14.webp",
+          "detectedText": "YAMAKA",
+          "dealerMarkDetected": false,
+          "score": 0.4417,
+          "matchingFeatures": 23
+        },
+        {
+          "imageUrl": "https://mc.bajajfinserv.in/media/catalog/product/y/a/yamahaxsr155metallicblue_base_1.jpeg",
+          "sourceUrl": "https://www.bajajfinserv.in/bmall/yamaha-xsr-155-metallic-blue/p/35482",
+          "localPath": "/catalog/cat-mlm-365/9764169c9d57ba4289.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.4254,
+          "matchingFeatures": 23
+        }
+      ]
+    },
+    {
+      "code": "indonesia-nau-den",
+      "name": "Indonesia - Nâu đen",
+      "oldImage": "/catalog/cat-mlm-365/97a3bb411aa96667b5.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://mbtech.info/asset/uploads/2019/12/yamaha-xsr-155.jpg",
+          "sourceUrl": "https://www.mbtech.info/ini-spesifikasi-yamaha-retro-xsr-155",
+          "localPath": "/catalog/cat-mlm-365/b3dbe18d5fe6f4216e.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.768,
+          "matchingFeatures": 111
+        },
+        {
+          "imageUrl": "https://asset.autocarindia.com/static/models/colors/20260604_094646_9de563ce.webp?fm=auto&q=75&w=728",
+          "sourceUrl": "https://www.autocarindia.com/bikes/yamaha/xsr-155/images/front-right-three-quarter",
+          "localPath": "/catalog/cat-mlm-365/77c4809ec8e7ff3a14.webp",
+          "detectedText": "YAMAKA",
+          "dealerMarkDetected": false,
+          "score": 0.4354,
+          "matchingFeatures": 18
+        },
+        {
+          "imageUrl": "https://cs-a.ecimg.tw/items/DXBK3TA900IFUIA/000007_1772781665.jpg",
+          "sourceUrl": "https://24h.pchome.com.tw/prod/DXBK3T-A900IFUIA",
+          "localPath": "/catalog/cat-mlm-365/ae23fcdeb3997df5c5.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4261,
+          "matchingFeatures": 20
+        }
+      ]
+    },
+    {
+      "code": "indonesia-den-bong",
+      "name": "Indonesia - Đen bóng",
+      "oldImage": "/catalog/cat-mlm-365/36a15b55622d3a9824.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://mbtech.info/asset/uploads/2019/12/yamaha-xsr-155.jpg",
+          "sourceUrl": "https://www.mbtech.info/ini-spesifikasi-yamaha-retro-xsr-155",
+          "localPath": "/catalog/cat-mlm-365/b3dbe18d5fe6f4216e.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.7251,
+          "matchingFeatures": 98
+        },
+        {
+          "imageUrl": "https://mc.bajajfinserv.in/media/catalog/product/y/a/yamahaxsr155metallicblue_base_1.jpeg",
+          "sourceUrl": "https://www.bajajfinserv.in/bmall/yamaha-xsr-155-metallic-blue/p/35482",
+          "localPath": "/catalog/cat-mlm-365/9764169c9d57ba4289.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.4512,
+          "matchingFeatures": 28
+        },
+        {
+          "imageUrl": "https://etimg.etb2bimg.com/photo/125250722.cms",
+          "sourceUrl": "https://auto.economictimes.indiatimes.com/news/two-wheelers/yamaha-unveils-xsr155-aerox-e-and-ec-06-electric-bikes-in-india/125250614",
+          "localPath": "/catalog/cat-mlm-365/16e27d961e4b88ed38.jpg",
+          "detectedText": "YAMAHAG",
+          "dealerMarkDetected": false,
+          "score": 0.441,
+          "matchingFeatures": 24
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

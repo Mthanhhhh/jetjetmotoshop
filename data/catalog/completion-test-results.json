@@ -1,0 +1,15 @@
+{
+  "backend": {
+    "tests": 233,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1
+  },
+  "frontend": {
+    "tests": 38,
+    "passed": 38
+  },
+  "nativeDatabases": true,
+  "docker": false,
+  "note": "Full suite plus rerun of vector suite after correcting its administrator test fixture"
+}

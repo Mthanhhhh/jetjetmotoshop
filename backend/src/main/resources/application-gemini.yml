@@ -1,0 +1,26 @@
+spring:
+  ai:
+    model:
+      chat: ${CHAT_PROVIDER:google-genai}
+      embedding: none
+      embedding.text: google-genai
+    google:
+      genai:
+        api-key: ${GEMINI_API_KEY}
+        chat:
+          model: ${GEMINI_CHAT_MODEL:gemini-3.5-flash}
+        embedding:
+          api-key: ${GEMINI_API_KEY}
+          text:
+            model: gemini-embedding-001
+            dimensions: ${EMBEDDING_DIMENSIONS:768}
+            task-type: SEMANTIC_SIMILARITY
+    vectorstore:
+      pgvector:
+        dimensions: ${EMBEDDING_DIMENSIONS:768}
+  flyway:
+    placeholders:
+      vectorDimensions: ${EMBEDDING_DIMENSIONS:768}
+app:
+  vector:
+    enabled: true

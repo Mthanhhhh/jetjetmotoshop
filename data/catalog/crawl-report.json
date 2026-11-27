@@ -1,0 +1,83 @@
+{
+  "retrievedAt": "2026-11-27T01:56:04.958759+07:00",
+  "products": 54,
+  "bikes": 19,
+  "accessories": 35,
+  "imageFiles": 158,
+  "imagesMinLongestEdge": 600,
+  "errors": [
+    {
+      "sourceUrl": "https://shop2banh.vn/bo-thang-truoc-honda-sh-2017-2025-abs-2666.html",
+      "error": "No product image >=600px"
+    },
+    {
+      "sourceUrl": "https://shop2banh.vn/bo-dia-sau-elig-cho-xe-dien-datbike-vento-s-2660.html",
+      "error": "No product image >=600px"
+    },
+    {
+      "sourceUrl": "https://shop2banh.vn/bo-dia-truoc-elig-cho-xe-dien-datbike-2659.html",
+      "error": "No product image >=600px"
+    },
+    {
+      "sourceUrl": "https://shop2banh.vn/bo-thang-sau-honda-shvn-125150-2611.html",
+      "error": "No product image >=600px"
+    },
+    {
+      "sourceUrl": "https://shop2banh.vn/oc-titan-61-ly-2132.html",
+      "error": "No product image >=600px"
+    },
+    {
+      "sourceUrl": "https://shop2banh.vn/ve-sinh-buong-dot-va-kim-phun-xang-2433.html",
+      "error": "No manufacturer brand"
+    },
+    {
+      "sourceUrl": "https://shop2banh.vn/cong-ve-sinh-va-thay-bac-dan-lap-xe-tay-ga-2324.html",
+      "error": "No manufacturer brand"
+    },
+    {
+      "sourceUrl": "https://shop2banh.vn/ve-sinh-noi-xe-tay-ga-1362.html",
+      "error": "No product image >=600px"
+    },
+    {
+      "sourceUrl": "https://shop2banh.vn/goi-bao-duong-xe-tay-ga-1363.html",
+      "error": "No product image >=600px"
+    },
+    {
+      "sourceUrl": "https://shop2banh.vn/goi-bao-duong-xe-may-so-xe-con-tay-1364.html",
+      "error": "No product image >=600px"
+    },
+    {
+      "sourceUrl": "https://shop2banh.vn/loc-gio-zin-cho-wave-s110-rsx-110-blade-110-alpha-110-binh-xang-con-2612.html",
+      "error": "No product image >=600px"
+    },
+    {
+      "sourceUrl": "https://shop2banh.vn/loc-gio-zin-cho-yamaha-nozza-grande-2397.html",
+      "error": "No product image >=600px"
+    },
+    {
+      "sourceUrl": "https://shop2banh.vn/loc-gio-zin-cho-yamaha-freego-2396.html",
+      "error": "No product image >=600px"
+    },
+    {
+      "sourceUrl": "https://shop2banh.vn/loc-gio-zin-cho-yamaha-janus-2017-2395.html",
+      "error": "No product image >=600px"
+    },
+    {
+      "sourceUrl": "https://shop2banh.vn/loc-gio-zin-cho-yamaha-nvx-v2-2394.html",
+      "error": "No product image >=600px"
+    },
+    {
+      "sourceUrl": "https://www.honda.com.vn/xe-may/san-pham/vario-160?category=2 ",
+      "error": "No usable priced Honda variant"
+    },
+    {
+      "sourceUrl": "https://www.honda.com.vn/xe-may/san-pham/super-cub-c125?category=1 ",
+      "error": "No usable priced Honda variant"
+    },
+    {
+      "sourceUrl": "https://www.honda.com.vn/xe-may/san-pham/ct125?category=1 ",
+      "error": "No usable priced Honda variant"
+    }
+  ],
+  "stockKind": "Local test inventory; vehicle serials are synthetic and labelled LOCALTEST."
+}

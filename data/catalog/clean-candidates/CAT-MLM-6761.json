@@ -1,0 +1,177 @@
+{
+  "sku": "CAT-MLM-6761",
+  "name": "VINFAST FELIZ NEO",
+  "colors": [
+    {
+      "code": "xanh-reu",
+      "name": "Xanh rêu",
+      "oldImage": "/catalog/cat-mlm-6761/61792d414a49e31863.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://product.hstatic.net/200000281285/product/img-top-feliz-neo-green_a847a1f80f9b455ab7f3008c81601c67.png",
+          "sourceUrl": "https://hoangcau.com/products/feliz-neo",
+          "localPath": "/catalog/cat-mlm-6761/432b7121f5f66e0ac2.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9729,
+          "matchingFeatures": 434
+        },
+        {
+          "imageUrl": "https://vinfastcsm.vn/upload/image/sanpham/feliz-neo/feliz-neo-den.png",
+          "sourceUrl": "https://vinfastcsm.vn/",
+          "localPath": "/catalog/cat-mlm-6761/eecc627a6780af3694.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9463,
+          "matchingFeatures": 345
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/462/534/products/khung-anh-web-feliz-neo-3.png?v=1762329688547",
+          "sourceUrl": "https://xemayhadang.com/vinfast-feliz-neo",
+          "localPath": "/catalog/cat-mlm-6761/b319f5d7992d1e5255.png",
+          "detectedText": "1900 9478",
+          "dealerMarkDetected": false,
+          "score": 0.93,
+          "matchingFeatures": 233
+        }
+      ]
+    },
+    {
+      "code": "trang-ngoc-trai",
+      "name": "Trắng ngọc trai",
+      "oldImage": "/catalog/cat-mlm-6761/878954d02795695f60.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://static.chotot.com/storage/chotot-kinhnghiem/xe/2025/07/ec91d705-vinfast-feliz-neo-mau-trang-ngoc-trai.webp",
+          "sourceUrl": "https://xe.chotot.com/xe-may-dien-vinfast-feliz-neo-sd6a0e",
+          "localPath": "/catalog/cat-mlm-6761/5a439dc68d8a30850d.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9833,
+          "matchingFeatures": 400
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/thumb/grande/100/462/534/products/khung-anh-web-feliz-neo-2.png?v=1762329620500",
+          "sourceUrl": "https://xemayhadang.com/vinfast-feliz-neo",
+          "localPath": "/catalog/cat-mlm-6761/037d84312fd348f262.png",
+          "detectedText": "1900 9478",
+          "dealerMarkDetected": false,
+          "score": 0.9671,
+          "matchingFeatures": 245
+        },
+        {
+          "imageUrl": "https://vinfastcsm.vn/upload/image/sanpham/feliz-neo/feliz-neo-den.png",
+          "sourceUrl": "https://vinfastcsm.vn/",
+          "localPath": "/catalog/cat-mlm-6761/eecc627a6780af3694.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8732,
+          "matchingFeatures": 136
+        }
+      ]
+    },
+    {
+      "code": "do-ruou-vang",
+      "name": "Đỏ rượu vang",
+      "oldImage": "/catalog/cat-mlm-6761/0da65d6347e942b718.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://vinfastcsm.vn/upload/image/sanpham/feliz-neo/feliz-neo-den.png",
+          "sourceUrl": "https://vinfastcsm.vn/",
+          "localPath": "/catalog/cat-mlm-6761/eecc627a6780af3694.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.914,
+          "matchingFeatures": 409
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/462/534/products/khung-anh-web-feliz-neo-3.png?v=1762329688547",
+          "sourceUrl": "https://xemayhadang.com/vinfast-feliz-neo",
+          "localPath": "/catalog/cat-mlm-6761/b319f5d7992d1e5255.png",
+          "detectedText": "1900 9478",
+          "dealerMarkDetected": false,
+          "score": 0.8978,
+          "matchingFeatures": 253
+        },
+        {
+          "imageUrl": "https://static.chotot.com/storage/chotot-kinhnghiem/xe/2025/07/ec91d705-vinfast-feliz-neo-mau-trang-ngoc-trai.webp",
+          "sourceUrl": "https://xe.chotot.com/xe-may-dien-vinfast-feliz-neo-sd6a0e",
+          "localPath": "/catalog/cat-mlm-6761/5a439dc68d8a30850d.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8335,
+          "matchingFeatures": 145
+        }
+      ]
+    },
+    {
+      "code": "den-bong",
+      "name": "Đen bóng",
+      "oldImage": "/catalog/cat-mlm-6761/99e48b7e2602cb7d3a.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://vinfastcsm.vn/upload/image/sanpham/feliz-neo/feliz-neo-den.png",
+          "sourceUrl": "https://vinfastcsm.vn/",
+          "localPath": "/catalog/cat-mlm-6761/eecc627a6780af3694.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9918,
+          "matchingFeatures": 401
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/462/534/products/khung-anh-web-feliz-neo-3.png?v=1762329688547",
+          "sourceUrl": "https://xemayhadang.com/vinfast-feliz-neo",
+          "localPath": "/catalog/cat-mlm-6761/b319f5d7992d1e5255.png",
+          "detectedText": "1900 9478",
+          "dealerMarkDetected": false,
+          "score": 0.9756,
+          "matchingFeatures": 252
+        },
+        {
+          "imageUrl": "https://product.hstatic.net/200000281285/product/img-top-feliz-neo-green_a847a1f80f9b455ab7f3008c81601c67.png",
+          "sourceUrl": "https://hoangcau.com/products/feliz-neo",
+          "localPath": "/catalog/cat-mlm-6761/432b7121f5f66e0ac2.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9456,
+          "matchingFeatures": 354
+        }
+      ]
+    },
+    {
+      "code": "xam-xi-mang",
+      "name": "Xám xi măng",
+      "oldImage": "/catalog/cat-mlm-6761/c5b70aff5c04f886bc.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://static.chotot.com/storage/chotot-kinhnghiem/xe/2025/07/ec91d705-vinfast-feliz-neo-mau-trang-ngoc-trai.webp",
+          "sourceUrl": "https://xe.chotot.com/xe-may-dien-vinfast-feliz-neo-sd6a0e",
+          "localPath": "/catalog/cat-mlm-6761/5a439dc68d8a30850d.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9652,
+          "matchingFeatures": 244
+        },
+        {
+          "imageUrl": "https://vinfastcsm.vn/upload/image/sanpham/feliz-neo/feliz-neo-den.png",
+          "sourceUrl": "https://vinfastcsm.vn/",
+          "localPath": "/catalog/cat-mlm-6761/eecc627a6780af3694.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9578,
+          "matchingFeatures": 171
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/thumb/grande/100/462/534/products/khung-anh-web-feliz-neo-2.png?v=1762329620500",
+          "sourceUrl": "https://xemayhadang.com/vinfast-feliz-neo",
+          "localPath": "/catalog/cat-mlm-6761/037d84312fd348f262.png",
+          "detectedText": "1900 9478",
+          "dealerMarkDetected": false,
+          "score": 0.9332,
+          "matchingFeatures": 176
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,211 @@
+{
+  "sku": "CAT-MLM-97",
+  "name": "SUZUKI RAIDER 150R",
+  "colors": [
+    {
+      "code": "2023-dac-biet-do-den",
+      "name": "2023 - Đặc biệt - Đỏ đen",
+      "oldImage": "/catalog/cat-mlm-97/060769b26b009ac8f0.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.warungasep.net/2021/01/suzuki-raider-r150-vietnam-biru-hitam.png",
+          "sourceUrl": "https://warungasep.net/2021/01/23/tampilan-baru-suzuki-raider-r150-2021-satria-fu-nya-vietnam/suzuki-raider-r150-vietnam-biru-hitam/",
+          "localPath": "/catalog/cat-mlm-97/514b8ee67d88ead0bb.png",
+          "detectedText": "JZUKI",
+          "dealerMarkDetected": false,
+          "score": 0.7833,
+          "matchingFeatures": 237
+        },
+        {
+          "imageUrl": "https://static.wixstatic.com/media/c6216c_d2e924f2b0d04ccbaa135ea70d65eb65~mv2.png/v1/fit/w_1320%2Ch_425%2Cq_90%2Cenc_avif%2Cquality_auto/c6216c_d2e924f2b0d04ccbaa135ea70d65eb65~mv2.png",
+          "sourceUrl": "https://www.suzuki.com.my/raider150",
+          "localPath": "/catalog/cat-mlm-97/d227f50f7e5355cd00.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7091,
+          "matchingFeatures": 104
+        },
+        {
+          "imageUrl": "https://imotorbike-wp-media.s3.ap-southeast-1.amazonaws.com/2023/06/image-155.png",
+          "sourceUrl": "https://news.imotorbike.com/my/2024/10/motor-kapcai-paling-laju-malaysia/",
+          "localPath": "/catalog/cat-mlm-97/eeab55432019211fb8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6585,
+          "matchingFeatures": 81
+        }
+      ]
+    },
+    {
+      "code": "2023-dac-biet-xam-den",
+      "name": "2023 - Đặc biệt - Xám đen",
+      "oldImage": "/catalog/cat-mlm-97/0da08f7c09302c536a.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.warungasep.net/2021/01/suzuki-raider-r150-vietnam-biru-hitam.png",
+          "sourceUrl": "https://warungasep.net/2021/01/23/tampilan-baru-suzuki-raider-r150-2021-satria-fu-nya-vietnam/suzuki-raider-r150-vietnam-biru-hitam/",
+          "localPath": "/catalog/cat-mlm-97/514b8ee67d88ead0bb.png",
+          "detectedText": "JZUKI",
+          "dealerMarkDetected": false,
+          "score": 0.9707,
+          "matchingFeatures": 293
+        },
+        {
+          "imageUrl": "https://static.wixstatic.com/media/c6216c_d2e924f2b0d04ccbaa135ea70d65eb65~mv2.png/v1/fit/w_1320%2Ch_425%2Cq_90%2Cenc_avif%2Cquality_auto/c6216c_d2e924f2b0d04ccbaa135ea70d65eb65~mv2.png",
+          "sourceUrl": "https://www.suzuki.com.my/raider150",
+          "localPath": "/catalog/cat-mlm-97/d227f50f7e5355cd00.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7502,
+          "matchingFeatures": 111
+        },
+        {
+          "imageUrl": "https://imotorbike-wp-media.s3.ap-southeast-1.amazonaws.com/2023/06/image-155.png",
+          "sourceUrl": "https://news.imotorbike.com/my/2024/10/motor-kapcai-paling-laju-malaysia/",
+          "localPath": "/catalog/cat-mlm-97/eeab55432019211fb8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7399,
+          "matchingFeatures": 109
+        }
+      ]
+    },
+    {
+      "code": "2023-dac-biet-xanh-den",
+      "name": "2023 - Đặc biệt - Xanh đen",
+      "oldImage": "/catalog/cat-mlm-97/4752edc8efd60547bd.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.warungasep.net/2021/01/suzuki-raider-r150-vietnam-biru-hitam.png",
+          "sourceUrl": "https://warungasep.net/2021/01/23/tampilan-baru-suzuki-raider-r150-2021-satria-fu-nya-vietnam/suzuki-raider-r150-vietnam-biru-hitam/",
+          "localPath": "/catalog/cat-mlm-97/514b8ee67d88ead0bb.png",
+          "detectedText": "JZUKI",
+          "dealerMarkDetected": false,
+          "score": 0.8106,
+          "matchingFeatures": 222
+        },
+        {
+          "imageUrl": "https://static.wixstatic.com/media/c6216c_d2e924f2b0d04ccbaa135ea70d65eb65~mv2.png/v1/fit/w_1320%2Ch_425%2Cq_90%2Cenc_avif%2Cquality_auto/c6216c_d2e924f2b0d04ccbaa135ea70d65eb65~mv2.png",
+          "sourceUrl": "https://www.suzuki.com.my/raider150",
+          "localPath": "/catalog/cat-mlm-97/d227f50f7e5355cd00.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6168,
+          "matchingFeatures": 85
+        },
+        {
+          "imageUrl": "https://cdn1.npcdn.net/images/20240624_938398.webp?from=jpg&md5id=6b210b25b3bea1cff8a217e68dc79bd3&new_height=1000&new_width=1000&size=max&type=1&w=1733355063",
+          "sourceUrl": "https://www.motorsim2u.com/showproducts/productid/5058446/cid/395013/suzuki-raider-r150-fi/",
+          "localPath": "/catalog/cat-mlm-97/074c692dc627b9d4b3.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.594,
+          "matchingFeatures": 117
+        }
+      ]
+    },
+    {
+      "code": "2023-tieu-chuan-xanh-den",
+      "name": "2023 - Tiêu chuẩn - Xanh đen",
+      "oldImage": "/catalog/cat-mlm-97/4e4852d4ccac6accff.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.warungasep.net/2021/01/suzuki-raider-r150-vietnam-biru-hitam.png",
+          "sourceUrl": "https://warungasep.net/2021/01/23/tampilan-baru-suzuki-raider-r150-2021-satria-fu-nya-vietnam/suzuki-raider-r150-vietnam-biru-hitam/",
+          "localPath": "/catalog/cat-mlm-97/514b8ee67d88ead0bb.png",
+          "detectedText": "JZUKI",
+          "dealerMarkDetected": false,
+          "score": 0.8288,
+          "matchingFeatures": 248
+        },
+        {
+          "imageUrl": "https://cdn1.npcdn.net/images/20240624_938398.webp?from=jpg&md5id=6b210b25b3bea1cff8a217e68dc79bd3&new_height=1000&new_width=1000&size=max&type=1&w=1733355063",
+          "sourceUrl": "https://www.motorsim2u.com/showproducts/productid/5058446/cid/395013/suzuki-raider-r150-fi/",
+          "localPath": "/catalog/cat-mlm-97/074c692dc627b9d4b3.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7334,
+          "matchingFeatures": 159
+        },
+        {
+          "imageUrl": "https://static.wixstatic.com/media/c6216c_d2e924f2b0d04ccbaa135ea70d65eb65~mv2.png/v1/fit/w_1320%2Ch_425%2Cq_90%2Cenc_avif%2Cquality_auto/c6216c_d2e924f2b0d04ccbaa135ea70d65eb65~mv2.png",
+          "sourceUrl": "https://www.suzuki.com.my/raider150",
+          "localPath": "/catalog/cat-mlm-97/d227f50f7e5355cd00.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6122,
+          "matchingFeatures": 92
+        }
+      ]
+    },
+    {
+      "code": "2023-tieu-chuan-nau-den",
+      "name": "2023 - Tiêu chuẩn - Nâu đen",
+      "oldImage": "/catalog/cat-mlm-97/143100bbebf0d2abc9.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://static.wixstatic.com/media/c6216c_d2e924f2b0d04ccbaa135ea70d65eb65~mv2.png/v1/fit/w_1320%2Ch_425%2Cq_90%2Cenc_avif%2Cquality_auto/c6216c_d2e924f2b0d04ccbaa135ea70d65eb65~mv2.png",
+          "sourceUrl": "https://www.suzuki.com.my/raider150",
+          "localPath": "/catalog/cat-mlm-97/d227f50f7e5355cd00.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.796,
+          "matchingFeatures": 135
+        },
+        {
+          "imageUrl": "https://cdn.warungasep.net/2021/01/suzuki-raider-r150-vietnam-biru-hitam.png",
+          "sourceUrl": "https://warungasep.net/2021/01/23/tampilan-baru-suzuki-raider-r150-2021-satria-fu-nya-vietnam/suzuki-raider-r150-vietnam-biru-hitam/",
+          "localPath": "/catalog/cat-mlm-97/514b8ee67d88ead0bb.png",
+          "detectedText": "JZUKI",
+          "dealerMarkDetected": false,
+          "score": 0.7739,
+          "matchingFeatures": 315
+        },
+        {
+          "imageUrl": "https://imotorbike-wp-media.s3.ap-southeast-1.amazonaws.com/2023/06/image-155.png",
+          "sourceUrl": "https://news.imotorbike.com/my/2024/10/motor-kapcai-paling-laju-malaysia/",
+          "localPath": "/catalog/cat-mlm-97/eeab55432019211fb8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6891,
+          "matchingFeatures": 101
+        }
+      ]
+    },
+    {
+      "code": "2023-tieu-chuan-trang-do-den",
+      "name": "2023 - Tiêu chuẩn - Trắng đỏ đen",
+      "oldImage": "/catalog/cat-mlm-97/0625c98ab7bd729f99.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.warungasep.net/2021/01/suzuki-raider-r150-vietnam-biru-hitam.png",
+          "sourceUrl": "https://warungasep.net/2021/01/23/tampilan-baru-suzuki-raider-r150-2021-satria-fu-nya-vietnam/suzuki-raider-r150-vietnam-biru-hitam/",
+          "localPath": "/catalog/cat-mlm-97/514b8ee67d88ead0bb.png",
+          "detectedText": "JZUKI",
+          "dealerMarkDetected": false,
+          "score": 0.7644,
+          "matchingFeatures": 167
+        },
+        {
+          "imageUrl": "https://cdn1.npcdn.net/images/20240624_938398.webp?from=jpg&md5id=6b210b25b3bea1cff8a217e68dc79bd3&new_height=1000&new_width=1000&size=max&type=1&w=1733355063",
+          "sourceUrl": "https://www.motorsim2u.com/showproducts/productid/5058446/cid/395013/suzuki-raider-r150-fi/",
+          "localPath": "/catalog/cat-mlm-97/074c692dc627b9d4b3.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5428,
+          "matchingFeatures": 106
+        },
+        {
+          "imageUrl": "https://imotorbike-wp-media.s3.ap-southeast-1.amazonaws.com/2023/06/image-155.png",
+          "sourceUrl": "https://news.imotorbike.com/my/2024/10/motor-kapcai-paling-laju-malaysia/",
+          "localPath": "/catalog/cat-mlm-97/eeab55432019211fb8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5375,
+          "matchingFeatures": 53
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

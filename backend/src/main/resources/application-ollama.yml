@@ -1,0 +1,14 @@
+spring:
+  ai:
+    model:
+      chat: ${CHAT_PROVIDER:ollama}
+      embedding: ollama
+    ollama:
+      chat:
+        model: ${OLLAMA_CHAT_MODEL:qwen3:8b}
+      base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+      embedding:
+        model: ${OLLAMA_EMBEDDING_MODEL:bge-m3}
+app:
+  vector:
+    enabled: true

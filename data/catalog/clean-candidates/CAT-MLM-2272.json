@@ -1,0 +1,100 @@
+{
+  "sku": "CAT-MLM-2272",
+  "name": "GPX Legend Twin 250 V3",
+  "colors": [
+    {
+      "code": "xanh-bong",
+      "name": "Xanh bóng",
+      "oldImage": "/catalog/cat-mlm-2272/c72bd32db39fbbfe90.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2023/08/08/35bcb9e1119f13182f5d93cb248d9dae9d3d502d.jpg",
+          "localPath": "/catalog/cat-mlm-2272/b524842b4f5875c4ee.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9836,
+          "matchingFeatures": 300
+        },
+        {
+          "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/keBosuke/20220709/20220709184305.jpg",
+          "localPath": "/catalog/cat-mlm-2272/eb04094dc8e4c36aad.jpg",
+          "detectedText": "THELEGENDFOREVER",
+          "dealerMarkDetected": false,
+          "score": 0.3841,
+          "matchingFeatures": 2
+        },
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2023/08/15/47355ad792817d280d23559765c1f0513553f27b_xlarge.jpg",
+          "localPath": "/catalog/cat-mlm-2272/59384df3addb4bd064.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3715,
+          "matchingFeatures": 4
+        }
+      ]
+    },
+    {
+      "code": "trang-bong",
+      "name": "Trắng bóng",
+      "oldImage": "/catalog/cat-mlm-2272/ec530777c607530f33.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2023/08/08/35bcb9e1119f13182f5d93cb248d9dae9d3d502d.jpg",
+          "localPath": "/catalog/cat-mlm-2272/b524842b4f5875c4ee.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9969,
+          "matchingFeatures": 506
+        },
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2023/08/15/47355ad792817d280d23559765c1f0513553f27b_xlarge.jpg",
+          "localPath": "/catalog/cat-mlm-2272/59384df3addb4bd064.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3756,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/keBosuke/20220709/20220709184305.jpg",
+          "localPath": "/catalog/cat-mlm-2272/eb04094dc8e4c36aad.jpg",
+          "detectedText": "THELEGENDFOREVER",
+          "dealerMarkDetected": false,
+          "score": 0.3084,
+          "matchingFeatures": 5
+        }
+      ]
+    },
+    {
+      "code": "den-bong",
+      "name": "Đen bóng",
+      "oldImage": "/catalog/cat-mlm-2272/63228e6281448ced8b.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2023/08/08/35bcb9e1119f13182f5d93cb248d9dae9d3d502d.jpg",
+          "localPath": "/catalog/cat-mlm-2272/b524842b4f5875c4ee.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9757,
+          "matchingFeatures": 282
+        },
+        {
+          "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/keBosuke/20220709/20220709184305.jpg",
+          "localPath": "/catalog/cat-mlm-2272/eb04094dc8e4c36aad.jpg",
+          "detectedText": "THELEGENDFOREVER",
+          "dealerMarkDetected": false,
+          "score": 0.3873,
+          "matchingFeatures": 3
+        },
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2023/08/15/47355ad792817d280d23559765c1f0513553f27b_xlarge.jpg",
+          "localPath": "/catalog/cat-mlm-2272/59384df3addb4bd064.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3716,
+          "matchingFeatures": 4
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

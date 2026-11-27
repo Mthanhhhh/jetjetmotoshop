@@ -1,0 +1,29 @@
+.env
+.env.*
+!.env.example
+.runtime/
+backend/target/
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+data/catalog/raw/
+backend/.idea/workspace.xml
+
+# Local credentials, generated files and installed tools.
+**/.idea/
+**/.npm-cache/
+**/__pycache__/
+**/*.pyc
+**/*.log
+**/*.tsbuildinfo
+.cache/
+.taste-skill/
+frontend/taiKhoan.txt
+
+# Active catalog originals are explicitly added from images.json.
+# Keep one canonical copy; Sync-CatalogAssets.ps1 restores serving copies.
+data/catalog/images/
+frontend/public/catalog/
+backend/src/main/resources/static/catalog/
+backend/src/main/resources/static/catalog-presentation/
+

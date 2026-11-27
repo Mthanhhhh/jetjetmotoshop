@@ -1,0 +1,69 @@
+{
+  "sku": "CAT-MLM-1197",
+  "name": "HONDA CB300R",
+  "colors": [
+    {
+      "code": "den",
+      "name": "Đen",
+      "oldImage": "/catalog/cat-mlm-1197/deb17ae1d7cb877a08.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://s1storage.2banh.vn/image/2019/10/honda-cb300r-chinh-thuc-ra-mat-thi-truong-viet-nam-voi-gia-ban-cuc-hap-dan-30-1570846638-5da137aec289b.png",
+          "localPath": "/catalog/cat-mlm-1197/66d4e6cf2506a22f73.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9426,
+          "matchingFeatures": 235
+        },
+        {
+          "imageUrl": "https://www.drivespark.com/img/2023/06/2024-honda-cb300r-unveiled-side-view-cover-1687864246.jpg",
+          "localPath": "/catalog/cat-mlm-1197/e114d280abf272b09c.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8871,
+          "matchingFeatures": 155
+        },
+        {
+          "imageUrl": "https://feeds.abplive.com/onecms/images/uploaded-images/2023/10/18/d60fa6411810e488cb3fcdfe21d0f7961697608868236272_original.png?impolicy=abp_cdn&imwidth=1200",
+          "localPath": "/catalog/cat-mlm-1197/167b519d06ccdb9607.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6139,
+          "matchingFeatures": 95
+        }
+      ]
+    },
+    {
+      "code": "do",
+      "name": "Đỏ",
+      "oldImage": "/catalog/cat-mlm-1197/deb17ae1d7cb877a08.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://s1storage.2banh.vn/image/2019/10/honda-cb300r-chinh-thuc-ra-mat-thi-truong-viet-nam-voi-gia-ban-cuc-hap-dan-30-1570846638-5da137aec289b.png",
+          "localPath": "/catalog/cat-mlm-1197/66d4e6cf2506a22f73.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9426,
+          "matchingFeatures": 235
+        },
+        {
+          "imageUrl": "https://www.drivespark.com/img/2023/06/2024-honda-cb300r-unveiled-side-view-cover-1687864246.jpg",
+          "localPath": "/catalog/cat-mlm-1197/e114d280abf272b09c.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8871,
+          "matchingFeatures": 155
+        },
+        {
+          "imageUrl": "https://feeds.abplive.com/onecms/images/uploaded-images/2023/10/18/d60fa6411810e488cb3fcdfe21d0f7961697608868236272_original.png?impolicy=abp_cdn&imwidth=1200",
+          "localPath": "/catalog/cat-mlm-1197/167b519d06ccdb9607.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6139,
+          "matchingFeatures": 95
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

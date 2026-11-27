@@ -1,0 +1,121 @@
+{
+  "sku": "CAT-MLM-423",
+  "name": "HONDA ZOOMER X",
+  "targetedQuery": "Honda Zoomer X orange white",
+  "colors": [
+    {
+      "code": "trang-cam-den",
+      "name": "Trắng cam đen",
+      "oldImage": "/catalog/cat-mlm-423/b8e89d10bbbc9d2db2.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://space-cdn.smokybike.com/smokybike.com-prod/listings/166757/conversions/33900-NEW-Honda-Zoomer-X-LED-idlingstop-combibrake-%E0%B9%82%E0%B8%89%E0%B8%A1%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%94-3967-%E0%B8%81%E0%B8%A1.-%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B9%82%E0%B8%AD%E0%B8%99-large.jpg",
+          "sourceUrl": "https://smokybike.com/34073/new-honda-zoomer-x-led-idlingstop-combibrake-%E0%B9%82%E0%B8%89%E0%B8%A1%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%94-3967-%E0%B8%81%E0%B8%A1",
+          "localPath": "/catalog/cat-mlm-423/1b420abec8aa100213.jpg",
+          "detectedText": "SMOKY BIKE",
+          "dealerMarkDetected": false,
+          "score": 0.4137,
+          "matchingFeatures": 40
+        },
+        {
+          "imageUrl": "https://space-cdn.smokybike.com/smokybike.com-prod/listings/97677/conversions/155256163954d60f4b3ecc0f43b6ac4510f6458632-large.jpg",
+          "sourceUrl": "https://smokybike.com/24644/%E0%B8%82%E0%B8%B2%E0%B8%A2-honda-zoomer-x-%E0%B8%9B%E0%B8%B5-60-%E0%B8%9C%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%94%E0%B9%89",
+          "localPath": "/catalog/cat-mlm-423/efe45fcf1166c0a70d.jpg",
+          "detectedText": "Beipnellc SMOKY BIKE",
+          "dealerMarkDetected": false,
+          "score": 0.3594,
+          "matchingFeatures": 15
+        },
+        {
+          "imageUrl": "https://space-cdn.smokybike.com/smokybike.com-prod/listings/97676/conversions/1552561634d0809c6047dc8ba31f38e1fc75ba1d14-large.jpg",
+          "sourceUrl": "https://smokybike.com/24644/%E0%B8%82%E0%B8%B2%E0%B8%A2-honda-zoomer-x-%E0%B8%9B%E0%B8%B5-60-%E0%B8%9C%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%94%E0%B9%89",
+          "localPath": "/catalog/cat-mlm-423/db6ec18a8040c4b23e.jpg",
+          "detectedText": "pelpnellg SMOKY BIKE",
+          "dealerMarkDetected": false,
+          "score": 0.3436,
+          "matchingFeatures": 13
+        },
+        {
+          "imageUrl": "https://www.magnacycle.ph/products/Scooters/208.jpg",
+          "sourceUrl": "https://www.magnacycle.ph/motorcycle_inner.php?Product_id=208&currentpage=1&page=Scooters",
+          "localPath": "/catalog/cat-mlm-423/4f13df67abc95656f1.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2864,
+          "matchingFeatures": 17
+        },
+        {
+          "imageUrl": "https://2.bp.blogspot.com/-Izh0pUHGbQQ/WCxLatTp8_I/AAAAAAAApcc/6wEzmELyOFM2DHEauJOEb7T3RF6p3lyoACLcB/s1600/Ross%2BWhite.jpg",
+          "sourceUrl": "https://www.motoph.com/the-new-face-of-honda-zoomer-x-xrm-dsx-special-edition-and-rs150r/",
+          "localPath": "/catalog/cat-mlm-423/b81de32634b359a05d.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2385,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://imgcdn.zigwheels.ph/large/gallery/color/73/952/honda-zoomer-x-color-671385.jpg",
+          "sourceUrl": "https://www.zigwheels.ph/new-motorcycles/honda/zoomer-x/images",
+          "localPath": "/catalog/cat-mlm-423/86f4843a8738eec713.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2152,
+          "matchingFeatures": 4
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "imageUrl": "https://cdn.ennxo.com/uploads/products/640/3f2199f149a348fe8c468e70202d4632.jpg",
+      "sourceUrl": "https://www.ennxo.com/product/794698",
+      "localPath": "/catalog/cat-mlm-423/fcf33ba2122feda847.jpg",
+      "detectedText": "168BIKE 085-133-665 Home mDIOIN",
+      "dealerMarkDetected": true
+    }
+  ],
+  "allCandidates": [
+    {
+      "imageUrl": "https://space-cdn.smokybike.com/smokybike.com-prod/listings/166757/conversions/33900-NEW-Honda-Zoomer-X-LED-idlingstop-combibrake-%E0%B9%82%E0%B8%89%E0%B8%A1%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%94-3967-%E0%B8%81%E0%B8%A1.-%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B9%82%E0%B8%AD%E0%B8%99-large.jpg",
+      "sourceUrl": "https://smokybike.com/34073/new-honda-zoomer-x-led-idlingstop-combibrake-%E0%B9%82%E0%B8%89%E0%B8%A1%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%94-3967-%E0%B8%81%E0%B8%A1",
+      "localPath": "/catalog/cat-mlm-423/1b420abec8aa100213.jpg",
+      "detectedText": "SMOKY BIKE",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://2.bp.blogspot.com/-Izh0pUHGbQQ/WCxLatTp8_I/AAAAAAAApcc/6wEzmELyOFM2DHEauJOEb7T3RF6p3lyoACLcB/s1600/Ross%2BWhite.jpg",
+      "sourceUrl": "https://www.motoph.com/the-new-face-of-honda-zoomer-x-xrm-dsx-special-edition-and-rs150r/",
+      "localPath": "/catalog/cat-mlm-423/b81de32634b359a05d.jpg",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://space-cdn.smokybike.com/smokybike.com-prod/listings/97677/conversions/155256163954d60f4b3ecc0f43b6ac4510f6458632-large.jpg",
+      "sourceUrl": "https://smokybike.com/24644/%E0%B8%82%E0%B8%B2%E0%B8%A2-honda-zoomer-x-%E0%B8%9B%E0%B8%B5-60-%E0%B8%9C%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%94%E0%B9%89",
+      "localPath": "/catalog/cat-mlm-423/efe45fcf1166c0a70d.jpg",
+      "detectedText": "Beipnellc SMOKY BIKE",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://imgcdn.zigwheels.ph/large/gallery/color/73/952/honda-zoomer-x-color-671385.jpg",
+      "sourceUrl": "https://www.zigwheels.ph/new-motorcycles/honda/zoomer-x/images",
+      "localPath": "/catalog/cat-mlm-423/86f4843a8738eec713.jpg",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://www.magnacycle.ph/products/Scooters/208.jpg",
+      "sourceUrl": "https://www.magnacycle.ph/motorcycle_inner.php?Product_id=208&currentpage=1&page=Scooters",
+      "localPath": "/catalog/cat-mlm-423/4f13df67abc95656f1.jpg",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://space-cdn.smokybike.com/smokybike.com-prod/listings/97676/conversions/1552561634d0809c6047dc8ba31f38e1fc75ba1d14-large.jpg",
+      "sourceUrl": "https://smokybike.com/24644/%E0%B8%82%E0%B8%B2%E0%B8%A2-honda-zoomer-x-%E0%B8%9B%E0%B8%B5-60-%E0%B8%9C%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%94%E0%B9%89",
+      "localPath": "/catalog/cat-mlm-423/db6ec18a8040c4b23e.jpg",
+      "detectedText": "pelpnellg SMOKY BIKE",
+      "dealerMarkDetected": false
+    }
+  ]
+}

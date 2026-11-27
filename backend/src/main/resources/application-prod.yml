@@ -1,0 +1,4 @@
+app:
+  security:
+    cookie-secure: true
+    docs-public: false

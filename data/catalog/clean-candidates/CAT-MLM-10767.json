@@ -1,0 +1,109 @@
+{
+  "sku": "CAT-MLM-10767",
+  "name": "VINFAST EVO GRAND 2 – 2 PIN",
+  "colors": [
+    {
+      "code": "do",
+      "name": "Đỏ",
+      "oldImage": "/catalog/cat-mlm-10767/e17f03d4e600f43b4d.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://thegioixedien.com.vn/datafiles/setone/1753355414_vinfast-grand-19.jpeg",
+          "sourceUrl": "https://thegioixedien.com.vn/xe-may-dien-vinfast-evo-grand-new-2025",
+          "localPath": "/catalog/cat-mlm-10767/a79d3869055aa3019d.jpg",
+          "detectedText": "Pinkepdotpha Pin kep tuy bien - trai nghiemhanhtrinh262km EVOGRANDchophepIdpthem01pin. nangtongdunglugngpintur2.4kWhlen gdpdoila4.8kWh.V8i trangbi2pin.xe cothevonhanhlienmachden.262kmchi trongmotlansgc.Tuphothisoidongden vungngoaioyenbinh,bancufthodsucvi vu. Cong nghe pin uu viet Evo Grand sudung Pin LFP vdi cdc uudiem vuot troi. Giamonhiem Tangtuoi tho Pin lentoi2000vongsocxd Kha nang von honh Tong quangduong Ondinh,antodn di chuyen Cd chetu ngdt *Khoch hang chi nen si dung pin chinh hang khi sgc day 100% va cdcgidiphdpsacdoVinFastcungcop.",
+          "dealerMarkDetected": false,
+          "score": 0.3817,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://vin3sthaibinh.com/wp-content/uploads/2025/08/PIN-EVO-GRAND.jpg",
+          "sourceUrl": "https://vin3sthaibinh.com/xe/evo-grand/",
+          "localPath": "/catalog/cat-mlm-10767/f3c38436da9ddf2d87.jpg",
+          "detectedText": "VINFAST LINHHOAT O2 PIN KEP LUA CHON 01 Pin lap them (PIN LFP 2.4kwh) 01Pincodinh (PIN LFP 2.4kwh)",
+          "dealerMarkDetected": false,
+          "score": 0.2521,
+          "matchingFeatures": 3
+        },
+        {
+          "imageUrl": "https://vinfastcsm.vn/upload/538156702_1192589792903360_2639240156620568600_n.jpg",
+          "sourceUrl": "https://vinfastcsm.vn/vinfast-evo-grand-2025-danh-gia-chi-tiet-mau-xe-dien-gia-re-di-xa-toi-262-km-a14.html",
+          "localPath": "/catalog/cat-mlm-10767/09ee2abb6c90ae833b.jpg",
+          "detectedText": "VINFAST LINH HOAT O2 PIN KEP LUA CHON 01Pin lap them (PIN LFP 2.4kwh) 01 Pin co djnh (PIN LFP 2.4kwh) TiM HIEU NGAY  1900 23 23 89 * Hinh anh chi mang tinh chat minh hog vinfastauto.com/nvi",
+          "dealerMarkDetected": false,
+          "score": 0.2492,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "trang-ngoc-trai",
+      "name": "Trắng ngọc trai",
+      "oldImage": "/catalog/cat-mlm-10767/7489cb0019dabfc62c.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdnphoto.dantri.com.vn/ZPIDrod0dX8Iu30UGQLprEP8OYo%3D/2025/07/26/anh-thuc-te-cua-vinfast-evo-grand-anh2jpg-1753504834346.jpg",
+          "sourceUrl": "https://dantri.com.vn/o-to-xe-may/anh-thuc-te-xe-may-dien-di-toi-262-kmlan-sac-gia-18-26-trieu-dong-20250726114650768.htm",
+          "localPath": "/catalog/cat-mlm-10767/d70844ae4b911e38e8.jpg",
+          "detectedText": "5. CHINA SAC SIEUCOP BATTREND TUYCHON 262 CONG SUAT 35' CHATMQI PIN LONNHAT RAAD GOCPHO LINHHOAT 2250W UNG THEGIOI VAN HANH BEN Bi CHINH PHUC MOIHANHONH",
+          "dealerMarkDetected": false,
+          "score": 0.1977,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://vin3sthaibinh.com/wp-content/uploads/2025/08/PIN-EVO-GRAND.jpg",
+          "sourceUrl": "https://vin3sthaibinh.com/xe/evo-grand/",
+          "localPath": "/catalog/cat-mlm-10767/f3c38436da9ddf2d87.jpg",
+          "detectedText": "VINFAST LINHHOAT O2 PIN KEP LUA CHON 01 Pin lap them (PIN LFP 2.4kwh) 01Pincodinh (PIN LFP 2.4kwh)",
+          "dealerMarkDetected": false,
+          "score": 0.1897,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://vinfastcsm.vn/upload/538156702_1192589792903360_2639240156620568600_n.jpg",
+          "sourceUrl": "https://vinfastcsm.vn/vinfast-evo-grand-2025-danh-gia-chi-tiet-mau-xe-dien-gia-re-di-xa-toi-262-km-a14.html",
+          "localPath": "/catalog/cat-mlm-10767/09ee2abb6c90ae833b.jpg",
+          "detectedText": "VINFAST LINH HOAT O2 PIN KEP LUA CHON 01Pin lap them (PIN LFP 2.4kwh) 01 Pin co djnh (PIN LFP 2.4kwh) TiM HIEU NGAY  1900 23 23 89 * Hinh anh chi mang tinh chat minh hog vinfastauto.com/nvi",
+          "dealerMarkDetected": false,
+          "score": 0.1864,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "xanh-reu",
+      "name": "Xanh rêu",
+      "oldImage": "/catalog/cat-mlm-10767/3ed74d39b60b1e4ad2.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://thegioixedien.com.vn/datafiles/setone/1753355414_vinfast-grand-19.jpeg",
+          "sourceUrl": "https://thegioixedien.com.vn/xe-may-dien-vinfast-evo-grand-new-2025",
+          "localPath": "/catalog/cat-mlm-10767/a79d3869055aa3019d.jpg",
+          "detectedText": "Pinkepdotpha Pin kep tuy bien - trai nghiemhanhtrinh262km EVOGRANDchophepIdpthem01pin. nangtongdunglugngpintur2.4kWhlen gdpdoila4.8kWh.V8i trangbi2pin.xe cothevonhanhlienmachden.262kmchi trongmotlansgc.Tuphothisoidongden vungngoaioyenbinh,bancufthodsucvi vu. Cong nghe pin uu viet Evo Grand sudung Pin LFP vdi cdc uudiem vuot troi. Giamonhiem Tangtuoi tho Pin lentoi2000vongsocxd Kha nang von honh Tong quangduong Ondinh,antodn di chuyen Cd chetu ngdt *Khoch hang chi nen si dung pin chinh hang khi sgc day 100% va cdcgidiphdpsacdoVinFastcungcop.",
+          "dealerMarkDetected": false,
+          "score": 0.2259,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://media.anhp.vn/files/quangcao1/A2jjj6.jpg",
+          "sourceUrl": "https://www.anhp.vn/evo-grand-va-loi-the-2-pin-tang-quang-duong-giam-thoi-gian-cho-phu-hop-nhieu-nhu-cau-d73414.html",
+          "localPath": "/catalog/cat-mlm-10767/a66b9239e5f8f8cb7c.jpg",
+          "detectedText": "VINFA VINFAST SAC OXANG BAT TREND TUY CHON VINFAST CONG SUAT CHAT MOI PIN GOC PHO LINH HOAT PHC",
+          "dealerMarkDetected": false,
+          "score": 0.2042,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://vin3sthaibinh.com/wp-content/uploads/2025/08/PIN-EVO-GRAND.jpg",
+          "sourceUrl": "https://vin3sthaibinh.com/xe/evo-grand/",
+          "localPath": "/catalog/cat-mlm-10767/f3c38436da9ddf2d87.jpg",
+          "detectedText": "VINFAST LINHHOAT O2 PIN KEP LUA CHON 01 Pin lap them (PIN LFP 2.4kwh) 01Pincodinh (PIN LFP 2.4kwh)",
+          "dealerMarkDetected": false,
+          "score": 0.1984,
+          "matchingFeatures": 10
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

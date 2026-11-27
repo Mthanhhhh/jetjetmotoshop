@@ -1,0 +1,37 @@
+{
+  "background": "#e9e9e9",
+  "rendering": "Original white-background motorcycle product photos blend into a neutral gray stage. Existing transparent photos retain alpha.",
+  "hero": "Neutral gray stage; complete motorcycle contained without tilt or clipping.",
+  "cutoutTool": "Built-in image_gen image editing",
+  "cutoutPrompt": "Background removal only; preserve motorcycle configuration, paint, manufacturer marks and original camera angle; remove landscape, floor and promotional backdrop typography; transparent alpha with no haze or glow. Refine old backdrop remnants between wheel spokes.",
+  "sourcePhotosAndDatabase": "Original catalog photographs, source attribution and business data preserved; the six background-edited BMW files are display derivatives.",
+  "rejectedDrafts": "Four Zontes generated drafts rejected because motorcycle detail/lettering was not reliable. Original Zontes photos are used with neutral-background compositing.",
+  "assets": [
+    {
+      "file": "C:\\Users\\User\\Downloads\\jetjetmotoshop\\frontend\\public\\catalog-presentation\\bmw-r1300gs-karakorum.png",
+      "sha256": "478c1f01620a724cce92c1cf2c48f973a8224b93b1accb907b52ae730ce75c59"
+    },
+    {
+      "file": "C:\\Users\\User\\Downloads\\jetjetmotoshop\\frontend\\public\\catalog-presentation\\bmw-r1300gs-triple-black.png",
+      "sha256": "8d8a7771ff5d23fc504d66eeed2a119b45b0d8415dbb32740a286c821d152749"
+    },
+    {
+      "file": "C:\\Users\\User\\Downloads\\jetjetmotoshop\\frontend\\public\\catalog-presentation\\bmw-r1300gs-trophy.png",
+      "sha256": "89924efdc6bd77b57273aa6f3c023a10c4be44e1f32ba017482e9aa4401bbb7a"
+    },
+    {
+      "file": "C:\\Users\\User\\Downloads\\jetjetmotoshop\\frontend\\public\\catalog-presentation\\bmw-s1000r-black.png",
+      "sha256": "d5d4e77a51e956424373bb4620d5b05786a150bdad36ad9d1988419aa2ce0760"
+    },
+    {
+      "file": "C:\\Users\\User\\Downloads\\jetjetmotoshop\\frontend\\public\\catalog-presentation\\bmw-s1000r-blue.png",
+      "sha256": "27fc4276706375cc4d8e381db2f7d56e3c985b2257323c51a07177d6e0a2edc9"
+    },
+    {
+      "file": "C:\\Users\\User\\Downloads\\jetjetmotoshop\\frontend\\public\\catalog-presentation\\bmw-s1000r-white.png",
+      "sha256": "ba703f10b96d441ee67a298917948253698dfb489fd8fbc5ccd4b6f06f8a5abf"
+    }
+  ],
+  "verification": "verification/gray-media-browser-results.json",
+  "frontendTests": 38
+}

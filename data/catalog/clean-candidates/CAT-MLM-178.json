@@ -1,0 +1,101 @@
+{
+  "sku": "CAT-MLM-178",
+  "name": "HONDA GENIO 110",
+  "colors": [
+    {
+      "code": "3s-den-nham",
+      "name": "3S - Đen nhám",
+      "oldImage": "/catalog/cat-mlm-178/ea4be5890423055d56.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://koranbernas.id/uploads/images/202308/image_870x_64cb6285b8538.jpg",
+          "localPath": "/catalog/cat-mlm-178/3ee911ace7f1fbc86f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5446,
+          "matchingFeatures": 58
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/5x44%3A799x508/720x0/webp/photo/2022/03/14/2089357055.jpg",
+          "sourceUrl": "https://otomotif.pikiran-rakyat.com/news/pr-3773974556/honda-genio-terbaru-meluncur-di-indonesia-harga-mulai-rp18-jutaan",
+          "localPath": "/catalog/cat-mlm-178/ab55a4fba1e1a67013.webp",
+          "detectedText": "TOLLING",
+          "dealerMarkDetected": false,
+          "score": 0.3935,
+          "matchingFeatures": 17
+        },
+        {
+          "imageUrl": "https://dapurpacu.id/wp-content/uploads/2022/03/New-Honda-Genio-Fabulous-Matte-Black.jpg",
+          "localPath": "/catalog/cat-mlm-178/4b5a3592a163730e44.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3857,
+          "matchingFeatures": 17
+        }
+      ]
+    },
+    {
+      "code": "3s-nau-den",
+      "name": "3S- Nâu đen",
+      "oldImage": "/catalog/cat-mlm-178/e3d1d5799bc2f7b7ac.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://koranbernas.id/uploads/images/202308/image_870x_64cb6285b8538.jpg",
+          "localPath": "/catalog/cat-mlm-178/3ee911ace7f1fbc86f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5607,
+          "matchingFeatures": 61
+        },
+        {
+          "imageUrl": "https://hondaistimewa.com/assets/images/5f9f58bacb994_ori.jpg",
+          "localPath": "/catalog/cat-mlm-178/09d15e8612ef5d6dee.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4104,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://dapurpacu.id/wp-content/uploads/2022/03/New-Honda-Genio-Fabulous-Matte-Black.jpg",
+          "localPath": "/catalog/cat-mlm-178/4b5a3592a163730e44.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3949,
+          "matchingFeatures": 20
+        }
+      ]
+    },
+    {
+      "code": "khong-3s-den-do",
+      "name": "Không 3S - Đen đỏ",
+      "oldImage": "/catalog/cat-mlm-178/cc2fbf57d6fd6ad345.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://koranbernas.id/uploads/images/202308/image_870x_64cb6285b8538.jpg",
+          "localPath": "/catalog/cat-mlm-178/3ee911ace7f1fbc86f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5021,
+          "matchingFeatures": 40
+        },
+        {
+          "imageUrl": "https://dapurpacu.id/wp-content/uploads/2022/03/New-Honda-Genio-Fabulous-Matte-Black.jpg",
+          "localPath": "/catalog/cat-mlm-178/4b5a3592a163730e44.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4142,
+          "matchingFeatures": 25
+        },
+        {
+          "imageUrl": "https://hondaistimewa.com/assets/images/5f9f58bacb994_ori.jpg",
+          "localPath": "/catalog/cat-mlm-178/09d15e8612ef5d6dee.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4061,
+          "matchingFeatures": 16
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,100 @@
+{
+  "sku": "CAT-MLM-10743",
+  "name": "TESLA X1",
+  "colors": [
+    {
+      "code": "trang",
+      "name": "Trắng",
+      "oldImage": "/catalog/cat-mlm-10743/4772bd6258d6bebf2b.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://i.blogs.es/2110ef/tesla-model-x-xataka-mexico/1200_900.jpg",
+          "localPath": "/catalog/cat-mlm-10743/6ccb588b03e1df4ee0.jpg",
+          "detectedText": "S30-AM",
+          "dealerMarkDetected": false,
+          "score": 0.3663,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://cdn.yaoso.org/images/event-14.jpg",
+          "localPath": "/catalog/cat-mlm-10743/5f73355616d945e99b.jpg",
+          "detectedText": "TSLT MODEL X",
+          "dealerMarkDetected": false,
+          "score": 0.3554,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://vanguardia.com.mx/binrepository/1152x750/0c51/1152d648/down-right/11604/LQPN/tesla-model-x-1_VG2680590_MG6430812.jpg",
+          "localPath": "/catalog/cat-mlm-10743/5d9a4c7b8ffebfff42.webp",
+          "detectedText": "VANGUARDIAIMX",
+          "dealerMarkDetected": false,
+          "score": 0.3489,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "den-nham",
+      "name": "Đen nhám",
+      "oldImage": "/catalog/cat-mlm-10743/f0c9c76d2d72134de2.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://i.insider.com/6410a2169aa2e6001956db6f?width=700",
+          "localPath": "/catalog/cat-mlm-10743/ff9812057e69bc10f3.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3668,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://img2.tradewheel.com/uploads/images/mce_uploads/high-speed-electric-scooter-electric-motorcycle-with-pedals-electric-motorcycle-scooter0-0447543001730899118.jpg",
+          "localPath": "/catalog/cat-mlm-10743/848dbd5ec29a74c5d7.jpg",
+          "detectedText": "X1 ENJOY THE SPEED ANDBREAKTHROUGHATYOURHANDS",
+          "dealerMarkDetected": false,
+          "score": 0.3502,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://cdn.yaoso.org/images/event-14.jpg",
+          "localPath": "/catalog/cat-mlm-10743/5f73355616d945e99b.jpg",
+          "detectedText": "TSLT MODEL X",
+          "dealerMarkDetected": false,
+          "score": 0.3361,
+          "matchingFeatures": 4
+        }
+      ]
+    },
+    {
+      "code": "xam",
+      "name": "Xám",
+      "oldImage": "/catalog/cat-mlm-10743/60e3f791dd61cc8e84.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://img2.tradewheel.com/uploads/images/mce_uploads/high-speed-electric-scooter-electric-motorcycle-with-pedals-electric-motorcycle-scooter0-0447543001730899118.jpg",
+          "localPath": "/catalog/cat-mlm-10743/848dbd5ec29a74c5d7.jpg",
+          "detectedText": "X1 ENJOY THE SPEED ANDBREAKTHROUGHATYOURHANDS",
+          "dealerMarkDetected": false,
+          "score": 0.3465,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://i.insider.com/6410a2169aa2e6001956db6f?width=700",
+          "localPath": "/catalog/cat-mlm-10743/ff9812057e69bc10f3.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3463,
+          "matchingFeatures": 3
+        },
+        {
+          "imageUrl": "https://i.blogs.es/2110ef/tesla-model-x-xataka-mexico/1200_900.jpg",
+          "localPath": "/catalog/cat-mlm-10743/6ccb588b03e1df4ee0.jpg",
+          "detectedText": "S30-AM",
+          "dealerMarkDetected": false,
+          "score": 0.3312,
+          "matchingFeatures": 5
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

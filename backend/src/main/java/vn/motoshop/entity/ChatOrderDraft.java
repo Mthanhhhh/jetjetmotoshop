@@ -1,0 +1,29 @@
+package vn.motoshop.entity;
+
+import jakarta.persistence.*;
+import java.time.Instant;
+import java.util.UUID;
+import lombok.*;
+
+@Entity
+@Table(name = "chat_order_draft")
+@Getter
+@Setter
+@NoArgsConstructor
+public class ChatOrderDraft {
+  @Id private UUID id;
+
+  @ManyToOne(fetch = FetchType.LAZY)
+  @JoinColumn(name = "user_id")
+  private User user;
+
+  private String linesJson;
+  private String quoteJson;
+  private Instant createdAt;
+  private Instant expiresAt;
+  private Instant cancelledAt;
+
+  @ManyToOne(fetch = FetchType.LAZY)
+  @JoinColumn(name = "confirmed_order_id")
+  private Order confirmedOrder;
+}

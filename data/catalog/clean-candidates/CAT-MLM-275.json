@@ -1,0 +1,299 @@
+{
+  "sku": "CAT-MLM-275",
+  "name": "HONDA WAVE THÁI 125i",
+  "colors": [
+    {
+      "code": "2021-cam-den",
+      "name": "2021 - Căm - Đen",
+      "oldImage": "/catalog/cat-mlm-275/3d9b1db0d5bedddbed.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.checkraka.com/uploaded/gallery/a7/a794c44c2b86185c9cd63adb207f3e5e.jpg",
+          "localPath": "/catalog/cat-mlm-275/3cfd0168bfcb0be844.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4218,
+          "matchingFeatures": 35
+        },
+        {
+          "imageUrl": "https://cdn.okxe.vn/news/979/979-honda-wave-125i-nhap-thai-1-16575914176188_o.jpg",
+          "localPath": "/catalog/cat-mlm-275/9f38da4e8ec47ff57f.jpg",
+          "detectedText": "RHCHUACHAY",
+          "dealerMarkDetected": false,
+          "score": 0.3282,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/349/876/products/dsc-3209-large-e6a2a6fc-3e44-4b8e-b330-4d9402b4bc45.jpg?v=1650951156857",
+          "localPath": "/catalog/cat-mlm-275/6d52ba7f92e1f16372.jpg",
+          "detectedText": "HONDA",
+          "dealerMarkDetected": false,
+          "score": 0.2956,
+          "matchingFeatures": 5
+        }
+      ]
+    },
+    {
+      "code": "2021-mam-den-do",
+      "name": "2021 - Mâm - Đen đỏ",
+      "oldImage": "/catalog/cat-mlm-275/b2313daf49583d9fbb.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.checkraka.com/uploaded/gallery/a7/a794c44c2b86185c9cd63adb207f3e5e.jpg",
+          "localPath": "/catalog/cat-mlm-275/3cfd0168bfcb0be844.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.503,
+          "matchingFeatures": 66
+        },
+        {
+          "imageUrl": "https://www.xemaynhapkhauhoaian.com/upload/product/z5359936878679-b1c1cab8301ef6d812f2f82d02ee79da-3307.jpg",
+          "localPath": "/catalog/cat-mlm-275/c4c1203389727071c4.jpg",
+          "detectedText": "XE MAY NHAP KHAU HF HOAH AN",
+          "dealerMarkDetected": false,
+          "score": 0.3217,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://www.xemaynhapkhauhoaian.com/upload/product/z3324655527704-b6ca9514f380b507724fb40fc1ba8265-5375.jpg",
+          "localPath": "/catalog/cat-mlm-275/66df05f672b7606231.jpg",
+          "detectedText": "XE MAY NHAP KHAU HOAIAN",
+          "dealerMarkDetected": false,
+          "score": 0.3159,
+          "matchingFeatures": 13
+        }
+      ]
+    },
+    {
+      "code": "2021-mam-trang-do",
+      "name": "2021 - Mâm - Trắng đỏ",
+      "oldImage": "/catalog/cat-mlm-275/1c8aba30beddd9b696.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.checkraka.com/uploaded/gallery/a7/a794c44c2b86185c9cd63adb207f3e5e.jpg",
+          "localPath": "/catalog/cat-mlm-275/3cfd0168bfcb0be844.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3952,
+          "matchingFeatures": 44
+        },
+        {
+          "imageUrl": "https://www.xemaynhapkhauhoaian.com/upload/product/z5359936878679-b1c1cab8301ef6d812f2f82d02ee79da-3307.jpg",
+          "localPath": "/catalog/cat-mlm-275/c4c1203389727071c4.jpg",
+          "detectedText": "XE MAY NHAP KHAU HF HOAH AN",
+          "dealerMarkDetected": false,
+          "score": 0.3431,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://www.xemaynhapkhauhoaian.com/upload/product/z3324655527704-b6ca9514f380b507724fb40fc1ba8265-5375.jpg",
+          "localPath": "/catalog/cat-mlm-275/66df05f672b7606231.jpg",
+          "detectedText": "XE MAY NHAP KHAU HOAIAN",
+          "dealerMarkDetected": false,
+          "score": 0.3386,
+          "matchingFeatures": 13
+        }
+      ]
+    },
+    {
+      "code": "2021-mam-xam-den",
+      "name": "2021 - Mâm - Xám đen",
+      "oldImage": "/catalog/cat-mlm-275/6f68a4cc1c816c0f25.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.checkraka.com/uploaded/gallery/a7/a794c44c2b86185c9cd63adb207f3e5e.jpg",
+          "localPath": "/catalog/cat-mlm-275/3cfd0168bfcb0be844.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6543,
+          "matchingFeatures": 82
+        },
+        {
+          "imageUrl": "https://cdn.okxe.vn/news/979/979-honda-wave-125i-nhap-thai-1-16575914176188_o.jpg",
+          "localPath": "/catalog/cat-mlm-275/9f38da4e8ec47ff57f.jpg",
+          "detectedText": "RHCHUACHAY",
+          "dealerMarkDetected": false,
+          "score": 0.2302,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/349/876/products/dsc-3209-large-e6a2a6fc-3e44-4b8e-b330-4d9402b4bc45.jpg?v=1650951156857",
+          "localPath": "/catalog/cat-mlm-275/6d52ba7f92e1f16372.jpg",
+          "detectedText": "HONDA",
+          "dealerMarkDetected": false,
+          "score": 0.2265,
+          "matchingFeatures": 10
+        }
+      ]
+    },
+    {
+      "code": "2021-mam-xanh-do",
+      "name": "2021 - Mâm - Xanh đỏ",
+      "oldImage": "/catalog/cat-mlm-275/aa46d9c4b9dd1b0fc8.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.checkraka.com/uploaded/gallery/a7/a794c44c2b86185c9cd63adb207f3e5e.jpg",
+          "localPath": "/catalog/cat-mlm-275/3cfd0168bfcb0be844.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7011,
+          "matchingFeatures": 91
+        },
+        {
+          "imageUrl": "https://cdn.okxe.vn/news/979/979-honda-wave-125i-nhap-thai-1-16575914176188_o.jpg",
+          "localPath": "/catalog/cat-mlm-275/9f38da4e8ec47ff57f.jpg",
+          "detectedText": "RHCHUACHAY",
+          "dealerMarkDetected": false,
+          "score": 0.2831,
+          "matchingFeatures": 5
+        },
+        {
+          "imageUrl": "https://www.xemaynhapkhauhoaian.com/upload/product/z5359936878679-b1c1cab8301ef6d812f2f82d02ee79da-3307.jpg",
+          "localPath": "/catalog/cat-mlm-275/c4c1203389727071c4.jpg",
+          "detectedText": "XE MAY NHAP KHAU HF HOAH AN",
+          "dealerMarkDetected": false,
+          "score": 0.2467,
+          "matchingFeatures": 9
+        }
+      ]
+    },
+    {
+      "code": "2023-cam-do",
+      "name": "2023 - Căm - Đỏ",
+      "oldImage": "/catalog/cat-mlm-275/9a31efaa13af03f619.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://xemaynhapkhauhoaian.com/upload/product/anh-chup-man-hinh-2022-07-31-luc-10-7538.png",
+          "localPath": "/catalog/cat-mlm-275/6f5c32aca7652e5705.png",
+          "detectedText": "XE MAY NHAP KHAU",
+          "dealerMarkDetected": false,
+          "score": 0.3314,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://www.xemaynhapkhauhoaian.com/upload/product/z5359936878679-b1c1cab8301ef6d812f2f82d02ee79da-3307.jpg",
+          "localPath": "/catalog/cat-mlm-275/c4c1203389727071c4.jpg",
+          "detectedText": "XE MAY NHAP KHAU HF HOAH AN",
+          "dealerMarkDetected": false,
+          "score": 0.3311,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://cdn.okxe.vn/news/979/979-honda-wave-125i-nhap-thai-1-16575914176188_o.jpg",
+          "localPath": "/catalog/cat-mlm-275/9f38da4e8ec47ff57f.jpg",
+          "detectedText": "RHCHUACHAY",
+          "dealerMarkDetected": false,
+          "score": 0.3293,
+          "matchingFeatures": 22
+        }
+      ]
+    },
+    {
+      "code": "2023-mam-do",
+      "name": "2023 - Mâm - Đỏ",
+      "oldImage": "/catalog/cat-mlm-275/b28e2f23c64d858fcc.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.xemaynhapkhauhoaian.com/upload/product/z5359936878679-b1c1cab8301ef6d812f2f82d02ee79da-3307.jpg",
+          "localPath": "/catalog/cat-mlm-275/c4c1203389727071c4.jpg",
+          "detectedText": "XE MAY NHAP KHAU HF HOAH AN",
+          "dealerMarkDetected": false,
+          "score": 0.3515,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://cdn.okxe.vn/news/979/979-honda-wave-125i-nhap-thai-1-16575914176188_o.jpg",
+          "localPath": "/catalog/cat-mlm-275/9f38da4e8ec47ff57f.jpg",
+          "detectedText": "RHCHUACHAY",
+          "dealerMarkDetected": false,
+          "score": 0.3099,
+          "matchingFeatures": 12
+        },
+        {
+          "imageUrl": "https://www.xemaynhapkhauhoaian.com/upload/product/z3324655527704-b6ca9514f380b507724fb40fc1ba8265-5375.jpg",
+          "localPath": "/catalog/cat-mlm-275/66df05f672b7606231.jpg",
+          "detectedText": "XE MAY NHAP KHAU HOAIAN",
+          "dealerMarkDetected": false,
+          "score": 0.3085,
+          "matchingFeatures": 4
+        }
+      ]
+    },
+    {
+      "code": "2023-mam-trang-do",
+      "name": "2023 - Mâm - Trắng đỏ",
+      "oldImage": "/catalog/cat-mlm-275/030e2e983415623bdb.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.xemaynhapkhauhoaian.com/upload/product/z3324655527704-b6ca9514f380b507724fb40fc1ba8265-5375.jpg",
+          "localPath": "/catalog/cat-mlm-275/66df05f672b7606231.jpg",
+          "detectedText": "XE MAY NHAP KHAU HOAIAN",
+          "dealerMarkDetected": false,
+          "score": 0.3134,
+          "matchingFeatures": 5
+        },
+        {
+          "imageUrl": "https://www.xemaynhapkhauhoaian.com/upload/product/z5359936878679-b1c1cab8301ef6d812f2f82d02ee79da-3307.jpg",
+          "localPath": "/catalog/cat-mlm-275/c4c1203389727071c4.jpg",
+          "detectedText": "XE MAY NHAP KHAU HF HOAH AN",
+          "dealerMarkDetected": false,
+          "score": 0.3131,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://cdn.okxe.vn/news/979/979-honda-wave-125i-nhap-thai-1-16575914176188_o.jpg",
+          "localPath": "/catalog/cat-mlm-275/9f38da4e8ec47ff57f.jpg",
+          "detectedText": "RHCHUACHAY",
+          "dealerMarkDetected": false,
+          "score": 0.3083,
+          "matchingFeatures": 9
+        }
+      ]
+    },
+    {
+      "code": "2023-mam-xam-xanh",
+      "name": "2023 - Mâm - Xám xanh",
+      "oldImage": "/catalog/cat-mlm-275/8bbde99d6e322f56b5.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.checkraka.com/uploaded/gallery/a7/a794c44c2b86185c9cd63adb207f3e5e.jpg",
+          "localPath": "/catalog/cat-mlm-275/3cfd0168bfcb0be844.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3641,
+          "matchingFeatures": 12
+        },
+        {
+          "imageUrl": "https://cdn.okxe.vn/news/979/979-honda-wave-125i-nhap-thai-1-16575914176188_o.jpg",
+          "localPath": "/catalog/cat-mlm-275/9f38da4e8ec47ff57f.jpg",
+          "detectedText": "RHCHUACHAY",
+          "dealerMarkDetected": false,
+          "score": 0.2578,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Honda_Wave_125i_2012_Trat_Thailand.JPG",
+          "localPath": "/catalog/cat-mlm-275/0a09b429907523bf03.jpg",
+          "detectedText": "HONDA",
+          "dealerMarkDetected": false,
+          "score": 0.2043,
+          "matchingFeatures": 9
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "imageUrl": "https://space-cdn.smokybike.com/smokybike.com-prod/listings/313810/conversions/IMG_3995-large.jpg",
+      "localPath": "/catalog/cat-mlm-275/25992c74acc62a636e.jpg",
+      "detectedText": "999MOTORE MOTDRBIKE 0999MOTORBIKE 0909761955 HONDA SMOKYBIKE",
+      "dealerMarkDetected": true
+    },
+    {
+      "imageUrl": "https://saigonmoto.net/uploads/file/11Wav%E1%BA%B9/Honda%20Wave%20125i%20trang.jpg",
+      "localPath": "/catalog/cat-mlm-275/9a0c1256f2813d7f6b.jpg",
+      "detectedText": "SUPER HOTLINE CUB 0906.990.538 SHOP",
+      "dealerMarkDetected": true
+    }
+  ]
+}

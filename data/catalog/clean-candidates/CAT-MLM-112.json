@@ -1,0 +1,109 @@
+{
+  "sku": "CAT-MLM-112",
+  "name": "SUZUKI SATRIA F150",
+  "colors": [
+    {
+      "code": "pro-do-den",
+      "name": "Pro - Đỏ đen",
+      "oldImage": "/catalog/cat-mlm-112/b322443b1c31be8881.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2020/images/2020-10-26/Chi-tiet-cac-phien-ban-2021-Suzuki-Satria-F150-gia-401-trieu-dong-su3-1603722785-716-width660height520.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/chi-tiet-cac-phien-ban-2021-suzuki-satria-f150-gia-401-trieu-dong-c748a1193960.html",
+          "localPath": "/catalog/cat-mlm-112/b96771945c4c317953.jpg",
+          "detectedText": "SUZUY",
+          "dealerMarkDetected": false,
+          "score": 0.4043,
+          "matchingFeatures": 24
+        },
+        {
+          "imageUrl": "https://imgx.gridoto.com/crop/21x14%3A1438x902/700x0/photo/2022/01/02/suzuki-satria-f150jpg-20220102071010.jpg",
+          "sourceUrl": "https://www.gridoto.com/read/223075234/suzuki-all-new-satria-f150-bersolek-di-awal-tahun-tampil-dengan-warna-baru-dan-upgrade-sistem-pengereman-harga-rp-26-jutaan",
+          "localPath": "/catalog/cat-mlm-112/51658919ea2b8c093d.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3626,
+          "matchingFeatures": 29
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/127x188%3A1505x1252/1200x675/photo/2026/04/25/742097431.png",
+          "sourceUrl": "https://flotim.pikiran-rakyat.com/teknologi/pr-36610164749/rekomendasi-motor-bebek-150cc-2026-harga-mulai-rp25-jutaan",
+          "localPath": "/catalog/cat-mlm-112/d64eaaf8e13c581e05.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3374,
+          "matchingFeatures": 17
+        }
+      ]
+    },
+    {
+      "code": "den-do",
+      "name": "Đen đỏ",
+      "oldImage": "/catalog/cat-mlm-112/79ad9e79254010d73e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://raw.githubusercontent.com/idinsuzuki/satria/main/col-black.webp",
+          "sourceUrl": "https://suzukiindomobilbtm.blogspot.com/p/all-new-satria-f-150.html",
+          "localPath": "/catalog/cat-mlm-112/ef61398933a42bd7b5.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4818,
+          "matchingFeatures": 39
+        },
+        {
+          "imageUrl": "https://imgx.gridoto.com/crop/21x14%3A1438x902/700x0/photo/2022/01/02/suzuki-satria-f150jpg-20220102071010.jpg",
+          "sourceUrl": "https://www.gridoto.com/read/223075234/suzuki-all-new-satria-f150-bersolek-di-awal-tahun-tampil-dengan-warna-baru-dan-upgrade-sistem-pengereman-harga-rp-26-jutaan",
+          "localPath": "/catalog/cat-mlm-112/51658919ea2b8c093d.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4636,
+          "matchingFeatures": 36
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/720x0/webp/photo/2025/10/26/5128087.jpg",
+          "sourceUrl": "https://garut.pikiran-rakyat.com/otomotif/pr-529775547/suzuki-satria-f150-raja-ayam-jago-150cc-mesin-dohc-136-kw-bikin-lawan-tak-berkutik",
+          "localPath": "/catalog/cat-mlm-112/d7aaf8b7069575ce62.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4539,
+          "matchingFeatures": 29
+        }
+      ]
+    },
+    {
+      "code": "xanh-xam-den",
+      "name": "Xanh xám đen",
+      "oldImage": "/catalog/cat-mlm-112/00c890cbe8ae0bb5bd.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2020/images/2020-10-26/Chi-tiet-cac-phien-ban-2021-Suzuki-Satria-F150-gia-401-trieu-dong-su3-1603722785-716-width660height520.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/chi-tiet-cac-phien-ban-2021-suzuki-satria-f150-gia-401-trieu-dong-c748a1193960.html",
+          "localPath": "/catalog/cat-mlm-112/b96771945c4c317953.jpg",
+          "detectedText": "SUZUY",
+          "dealerMarkDetected": false,
+          "score": 0.4928,
+          "matchingFeatures": 34
+        },
+        {
+          "imageUrl": "https://raw.githubusercontent.com/idinsuzuki/satria/main/col-black.webp",
+          "sourceUrl": "https://suzukiindomobilbtm.blogspot.com/p/all-new-satria-f-150.html",
+          "localPath": "/catalog/cat-mlm-112/ef61398933a42bd7b5.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3954,
+          "matchingFeatures": 53
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/127x188%3A1505x1252/1200x675/photo/2026/04/25/742097431.png",
+          "sourceUrl": "https://flotim.pikiran-rakyat.com/teknologi/pr-36610164749/rekomendasi-motor-bebek-150cc-2026-harga-mulai-rp25-jutaan",
+          "localPath": "/catalog/cat-mlm-112/d64eaaf8e13c581e05.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3563,
+          "matchingFeatures": 21
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

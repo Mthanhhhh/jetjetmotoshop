@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "page": "home",
+      "width": 1440,
+      "hero": {
+        "background": "rgb(233, 233, 233)",
+        "transform": "none",
+        "blend": "multiply"
+      },
+      "passed": true
+    },
+    {
+      "page": "home",
+      "width": 768,
+      "hero": {
+        "background": "rgb(233, 233, 233)",
+        "transform": "none",
+        "blend": "multiply"
+      },
+      "passed": true
+    },
+    {
+      "page": "home",
+      "width": 390,
+      "hero": {
+        "background": "rgb(233, 233, 233)",
+        "transform": "none",
+        "blend": "multiply"
+      },
+      "passed": true
+    },
+    {
+      "sku": "CAT-BMW-91AE2D6CE9",
+      "colors": 3,
+      "passed": true
+    },
+    {
+      "sku": "CAT-BMW-19FCBD3559",
+      "colors": 3,
+      "passed": true
+    }
+  ],
+  "errors": []
+}

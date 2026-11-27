@@ -1,0 +1,224 @@
+{
+  "sku": "CAT-MLM-7252",
+  "name": "HONDA ICON E:",
+  "colors": [
+    {
+      "code": "cao-cap-den-xam",
+      "name": "Cao cấp: Đen xám",
+      "oldImage": "/catalog/cat-mlm-7252/50b119c88e9f64fd8b.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.honda.com.vn/e-motorbike-generation/October2024/Luu35wa56DkQ8CvmLwWZ.png",
+          "localPath": "/catalog/cat-mlm-7252/5bae374261799feffc.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.462,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://nguoiduatin.mediacdn.vn/upload/1-2026/images/2026-01-20/xe-5-1768899947-980-width740height495.jpg",
+          "localPath": "/catalog/cat-mlm-7252/0031b53b668a1bfbc4.jpg",
+          "detectedText": "ICONE: HONDA",
+          "dealerMarkDetected": false,
+          "score": 0.4603,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://images.jifo.co/1664276_1729839336226.png",
+          "localPath": "/catalog/cat-mlm-7252/7a626cd1609ab2ce59.png",
+          "detectedText": "HONDA ICONS",
+          "dealerMarkDetected": false,
+          "score": 0.387,
+          "matchingFeatures": 12
+        }
+      ]
+    },
+    {
+      "code": "cao-cap-do-xam",
+      "name": "Cao cấp: Đỏ xám",
+      "oldImage": "/catalog/cat-mlm-7252/c9ac7ba81d0e3c5049.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://nguoiduatin.mediacdn.vn/upload/1-2026/images/2026-01-20/xe-5-1768899947-980-width740height495.jpg",
+          "localPath": "/catalog/cat-mlm-7252/0031b53b668a1bfbc4.jpg",
+          "detectedText": "ICONE: HONDA",
+          "dealerMarkDetected": false,
+          "score": 0.4028,
+          "matchingFeatures": 21
+        },
+        {
+          "imageUrl": "https://cdn.honda.com.vn/e-motorbike-generation/October2024/Luu35wa56DkQ8CvmLwWZ.png",
+          "localPath": "/catalog/cat-mlm-7252/5bae374261799feffc.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.3854,
+          "matchingFeatures": 19
+        },
+        {
+          "imageUrl": "https://kimdiep.com.vn/upload/hinh_xe_may/1742952285_honda-icon-e.jpg",
+          "localPath": "/catalog/cat-mlm-7252/a22a72124d8a9c635f.jpg",
+          "detectedText": "ICONE",
+          "dealerMarkDetected": false,
+          "score": 0.3654,
+          "matchingFeatures": 9
+        }
+      ]
+    },
+    {
+      "code": "cao-cap-trang-xam",
+      "name": "Cao cấp: Trắng xám",
+      "oldImage": "/catalog/cat-mlm-7252/2ddb063cf44f3b6945.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://nguoiduatin.mediacdn.vn/upload/1-2026/images/2026-01-20/xe-5-1768899947-980-width740height495.jpg",
+          "localPath": "/catalog/cat-mlm-7252/0031b53b668a1bfbc4.jpg",
+          "detectedText": "ICONE: HONDA",
+          "dealerMarkDetected": false,
+          "score": 0.4285,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://cdn.honda.com.vn/e-motorbike-generation/October2024/Luu35wa56DkQ8CvmLwWZ.png",
+          "localPath": "/catalog/cat-mlm-7252/5bae374261799feffc.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.4201,
+          "matchingFeatures": 13
+        },
+        {
+          "imageUrl": "https://images.jifo.co/1664276_1729839336226.png",
+          "localPath": "/catalog/cat-mlm-7252/7a626cd1609ab2ce59.png",
+          "detectedText": "HONDA ICONS",
+          "dealerMarkDetected": false,
+          "score": 0.3947,
+          "matchingFeatures": 19
+        }
+      ]
+    },
+    {
+      "code": "dac-biet-bac-nham",
+      "name": "Đặc biệt: Bạc nhám",
+      "oldImage": "/catalog/cat-mlm-7252/c3491cec2e89010fc6.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://nguoiduatin.mediacdn.vn/upload/1-2026/images/2026-01-20/xe-5-1768899947-980-width740height495.jpg",
+          "localPath": "/catalog/cat-mlm-7252/0031b53b668a1bfbc4.jpg",
+          "detectedText": "ICONE: HONDA",
+          "dealerMarkDetected": false,
+          "score": 0.4612,
+          "matchingFeatures": 19
+        },
+        {
+          "imageUrl": "https://cdn.honda.com.vn/e-motorbike-generation/October2024/Luu35wa56DkQ8CvmLwWZ.png",
+          "localPath": "/catalog/cat-mlm-7252/5bae374261799feffc.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.4427,
+          "matchingFeatures": 15
+        },
+        {
+          "imageUrl": "https://xediennamtien.com/img/upload/images/2025/7/xe-dien-honda-icon-e-25754945-5.png",
+          "localPath": "/catalog/cat-mlm-7252/827991ccb6b392f424.png",
+          "detectedText": "HONDA ICONe:",
+          "dealerMarkDetected": false,
+          "score": 0.4251,
+          "matchingFeatures": 27
+        }
+      ]
+    },
+    {
+      "code": "the-thao-xam",
+      "name": "Thể thao: Xám",
+      "oldImage": "/catalog/cat-mlm-7252/578ffdbf3ea78a0b9e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.honda.com.vn/e-motorbike-generation/October2024/Luu35wa56DkQ8CvmLwWZ.png",
+          "localPath": "/catalog/cat-mlm-7252/5bae374261799feffc.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.4475,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://nguoiduatin.mediacdn.vn/upload/1-2026/images/2026-01-20/xe-5-1768899947-980-width740height495.jpg",
+          "localPath": "/catalog/cat-mlm-7252/0031b53b668a1bfbc4.jpg",
+          "detectedText": "ICONE: HONDA",
+          "dealerMarkDetected": false,
+          "score": 0.4457,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://xediennamtien.com/img/upload/images/2025/7/xe-dien-honda-icon-e-25754945-5.png",
+          "localPath": "/catalog/cat-mlm-7252/827991ccb6b392f424.png",
+          "detectedText": "HONDA ICONe:",
+          "dealerMarkDetected": false,
+          "score": 0.4133,
+          "matchingFeatures": 24
+        }
+      ]
+    },
+    {
+      "code": "the-thao-xanh",
+      "name": "Thể thao: Xanh",
+      "oldImage": "/catalog/cat-mlm-7252/ac544889ba2e241420.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.honda.com.vn/e-motorbike-generation/October2024/Luu35wa56DkQ8CvmLwWZ.png",
+          "localPath": "/catalog/cat-mlm-7252/5bae374261799feffc.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.4676,
+          "matchingFeatures": 22
+        },
+        {
+          "imageUrl": "https://nguoiduatin.mediacdn.vn/upload/1-2026/images/2026-01-20/xe-5-1768899947-980-width740height495.jpg",
+          "localPath": "/catalog/cat-mlm-7252/0031b53b668a1bfbc4.jpg",
+          "detectedText": "ICONE: HONDA",
+          "dealerMarkDetected": false,
+          "score": 0.4545,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://images.jifo.co/1664276_1729839336226.png",
+          "localPath": "/catalog/cat-mlm-7252/7a626cd1609ab2ce59.png",
+          "detectedText": "HONDA ICONS",
+          "dealerMarkDetected": false,
+          "score": 0.3958,
+          "matchingFeatures": 18
+        }
+      ]
+    },
+    {
+      "code": "pin-phu",
+      "name": "Pin phụ",
+      "oldImage": "/catalog/cat-mlm-7252/aa1c44507fe2cff088.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://images.jifo.co/1664276_1729839336226.png",
+          "localPath": "/catalog/cat-mlm-7252/7a626cd1609ab2ce59.png",
+          "detectedText": "HONDA ICONS",
+          "dealerMarkDetected": false,
+          "score": 0.372,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://xediennamtien.com/img/upload/images/2025/7/xe-dien-honda-icon-e-25754945-5.png",
+          "localPath": "/catalog/cat-mlm-7252/827991ccb6b392f424.png",
+          "detectedText": "HONDA ICONe:",
+          "dealerMarkDetected": false,
+          "score": 0.3704,
+          "matchingFeatures": 2
+        },
+        {
+          "imageUrl": "https://cafefcdn.com/203337114487263232/2026/6/13/xe-dien-honda-205252-1781331396191-1781331396375254192354.jpg",
+          "localPath": "/catalog/cat-mlm-7252/279c62f38843513fe4.jpg",
+          "detectedText": "HONDA ICONE",
+          "dealerMarkDetected": false,
+          "score": 0.3618,
+          "matchingFeatures": 2
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,107 @@
+spring:
+  autoconfigure:
+    exclude:
+      - org.springframework.ai.vectorstore.pgvector.autoconfigure.PgVectorStoreAutoConfiguration
+      - org.springframework.ai.model.google.genai.autoconfigure.embedding.GoogleGenAiEmbeddingConnectionAutoConfiguration
+  application:
+    name: motoshop
+  profiles:
+    default: dev
+  # Đọc cùng file với Compose; biến môi trường hệ thống vẫn có ưu tiên cao hơn.
+  config:
+    import: optional:file:../.env[.properties]
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/motoshop}
+    username: ${DB_USERNAME:${POSTGRES_USER:motoshop}}
+    password: ${DB_PASSWORD:${POSTGRES_PASSWORD:}}
+  ai:
+    model:
+      chat: none
+      embedding: ${EMBEDDING_PROVIDER:none}
+      embedding.text: none
+      image: none
+      moderation: none
+      audio.speech: none
+      audio.transcription: none
+    vectorstore:
+      pgvector:
+        enabled: false
+        initialize-schema: false
+        dimensions: ${EMBEDDING_DIMENSIONS:1024}
+        index-type: HNSW
+        distance-type: COSINE_DISTANCE
+  mongodb:
+    uri: ${MONGODB_URI:mongodb://localhost:27017/motoshop}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+    placeholders:
+      vectorDimensions: ${EMBEDDING_DIMENSIONS:1024}
+    locations: classpath:db/migration
+    url: ${FLYWAY_DB_URL:${DB_URL:jdbc:postgresql://localhost:5432/motoshop}}
+    user: ${FLYWAY_DB_USERNAME:${DB_USERNAME:${POSTGRES_USER:motoshop}}}
+    password: ${FLYWAY_DB_PASSWORD:${DB_PASSWORD:${POSTGRES_PASSWORD:}}}
+server:
+  port: ${SERVER_PORT:8080}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+logging:
+  level:
+    root: INFO
+    # Provider exceptions can contain prompts, headers or API payloads. Application
+    # audit logs keep only outcome/tool names/latency; metrics remain enabled.
+    org.springframework.ai: "OFF"
+    com.google.genai: "OFF"
+
+app:
+  chat:
+    requests-per-minute: ${CHAT_REQUESTS_PER_MINUTE:10}
+    max-tool-calls: ${CHAT_MAX_TOOL_CALLS:5}
+  vector:
+    enabled: ${VECTOR_ENABLED:false}
+    initialize-on-startup: ${VECTOR_INDEX_ON_STARTUP:true}
+    semantic-threshold: 0.6
+    recommendation-threshold: 0.5
+    top-k: 30
+    vector-weight: 0.6
+    profile-weight: 0.3
+    popularity-weight: 0.1
+    chat-model: ${GEMINI_CHAT_MODEL:gemini-3.5-flash}
+  tracking:
+    half-life-days: 14
+    requests-per-minute: ${TRACKING_REQUESTS_PER_MINUTE:60}
+    profile-interval: PT5M
+    scheduling-enabled: ${TRACKING_SCHEDULING_ENABLED:true}
+    seed-demo-events: ${SEED_DEMO_TRACKING:false}
+    weights:
+      PRODUCT_VIEW: 1.0
+      SEARCH: 1.5
+      RECO_CLICK: 2.0
+      ADD_TO_CART: 4.0
+      PURCHASE: 6.0
+      REMOVE_FROM_CART: -1.0
+  orders:
+    delivery-fee: ${DELIVERY_FEE:0}
+    return-days: ${RETURN_DAYS:7}
+    outbox-delay: ${ORDER_OUTBOX_DELAY:5000}
+  security:
+    jwt-secret: ${JWT_SECRET}
+    jwt-issuer: motoshop
+    access-ttl: 30m
+    refresh-ttl: 7d
+    cors-origins: ${CORS_ORIGINS:http://localhost:5173}
+    cookie-secure: ${COOKIE_SECURE:false}
+    auth-requests-per-minute: ${AUTH_REQUESTS_PER_MINUTE:60}
+    login-max-failures: ${LOGIN_MAX_FAILURES:5}
+    seed-demo-users: ${SEED_DEMO_USERS:false}
+    demo-users-password: ${DEMO_USERS_PASSWORD:}
+# Chat can run without semantic embeddings; both use independent switches.

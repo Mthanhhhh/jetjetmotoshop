@@ -1,0 +1,131 @@
+{
+  "sku": "CAT-MLM-10078",
+  "name": "DAT BIKE ERA E1",
+  "colors": [
+    {
+      "code": "e1-den",
+      "name": "E1 - Đen",
+      "oldImage": "/catalog/cat-mlm-10078/391c95507c83563705.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://dat.bike/xe-may-dien-era/figmaAssets/thumb_den.webp",
+          "localPath": "/catalog/cat-mlm-10078/f8b5a290e3852e1363.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3885,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://xehay.vn/uploads/images/2026/5/04/Xehay_datbike%20era_250526_7.jpg",
+          "localPath": "/catalog/cat-mlm-10078/51168c3ec11682523a.jpg",
+          "detectedText": "DATBIKE",
+          "dealerMarkDetected": false,
+          "score": 0.2719,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://photo.znews.vn/Uploaded/bpivptvl/2026_05_24/Dat_Bike_Era_E1_trai_nghiem_znews_5.jpg",
+          "localPath": "/catalog/cat-mlm-10078/7d1bc046d80147e3a6.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2322,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "e1-do",
+      "name": "E1 - Đỏ",
+      "oldImage": "/catalog/cat-mlm-10078/44bc0932ea42ab54b5.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://xehay.vn/uploads/images/2026/5/04/Xehay_datbike%20era_250526_7.jpg",
+          "localPath": "/catalog/cat-mlm-10078/51168c3ec11682523a.jpg",
+          "detectedText": "DATBIKE",
+          "dealerMarkDetected": false,
+          "score": 0.2701,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://forum.autodaily.vn/attachments/era6497837603_6b95bc7e6740a2c87e0bea697b7c47f0-jpg.18946/",
+          "localPath": "/catalog/cat-mlm-10078/ce4218ffc989986f4b.jpg",
+          "detectedText": "icinoeis",
+          "dealerMarkDetected": false,
+          "score": 0.2553,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://cdnphoto.dantri.com.vn/Mtx_GMkl0FkjPD4CYxxWZK3Wxuk%3D/2026/05/23/len-dat-bike-tcbc-era-1-1-1docx-1779506474960.png",
+          "localPath": "/catalog/cat-mlm-10078/9d572db8c55ece2d39.webp",
+          "detectedText": "DAT.BIKE DatBlke FRA COP SIEURONG CAN DOITHUC SIEUCOP5DL ERA BATBIKE SEUPN200KM USIUSACI5PHUTDICANGAY",
+          "dealerMarkDetected": false,
+          "score": 0.2416,
+          "matchingFeatures": 11
+        }
+      ]
+    },
+    {
+      "code": "e1-trang",
+      "name": "E1 - Trắng",
+      "oldImage": "/catalog/cat-mlm-10078/3912505d27c4aed3ee.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://dat.bike/xe-may-dien-era/figmaAssets/thumb_den.webp",
+          "localPath": "/catalog/cat-mlm-10078/f8b5a290e3852e1363.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3398,
+          "matchingFeatures": 5
+        },
+        {
+          "imageUrl": "https://xehay.vn/uploads/images/2026/5/04/Xehay_datbike%20era_250526_7.jpg",
+          "localPath": "/catalog/cat-mlm-10078/51168c3ec11682523a.jpg",
+          "detectedText": "DATBIKE",
+          "dealerMarkDetected": false,
+          "score": 0.3067,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://forum.autodaily.vn/attachments/era6497837603_6b95bc7e6740a2c87e0bea697b7c47f0-jpg.18946/",
+          "localPath": "/catalog/cat-mlm-10078/ce4218ffc989986f4b.jpg",
+          "detectedText": "icinoeis",
+          "dealerMarkDetected": false,
+          "score": 0.2049,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "e1-xam",
+      "name": "E1 - Xám",
+      "oldImage": "/catalog/cat-mlm-10078/b378ad007d81de756e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://dat.bike/xe-may-dien-era/figmaAssets/thumb_den.webp",
+          "localPath": "/catalog/cat-mlm-10078/f8b5a290e3852e1363.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3588,
+          "matchingFeatures": 6
+        },
+        {
+          "imageUrl": "https://xehay.vn/uploads/images/2026/5/04/Xehay_datbike%20era_250526_7.jpg",
+          "localPath": "/catalog/cat-mlm-10078/51168c3ec11682523a.jpg",
+          "detectedText": "DATBIKE",
+          "dealerMarkDetected": false,
+          "score": 0.2754,
+          "matchingFeatures": 5
+        },
+        {
+          "imageUrl": "https://photo.znews.vn/Uploaded/bpivptvl/2026_05_24/Dat_Bike_Era_E1_trai_nghiem_znews_5.jpg",
+          "localPath": "/catalog/cat-mlm-10078/7d1bc046d80147e3a6.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2319,
+          "matchingFeatures": 7
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,109 @@
+{
+  "sku": "CAT-MLM-3440",
+  "name": "SUZUKI V-STROM 250SX",
+  "colors": [
+    {
+      "code": "cam-den",
+      "name": "Cam đen",
+      "oldImage": "/catalog/cat-mlm-3440/1dcd825d3c95fc7f15.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://careta.my/sites/default/files/photo-gallery/2024-08/V-STROM_250SX_M3_YVB_Right.jpg",
+          "sourceUrl": "https://careta.my/article/suzuki-malaysia-lancarkan-v-strom-250-sx-dari-rm17800",
+          "localPath": "/catalog/cat-mlm-3440/7c4da87e07b9774ad9.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8293,
+          "matchingFeatures": 212
+        },
+        {
+          "imageUrl": "https://response.jp/imgs/fill2/2188043.jpg",
+          "sourceUrl": "https://response.jp/article/2026/02/26/407896.html",
+          "localPath": "/catalog/cat-mlm-3440/8647712afef8ff03d3.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7511,
+          "matchingFeatures": 117
+        },
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2023/11/15/3f8540f04610e8e1a49ea5b9ceddf849989a0481.jpg",
+          "sourceUrl": "https://www.autoby.jp/_ct/17667218",
+          "localPath": "/catalog/cat-mlm-3440/82f24f503341c1e9cc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6284,
+          "matchingFeatures": 129
+        }
+      ]
+    },
+    {
+      "code": "den",
+      "name": "Đen",
+      "oldImage": "/catalog/cat-mlm-3440/7eeb33473e506871cf.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://careta.my/sites/default/files/photo-gallery/2024-08/V-STROM_250SX_M3_YVB_Right.jpg",
+          "sourceUrl": "https://careta.my/article/suzuki-malaysia-lancarkan-v-strom-250-sx-dari-rm17800",
+          "localPath": "/catalog/cat-mlm-3440/7c4da87e07b9774ad9.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9825,
+          "matchingFeatures": 386
+        },
+        {
+          "imageUrl": "https://response.jp/imgs/fill2/2188043.jpg",
+          "sourceUrl": "https://response.jp/article/2026/02/26/407896.html",
+          "localPath": "/catalog/cat-mlm-3440/8647712afef8ff03d3.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9766,
+          "matchingFeatures": 202
+        },
+        {
+          "imageUrl": "https://response.jp/imgs/p/mSBHZs93KjT34JZkZm4W_4RJWEBBQkNERUZH/2188039.jpg",
+          "sourceUrl": "https://response.jp/article/img/2026/02/26/407896/2188045.html",
+          "localPath": "/catalog/cat-mlm-3440/df83d59ff76fd00b5c.jpg",
+          "detectedText": "SUZUKI Response.",
+          "dealerMarkDetected": false,
+          "score": 0.7333,
+          "matchingFeatures": 109
+        }
+      ]
+    },
+    {
+      "code": "vang-den",
+      "name": "Vàng đen",
+      "oldImage": "/catalog/cat-mlm-3440/f472fb88b08fb5b16d.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2024/02/15/f49b0e1d8590f667ef1bc7cd950eaf78b9ff1ba9_xlarge.jpg",
+          "sourceUrl": "https://www.autoby.jp/_ct/17684328",
+          "localPath": "/catalog/cat-mlm-3440/eddf5d217ad41200ed.jpg",
+          "detectedText": "SUE",
+          "dealerMarkDetected": false,
+          "score": 0.8623,
+          "matchingFeatures": 153
+        },
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2023/11/15/3f8540f04610e8e1a49ea5b9ceddf849989a0481.jpg",
+          "sourceUrl": "https://www.autoby.jp/_ct/17667218",
+          "localPath": "/catalog/cat-mlm-3440/82f24f503341c1e9cc.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8072,
+          "matchingFeatures": 131
+        },
+        {
+          "imageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2024/11/21/f578e1730123b9604420594bb8d0ea163c2bbc40_xlarge.jpg",
+          "sourceUrl": "https://www.autoby.jp/_ct/17734102",
+          "localPath": "/catalog/cat-mlm-3440/b0cd961cc7e2a61619.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7716,
+          "matchingFeatures": 123
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

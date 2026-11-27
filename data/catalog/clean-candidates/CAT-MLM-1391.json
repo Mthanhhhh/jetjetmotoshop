@@ -1,0 +1,321 @@
+{
+  "sku": "CAT-MLM-1391",
+  "name": "YAMAHA FAZZIO",
+  "colors": [
+    {
+      "code": "2026-hybrid-neo-trang",
+      "name": "2026 - Hybrid Neo - Trắng",
+      "oldImage": "/catalog/cat-mlm-1391/76d03c46594322c881.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://car2day.com/wp-content/uploads/2023/02/AnyConv.com__YAMAHA-FAZZIO-2023-1.png",
+          "sourceUrl": "https://car2day.com/indonesia-2023-new-yamaha-fazzio-hybrid-connected/",
+          "localPath": "/catalog/cat-mlm-1391/1921e05f2aa3159b39.png",
+          "detectedText": "Fazzio",
+          "dealerMarkDetected": false,
+          "score": 0.9748,
+          "matchingFeatures": 186
+        },
+        {
+          "imageUrl": "https://m.alfascorpii.co.id/4D4M4L1K/assets/URL_GAMBAR/neo_mint_1204.png",
+          "sourceUrl": "https://www.alfascorpii.co.id/artikel/705-Semakin-Bebas-Berekspresi-Yamaha-Fazzio-Hybrid-Connected-Hadir-Dengan-Pilihan-Warna-Baru",
+          "localPath": "/catalog/cat-mlm-1391/8901f49515f00ee102.png",
+          "detectedText": "Faztio",
+          "dealerMarkDetected": false,
+          "score": 0.8483,
+          "matchingFeatures": 187
+        },
+        {
+          "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/104/MTA-81589343/yamaha_yamaha_fazzio_neo_full01_uwvznjg1.jpg",
+          "sourceUrl": "https://www.blibli.com/jual/yamaha-fazzio-neo",
+          "localPath": "/catalog/cat-mlm-1391/7f730e60e4c9c9f140.jpg",
+          "detectedText": "Fazzio Hybria NEO-CYAN",
+          "dealerMarkDetected": false,
+          "score": 0.4951,
+          "matchingFeatures": 73
+        }
+      ]
+    },
+    {
+      "code": "2026-hybrid-neo-hong",
+      "name": "2026 - Hybrid Neo - Hồng",
+      "oldImage": "/catalog/cat-mlm-1391/9619eb56a50a36a440.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://car2day.com/wp-content/uploads/2023/02/AnyConv.com__YAMAHA-FAZZIO-2023-1.png",
+          "sourceUrl": "https://car2day.com/indonesia-2023-new-yamaha-fazzio-hybrid-connected/",
+          "localPath": "/catalog/cat-mlm-1391/1921e05f2aa3159b39.png",
+          "detectedText": "Fazzio",
+          "dealerMarkDetected": false,
+          "score": 0.8434,
+          "matchingFeatures": 130
+        },
+        {
+          "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/104/MTA-81589343/yamaha_yamaha_fazzio_neo_full01_uwvznjg1.jpg",
+          "sourceUrl": "https://www.blibli.com/jual/yamaha-fazzio-neo",
+          "localPath": "/catalog/cat-mlm-1391/7f730e60e4c9c9f140.jpg",
+          "detectedText": "Fazzio Hybria NEO-CYAN",
+          "dealerMarkDetected": false,
+          "score": 0.6642,
+          "matchingFeatures": 124
+        },
+        {
+          "imageUrl": "https://m.alfascorpii.co.id/4D4M4L1K/assets/URL_GAMBAR/neo_mint_1204.png",
+          "sourceUrl": "https://www.alfascorpii.co.id/artikel/705-Semakin-Bebas-Berekspresi-Yamaha-Fazzio-Hybrid-Connected-Hadir-Dengan-Pilihan-Warna-Baru",
+          "localPath": "/catalog/cat-mlm-1391/8901f49515f00ee102.png",
+          "detectedText": "Faztio",
+          "dealerMarkDetected": false,
+          "score": 0.6291,
+          "matchingFeatures": 120
+        }
+      ]
+    },
+    {
+      "code": "2026-hybrid-neo-tim-den",
+      "name": "2026 - Hybrid Neo - Tím đen",
+      "oldImage": "/catalog/cat-mlm-1391/05bb47513d5d1c68a1.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/104/MTA-81589343/yamaha_yamaha_fazzio_neo_full01_uwvznjg1.jpg",
+          "sourceUrl": "https://www.blibli.com/jual/yamaha-fazzio-neo",
+          "localPath": "/catalog/cat-mlm-1391/7f730e60e4c9c9f140.jpg",
+          "detectedText": "Fazzio Hybria NEO-CYAN",
+          "dealerMarkDetected": false,
+          "score": 0.7882,
+          "matchingFeatures": 171
+        },
+        {
+          "imageUrl": "https://car2day.com/wp-content/uploads/2023/02/AnyConv.com__YAMAHA-FAZZIO-2023-1.png",
+          "sourceUrl": "https://car2day.com/indonesia-2023-new-yamaha-fazzio-hybrid-connected/",
+          "localPath": "/catalog/cat-mlm-1391/1921e05f2aa3159b39.png",
+          "detectedText": "Fazzio",
+          "dealerMarkDetected": false,
+          "score": 0.5552,
+          "matchingFeatures": 87
+        },
+        {
+          "imageUrl": "https://m.alfascorpii.co.id/4D4M4L1K/assets/URL_GAMBAR/neo_mint_1204.png",
+          "sourceUrl": "https://www.alfascorpii.co.id/artikel/705-Semakin-Bebas-Berekspresi-Yamaha-Fazzio-Hybrid-Connected-Hadir-Dengan-Pilihan-Warna-Baru",
+          "localPath": "/catalog/cat-mlm-1391/8901f49515f00ee102.png",
+          "detectedText": "Faztio",
+          "dealerMarkDetected": false,
+          "score": 0.4548,
+          "matchingFeatures": 71
+        }
+      ]
+    },
+    {
+      "code": "2026-hybrid-neo-xanh-den",
+      "name": "2026 - Hybrid Neo - Xanh đen",
+      "oldImage": "/catalog/cat-mlm-1391/116b0541630265bc20.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://car2day.com/wp-content/uploads/2023/02/AnyConv.com__YAMAHA-FAZZIO-2023-1.png",
+          "sourceUrl": "https://car2day.com/indonesia-2023-new-yamaha-fazzio-hybrid-connected/",
+          "localPath": "/catalog/cat-mlm-1391/1921e05f2aa3159b39.png",
+          "detectedText": "Fazzio",
+          "dealerMarkDetected": false,
+          "score": 0.8359,
+          "matchingFeatures": 128
+        },
+        {
+          "imageUrl": "https://m.alfascorpii.co.id/4D4M4L1K/assets/URL_GAMBAR/neo_mint_1204.png",
+          "sourceUrl": "https://www.alfascorpii.co.id/artikel/705-Semakin-Bebas-Berekspresi-Yamaha-Fazzio-Hybrid-Connected-Hadir-Dengan-Pilihan-Warna-Baru",
+          "localPath": "/catalog/cat-mlm-1391/8901f49515f00ee102.png",
+          "detectedText": "Faztio",
+          "dealerMarkDetected": false,
+          "score": 0.7312,
+          "matchingFeatures": 150
+        },
+        {
+          "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/104/MTA-81589343/yamaha_yamaha_fazzio_neo_full01_uwvznjg1.jpg",
+          "sourceUrl": "https://www.blibli.com/jual/yamaha-fazzio-neo",
+          "localPath": "/catalog/cat-mlm-1391/7f730e60e4c9c9f140.jpg",
+          "detectedText": "Fazzio Hybria NEO-CYAN",
+          "dealerMarkDetected": false,
+          "score": 0.6277,
+          "matchingFeatures": 116
+        }
+      ]
+    },
+    {
+      "code": "2025-hybrid-neo-trang",
+      "name": "2025 - Hybrid Neo - Trắng",
+      "oldImage": "/catalog/cat-mlm-1391/0a3bb950c0066c15ec.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://car2day.com/wp-content/uploads/2023/02/AnyConv.com__YAMAHA-FAZZIO-2023-1.png",
+          "sourceUrl": "https://car2day.com/indonesia-2023-new-yamaha-fazzio-hybrid-connected/",
+          "localPath": "/catalog/cat-mlm-1391/1921e05f2aa3159b39.png",
+          "detectedText": "Fazzio",
+          "dealerMarkDetected": false,
+          "score": 0.9749,
+          "matchingFeatures": 173
+        },
+        {
+          "imageUrl": "https://m.alfascorpii.co.id/4D4M4L1K/assets/URL_GAMBAR/neo_mint_1204.png",
+          "sourceUrl": "https://www.alfascorpii.co.id/artikel/705-Semakin-Bebas-Berekspresi-Yamaha-Fazzio-Hybrid-Connected-Hadir-Dengan-Pilihan-Warna-Baru",
+          "localPath": "/catalog/cat-mlm-1391/8901f49515f00ee102.png",
+          "detectedText": "Faztio",
+          "dealerMarkDetected": false,
+          "score": 0.851,
+          "matchingFeatures": 159
+        },
+        {
+          "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/104/MTA-81589343/yamaha_yamaha_fazzio_neo_full01_uwvznjg1.jpg",
+          "sourceUrl": "https://www.blibli.com/jual/yamaha-fazzio-neo",
+          "localPath": "/catalog/cat-mlm-1391/7f730e60e4c9c9f140.jpg",
+          "detectedText": "Fazzio Hybria NEO-CYAN",
+          "dealerMarkDetected": false,
+          "score": 0.4748,
+          "matchingFeatures": 63
+        }
+      ]
+    },
+    {
+      "code": "2025-hybrid-neo-vang-be",
+      "name": "2025 - Hybrid Neo - Vàng be",
+      "oldImage": "/catalog/cat-mlm-1391/b7e5b2d3660ee93050.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://car2day.com/wp-content/uploads/2023/02/AnyConv.com__YAMAHA-FAZZIO-2023-1.png",
+          "sourceUrl": "https://car2day.com/indonesia-2023-new-yamaha-fazzio-hybrid-connected/",
+          "localPath": "/catalog/cat-mlm-1391/1921e05f2aa3159b39.png",
+          "detectedText": "Fazzio",
+          "dealerMarkDetected": false,
+          "score": 0.8415,
+          "matchingFeatures": 154
+        },
+        {
+          "imageUrl": "https://m.alfascorpii.co.id/4D4M4L1K/assets/URL_GAMBAR/neo_mint_1204.png",
+          "sourceUrl": "https://www.alfascorpii.co.id/artikel/705-Semakin-Bebas-Berekspresi-Yamaha-Fazzio-Hybrid-Connected-Hadir-Dengan-Pilihan-Warna-Baru",
+          "localPath": "/catalog/cat-mlm-1391/8901f49515f00ee102.png",
+          "detectedText": "Faztio",
+          "dealerMarkDetected": false,
+          "score": 0.7773,
+          "matchingFeatures": 178
+        },
+        {
+          "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/104/MTA-81589343/yamaha_yamaha_fazzio_neo_full01_uwvznjg1.jpg",
+          "sourceUrl": "https://www.blibli.com/jual/yamaha-fazzio-neo",
+          "localPath": "/catalog/cat-mlm-1391/7f730e60e4c9c9f140.jpg",
+          "detectedText": "Fazzio Hybria NEO-CYAN",
+          "dealerMarkDetected": false,
+          "score": 0.4654,
+          "matchingFeatures": 73
+        }
+      ]
+    },
+    {
+      "code": "2025-hybrid-neo-hong",
+      "name": "2025 - Hybrid Neo - Hồng",
+      "oldImage": "/catalog/cat-mlm-1391/a0869314b381644dea.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://car2day.com/wp-content/uploads/2023/02/AnyConv.com__YAMAHA-FAZZIO-2023-1.png",
+          "sourceUrl": "https://car2day.com/indonesia-2023-new-yamaha-fazzio-hybrid-connected/",
+          "localPath": "/catalog/cat-mlm-1391/1921e05f2aa3159b39.png",
+          "detectedText": "Fazzio",
+          "dealerMarkDetected": false,
+          "score": 0.8037,
+          "matchingFeatures": 118
+        },
+        {
+          "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/104/MTA-81589343/yamaha_yamaha_fazzio_neo_full01_uwvznjg1.jpg",
+          "sourceUrl": "https://www.blibli.com/jual/yamaha-fazzio-neo",
+          "localPath": "/catalog/cat-mlm-1391/7f730e60e4c9c9f140.jpg",
+          "detectedText": "Fazzio Hybria NEO-CYAN",
+          "dealerMarkDetected": false,
+          "score": 0.6621,
+          "matchingFeatures": 126
+        },
+        {
+          "imageUrl": "https://m.alfascorpii.co.id/4D4M4L1K/assets/URL_GAMBAR/neo_mint_1204.png",
+          "sourceUrl": "https://www.alfascorpii.co.id/artikel/705-Semakin-Bebas-Berekspresi-Yamaha-Fazzio-Hybrid-Connected-Hadir-Dengan-Pilihan-Warna-Baru",
+          "localPath": "/catalog/cat-mlm-1391/8901f49515f00ee102.png",
+          "detectedText": "Faztio",
+          "dealerMarkDetected": false,
+          "score": 0.5749,
+          "matchingFeatures": 104
+        }
+      ]
+    },
+    {
+      "code": "2025-hybrid-neo-xanh-duong",
+      "name": "2025 - Hybrid Neo - Xanh dương",
+      "oldImage": "/catalog/cat-mlm-1391/e0e2a54a1222f6aaee.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://car2day.com/wp-content/uploads/2023/02/AnyConv.com__YAMAHA-FAZZIO-2023-1.png",
+          "sourceUrl": "https://car2day.com/indonesia-2023-new-yamaha-fazzio-hybrid-connected/",
+          "localPath": "/catalog/cat-mlm-1391/1921e05f2aa3159b39.png",
+          "detectedText": "Fazzio",
+          "dealerMarkDetected": false,
+          "score": 0.7776,
+          "matchingFeatures": 140
+        },
+        {
+          "imageUrl": "https://m.alfascorpii.co.id/4D4M4L1K/assets/URL_GAMBAR/neo_mint_1204.png",
+          "sourceUrl": "https://www.alfascorpii.co.id/artikel/705-Semakin-Bebas-Berekspresi-Yamaha-Fazzio-Hybrid-Connected-Hadir-Dengan-Pilihan-Warna-Baru",
+          "localPath": "/catalog/cat-mlm-1391/8901f49515f00ee102.png",
+          "detectedText": "Faztio",
+          "dealerMarkDetected": false,
+          "score": 0.7652,
+          "matchingFeatures": 157
+        },
+        {
+          "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/104/MTA-81589343/yamaha_yamaha_fazzio_neo_full01_uwvznjg1.jpg",
+          "sourceUrl": "https://www.blibli.com/jual/yamaha-fazzio-neo",
+          "localPath": "/catalog/cat-mlm-1391/7f730e60e4c9c9f140.jpg",
+          "detectedText": "Fazzio Hybria NEO-CYAN",
+          "dealerMarkDetected": false,
+          "score": 0.5475,
+          "matchingFeatures": 91
+        }
+      ]
+    },
+    {
+      "code": "2025-hybrid-neo-xanh-reu",
+      "name": "2025 - Hybrid Neo - Xanh rêu",
+      "oldImage": "/catalog/cat-mlm-1391/76a7791cf34ef21e6d.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://car2day.com/wp-content/uploads/2023/02/AnyConv.com__YAMAHA-FAZZIO-2023-1.png",
+          "sourceUrl": "https://car2day.com/indonesia-2023-new-yamaha-fazzio-hybrid-connected/",
+          "localPath": "/catalog/cat-mlm-1391/1921e05f2aa3159b39.png",
+          "detectedText": "Fazzio",
+          "dealerMarkDetected": false,
+          "score": 0.7898,
+          "matchingFeatures": 111
+        },
+        {
+          "imageUrl": "https://m.alfascorpii.co.id/4D4M4L1K/assets/URL_GAMBAR/neo_mint_1204.png",
+          "sourceUrl": "https://www.alfascorpii.co.id/artikel/705-Semakin-Bebas-Berekspresi-Yamaha-Fazzio-Hybrid-Connected-Hadir-Dengan-Pilihan-Warna-Baru",
+          "localPath": "/catalog/cat-mlm-1391/8901f49515f00ee102.png",
+          "detectedText": "Faztio",
+          "dealerMarkDetected": false,
+          "score": 0.7177,
+          "matchingFeatures": 121
+        },
+        {
+          "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/104/MTA-81589343/yamaha_yamaha_fazzio_neo_full01_uwvznjg1.jpg",
+          "sourceUrl": "https://www.blibli.com/jual/yamaha-fazzio-neo",
+          "localPath": "/catalog/cat-mlm-1391/7f730e60e4c9c9f140.jpg",
+          "detectedText": "Fazzio Hybria NEO-CYAN",
+          "dealerMarkDetected": false,
+          "score": 0.663,
+          "matchingFeatures": 114
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "imageUrl": "https://f.lnwfile.com/_/f/_raw/kb/ny/2l.png",
+      "sourceUrl": "https://www.bjlmotorbike.com/article/37/all-new-yamaha-fazzio-hybrid-connected",
+      "localPath": "/catalog/cat-mlm-1391/27f449f94bd34e95d5.png",
+      "detectedText": "YAMAHA MOIORBIKE Fazzio NEW Hybrid STANDARD LINE @BJLmotor 02-5870038-40",
+      "dealerMarkDetected": true
+    }
+  ]
+}

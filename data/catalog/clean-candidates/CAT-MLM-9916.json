@@ -1,0 +1,177 @@
+{
+  "sku": "CAT-MLM-9916",
+  "name": "VINFAST EVO LITE – CHO ĐỔI PIN",
+  "colors": [
+    {
+      "code": "xanh-oliu",
+      "name": "Xanh oliu",
+      "oldImage": "/catalog/cat-mlm-9916/5ef170a94be5f460a0.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://daknong.1cdn.vn/2026/05/04/img_00276812.jpg",
+          "sourceUrl": "https://baolamdong.vn/vinfast-evo-lite-2026-mau-xe-may-dien-doi-pin-thong-minh-co-gia-ban-tu-1479-trieu-dong-439797.html",
+          "localPath": "/catalog/cat-mlm-9916/880d931e662adaf75f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.865,
+          "matchingFeatures": 159
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/2-2023/images/2023-06-05/xe-may-dien-1685940740-121-width770height438.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/tam-20-trieu-dong-mua-xe-may-dien-hay-xe-xang-50cc-tot-hon-c748a1472707.html",
+          "localPath": "/catalog/cat-mlm-9916/cc8b754817572d907e.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3995,
+          "matchingFeatures": 30
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200001005978/front_view_1__5582b6063763481ebc07b3e653445a83.png",
+          "sourceUrl": "https://vinfastgiahuy.vn/products/xe-may-dien-vinfast-evo-lite-2026-khong-can-bang-lai",
+          "localPath": "/catalog/cat-mlm-9916/e8ce7695c3cab8e6e8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3725,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "den-bong",
+      "name": "Đen bóng",
+      "oldImage": "/catalog/cat-mlm-9916/79ac90976ebb6f47dd.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://daknong.1cdn.vn/2026/05/04/img_00276812.jpg",
+          "sourceUrl": "https://baolamdong.vn/vinfast-evo-lite-2026-mau-xe-may-dien-doi-pin-thong-minh-co-gia-ban-tu-1479-trieu-dong-439797.html",
+          "localPath": "/catalog/cat-mlm-9916/880d931e662adaf75f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8428,
+          "matchingFeatures": 137
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/2-2023/images/2023-06-05/xe-may-dien-1685940740-121-width770height438.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/tam-20-trieu-dong-mua-xe-may-dien-hay-xe-xang-50cc-tot-hon-c748a1472707.html",
+          "localPath": "/catalog/cat-mlm-9916/cc8b754817572d907e.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4325,
+          "matchingFeatures": 38
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200001005978/front_view_1__5582b6063763481ebc07b3e653445a83.png",
+          "sourceUrl": "https://vinfastgiahuy.vn/products/xe-may-dien-vinfast-evo-lite-2026-khong-can-bang-lai",
+          "localPath": "/catalog/cat-mlm-9916/e8ce7695c3cab8e6e8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3934,
+          "matchingFeatures": 9
+        }
+      ]
+    },
+    {
+      "code": "do-tuoi",
+      "name": "Đỏ tươi",
+      "oldImage": "/catalog/cat-mlm-9916/09ffff2a27275f2c0c.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://daknong.1cdn.vn/2026/05/04/img_00276812.jpg",
+          "sourceUrl": "https://baolamdong.vn/vinfast-evo-lite-2026-mau-xe-may-dien-doi-pin-thong-minh-co-gia-ban-tu-1479-trieu-dong-439797.html",
+          "localPath": "/catalog/cat-mlm-9916/880d931e662adaf75f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9897,
+          "matchingFeatures": 434
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/2-2023/images/2023-06-05/xe-may-dien-1685940740-121-width770height438.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/tam-20-trieu-dong-mua-xe-may-dien-hay-xe-xang-50cc-tot-hon-c748a1472707.html",
+          "localPath": "/catalog/cat-mlm-9916/cc8b754817572d907e.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.5687,
+          "matchingFeatures": 42
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200001005978/front_view_1__5582b6063763481ebc07b3e653445a83.png",
+          "sourceUrl": "https://vinfastgiahuy.vn/products/xe-may-dien-vinfast-evo-lite-2026-khong-can-bang-lai",
+          "localPath": "/catalog/cat-mlm-9916/e8ce7695c3cab8e6e8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2815,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "trang-ngoc-trai",
+      "name": "Trắng ngọc trai",
+      "oldImage": "/catalog/cat-mlm-9916/bb15675c3bf15ed532.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://daknong.1cdn.vn/2026/05/04/img_00276812.jpg",
+          "sourceUrl": "https://baolamdong.vn/vinfast-evo-lite-2026-mau-xe-may-dien-doi-pin-thong-minh-co-gia-ban-tu-1479-trieu-dong-439797.html",
+          "localPath": "/catalog/cat-mlm-9916/880d931e662adaf75f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.7105,
+          "matchingFeatures": 115
+        },
+        {
+          "imageUrl": "https://pub-502b1d9264c646eb9b38cbfcc5830041.r2.dev/uploads/content/1778402285881-4v3klyzbcca.png",
+          "sourceUrl": "https://vinfastviethung.com/products/evo-lite",
+          "localPath": "/catalog/cat-mlm-9916/2523a45eea41255464.png",
+          "detectedText": "VVINFAST VIET HUNG XE MAY DIEN EVO Lite MAU TRANG 49KM/H* Toc do toi da 85KM/1 LAN SAC* Qudngduongdichuyen1pin 12LiT Do rong cop xe(khi lap 2 pin) 165KM/1 LAN SAC* Qudng duong di chuyen 2 pin *Theodieukien thu nghiemtieu chudn cua Vinfast",
+          "dealerMarkDetected": false,
+          "score": 0.3999,
+          "matchingFeatures": 42
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/2-2023/images/2023-06-05/xe-may-dien-1685940740-121-width770height438.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/tam-20-trieu-dong-mua-xe-may-dien-hay-xe-xang-50cc-tot-hon-c748a1472707.html",
+          "localPath": "/catalog/cat-mlm-9916/cc8b754817572d907e.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3643,
+          "matchingFeatures": 27
+        }
+      ]
+    },
+    {
+      "code": "pin-phu",
+      "name": "Pin phụ",
+      "oldImage": "/catalog/cat-mlm-9916/d70246bb37bae2f13e.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://pub-502b1d9264c646eb9b38cbfcc5830041.r2.dev/uploads/content/1778402285881-4v3klyzbcca.png",
+          "sourceUrl": "https://vinfastviethung.com/products/evo-lite",
+          "localPath": "/catalog/cat-mlm-9916/2523a45eea41255464.png",
+          "detectedText": "VVINFAST VIET HUNG XE MAY DIEN EVO Lite MAU TRANG 49KM/H* Toc do toi da 85KM/1 LAN SAC* Qudngduongdichuyen1pin 12LiT Do rong cop xe(khi lap 2 pin) 165KM/1 LAN SAC* Qudng duong di chuyen 2 pin *Theodieukien thu nghiemtieu chudn cua Vinfast",
+          "dealerMarkDetected": false,
+          "score": 0.3614,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200001005978/front_view_1__5582b6063763481ebc07b3e653445a83.png",
+          "sourceUrl": "https://vinfastgiahuy.vn/products/xe-may-dien-vinfast-evo-lite-2026-khong-can-bang-lai",
+          "localPath": "/catalog/cat-mlm-9916/e8ce7695c3cab8e6e8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3248,
+          "matchingFeatures": 1
+        },
+        {
+          "imageUrl": "https://daknong.1cdn.vn/2026/05/04/img_00276812.jpg",
+          "sourceUrl": "https://baolamdong.vn/vinfast-evo-lite-2026-mau-xe-may-dien-doi-pin-thong-minh-co-gia-ban-tu-1479-trieu-dong-439797.html",
+          "localPath": "/catalog/cat-mlm-9916/880d931e662adaf75f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3208,
+          "matchingFeatures": 8
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

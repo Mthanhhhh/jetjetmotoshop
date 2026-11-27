@@ -1,0 +1,100 @@
+{
+  "sku": "CAT-MLM-9767",
+  "name": "HONDA UC3",
+  "colors": [
+    {
+      "code": "dac-biet-den-thien-thach",
+      "name": "Đặc biệt - Đen thiên thạch",
+      "oldImage": "/catalog/cat-mlm-9767/5bc14184f0aa5e29a8.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://static.amarintv.com/media/KVunBvWg8dY6pUvxYEmWYNSsfraMjgAwoHUAZmxOWu4kniSKiQVDLv.jpg",
+          "localPath": "/catalog/cat-mlm-9767/fce635a4562a3ac475.jpg",
+          "detectedText": "Honda Uc3 2026.01.09",
+          "dealerMarkDetected": false,
+          "score": 0.4698,
+          "matchingFeatures": 24
+        },
+        {
+          "imageUrl": "https://www.checkraka.com/uploaded/img/content/145544/Shot%20U3%20%287%29.jpg.webp",
+          "localPath": "/catalog/cat-mlm-9767/99edea88c3563e6aa4.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.428,
+          "matchingFeatures": 15
+        },
+        {
+          "imageUrl": "https://cdn.cleanrider.com/cdn-cgi/image/width%3D3840/https%3A/cdn.cleanrider.com/uploads/2026/01/honda-uc3-side.jpg",
+          "localPath": "/catalog/cat-mlm-9767/8ce37fd9552de44cec.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3899,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "tieu-chuan-trang-ngoc-trai",
+      "name": "Tiêu chuẩn - Trắng ngọc trai",
+      "oldImage": "/catalog/cat-mlm-9767/ca0d198ae13aa2b7b0.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.cleanrider.com/cdn-cgi/image/width%3D3840/https%3A/cdn.cleanrider.com/uploads/2026/01/honda-uc3-side.jpg",
+          "localPath": "/catalog/cat-mlm-9767/8ce37fd9552de44cec.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4162,
+          "matchingFeatures": 12
+        },
+        {
+          "imageUrl": "https://www.checkraka.com/uploaded/gallery/40/400eeafa8cb08cde324a8cf83a2abb5a.jpg",
+          "localPath": "/catalog/cat-mlm-9767/a358dec044b97b7fdd.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4004,
+          "matchingFeatures": 20
+        },
+        {
+          "imageUrl": "https://www.checkraka.com/uploaded/img/content/145544/Shot%20U3%20%287%29.jpg.webp",
+          "localPath": "/catalog/cat-mlm-9767/99edea88c3563e6aa4.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3977,
+          "matchingFeatures": 9
+        }
+      ]
+    },
+    {
+      "code": "tieu-chuan-xanh-ngoc-trai-tahiti",
+      "name": "Tiêu chuẩn - Xanh ngọc trai Tahiti",
+      "oldImage": "/catalog/cat-mlm-9767/dc984701dcb4599aee.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://static.amarintv.com/media/KVunBvWg8dY6pUvxYEmWYNSsfraMjgAwoHUAZmxOWu4kniSKiQVDLv.jpg",
+          "localPath": "/catalog/cat-mlm-9767/fce635a4562a3ac475.jpg",
+          "detectedText": "Honda Uc3 2026.01.09",
+          "dealerMarkDetected": false,
+          "score": 0.3947,
+          "matchingFeatures": 15
+        },
+        {
+          "imageUrl": "https://www.checkraka.com/uploaded/img/content/145544/Shot%20U3%20%287%29.jpg.webp",
+          "localPath": "/catalog/cat-mlm-9767/99edea88c3563e6aa4.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.364,
+          "matchingFeatures": 9
+        },
+        {
+          "imageUrl": "https://www.checkraka.com/uploaded/gallery/40/400eeafa8cb08cde324a8cf83a2abb5a.jpg",
+          "localPath": "/catalog/cat-mlm-9767/a358dec044b97b7fdd.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3556,
+          "matchingFeatures": 17
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

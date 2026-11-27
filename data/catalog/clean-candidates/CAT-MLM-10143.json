@@ -1,0 +1,185 @@
+{
+  "sku": "CAT-MLM-10143",
+  "name": "VINFAST AMIO S",
+  "colors": [
+    {
+      "code": "den-bong",
+      "name": "Đen bóng",
+      "oldImage": "/catalog/cat-mlm-10143/7b84daee96596e9300.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000960063/2_04728d355151450b8f972b4ff0006ff7_master.png",
+          "sourceUrl": "https://www.vinfasthungson.com/products/vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/29f74484a608d22346.png",
+          "detectedText": "AMIOS",
+          "dealerMarkDetected": false,
+          "score": 0.992,
+          "matchingFeatures": 444
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000960063/5_f9135ffbf6ec4258b9516d45636294e5_master.png",
+          "sourceUrl": "https://www.vinfasthungson.com/products/vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/0ad85546458752b1a8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9682,
+          "matchingFeatures": 239
+        },
+        {
+          "imageUrl": "https://vinfastauto.com/themes/porto/img/pdp-page/amio-s/amio-s-mint.webp",
+          "sourceUrl": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/c41e3d514e6d1bfaaa.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.9598,
+          "matchingFeatures": 233
+        }
+      ]
+    },
+    {
+      "code": "do-tuoi",
+      "name": "Đỏ tươi",
+      "oldImage": "/catalog/cat-mlm-10143/19c49e3be32ddd2f72.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://vinfastauto.com/themes/porto/img/pdp-page/amio-s/amio-s-red.webp",
+          "sourceUrl": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/1f56a009ee4efbef9e.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.9837,
+          "matchingFeatures": 446
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000960063/2_04728d355151450b8f972b4ff0006ff7_master.png",
+          "sourceUrl": "https://www.vinfasthungson.com/products/vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/29f74484a608d22346.png",
+          "detectedText": "AMIOS",
+          "dealerMarkDetected": false,
+          "score": 0.9415,
+          "matchingFeatures": 386
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000960063/5_f9135ffbf6ec4258b9516d45636294e5_master.png",
+          "sourceUrl": "https://www.vinfasthungson.com/products/vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/0ad85546458752b1a8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9255,
+          "matchingFeatures": 260
+        }
+      ]
+    },
+    {
+      "code": "trang-ngoc-trai",
+      "name": "Trắng ngọc trai",
+      "oldImage": "/catalog/cat-mlm-10143/f4c9273fb66273a512.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000960063/5_f9135ffbf6ec4258b9516d45636294e5_master.png",
+          "sourceUrl": "https://www.vinfasthungson.com/products/vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/0ad85546458752b1a8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.992,
+          "matchingFeatures": 454
+        },
+        {
+          "imageUrl": "https://vinfastauto.com/themes/porto/img/pdp-page/amio-s/amio-s-mint.webp",
+          "sourceUrl": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/c41e3d514e6d1bfaaa.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.9835,
+          "matchingFeatures": 422
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000960063/2_04728d355151450b8f972b4ff0006ff7_master.png",
+          "sourceUrl": "https://www.vinfasthungson.com/products/vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/29f74484a608d22346.png",
+          "detectedText": "AMIOS",
+          "dealerMarkDetected": false,
+          "score": 0.9681,
+          "matchingFeatures": 228
+        }
+      ]
+    },
+    {
+      "code": "xam-xi-mang",
+      "name": "Xám xi măng",
+      "oldImage": "/catalog/cat-mlm-10143/6ee79f7902e2ccc641.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000960063/2_04728d355151450b8f972b4ff0006ff7_master.png",
+          "sourceUrl": "https://www.vinfasthungson.com/products/vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/29f74484a608d22346.png",
+          "detectedText": "AMIOS",
+          "dealerMarkDetected": false,
+          "score": 0.9841,
+          "matchingFeatures": 283
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000960063/5_f9135ffbf6ec4258b9516d45636294e5_master.png",
+          "sourceUrl": "https://www.vinfasthungson.com/products/vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/0ad85546458752b1a8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9762,
+          "matchingFeatures": 283
+        },
+        {
+          "imageUrl": "https://vinfastauto.com/themes/porto/img/pdp-page/amio-s/amio-s-mint.webp",
+          "sourceUrl": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/c41e3d514e6d1bfaaa.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.9677,
+          "matchingFeatures": 287
+        }
+      ]
+    },
+    {
+      "code": "xanh-ngoc",
+      "name": "Xanh ngọc",
+      "oldImage": "/catalog/cat-mlm-10143/7568648667a1de2fe7.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000960063/5_f9135ffbf6ec4258b9516d45636294e5_master.png",
+          "sourceUrl": "https://www.vinfasthungson.com/products/vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/0ad85546458752b1a8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9915,
+          "matchingFeatures": 433
+        },
+        {
+          "imageUrl": "https://vinfastauto.com/themes/porto/img/pdp-page/amio-s/amio-s-mint.webp",
+          "sourceUrl": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/c41e3d514e6d1bfaaa.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.9841,
+          "matchingFeatures": 436
+        },
+        {
+          "imageUrl": "https://cdn.hstatic.net/products/200000960063/2_04728d355151450b8f972b4ff0006ff7_master.png",
+          "sourceUrl": "https://www.vinfasthungson.com/products/vinfast-amio-s",
+          "localPath": "/catalog/cat-mlm-10143/29f74484a608d22346.png",
+          "detectedText": "AMIOS",
+          "dealerMarkDetected": false,
+          "score": 0.9678,
+          "matchingFeatures": 211
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "imageUrl": "https://cdn.hstatic.net/files/200001005978/article/sieu-pham-hoc-duong-amio-s_b06b33b614cc4d0fb29754c9d078d44b.jpg",
+      "sourceUrl": "https://vinfastgiahuy.vn/blogs/news/vinfast-nang-cap-xe-may-dien-hoc-sinh-len-amio-s-gia-khong-doi-toi-u",
+      "localPath": "/catalog/cat-mlm-10143/65bb20d02d15e3a529.jpg",
+      "detectedText": "GH SIEU PHAM HOC DUONG GIAHUY VINFASTAMIO VinFast Gia Huy Thu Dic: 0384 589 599 VinFast Gia Huy Bien Hoa: 0367 693 699 VinFast Gia Huy Binh Thanh: 0357 666 499",
+      "dealerMarkDetected": true
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "sku": "CAT-MLM-9810",
+  "name": "VINFAST AMIO",
+  "colors": [
+    {
+      "code": "do",
+      "name": "Đỏ",
+      "oldImage": "/catalog/cat-mlm-9810/07c57e1a6bfd8f715a.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bqn.1cdn.vn/2026/07/28/img_b990f100.jpg",
+          "sourceUrl": "https://baodanang.vn/vinfast-evo-lite-grand-lite-va-7-xe-may-dien-phu-hop-hoc-sinh-cap-3-nam-2026-3346293.html",
+          "localPath": "/catalog/cat-mlm-9810/98ed2eac32a0311e90.jpg",
+          "detectedText": "AMO",
+          "dealerMarkDetected": false,
+          "score": 0.9416,
+          "matchingFeatures": 319
+        },
+        {
+          "imageUrl": "https://bna.1cdn.vn/2026/04/02/img_f406a31d.jpg",
+          "sourceUrl": "https://baonghean.vn/en/vinfast-amio-2026-xe-may-dien-dung-pin-lfp-gia-tu-139-trieu-dong-10331139.html",
+          "localPath": "/catalog/cat-mlm-9810/ecf0fc8d2ccfe4d72c.jpg",
+          "detectedText": "AMIO",
+          "dealerMarkDetected": false,
+          "score": 0.9342,
+          "matchingFeatures": 262
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwcc2a429a/landingpage/lp-xmd/img-sale-amio.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-vinfast.html",
+          "localPath": "/catalog/cat-mlm-9810/6cc8e8c62a2e7383db.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.3782,
+          "matchingFeatures": 14
+        }
+      ]
+    },
+    {
+      "code": "den",
+      "name": "Đen",
+      "oldImage": "/catalog/cat-mlm-9810/f278a604068438425b.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bqn.1cdn.vn/2026/07/28/img_b990f100.jpg",
+          "sourceUrl": "https://baodanang.vn/vinfast-evo-lite-grand-lite-va-7-xe-may-dien-phu-hop-hoc-sinh-cap-3-nam-2026-3346293.html",
+          "localPath": "/catalog/cat-mlm-9810/98ed2eac32a0311e90.jpg",
+          "detectedText": "AMO",
+          "dealerMarkDetected": false,
+          "score": 0.984,
+          "matchingFeatures": 254
+        },
+        {
+          "imageUrl": "https://bna.1cdn.vn/2026/04/02/img_f406a31d.jpg",
+          "sourceUrl": "https://baonghean.vn/en/vinfast-amio-2026-xe-may-dien-dung-pin-lfp-gia-tu-139-trieu-dong-10331139.html",
+          "localPath": "/catalog/cat-mlm-9810/ecf0fc8d2ccfe4d72c.jpg",
+          "detectedText": "AMIO",
+          "dealerMarkDetected": false,
+          "score": 0.9756,
+          "matchingFeatures": 236
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwcc2a429a/landingpage/lp-xmd/img-sale-amio.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-vinfast.html",
+          "localPath": "/catalog/cat-mlm-9810/6cc8e8c62a2e7383db.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.4274,
+          "matchingFeatures": 14
+        }
+      ]
+    },
+    {
+      "code": "xam",
+      "name": "Xám",
+      "oldImage": "/catalog/cat-mlm-9810/bd775b5650042346e5.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bqn.1cdn.vn/2026/07/28/img_b990f100.jpg",
+          "sourceUrl": "https://baodanang.vn/vinfast-evo-lite-grand-lite-va-7-xe-may-dien-phu-hop-hoc-sinh-cap-3-nam-2026-3346293.html",
+          "localPath": "/catalog/cat-mlm-9810/98ed2eac32a0311e90.jpg",
+          "detectedText": "AMO",
+          "dealerMarkDetected": false,
+          "score": 0.992,
+          "matchingFeatures": 449
+        },
+        {
+          "imageUrl": "https://bna.1cdn.vn/2026/04/02/img_f406a31d.jpg",
+          "sourceUrl": "https://baonghean.vn/en/vinfast-amio-2026-xe-may-dien-dung-pin-lfp-gia-tu-139-trieu-dong-10331139.html",
+          "localPath": "/catalog/cat-mlm-9810/ecf0fc8d2ccfe4d72c.jpg",
+          "detectedText": "AMIO",
+          "dealerMarkDetected": false,
+          "score": 0.9914,
+          "matchingFeatures": 307
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwcc2a429a/landingpage/lp-xmd/img-sale-amio.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-vinfast.html",
+          "localPath": "/catalog/cat-mlm-9810/6cc8e8c62a2e7383db.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.4153,
+          "matchingFeatures": 13
+        }
+      ]
+    },
+    {
+      "code": "xanh",
+      "name": "Xanh",
+      "oldImage": "/catalog/cat-mlm-9810/b21589f951798fe667.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bna.1cdn.vn/2026/04/02/img_f406a31d.jpg",
+          "sourceUrl": "https://baonghean.vn/en/vinfast-amio-2026-xe-may-dien-dung-pin-lfp-gia-tu-139-trieu-dong-10331139.html",
+          "localPath": "/catalog/cat-mlm-9810/ecf0fc8d2ccfe4d72c.jpg",
+          "detectedText": "AMIO",
+          "dealerMarkDetected": false,
+          "score": 0.992,
+          "matchingFeatures": 485
+        },
+        {
+          "imageUrl": "https://bqn.1cdn.vn/2026/07/28/img_b990f100.jpg",
+          "sourceUrl": "https://baodanang.vn/vinfast-evo-lite-grand-lite-va-7-xe-may-dien-phu-hop-hoc-sinh-cap-3-nam-2026-3346293.html",
+          "localPath": "/catalog/cat-mlm-9810/98ed2eac32a0311e90.jpg",
+          "detectedText": "AMO",
+          "dealerMarkDetected": false,
+          "score": 0.9836,
+          "matchingFeatures": 282
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwcc2a429a/landingpage/lp-xmd/img-sale-amio.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-vinfast.html",
+          "localPath": "/catalog/cat-mlm-9810/6cc8e8c62a2e7383db.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.3902,
+          "matchingFeatures": 8
+        }
+      ]
+    },
+    {
+      "code": "trang",
+      "name": "Trắng",
+      "oldImage": "/catalog/cat-mlm-9810/bf825ad18840200504.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://bna.1cdn.vn/2026/04/02/img_f406a31d.jpg",
+          "sourceUrl": "https://baonghean.vn/en/vinfast-amio-2026-xe-may-dien-dung-pin-lfp-gia-tu-139-trieu-dong-10331139.html",
+          "localPath": "/catalog/cat-mlm-9810/ecf0fc8d2ccfe4d72c.jpg",
+          "detectedText": "AMIO",
+          "dealerMarkDetected": false,
+          "score": 0.9835,
+          "matchingFeatures": 456
+        },
+        {
+          "imageUrl": "https://bqn.1cdn.vn/2026/07/28/img_b990f100.jpg",
+          "sourceUrl": "https://baodanang.vn/vinfast-evo-lite-grand-lite-va-7-xe-may-dien-phu-hop-hoc-sinh-cap-3-nam-2026-3346293.html",
+          "localPath": "/catalog/cat-mlm-9810/98ed2eac32a0311e90.jpg",
+          "detectedText": "AMO",
+          "dealerMarkDetected": false,
+          "score": 0.9761,
+          "matchingFeatures": 271
+        },
+        {
+          "imageUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dwcc2a429a/landingpage/lp-xmd/img-sale-amio.webp",
+          "sourceUrl": "https://shop.vinfastauto.com/vn_vi/xe-may-dien-vinfast.html",
+          "localPath": "/catalog/cat-mlm-9810/6cc8e8c62a2e7383db.webp",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.385,
+          "matchingFeatures": 9
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

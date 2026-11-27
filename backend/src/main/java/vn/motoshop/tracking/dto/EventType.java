@@ -1,0 +1,31 @@
+package vn.motoshop.tracking.dto;
+
+public enum EventType {
+  PAGE_VIEW,
+  PRODUCT_VIEW,
+  PRODUCT_DWELL,
+  SEARCH,
+  FILTER,
+  ADD_TO_CART,
+  REMOVE_FROM_CART,
+  WISHLIST,
+  CHECKOUT_START,
+  PURCHASE,
+  ORDER_PLACED,
+  CASH_COLLECTED,
+  RECO_IMPRESSION,
+  RECO_CLICK,
+  CHAT_QUESTION,
+  CONSULTATION_SUBMIT;
+
+  public boolean serverOnly() {
+    return this == CASH_COLLECTED
+        || this == ORDER_PLACED
+        || this == ADD_TO_CART
+        || this == REMOVE_FROM_CART
+        || this == CHECKOUT_START
+        || this == PURCHASE
+        || this == CHAT_QUESTION
+        || this == CONSULTATION_SUBMIT;
+  }
+}

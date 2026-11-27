@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "width": 1536,
+      "stageBackground": "rgba(0, 0, 0, 0)",
+      "bannerBackground": "rgb(24, 51, 55)",
+      "blend": "normal",
+      "cornerAlpha": 0,
+      "source": "/catalog-presentation/zontes-350vx-banner.png",
+      "passed": true
+    },
+    {
+      "width": 1536,
+      "stageBackground": "rgba(0, 0, 0, 0)",
+      "bannerBackground": "rgb(24, 51, 55)",
+      "blend": "normal",
+      "cornerAlpha": 0,
+      "source": "/catalog-presentation/zontes-350vx-banner.png",
+      "passed": true
+    },
+    {
+      "width": 1536,
+      "stageBackground": "rgba(0, 0, 0, 0)",
+      "bannerBackground": "rgb(24, 51, 55)",
+      "blend": "normal",
+      "cornerAlpha": 0,
+      "source": "/catalog-presentation/zontes-350vx-banner.png",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

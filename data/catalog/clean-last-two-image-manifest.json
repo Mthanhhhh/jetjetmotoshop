@@ -1,0 +1,32 @@
+[
+  {
+    "productSku": "CAT-MLM-6669",
+    "role": "clean-final-model",
+    "sourceUrl": "https://shop.vinfastauto.com/on/demandware.static/-/Sites-app_vinfast_vn-Library/default/dw203dd3db/images/PDP-XMD/evo200/img-evo-yellow.webp",
+    "localPath": "/catalog/cat-mlm-6669/0123bc0d4a9cdfb85d.webp",
+    "width": 1230,
+    "height": 700,
+    "bytes": 62956,
+    "sha256": "0123bc0d4a9cdfb85d9c6a40382162f62915876a4630aaf2f783e33148ecd4a7"
+  },
+  {
+    "productSku": "CAT-MLM-6669",
+    "role": "clean-final-model",
+    "sourceUrl": "https://vinfastphunhuan.com/upload/filemanage/img-evo-yellow.png",
+    "localPath": "/catalog/cat-mlm-6669/b1bf7ade1c69886b45.png",
+    "width": 1230,
+    "height": 700,
+    "bytes": 94912,
+    "sha256": "b1bf7ade1c69886b456a7dc07bc2ad44b4196528594c8f0caaf8b7e6a7fee969"
+  },
+  {
+    "productSku": "CAT-MLM-1164",
+    "role": "clean-final-model",
+    "sourceUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2020/07/08/1898daa198c2f2badcc9bd69e169db7dab4913fd_xlarge.jpg",
+    "localPath": "/catalog/cat-mlm-1164/302512fcf78bdb93d7.jpg",
+    "width": 1280,
+    "height": 1091,
+    "bytes": 114041,
+    "sha256": "302512fcf78bdb93d756ed9c731db833d1b3bf943b7da414bcd09870c674a3be"
+  }
+]

@@ -1,0 +1,279 @@
+{
+  "sku": "CAT-MLM-1486",
+  "name": "TVS CALLISTO 110",
+  "colors": [
+    {
+      "code": "do-nau",
+      "name": "Đỏ nâu",
+      "oldImage": "/catalog/cat-mlm-1486/50b389391a0ee92fd4.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2025/images/2025-11-27/xe-1-1764209357-212-width740height520.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/xe-ga-na-na-lead-ban-gia-19-trieu-dong-tai-viet-nam-c748a1717219.html",
+          "localPath": "/catalog/cat-mlm-1486/5c45f3ffaf21cbfec7.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3427,
+          "matchingFeatures": 18
+        },
+        {
+          "imageUrl": "https://res.cloudinary.com/uploadz/image/upload/v1770103406/momotor/nmcy-v2/tvs/CALISTO-110/TVS---CALLISTO-110/s5entirpk5qzcql3go1f.webp",
+          "sourceUrl": "https://momotor.id/motor-baru/tvs/callisto-110",
+          "localPath": "/catalog/cat-mlm-1486/ca243a3000a96ab537.webp",
+          "detectedText": "ellisty",
+          "dealerMarkDetected": false,
+          "score": 0.3279,
+          "matchingFeatures": 24
+        },
+        {
+          "imageUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Vehicles/Details/Non-Premium/Callisto-110/Web/Colours/NEW-RED.png",
+          "sourceUrl": "https://www.tvsmotor.com/vi/vn/our-products/tvs-callisto-110",
+          "localPath": "/catalog/cat-mlm-1486/b96370a9c073e2f401.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.3269,
+          "matchingFeatures": 22
+        }
+      ]
+    },
+    {
+      "code": "hong-nau",
+      "name": "Hồng nâu",
+      "oldImage": "/catalog/cat-mlm-1486/d5d6c1cb4716120f4f.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2023/images/2023-11-26/20231126_205840_0000-1701007277-817-width740height555.png",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/tvs-callisto-110-xe-ga-gia-re-duoi-30-trieu-dong-moi-tham-chien-tai-viet-nam-c748a1522072.html",
+          "localPath": "/catalog/cat-mlm-1486/35e0a808ac4b31a8c5.png",
+          "detectedText": "Callist",
+          "dealerMarkDetected": false,
+          "score": 0.4349,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134201-23030-uf0harxmmvova2",
+          "sourceUrl": "https://shopee.co.id/TVS-Motor-Callisto-Limited-110cc-Mint-Green-i.954180726.18573407471",
+          "localPath": "/catalog/cat-mlm-1486/343a9e2d6fd700c1df.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.362,
+          "matchingFeatures": 13
+        },
+        {
+          "imageUrl": "https://imgcdn.oto.com/large/gallery/color/81/3363/tvs-callisto-110-color-336255.jpg",
+          "sourceUrl": "https://www.oto.com/motor-baru/tvs/callisto-110",
+          "localPath": "/catalog/cat-mlm-1486/dbe92d560af61e250d.jpg",
+          "detectedText": "Cathsto",
+          "dealerMarkDetected": false,
+          "score": 0.341,
+          "matchingFeatures": 8
+        }
+      ]
+    },
+    {
+      "code": "nau",
+      "name": "Nâu",
+      "oldImage": "/catalog/cat-mlm-1486/012226ef36088ae32f.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2023/images/2023-11-26/20231126_205840_0000-1701007277-817-width740height555.png",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/tvs-callisto-110-xe-ga-gia-re-duoi-30-trieu-dong-moi-tham-chien-tai-viet-nam-c748a1522072.html",
+          "localPath": "/catalog/cat-mlm-1486/35e0a808ac4b31a8c5.png",
+          "detectedText": "Callist",
+          "dealerMarkDetected": false,
+          "score": 0.4509,
+          "matchingFeatures": 22
+        },
+        {
+          "imageUrl": "https://res.cloudinary.com/uploadz/image/upload/v1770103406/momotor/nmcy-v2/tvs/CALISTO-110/TVS---CALLISTO-110/s5entirpk5qzcql3go1f.webp",
+          "sourceUrl": "https://momotor.id/motor-baru/tvs/callisto-110",
+          "localPath": "/catalog/cat-mlm-1486/ca243a3000a96ab537.webp",
+          "detectedText": "ellisty",
+          "dealerMarkDetected": false,
+          "score": 0.3426,
+          "matchingFeatures": 29
+        },
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134201-23030-uf0harxmmvova2",
+          "sourceUrl": "https://shopee.co.id/TVS-Motor-Callisto-Limited-110cc-Mint-Green-i.954180726.18573407471",
+          "localPath": "/catalog/cat-mlm-1486/343a9e2d6fd700c1df.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3311,
+          "matchingFeatures": 11
+        }
+      ]
+    },
+    {
+      "code": "vang-nau",
+      "name": "Vàng nâu",
+      "oldImage": "/catalog/cat-mlm-1486/250ce7d1e8fa28a44d.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2023/images/2023-11-26/20231126_205930_0000-1701007257-469-width740height555.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/tvs-callisto-110-xe-ga-gia-re-duoi-30-trieu-dong-moi-tham-chien-tai-viet-nam-c748a1522072.html",
+          "localPath": "/catalog/cat-mlm-1486/2152681243ce6f5c8f.jpg",
+          "detectedText": "Callisto",
+          "dealerMarkDetected": false,
+          "score": 0.4375,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2023/images/2023-11-26/20231126_205840_0000-1701007277-817-width740height555.png",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/tvs-callisto-110-xe-ga-gia-re-duoi-30-trieu-dong-moi-tham-chien-tai-viet-nam-c748a1522072.html",
+          "localPath": "/catalog/cat-mlm-1486/35e0a808ac4b31a8c5.png",
+          "detectedText": "Callist",
+          "dealerMarkDetected": false,
+          "score": 0.274,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://otobisnis.id/wp-content/uploads/2024/07/Motor-TVS-Callisto-2024-1.jpeg",
+          "sourceUrl": "https://otobisnis.id/tvs-callisto-110-dapat-penyegaran-kini-tampil-lebih-catchy/",
+          "localPath": "/catalog/cat-mlm-1486/175a2b91c5d696f656.jpg",
+          "detectedText": "TVS CallistoLTD （Rp19.900.000*) Welcome Home RAEMIETANEANELONHINTGREN_PINKPROMISE allisio",
+          "dealerMarkDetected": false,
+          "score": 0.2497,
+          "matchingFeatures": 16
+        }
+      ]
+    },
+    {
+      "code": "xanh-duong",
+      "name": "Xanh dương",
+      "oldImage": "/catalog/cat-mlm-1486/3250892a2480c12426.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2025/images/2025-11-27/xe-1-1764209357-212-width740height520.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/xe-ga-na-na-lead-ban-gia-19-trieu-dong-tai-viet-nam-c748a1717219.html",
+          "localPath": "/catalog/cat-mlm-1486/5c45f3ffaf21cbfec7.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3136,
+          "matchingFeatures": 30
+        },
+        {
+          "imageUrl": "https://imgcdn.oto.com/large/gallery/color/81/3363/tvs-callisto-110-color-336255.jpg",
+          "sourceUrl": "https://www.oto.com/motor-baru/tvs/callisto-110",
+          "localPath": "/catalog/cat-mlm-1486/dbe92d560af61e250d.jpg",
+          "detectedText": "Cathsto",
+          "dealerMarkDetected": false,
+          "score": 0.2898,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2023/images/2023-11-26/20231126_205914_0000-1701007238-861-width740height555.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/tvs-callisto-110-xe-ga-gia-re-duoi-30-trieu-dong-moi-tham-chien-tai-viet-nam-c748a1522072.html",
+          "localPath": "/catalog/cat-mlm-1486/a27de4c6a6d2370ff9.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2881,
+          "matchingFeatures": 17
+        }
+      ]
+    },
+    {
+      "code": "xanh-nau",
+      "name": "Xanh nâu",
+      "oldImage": "/catalog/cat-mlm-1486/8d333ce6e127093c0f.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://imgcdn.oto.com/large/gallery/color/81/3363/tvs-callisto-110-color-336255.jpg",
+          "sourceUrl": "https://www.oto.com/motor-baru/tvs/callisto-110",
+          "localPath": "/catalog/cat-mlm-1486/dbe92d560af61e250d.jpg",
+          "detectedText": "Cathsto",
+          "dealerMarkDetected": false,
+          "score": 0.2959,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2023/images/2023-11-26/20231126_205840_0000-1701007277-817-width740height555.png",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/tvs-callisto-110-xe-ga-gia-re-duoi-30-trieu-dong-moi-tham-chien-tai-viet-nam-c748a1522072.html",
+          "localPath": "/catalog/cat-mlm-1486/35e0a808ac4b31a8c5.png",
+          "detectedText": "Callist",
+          "dealerMarkDetected": false,
+          "score": 0.2849,
+          "matchingFeatures": 23
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2023/images/2023-11-26/20231126_205930_0000-1701007257-469-width740height555.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/tvs-callisto-110-xe-ga-gia-re-duoi-30-trieu-dong-moi-tham-chien-tai-viet-nam-c748a1522072.html",
+          "localPath": "/catalog/cat-mlm-1486/2152681243ce6f5c8f.jpg",
+          "detectedText": "Callisto",
+          "dealerMarkDetected": false,
+          "score": 0.2785,
+          "matchingFeatures": 21
+        }
+      ]
+    },
+    {
+      "code": "xanh-ngoc",
+      "name": "Xanh ngọc",
+      "oldImage": "/catalog/cat-mlm-1486/2458abd44f80436c10.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://imgcdn.oto.com/large/gallery/color/81/3363/tvs-callisto-110-color-336255.jpg",
+          "sourceUrl": "https://www.oto.com/motor-baru/tvs/callisto-110",
+          "localPath": "/catalog/cat-mlm-1486/dbe92d560af61e250d.jpg",
+          "detectedText": "Cathsto",
+          "dealerMarkDetected": false,
+          "score": 0.3868,
+          "matchingFeatures": 15
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2023/images/2023-11-26/20231126_205840_0000-1701007277-817-width740height555.png",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/tvs-callisto-110-xe-ga-gia-re-duoi-30-trieu-dong-moi-tham-chien-tai-viet-nam-c748a1522072.html",
+          "localPath": "/catalog/cat-mlm-1486/35e0a808ac4b31a8c5.png",
+          "detectedText": "Callist",
+          "dealerMarkDetected": false,
+          "score": 0.3549,
+          "matchingFeatures": 15
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2023/images/2023-11-26/20231126_205930_0000-1701007257-469-width740height555.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/tvs-callisto-110-xe-ga-gia-re-duoi-30-trieu-dong-moi-tham-chien-tai-viet-nam-c748a1522072.html",
+          "localPath": "/catalog/cat-mlm-1486/2152681243ce6f5c8f.jpg",
+          "detectedText": "Callisto",
+          "dealerMarkDetected": false,
+          "score": 0.3134,
+          "matchingFeatures": 21
+        }
+      ]
+    },
+    {
+      "code": "xanh-reu",
+      "name": "Xanh rêu",
+      "oldImage": "/catalog/cat-mlm-1486/5b95a34fe32b75c484.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2023/images/2023-11-26/20231126_205914_0000-1701007238-861-width740height555.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/tvs-callisto-110-xe-ga-gia-re-duoi-30-trieu-dong-moi-tham-chien-tai-viet-nam-c748a1522072.html",
+          "localPath": "/catalog/cat-mlm-1486/a27de4c6a6d2370ff9.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4553,
+          "matchingFeatures": 21
+        },
+        {
+          "imageUrl": "https://cdn.24h.com.vn/upload/4-2025/images/2025-11-27/xe-1-1764209357-212-width740height520.jpg",
+          "sourceUrl": "https://www.24h.com.vn/xe-may-xe-dap/xe-ga-na-na-lead-ban-gia-19-trieu-dong-tai-viet-nam-c748a1717219.html",
+          "localPath": "/catalog/cat-mlm-1486/5c45f3ffaf21cbfec7.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3297,
+          "matchingFeatures": 32
+        },
+        {
+          "imageUrl": "https://www.tvsmotor.com/vn/-/media/Feature/IB/Vehicles/Details/Non-Premium/Callisto-110/Web/Colours/NEW-RED.png",
+          "sourceUrl": "https://www.tvsmotor.com/vi/vn/our-products/tvs-callisto-110",
+          "localPath": "/catalog/cat-mlm-1486/b96370a9c073e2f401.png",
+          "detectedText": "Verified manufacturer domain",
+          "dealerMarkDetected": false,
+          "score": 0.3163,
+          "matchingFeatures": 32
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

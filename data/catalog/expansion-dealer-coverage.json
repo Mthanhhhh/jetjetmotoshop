@@ -1,0 +1,842 @@
+{
+  "sourcePages": 139,
+  "officialDuplicates": 23,
+  "completedPages": 139,
+  "coverage": [
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/rasad/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "POWELLDD",
+      "url": "https://muaxe.minhlongmoto.com/powelldd/shine/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "POWELLDD",
+      "url": "https://muaxe.minhlongmoto.com/powelldd/shine-pro/",
+      "sourceVariations": 6,
+      "importedVariations": 6
+    },
+    {
+      "brand": "POWELLDD",
+      "url": "https://muaxe.minhlongmoto.com/powelldd/dimoon/",
+      "sourceVariations": 6,
+      "importedVariations": 6
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/sadie/",
+      "sourceVariations": 6,
+      "importedVariations": 6
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/368d/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/evo-grand-limited/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/evo-grand-premia/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/amio-s2/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/evo-grand-2/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Dat Bike",
+      "url": "https://muaxe.minhlongmoto.com/dat-bike/era-e2/",
+      "sourceVariations": 1,
+      "importedVariations": 1
+    },
+    {
+      "brand": "Dibao",
+      "url": "https://muaxe.minhlongmoto.com/dibao/tesla-x1/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Dibao",
+      "url": "https://muaxe.minhlongmoto.com/dibao/tesla-x/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/703t/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "GPX",
+      "url": "https://muaxe.minhlongmoto.com/gpx/popz-125/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "Dat Bike",
+      "url": "https://muaxe.minhlongmoto.com/dat-bike/era-e1/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/kyo/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/kinet/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/amio-s/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "Dat Bike",
+      "url": "https://muaxe.minhlongmoto.com/dat-bike/quantum-s1/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "Dat Bike",
+      "url": "https://muaxe.minhlongmoto.com/dat-bike/quantum-s3/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "Dat Bike",
+      "url": "https://muaxe.minhlongmoto.com/dat-bike/quantum-s2/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/uc3/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/flazz-max/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/evo-lite/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/amio/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/feliz-ii/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/viper/",
+      "sourceVariations": 6,
+      "importedVariations": 6
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/evo/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/zgoo/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/flazz/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/368k/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/368e/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/verox/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/feliz-lite/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "SYM",
+      "url": "https://muaxe.minhlongmoto.com/sym/tpbw-125/",
+      "sourceVariations": 8,
+      "importedVariations": 8
+    },
+    {
+      "brand": "Halim",
+      "url": "https://muaxe.minhlongmoto.com/halim/cub-86/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/feliz/",
+      "sourceVariations": 10,
+      "importedVariations": 10
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/cuv-e/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/evo-grand-lite/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/evo-grand/",
+      "sourceVariations": 6,
+      "importedVariations": 6
+    },
+    {
+      "brand": "TVS",
+      "url": "https://muaxe.minhlongmoto.com/tvs/ronin-225/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/703f/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/368g/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "Halim",
+      "url": "https://muaxe.minhlongmoto.com/halim/vespa-50/",
+      "sourceVariations": 8,
+      "importedVariations": 8
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/icon-e/",
+      "sourceVariations": 7,
+      "importedVariations": 7
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/vario-160/",
+      "sourceVariations": 8,
+      "importedVariations": 8
+    },
+    {
+      "brand": "SYM",
+      "url": "https://muaxe.minhlongmoto.com/sym/shark-50-fi/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "TVS",
+      "url": "https://muaxe.minhlongmoto.com/tvs/rockz-125/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "Yamaha",
+      "url": "https://muaxe.minhlongmoto.com/yamaha/r3/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/evo-200-lite/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/klara-neo/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/vento-neo/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/drgnfly/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/feliz-neo/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/evo-lite-neo/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/evo-neo/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/theon-s/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/motio/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "VinFast",
+      "url": "https://muaxe.minhlongmoto.com/vinfast/evo-200/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "SYM",
+      "url": "https://muaxe.minhlongmoto.com/sym/naga-150/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "SYM",
+      "url": "https://muaxe.minhlongmoto.com/sym/priti-125/",
+      "sourceVariations": 6,
+      "importedVariations": 6
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/cbr250rr/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/wave-thai-110i/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "GPX",
+      "url": "https://muaxe.minhlongmoto.com/gpx/legend-150-fi/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Yamaha",
+      "url": "https://muaxe.minhlongmoto.com/yamaha/jupiter/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "Yamaha",
+      "url": "https://muaxe.minhlongmoto.com/yamaha/fazzio-125/",
+      "sourceVariations": 9,
+      "importedVariations": 9
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/cb150x/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/beat-110/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/wave-thai-125i/",
+      "sourceVariations": 9,
+      "importedVariations": 9
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/scoopy-thai-lan/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/genio-110/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/stylo-160/",
+      "sourceVariations": 6,
+      "importedVariations": 6
+    },
+    {
+      "brand": "SYM",
+      "url": "https://muaxe.minhlongmoto.com/sym/priti-50/",
+      "sourceVariations": 8,
+      "importedVariations": 8
+    },
+    {
+      "brand": "Yamaha",
+      "url": "https://muaxe.minhlongmoto.com/yamaha/lexi-155/",
+      "sourceVariations": 12,
+      "importedVariations": 12
+    },
+    {
+      "brand": "TVS",
+      "url": "https://muaxe.minhlongmoto.com/tvs/ntorq-125/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "TVS",
+      "url": "https://muaxe.minhlongmoto.com/tvs/dazz-110/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "Yamaha",
+      "url": "https://muaxe.minhlongmoto.com/yamaha/pg1/",
+      "sourceVariations": 12,
+      "importedVariations": 12
+    },
+    {
+      "brand": "TVS",
+      "url": "https://muaxe.minhlongmoto.com/tvs/callisto-125/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "SYM",
+      "url": "https://muaxe.minhlongmoto.com/sym/tuscany-150/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "TVS",
+      "url": "https://muaxe.minhlongmoto.com/tvs/callisto-110/",
+      "sourceVariations": 8,
+      "importedVariations": 8
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/350gk/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/350vx/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/350e/",
+      "sourceVariations": 1,
+      "importedVariations": 1
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/350d/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/350m/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/350s/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/350v1/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/honda-rebel-300/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "SYM",
+      "url": "https://muaxe.minhlongmoto.com/sym/husky-125/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/350r1/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/honda-click-160/",
+      "sourceVariations": 0,
+      "importedVariations": 1
+    },
+    {
+      "brand": "SYM",
+      "url": "https://muaxe.minhlongmoto.com/sym/shark-50/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "GPX",
+      "url": "https://muaxe.minhlongmoto.com/gpx/legend-250-twin/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Yamaha",
+      "url": "https://muaxe.minhlongmoto.com/yamaha/mio/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/sonic-150/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/sh160i/",
+      "sourceVariations": 14,
+      "importedVariations": 14
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/cb300r/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/sh125/",
+      "sourceVariations": 14,
+      "importedVariations": 14
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/sh-mode-125/",
+      "sourceVariations": 14,
+      "importedVariations": 14
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/click-125i/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "GPX",
+      "url": "https://muaxe.minhlongmoto.com/gpx/razer-220/",
+      "sourceVariations": 1,
+      "importedVariations": 1
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/zoomerx/",
+      "sourceVariations": 1,
+      "importedVariations": 1
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/blade-110/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "Yamaha",
+      "url": "https://muaxe.minhlongmoto.com/yamaha/r15v4/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "SYM",
+      "url": "https://muaxe.minhlongmoto.com/sym/passing-50/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "SYM",
+      "url": "https://muaxe.minhlongmoto.com/sym/angela-50/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "SYM",
+      "url": "https://muaxe.minhlongmoto.com/sym/galaxy-50/",
+      "sourceVariations": 10,
+      "importedVariations": 10
+    },
+    {
+      "brand": "SYM",
+      "url": "https://muaxe.minhlongmoto.com/sym/elite-50/",
+      "sourceVariations": 6,
+      "importedVariations": 6
+    },
+    {
+      "brand": "Zontes",
+      "url": "https://muaxe.minhlongmoto.com/zontes/310x1/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "SYM",
+      "url": "https://muaxe.minhlongmoto.com/sym/elegant-50/",
+      "sourceVariations": 7,
+      "importedVariations": 7
+    },
+    {
+      "brand": "Yamaha",
+      "url": "https://muaxe.minhlongmoto.com/yamaha/xsr-155/",
+      "sourceVariations": 9,
+      "importedVariations": 9
+    },
+    {
+      "brand": "Yamaha",
+      "url": "https://muaxe.minhlongmoto.com/yamaha/x-ride-125/",
+      "sourceVariations": 1,
+      "importedVariations": 1
+    },
+    {
+      "brand": "GPX",
+      "url": "https://muaxe.minhlongmoto.com/gpx/rock-110/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "Yamaha",
+      "url": "https://muaxe.minhlongmoto.com/yamaha/wr155/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "GPX",
+      "url": "https://muaxe.minhlongmoto.com/gpx/demon-gr200r/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "GPX",
+      "url": "https://muaxe.minhlongmoto.com/gpx/popz-110/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "GPX",
+      "url": "https://muaxe.minhlongmoto.com/gpx/gpx-demon-150gr-fi/",
+      "sourceVariations": 1,
+      "importedVariations": 1
+    },
+    {
+      "brand": "GPX",
+      "url": "https://muaxe.minhlongmoto.com/gpx/demon-150gn/",
+      "sourceVariations": 2,
+      "importedVariations": 2
+    },
+    {
+      "brand": "Yamaha",
+      "url": "https://muaxe.minhlongmoto.com/yamaha/yamaha-fino-125/",
+      "sourceVariations": 7,
+      "importedVariations": 7
+    },
+    {
+      "brand": "Yamaha",
+      "url": "https://muaxe.minhlongmoto.com/yamaha/mx-king/",
+      "sourceVariations": 6,
+      "importedVariations": 6
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/pcx-160/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/winner-x/",
+      "sourceVariations": 13,
+      "importedVariations": 13
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/lead/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/scoopy/",
+      "sourceVariations": 12,
+      "importedVariations": 12
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/supra-gtr-150/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/future/",
+      "sourceVariations": 5,
+      "importedVariations": 5
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/forza-350/",
+      "sourceVariations": 1,
+      "importedVariations": 1
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/cb150-verza/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Yamaha",
+      "url": "https://muaxe.minhlongmoto.com/yamaha/aerox-155/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Yamaha",
+      "url": "https://muaxe.minhlongmoto.com/yamaha/exciter-155/",
+      "sourceVariations": 14,
+      "importedVariations": 14
+    },
+    {
+      "brand": "SYM",
+      "url": "https://muaxe.minhlongmoto.com/sym/attila-50/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "Honda",
+      "url": "https://muaxe.minhlongmoto.com/honda/adv-160/",
+      "sourceVariations": 7,
+      "importedVariations": 7
+    },
+    {
+      "brand": "Suzuki",
+      "url": "https://muaxe.minhlongmoto.com/suzuki/impulse-125-fi/",
+      "sourceVariations": 4,
+      "importedVariations": 4
+    },
+    {
+      "brand": "Suzuki",
+      "url": "https://muaxe.minhlongmoto.com/suzuki/gixxer-250/",
+      "sourceVariations": 1,
+      "importedVariations": 1
+    },
+    {
+      "brand": "Suzuki",
+      "url": "https://muaxe.minhlongmoto.com/suzuki/raider-150/",
+      "sourceVariations": 6,
+      "importedVariations": 6
+    },
+    {
+      "brand": "Suzuki",
+      "url": "https://muaxe.minhlongmoto.com/suzuki/vstrom-250sx/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Suzuki",
+      "url": "https://muaxe.minhlongmoto.com/suzuki/satria-150/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    },
+    {
+      "brand": "Suzuki",
+      "url": "https://muaxe.minhlongmoto.com/suzuki/burgman-125/",
+      "sourceVariations": 3,
+      "importedVariations": 3
+    }
+  ],
+  "errors": []
+}

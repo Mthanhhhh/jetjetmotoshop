@@ -1,0 +1,256 @@
+{
+  "sku": "CAT-MLM-7526",
+  "name": "Halim Cub 86",
+  "targetedQuery": "Halim Cub 86 50cc",
+  "colors": [
+    {
+      "code": "den",
+      "name": "Đen",
+      "oldImage": "/catalog/cat-mlm-7526/1f4fc83dd1490deff4.png",
+      "candidates": [
+        {
+          "imageUrl": "https://xe2banh.com.vn/storage/hinh-anh-bai-viet/xe-dien/anh-xe/xe-cub-81-halim-50cc.jpg",
+          "sourceUrl": "https://xe2banh.com.vn/4-mau-xe-may-50cc-cho-hoc-sinh-cap-3-co-muc-gia-tam-trung.206.html",
+          "localPath": "/catalog/cat-mlm-7526/49456fb2a3a08a956f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3658,
+          "matchingFeatures": 21
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/298/750/products/154.png?v=1725417711483",
+          "sourceUrl": "https://xedienlananh.vn/cub-86-nama-motor-50cc-den-led-2-tang",
+          "localPath": "/catalog/cat-mlm-7526/ed00e01a28feb5919c.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3142,
+          "matchingFeatures": 25
+        },
+        {
+          "imageUrl": "https://file.hstatic.net/200000694643/file/xe-cub-50-chay-duoc-bao-nhieu-km-2_e2c89082ec8d4f9ba40933fac8b61b5e.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/goc-giai-dap-xe-cub-50-chay-duoc-bao-nhieu-km",
+          "localPath": "/catalog/cat-mlm-7526/3238583dc7ac578ad0.jpg",
+          "detectedText": "XECUB86HALIM XE DISN XANH SAI GON",
+          "dealerMarkDetected": false,
+          "score": 0.2603,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/425/522/products/z4255701290442-8cb74c50fffc07c685a7f5ae44a26cf0-a14a8b83-fa3c-46f9-a7cb-3e4ed6142a8a.jpg?v=1692419842830",
+          "sourceUrl": "https://xedienvietnhat.com/xe-cub-86-halim-2023",
+          "localPath": "/catalog/cat-mlm-7526/00292fbf1fe6187b7e.jpg",
+          "detectedText": "Trang",
+          "dealerMarkDetected": false,
+          "score": 0.2411,
+          "matchingFeatures": 19
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/425/522/products/z4255701362779-3b46845599868d952219cadf67d0d3a6-de6317f7-09c9-49f8-a927-acf23d307e73.jpg?v=1692419842830",
+          "sourceUrl": "https://xedienvietnhat.com/xe-cub-86-halim-2023",
+          "localPath": "/catalog/cat-mlm-7526/2a35cfe059af9e6f2b.jpg",
+          "detectedText": "Do dun",
+          "dealerMarkDetected": false,
+          "score": 0.2309,
+          "matchingFeatures": 21
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/425/522/products/z4255701214510-d8d50a4c60899f1190520f0cf4a03c34-7973c777-05f2-4e35-8425-f3b5c140773f.jpg?v=1692419842830",
+          "sourceUrl": "https://xedienvietnhat.com/xe-cub-86-halim-2023",
+          "localPath": "/catalog/cat-mlm-7526/37ed820eafe736db8e.jpg",
+          "detectedText": "Xanh reu",
+          "dealerMarkDetected": false,
+          "score": 0.2158,
+          "matchingFeatures": 17
+        }
+      ]
+    },
+    {
+      "code": "do",
+      "name": "Đỏ",
+      "oldImage": "/catalog/cat-mlm-7526/5edbf0e7722d251de1.png",
+      "candidates": [
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/425/522/products/z4255701214510-d8d50a4c60899f1190520f0cf4a03c34-7973c777-05f2-4e35-8425-f3b5c140773f.jpg?v=1692419842830",
+          "sourceUrl": "https://xedienvietnhat.com/xe-cub-86-halim-2023",
+          "localPath": "/catalog/cat-mlm-7526/37ed820eafe736db8e.jpg",
+          "detectedText": "Xanh reu",
+          "dealerMarkDetected": false,
+          "score": 0.3654,
+          "matchingFeatures": 12
+        },
+        {
+          "imageUrl": "https://file.hstatic.net/200000694643/file/xe-cub-50-chay-duoc-bao-nhieu-km-2_e2c89082ec8d4f9ba40933fac8b61b5e.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/goc-giai-dap-xe-cub-50-chay-duoc-bao-nhieu-km",
+          "localPath": "/catalog/cat-mlm-7526/3238583dc7ac578ad0.jpg",
+          "detectedText": "XECUB86HALIM XE DISN XANH SAI GON",
+          "dealerMarkDetected": false,
+          "score": 0.3523,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://file.hstatic.net/200000694643/file/cac-loai-xe-so-50cc-4_bd3a6dbc5a694fc09b5ad91b7470850d.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/cac-loai-xe-so-50cc",
+          "localPath": "/catalog/cat-mlm-7526/bf14eec981d35b1340.jpg",
+          "detectedText": "CU XEDEN 86",
+          "dealerMarkDetected": false,
+          "score": 0.3103,
+          "matchingFeatures": 2
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/425/522/products/z4255701362779-3b46845599868d952219cadf67d0d3a6-de6317f7-09c9-49f8-a927-acf23d307e73.jpg?v=1692419842830",
+          "sourceUrl": "https://xedienvietnhat.com/xe-cub-86-halim-2023",
+          "localPath": "/catalog/cat-mlm-7526/2a35cfe059af9e6f2b.jpg",
+          "detectedText": "Do dun",
+          "dealerMarkDetected": false,
+          "score": 0.3057,
+          "matchingFeatures": 13
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/425/522/products/z4255701290442-8cb74c50fffc07c685a7f5ae44a26cf0-a14a8b83-fa3c-46f9-a7cb-3e4ed6142a8a.jpg?v=1692419842830",
+          "sourceUrl": "https://xedienvietnhat.com/xe-cub-86-halim-2023",
+          "localPath": "/catalog/cat-mlm-7526/00292fbf1fe6187b7e.jpg",
+          "detectedText": "Trang",
+          "dealerMarkDetected": false,
+          "score": 0.2867,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/298/750/products/154.png?v=1725417711483",
+          "sourceUrl": "https://xedienlananh.vn/cub-86-nama-motor-50cc-den-led-2-tang",
+          "localPath": "/catalog/cat-mlm-7526/ed00e01a28feb5919c.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2437,
+          "matchingFeatures": 10
+        }
+      ]
+    },
+    {
+      "code": "xanh-tim-than",
+      "name": "Xanh tím than",
+      "oldImage": "/catalog/cat-mlm-7526/3f8843e24e1bfab01d.png",
+      "candidates": [
+        {
+          "imageUrl": "https://xe2banh.com.vn/storage/hinh-anh-bai-viet/xe-dien/anh-xe/xe-cub-81-halim-50cc.jpg",
+          "sourceUrl": "https://xe2banh.com.vn/4-mau-xe-may-50cc-cho-hoc-sinh-cap-3-co-muc-gia-tam-trung.206.html",
+          "localPath": "/catalog/cat-mlm-7526/49456fb2a3a08a956f.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2944,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/298/750/products/154.png?v=1725417711483",
+          "sourceUrl": "https://xedienlananh.vn/cub-86-nama-motor-50cc-den-led-2-tang",
+          "localPath": "/catalog/cat-mlm-7526/ed00e01a28feb5919c.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2189,
+          "matchingFeatures": 1
+        },
+        {
+          "imageUrl": "https://file.hstatic.net/200000694643/file/xe-cub-50-chay-duoc-bao-nhieu-km-2_e2c89082ec8d4f9ba40933fac8b61b5e.jpg",
+          "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/goc-giai-dap-xe-cub-50-chay-duoc-bao-nhieu-km",
+          "localPath": "/catalog/cat-mlm-7526/3238583dc7ac578ad0.jpg",
+          "detectedText": "XECUB86HALIM XE DISN XANH SAI GON",
+          "dealerMarkDetected": false,
+          "score": 0.2071,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/425/522/products/z4255701290442-8cb74c50fffc07c685a7f5ae44a26cf0-a14a8b83-fa3c-46f9-a7cb-3e4ed6142a8a.jpg?v=1692419842830",
+          "sourceUrl": "https://xedienvietnhat.com/xe-cub-86-halim-2023",
+          "localPath": "/catalog/cat-mlm-7526/00292fbf1fe6187b7e.jpg",
+          "detectedText": "Trang",
+          "dealerMarkDetected": false,
+          "score": 0.1923,
+          "matchingFeatures": 1
+        },
+        {
+          "imageUrl": "https://xedapdienlinhvuong.com/wp-content/uploads/2020/01/xe-cub-81-mau-vang-kem.jpg",
+          "sourceUrl": "https://xedapdienlinhvuong.com/xe-cub-81-halim-mau-trang",
+          "localPath": "/catalog/cat-mlm-7526/da97aab849f86c92da.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.1892,
+          "matchingFeatures": 3
+        },
+        {
+          "imageUrl": "https://bizweb.dktcdn.net/100/425/522/products/z4255701362779-3b46845599868d952219cadf67d0d3a6-de6317f7-09c9-49f8-a927-acf23d307e73.jpg?v=1692419842830",
+          "sourceUrl": "https://xedienvietnhat.com/xe-cub-86-halim-2023",
+          "localPath": "/catalog/cat-mlm-7526/2a35cfe059af9e6f2b.jpg",
+          "detectedText": "Do dun",
+          "dealerMarkDetected": false,
+          "score": 0.184,
+          "matchingFeatures": 4
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "allCandidates": [
+    {
+      "imageUrl": "https://bizweb.dktcdn.net/100/425/522/products/z4255701214510-d8d50a4c60899f1190520f0cf4a03c34-7973c777-05f2-4e35-8425-f3b5c140773f.jpg?v=1692419842830",
+      "sourceUrl": "https://xedienvietnhat.com/xe-cub-86-halim-2023",
+      "localPath": "/catalog/cat-mlm-7526/37ed820eafe736db8e.jpg",
+      "detectedText": "Xanh reu",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://bizweb.dktcdn.net/100/425/522/products/z4255701290442-8cb74c50fffc07c685a7f5ae44a26cf0-a14a8b83-fa3c-46f9-a7cb-3e4ed6142a8a.jpg?v=1692419842830",
+      "sourceUrl": "https://xedienvietnhat.com/xe-cub-86-halim-2023",
+      "localPath": "/catalog/cat-mlm-7526/00292fbf1fe6187b7e.jpg",
+      "detectedText": "Trang",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://file.hstatic.net/200000694643/file/cac-loai-xe-so-50cc-4_bd3a6dbc5a694fc09b5ad91b7470850d.jpg",
+      "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/cac-loai-xe-so-50cc",
+      "localPath": "/catalog/cat-mlm-7526/bf14eec981d35b1340.jpg",
+      "detectedText": "CU XEDEN 86",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://bizweb.dktcdn.net/100/425/522/products/z4255701362779-3b46845599868d952219cadf67d0d3a6-de6317f7-09c9-49f8-a927-acf23d307e73.jpg?v=1692419842830",
+      "sourceUrl": "https://xedienvietnhat.com/xe-cub-86-halim-2023",
+      "localPath": "/catalog/cat-mlm-7526/2a35cfe059af9e6f2b.jpg",
+      "detectedText": "Do dun",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://xe2banh.com.vn/storage/hinh-anh-bai-viet/xe-dien/anh-xe/xe-cub-81-halim-50cc.jpg",
+      "sourceUrl": "https://xe2banh.com.vn/4-mau-xe-may-50cc-cho-hoc-sinh-cap-3-co-muc-gia-tam-trung.206.html",
+      "localPath": "/catalog/cat-mlm-7526/49456fb2a3a08a956f.jpg",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://file.hstatic.net/200000694643/file/xe-cub-50-chay-duoc-bao-nhieu-km-2_e2c89082ec8d4f9ba40933fac8b61b5e.jpg",
+      "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/goc-giai-dap-xe-cub-50-chay-duoc-bao-nhieu-km",
+      "localPath": "/catalog/cat-mlm-7526/3238583dc7ac578ad0.jpg",
+      "detectedText": "XECUB86HALIM XE DISN XANH SAI GON",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://bizweb.dktcdn.net/100/298/750/products/154.png?v=1725417711483",
+      "sourceUrl": "https://xedienlananh.vn/cub-86-nama-motor-50cc-den-led-2-tang",
+      "localPath": "/catalog/cat-mlm-7526/ed00e01a28feb5919c.png",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://xedapdienlinhvuong.com/wp-content/uploads/2020/01/xe-cub-81-mau-vang-kem.jpg",
+      "sourceUrl": "https://xedapdienlinhvuong.com/xe-cub-81-halim-mau-trang",
+      "localPath": "/catalog/cat-mlm-7526/da97aab849f86c92da.jpg",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://cdn.hstatic.net/200000694643/file/xe-cub-50cc-gia-bao-nhieu-5_5445c168b48d4d5793bd5f38d31b9dbc.jpg",
+      "sourceUrl": "https://xedienxanhsaigon.com/blogs/tin-tuc/xe-cub-50cc-gia-bao-nhieu",
+      "localPath": "/catalog/cat-mlm-7526/4684fcf9adc18425dc.jpg",
+      "detectedText": "XE DIEN XANH SALGON Cub50cc HALIM",
+      "dealerMarkDetected": false
+    }
+  ]
+}

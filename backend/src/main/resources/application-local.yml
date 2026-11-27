@@ -1,0 +1,28 @@
+# Native Windows PostgreSQL and the local MongoDB service; no container required.
+spring:
+  ai:
+    model:
+      chat: ${CHAT_PROVIDER:none}
+      embedding.text: ${LOCAL_EMBEDDING_PROVIDER:none}
+    google:
+      genai:
+        api-key: ${GEMINI_API_KEY:}
+        chat:
+          model: ${GEMINI_CHAT_MODEL:gemini-2.5-flash}
+          max-output-tokens: 2048
+          thinking-level: LOW
+        embedding:
+          api-key: ${GEMINI_API_KEY:}
+          text:
+            model: gemini-embedding-001
+            dimensions: ${EMBEDDING_DIMENSIONS:1024}
+            task-type: SEMANTIC_SIMILARITY
+  flyway:
+    locations: classpath:db/migration
+app:
+  vector:
+    enabled: ${LOCAL_VECTOR_ENABLED:false}
+    initialize-on-startup: false
+  security:
+    docs-public: true
+

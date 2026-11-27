@@ -1,0 +1,18 @@
+{
+  "updatedMotorcycleModels": 116,
+  "minhLongSourceModelsReplaced": 115,
+  "additionalWaveAlphaModelCleaned": true,
+  "originalDealerPhotosStillReferenced": 0,
+  "imageFiles": 1730,
+  "imagesAtLeast1000px": 1221,
+  "originalBytesPreserved": true,
+  "photosGeneratedOrWatermarksErased": false,
+  "colorsAndVariantsPreserved": true,
+  "exactColorPhotoUnavailable": "Uses a clean same-model reference photo with an explicit note, never a marked dealer photo.",
+  "removedUnusedPublishedCopies": 1832,
+  "archivedOriginalsRetained": true,
+  "scope": "Motorcycle photos. Accessory photos were not part of this watermark replacement pass.",
+  "sources": "IMAGE_SOURCES.csv",
+  "browserVerification": "verification/clean-media-browser-results.json",
+  "databaseAndImageIntegrity": "readiness-report.json"
+}

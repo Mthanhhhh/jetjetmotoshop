@@ -1,0 +1,19 @@
+spring:
+  ai:
+    model:
+      chat: ${CHAT_PROVIDER:openai}
+      embedding: openai
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      embedding:
+        model: text-embedding-3-small
+        dimensions: ${EMBEDDING_DIMENSIONS:1536}
+    vectorstore:
+      pgvector:
+        dimensions: ${EMBEDDING_DIMENSIONS:1536}
+  flyway:
+    placeholders:
+      vectorDimensions: ${EMBEDDING_DIMENSIONS:1536}
+app:
+  vector:
+    enabled: true

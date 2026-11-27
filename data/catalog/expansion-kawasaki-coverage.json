@@ -1,0 +1,154 @@
+{
+  "sourcePages": 21,
+  "completedPages": 21,
+  "coverage": [
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/ninja/sport/ninja-500",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/ninja/sport/ninja-650",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/ninja/supersport/ninja-zx-4rr",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/ninja/hypersport/ninja-h2",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/ninja/supersport/ninja-zx-6r",
+      "sourceColors": 2,
+      "importedColors": 2,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/z/supernaked/z650",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/z/supernaked/z900",
+      "sourceColors": 2,
+      "importedColors": 2,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/ninja/supersport/ninja-zx-10r",
+      "sourceColors": 2,
+      "importedColors": 2,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/z/retro-sport/z650rs",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/z/retro-sport/z900rs",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/ninja/hypersport/ninja-h2r",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/z/supernaked/z1100",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/w/retro-classic/w230",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/w/retro-classic/w175",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/z/supernaked/z500",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/w/retro-classic/w800",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/meguro/retro-classic/meguro-s1",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/kle/rally-adventure/kle500",
+      "sourceColors": 3,
+      "importedColors": 3,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/eliminator/street-cruiser/eliminator",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/vulcan/sport-cruiser/vulcan-s",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    },
+    {
+      "brand": "Kawasaki",
+      "url": "https://kmv.kawasaki-global.com/vi-vn/xe-mo-to/versys/adventure-touring/versys-650",
+      "sourceColors": 1,
+      "importedColors": 1,
+      "editions": 1
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,100 @@
+{
+  "sku": "CAT-MLM-150",
+  "name": "HONDA CB150X",
+  "colors": [
+    {
+      "code": "2022-den",
+      "name": "2022 - Đen",
+      "oldImage": "/catalog/cat-mlm-150/379d442a33106ac048.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://media.zigcdn.com/media/content/2021/Nov/865932605-cb150x.jpg",
+          "localPath": "/catalog/cat-mlm-150/b7bb8b958582939c98.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9202,
+          "matchingFeatures": 292
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/720x0/webp/photo/2026/03/10/2665987307.jpg",
+          "localPath": "/catalog/cat-mlm-150/9c43616db3bc7759e8.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4425,
+          "matchingFeatures": 16
+        },
+        {
+          "imageUrl": "https://photo2.tinhte.vn/data/attachment-files/2022/03/5886979_cover-cb150x.jpg",
+          "localPath": "/catalog/cat-mlm-150/bae2103d67b35eed6a.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4099,
+          "matchingFeatures": 5
+        }
+      ]
+    },
+    {
+      "code": "2022-do",
+      "name": "2022 - Đỏ",
+      "oldImage": "/catalog/cat-mlm-150/9fc948d43a41ebf203.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://media.zigcdn.com/media/content/2021/Nov/865932605-cb150x.jpg",
+          "localPath": "/catalog/cat-mlm-150/b7bb8b958582939c98.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8994,
+          "matchingFeatures": 220
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/720x0/webp/photo/2026/03/10/2665987307.jpg",
+          "localPath": "/catalog/cat-mlm-150/9c43616db3bc7759e8.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4167,
+          "matchingFeatures": 12
+        },
+        {
+          "imageUrl": "https://photo2.tinhte.vn/data/attachment-files/2022/03/5886979_cover-cb150x.jpg",
+          "localPath": "/catalog/cat-mlm-150/bae2103d67b35eed6a.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "2022-xanh",
+      "name": "2022 - Xanh",
+      "oldImage": "/catalog/cat-mlm-150/2f865fa56734118993.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://media.zigcdn.com/media/content/2021/Nov/865932605-cb150x.jpg",
+          "localPath": "/catalog/cat-mlm-150/b7bb8b958582939c98.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.9284,
+          "matchingFeatures": 216
+        },
+        {
+          "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/720x0/webp/photo/2026/03/10/2665987307.jpg",
+          "localPath": "/catalog/cat-mlm-150/9c43616db3bc7759e8.webp",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4518,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://photo2.tinhte.vn/data/attachment-files/2022/03/5886979_cover-cb150x.jpg",
+          "localPath": "/catalog/cat-mlm-150/bae2103d67b35eed6a.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4352,
+          "matchingFeatures": 8
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

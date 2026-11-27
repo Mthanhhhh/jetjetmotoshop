@@ -1,0 +1,102 @@
+{
+  "sku": "CAT-MLM-139",
+  "name": "HONDA CB150 VERZA",
+  "colors": [
+    {
+      "code": "den-bong",
+      "name": "Đen bóng",
+      "oldImage": "/catalog/cat-mlm-139/3c7b2784bbe5a0d0b2.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.daya-motor.com/web/image/product.product/193/image_1024/CB150%20Verza%20%28CB%20150%20Verza%20-%20Macho%20Matte%20Black%29?unique=69197e6",
+          "localPath": "/catalog/cat-mlm-139/93c12e6fbaa1f47f88.png",
+          "detectedText": "NEW MACHOMATTEBLACK",
+          "dealerMarkDetected": false,
+          "score": 0.8707,
+          "matchingFeatures": 144
+        },
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-7r990-lrh10jmjqd6xb6",
+          "localPath": "/catalog/cat-mlm-139/5b275c553b3879d34f.jpg",
+          "detectedText": "VERZA NEW BOLDRED",
+          "dealerMarkDetected": false,
+          "score": 0.8435,
+          "matchingFeatures": 145
+        },
+        {
+          "imageUrl": "https://belimotorhondatasikmalaya.com/assets/images/ahm-new-cb150-verza-2-15062021-064459.png",
+          "sourceUrl": "https://belimotorhondatasikmalaya.com/honda-cb150-verza/",
+          "localPath": "/catalog/cat-mlm-139/c777ff89ca8fcb37c8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4149,
+          "matchingFeatures": 10
+        }
+      ]
+    },
+    {
+      "code": "den-nham",
+      "name": "Đen nhám",
+      "oldImage": "/catalog/cat-mlm-139/81395c2713f3768841.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.daya-motor.com/web/image/product.product/193/image_1024/CB150%20Verza%20%28CB%20150%20Verza%20-%20Macho%20Matte%20Black%29?unique=69197e6",
+          "localPath": "/catalog/cat-mlm-139/93c12e6fbaa1f47f88.png",
+          "detectedText": "NEW MACHOMATTEBLACK",
+          "dealerMarkDetected": false,
+          "score": 0.9333,
+          "matchingFeatures": 163
+        },
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-7r990-lrh10jmjqd6xb6",
+          "localPath": "/catalog/cat-mlm-139/5b275c553b3879d34f.jpg",
+          "detectedText": "VERZA NEW BOLDRED",
+          "dealerMarkDetected": false,
+          "score": 0.807,
+          "matchingFeatures": 135
+        },
+        {
+          "imageUrl": "https://motorkux.azureedge.net/sys-master-media/h11/hc4/8880215425054/EH2-BK.png",
+          "localPath": "/catalog/cat-mlm-139/1c8dfdada905d90906.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4204,
+          "matchingFeatures": 11
+        }
+      ]
+    },
+    {
+      "code": "do-bong",
+      "name": "Đỏ bóng",
+      "oldImage": "/catalog/cat-mlm-139/f9c766a0ee964b2ec0.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.daya-motor.com/web/image/product.product/193/image_1024/CB150%20Verza%20%28CB%20150%20Verza%20-%20Macho%20Matte%20Black%29?unique=69197e6",
+          "localPath": "/catalog/cat-mlm-139/93c12e6fbaa1f47f88.png",
+          "detectedText": "NEW MACHOMATTEBLACK",
+          "dealerMarkDetected": false,
+          "score": 0.7822,
+          "matchingFeatures": 130
+        },
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-7r990-lrh10jmjqd6xb6",
+          "localPath": "/catalog/cat-mlm-139/5b275c553b3879d34f.jpg",
+          "detectedText": "VERZA NEW BOLDRED",
+          "dealerMarkDetected": false,
+          "score": 0.7466,
+          "matchingFeatures": 132
+        },
+        {
+          "imageUrl": "https://belimotorhondatasikmalaya.com/assets/images/ahm-new-cb150-verza-2-15062021-064459.png",
+          "sourceUrl": "https://belimotorhondatasikmalaya.com/honda-cb150-verza/",
+          "localPath": "/catalog/cat-mlm-139/c777ff89ca8fcb37c8.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4338,
+          "matchingFeatures": 20
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

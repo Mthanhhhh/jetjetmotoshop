@@ -1,0 +1,143 @@
+{
+  "sku": "CAT-MLM-3480",
+  "name": "TVS CALLISTO 125",
+  "colors": [
+    {
+      "code": "trang-den",
+      "name": "Trắng đen",
+      "oldImage": "/catalog/cat-mlm-3480/081f43dfe70f6a16e6.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/101/MTA-180717553/tvs_tvs_full06.jpg",
+          "sourceUrl": "https://www.blibli.com/p/tvs-callisto-125-basic-sepeda-motor-otr-jabodetabek-vin-2025/is--BLM-60033-00396-00003",
+          "localPath": "/catalog/cat-mlm-3480/abe86b896a5835ae7f.jpg",
+          "detectedText": "WILAYAHJABODETABEK",
+          "dealerMarkDetected": false,
+          "score": 0.8967,
+          "matchingFeatures": 137
+        },
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-822wi-mno6jfnjlybl62",
+          "sourceUrl": "https://shopee.co.id/tvsmotor.official",
+          "localPath": "/catalog/cat-mlm-3480/5cde59cd3755262ccf.jpg",
+          "detectedText": "Callisto- L TVS Y OTOMOTIF AWARD 2025 Best Low Retro Skutik 50.000 km NNHVI Garansi Fuel Injection Free TAHUN Service 36.000 km NNHVI Garansi Mesin 33L 125cc Comfortable Big Luggage Fuel Efficient Riding Position GRATiS e-voucher minimarket senilai Rp 80o,o00 setiappembelianTVSCallisto125 Periodehingga31Mei2026",
+          "dealerMarkDetected": false,
+          "score": 0.7818,
+          "matchingFeatures": 104
+        },
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-7r98q-lsaw9h9ph5fx30",
+          "sourceUrl": "https://shopee.co.id/TVS-Motor-Callisto-125CC-Basic-Titanium-Grey-i.954180726.25115942784",
+          "localPath": "/catalog/cat-mlm-3480/81d40e339c6ccb581f.jpg",
+          "detectedText": "Callisto-",
+          "dealerMarkDetected": false,
+          "score": 0.7286,
+          "matchingFeatures": 92
+        }
+      ]
+    },
+    {
+      "code": "nau-den",
+      "name": "Nâu đen",
+      "oldImage": "/catalog/cat-mlm-3480/019b31db64c16745c6.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/101/MTA-180717553/tvs_tvs_full06.jpg",
+          "sourceUrl": "https://www.blibli.com/p/tvs-callisto-125-basic-sepeda-motor-otr-jabodetabek-vin-2025/is--BLM-60033-00396-00003",
+          "localPath": "/catalog/cat-mlm-3480/abe86b896a5835ae7f.jpg",
+          "detectedText": "WILAYAHJABODETABEK",
+          "dealerMarkDetected": false,
+          "score": 0.6086,
+          "matchingFeatures": 76
+        },
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-822wi-mno6jfnjlybl62",
+          "sourceUrl": "https://shopee.co.id/tvsmotor.official",
+          "localPath": "/catalog/cat-mlm-3480/5cde59cd3755262ccf.jpg",
+          "detectedText": "Callisto- L TVS Y OTOMOTIF AWARD 2025 Best Low Retro Skutik 50.000 km NNHVI Garansi Fuel Injection Free TAHUN Service 36.000 km NNHVI Garansi Mesin 33L 125cc Comfortable Big Luggage Fuel Efficient Riding Position GRATiS e-voucher minimarket senilai Rp 80o,o00 setiappembelianTVSCallisto125 Periodehingga31Mei2026",
+          "dealerMarkDetected": false,
+          "score": 0.5866,
+          "matchingFeatures": 68
+        },
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-7r98q-lsaw9h9ph5fx30",
+          "sourceUrl": "https://shopee.co.id/TVS-Motor-Callisto-125CC-Basic-Titanium-Grey-i.954180726.25115942784",
+          "localPath": "/catalog/cat-mlm-3480/81d40e339c6ccb581f.jpg",
+          "detectedText": "Callisto-",
+          "dealerMarkDetected": false,
+          "score": 0.5666,
+          "matchingFeatures": 65
+        }
+      ]
+    },
+    {
+      "code": "vang-den",
+      "name": "Vàng đen",
+      "oldImage": "/catalog/cat-mlm-3480/38725f83ea3b120582.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-8224t-mjs0itac6ozma8",
+          "sourceUrl": "https://shopee.co.id/TVS-Motor-Callisto-125cc-i.1712503760.48755063931",
+          "localPath": "/catalog/cat-mlm-3480/083bea5e87922c0c36.jpg",
+          "detectedText": "TVS Callist- OTOMOTIF AWARD2025 Best Low Retro Skutlk 50.000km TAHUN Garansi Fuel Injection Free NNHVI Service 36.000km TAHUN Garansi Mesin 33L 125cc Comfortable Big Luggage Fuel Efficient Riding Position",
+          "dealerMarkDetected": false,
+          "score": 0.8666,
+          "matchingFeatures": 144
+        },
+        {
+          "imageUrl": "https://imgcdn.oto.com/large/gallery/color/81/3362/tvs-callisto-125-color-571570.jpg",
+          "sourceUrl": "https://www.zigwheels.co.id/en/motor-baru/tvs/callisto-125/",
+          "localPath": "/catalog/cat-mlm-3480/c02f73d50310b2585d.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8158,
+          "matchingFeatures": 133
+        },
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-822wi-mno6jfnjlybl62",
+          "sourceUrl": "https://shopee.co.id/tvsmotor.official",
+          "localPath": "/catalog/cat-mlm-3480/5cde59cd3755262ccf.jpg",
+          "detectedText": "Callisto- L TVS Y OTOMOTIF AWARD 2025 Best Low Retro Skutik 50.000 km NNHVI Garansi Fuel Injection Free TAHUN Service 36.000 km NNHVI Garansi Mesin 33L 125cc Comfortable Big Luggage Fuel Efficient Riding Position GRATiS e-voucher minimarket senilai Rp 80o,o00 setiappembelianTVSCallisto125 Periodehingga31Mei2026",
+          "dealerMarkDetected": false,
+          "score": 0.7419,
+          "matchingFeatures": 133
+        }
+      ]
+    },
+    {
+      "code": "xam-den",
+      "name": "Xám đen",
+      "oldImage": "/catalog/cat-mlm-3480/31510e6b6cfe42d5ce.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-7r98q-lsaw9h9ph5fx30",
+          "sourceUrl": "https://shopee.co.id/TVS-Motor-Callisto-125CC-Basic-Titanium-Grey-i.954180726.25115942784",
+          "localPath": "/catalog/cat-mlm-3480/81d40e339c6ccb581f.jpg",
+          "detectedText": "Callisto-",
+          "dealerMarkDetected": false,
+          "score": 0.8454,
+          "matchingFeatures": 120
+        },
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/id-11134207-822wi-mno6jfnjlybl62",
+          "sourceUrl": "https://shopee.co.id/tvsmotor.official",
+          "localPath": "/catalog/cat-mlm-3480/5cde59cd3755262ccf.jpg",
+          "detectedText": "Callisto- L TVS Y OTOMOTIF AWARD 2025 Best Low Retro Skutik 50.000 km NNHVI Garansi Fuel Injection Free TAHUN Service 36.000 km NNHVI Garansi Mesin 33L 125cc Comfortable Big Luggage Fuel Efficient Riding Position GRATiS e-voucher minimarket senilai Rp 80o,o00 setiappembelianTVSCallisto125 Periodehingga31Mei2026",
+          "dealerMarkDetected": false,
+          "score": 0.7568,
+          "matchingFeatures": 95
+        },
+        {
+          "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/101/MTA-180717553/tvs_tvs_full06.jpg",
+          "sourceUrl": "https://www.blibli.com/p/tvs-callisto-125-basic-sepeda-motor-otr-jabodetabek-vin-2025/is--BLM-60033-00396-00003",
+          "localPath": "/catalog/cat-mlm-3480/abe86b896a5835ae7f.jpg",
+          "detectedText": "WILAYAHJABODETABEK",
+          "dealerMarkDetected": false,
+          "score": 0.6807,
+          "matchingFeatures": 76
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

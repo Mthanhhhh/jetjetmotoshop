@@ -1,0 +1,235 @@
+{
+  "sku": "CAT-MLM-134",
+  "name": "YAMAHA AEROX 155",
+  "targetedQuery": "Yamaha Aerox 155 2021 official black",
+  "colors": [
+    {
+      "code": "abs-bac-den-vang",
+      "name": "ABS - Bạc đen vàng",
+      "oldImage": "/catalog/cat-mlm-134/2738e5e645c76808f5.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/47b1b2d41fbdd8b048e131fec2ebe8f6",
+          "sourceUrl": "https://shopee.co.id/Striping-Stiker-Set-Yamaha-Aerox-155-S-ABS-Black-Doff-Hitam-2021-Original-Yamaha-Genuine-Part-i.63218180.14068392712",
+          "localPath": "/catalog/cat-mlm-134/b1ce577faddf64aaab.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8755,
+          "matchingFeatures": 153
+        },
+        {
+          "imageUrl": "https://cdn.warungasep.net/2021/02/Yamaha-Mio-Aerox-155-2021-black.png",
+          "sourceUrl": "https://warungasep.net/2021/03/01/yamaha-mio-aerox-155-2021-rilis-di-filipina-apa-bedanya/yamaha-mio-aerox-155-2021-black/",
+          "localPath": "/catalog/cat-mlm-134/63548ab500db83bbf7.png",
+          "detectedText": "BLACK RAVEN",
+          "dealerMarkDetected": false,
+          "score": 0.5056,
+          "matchingFeatures": 37
+        },
+        {
+          "imageUrl": "https://photo.znews.vn/Uploaded/lce_cjvcc/2021_02_09/2021_Yamaha_Aerox_155_Thailand_33.png",
+          "sourceUrl": "https://lifestyle.znews.vn/yamaha-aerox-155-2021-duoc-ra-mat-tai-thai-lan-post1182568.html",
+          "localPath": "/catalog/cat-mlm-134/cac441f52001d577b6.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.4137,
+          "matchingFeatures": 25
+        },
+        {
+          "imageUrl": "https://cdn.quicksell.co/-N555sTR5i0gyTkAZsgp/products/-N68dhkRdXzvGADhwT02.jpg",
+          "sourceUrl": "https://mjamokas.catalog.to/s/gallery/mja-mokas/kendaraan-roda-dua-motor/ipn/product/-N68dhkRdXzvGADhwT01",
+          "localPath": "/catalog/cat-mlm-134/2143d78ce7265ad249.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.4016,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://storagetym.blob.core.windows.net/www2021/images/news-event-2021/news/2021/yamaha_all_new_aerox_2021/yamaha_all_new_aerox_2021_014.jpg?sfvrsn=ba1cd184_2",
+          "sourceUrl": "https://www.yamaha-motor.co.th/news/detail?url=%E0%B8%A2%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%AE%E0%B9%88%E0%B8%B2-%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B8%A7-all-new-yamaha-aerox-2021-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%AD%E0%B8%AD%E0%B9%82%E0%B8%95%E0%B9%80%E0%B8%A1%E0%B8%95%E0%B8%B4%E0%B8%81-%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%9B%E0%B8%B5-2564",
+          "localPath": "/catalog/cat-mlm-134/67d6716b350b1caf78.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3463,
+          "matchingFeatures": 3
+        },
+        {
+          "imageUrl": "https://pds.exblog.jp/pds/1/202106/27/81/d0099181_13401830.jpg",
+          "sourceUrl": "https://scsstyle.exblog.jp/28693620/",
+          "localPath": "/catalog/cat-mlm-134/5deed0c8ca354d5ed4.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2919,
+          "matchingFeatures": 4
+        }
+      ]
+    },
+    {
+      "code": "cbs-den-bong",
+      "name": "CBS - Đen bóng",
+      "oldImage": "/catalog/cat-mlm-134/b345e77092fb868bb1.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/47b1b2d41fbdd8b048e131fec2ebe8f6",
+          "sourceUrl": "https://shopee.co.id/Striping-Stiker-Set-Yamaha-Aerox-155-S-ABS-Black-Doff-Hitam-2021-Original-Yamaha-Genuine-Part-i.63218180.14068392712",
+          "localPath": "/catalog/cat-mlm-134/b1ce577faddf64aaab.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.8401,
+          "matchingFeatures": 132
+        },
+        {
+          "imageUrl": "https://cdn.warungasep.net/2021/02/Yamaha-Mio-Aerox-155-2021-black.png",
+          "sourceUrl": "https://warungasep.net/2021/03/01/yamaha-mio-aerox-155-2021-rilis-di-filipina-apa-bedanya/yamaha-mio-aerox-155-2021-black/",
+          "localPath": "/catalog/cat-mlm-134/63548ab500db83bbf7.png",
+          "detectedText": "BLACK RAVEN",
+          "dealerMarkDetected": false,
+          "score": 0.7746,
+          "matchingFeatures": 110
+        },
+        {
+          "imageUrl": "https://cdn.quicksell.co/-N555sTR5i0gyTkAZsgp/products/-N68dhkRdXzvGADhwT02.jpg",
+          "sourceUrl": "https://mjamokas.catalog.to/s/gallery/mja-mokas/kendaraan-roda-dua-motor/ipn/product/-N68dhkRdXzvGADhwT01",
+          "localPath": "/catalog/cat-mlm-134/2143d78ce7265ad249.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.4487,
+          "matchingFeatures": 23
+        },
+        {
+          "imageUrl": "https://photo.znews.vn/Uploaded/lce_cjvcc/2021_02_09/2021_Yamaha_Aerox_155_Thailand_33.png",
+          "sourceUrl": "https://lifestyle.znews.vn/yamaha-aerox-155-2021-duoc-ra-mat-tai-thai-lan-post1182568.html",
+          "localPath": "/catalog/cat-mlm-134/cac441f52001d577b6.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3941,
+          "matchingFeatures": 23
+        },
+        {
+          "imageUrl": "https://storagetym.blob.core.windows.net/www2021/images/news-event-2021/news/2021/yamaha_all_new_aerox_2021/yamaha_all_new_aerox_2021_014.jpg?sfvrsn=ba1cd184_2",
+          "sourceUrl": "https://www.yamaha-motor.co.th/news/detail?url=%E0%B8%A2%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%AE%E0%B9%88%E0%B8%B2-%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B8%A7-all-new-yamaha-aerox-2021-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%AD%E0%B8%AD%E0%B9%82%E0%B8%95%E0%B9%80%E0%B8%A1%E0%B8%95%E0%B8%B4%E0%B8%81-%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%9B%E0%B8%B5-2564",
+          "localPath": "/catalog/cat-mlm-134/67d6716b350b1caf78.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3561,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://pds.exblog.jp/pds/1/202106/27/81/d0099181_13401830.jpg",
+          "sourceUrl": "https://scsstyle.exblog.jp/28693620/",
+          "localPath": "/catalog/cat-mlm-134/5deed0c8ca354d5ed4.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2765,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "cbs-do-den-xam",
+      "name": "CBS - Đỏ đen xám",
+      "oldImage": "/catalog/cat-mlm-134/8e7d2fa5ee2f16a934.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://down-id.img.susercontent.com/file/47b1b2d41fbdd8b048e131fec2ebe8f6",
+          "sourceUrl": "https://shopee.co.id/Striping-Stiker-Set-Yamaha-Aerox-155-S-ABS-Black-Doff-Hitam-2021-Original-Yamaha-Genuine-Part-i.63218180.14068392712",
+          "localPath": "/catalog/cat-mlm-134/b1ce577faddf64aaab.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.6569,
+          "matchingFeatures": 96
+        },
+        {
+          "imageUrl": "https://cdn.warungasep.net/2021/02/Yamaha-Mio-Aerox-155-2021-black.png",
+          "sourceUrl": "https://warungasep.net/2021/03/01/yamaha-mio-aerox-155-2021-rilis-di-filipina-apa-bedanya/yamaha-mio-aerox-155-2021-black/",
+          "localPath": "/catalog/cat-mlm-134/63548ab500db83bbf7.png",
+          "detectedText": "BLACK RAVEN",
+          "dealerMarkDetected": false,
+          "score": 0.5769,
+          "matchingFeatures": 70
+        },
+        {
+          "imageUrl": "https://cdn.quicksell.co/-N555sTR5i0gyTkAZsgp/products/-N68dhkRdXzvGADhwT02.jpg",
+          "sourceUrl": "https://mjamokas.catalog.to/s/gallery/mja-mokas/kendaraan-roda-dua-motor/ipn/product/-N68dhkRdXzvGADhwT01",
+          "localPath": "/catalog/cat-mlm-134/2143d78ce7265ad249.jpg",
+          "detectedText": "YAMAHA",
+          "dealerMarkDetected": false,
+          "score": 0.3512,
+          "matchingFeatures": 14
+        },
+        {
+          "imageUrl": "https://storagetym.blob.core.windows.net/www2021/images/news-event-2021/news/2021/yamaha_all_new_aerox_2021/yamaha_all_new_aerox_2021_014.jpg?sfvrsn=ba1cd184_2",
+          "sourceUrl": "https://www.yamaha-motor.co.th/news/detail?url=%E0%B8%A2%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%AE%E0%B9%88%E0%B8%B2-%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B8%A7-all-new-yamaha-aerox-2021-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%AD%E0%B8%AD%E0%B9%82%E0%B8%95%E0%B9%80%E0%B8%A1%E0%B8%95%E0%B8%B4%E0%B8%81-%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%9B%E0%B8%B5-2564",
+          "localPath": "/catalog/cat-mlm-134/67d6716b350b1caf78.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.3068,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://photo.znews.vn/Uploaded/lce_cjvcc/2021_02_09/2021_Yamaha_Aerox_155_Thailand_33.png",
+          "sourceUrl": "https://lifestyle.znews.vn/yamaha-aerox-155-2021-duoc-ra-mat-tai-thai-lan-post1182568.html",
+          "localPath": "/catalog/cat-mlm-134/cac441f52001d577b6.png",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.2262,
+          "matchingFeatures": 19
+        },
+        {
+          "imageUrl": "https://pds.exblog.jp/pds/1/202106/27/81/d0099181_13401830.jpg",
+          "sourceUrl": "https://scsstyle.exblog.jp/28693620/",
+          "localPath": "/catalog/cat-mlm-134/5deed0c8ca354d5ed4.jpg",
+          "detectedText": "",
+          "dealerMarkDetected": false,
+          "score": 0.1845,
+          "matchingFeatures": 10
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "allCandidates": [
+    {
+      "imageUrl": "https://down-id.img.susercontent.com/file/47b1b2d41fbdd8b048e131fec2ebe8f6",
+      "sourceUrl": "https://shopee.co.id/Striping-Stiker-Set-Yamaha-Aerox-155-S-ABS-Black-Doff-Hitam-2021-Original-Yamaha-Genuine-Part-i.63218180.14068392712",
+      "localPath": "/catalog/cat-mlm-134/b1ce577faddf64aaab.jpg",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://photo.znews.vn/Uploaded/lce_cjvcc/2021_02_09/2021_Yamaha_Aerox_155_Thailand_33.png",
+      "sourceUrl": "https://lifestyle.znews.vn/yamaha-aerox-155-2021-duoc-ra-mat-tai-thai-lan-post1182568.html",
+      "localPath": "/catalog/cat-mlm-134/cac441f52001d577b6.png",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://cdn.quicksell.co/-N555sTR5i0gyTkAZsgp/products/-N68dhkRdXzvGADhwT02.jpg",
+      "sourceUrl": "https://mjamokas.catalog.to/s/gallery/mja-mokas/kendaraan-roda-dua-motor/ipn/product/-N68dhkRdXzvGADhwT01",
+      "localPath": "/catalog/cat-mlm-134/2143d78ce7265ad249.jpg",
+      "detectedText": "YAMAHA",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://cdn.warungasep.net/2021/02/Yamaha-Mio-Aerox-155-2021-black.png",
+      "sourceUrl": "https://warungasep.net/2021/03/01/yamaha-mio-aerox-155-2021-rilis-di-filipina-apa-bedanya/yamaha-mio-aerox-155-2021-black/",
+      "localPath": "/catalog/cat-mlm-134/63548ab500db83bbf7.png",
+      "detectedText": "BLACK RAVEN",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://pds.exblog.jp/pds/1/202106/27/81/d0099181_13401830.jpg",
+      "sourceUrl": "https://scsstyle.exblog.jp/28693620/",
+      "localPath": "/catalog/cat-mlm-134/5deed0c8ca354d5ed4.jpg",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    },
+    {
+      "imageUrl": "https://storagetym.blob.core.windows.net/www2021/images/news-event-2021/news/2021/yamaha_all_new_aerox_2021/yamaha_all_new_aerox_2021_014.jpg?sfvrsn=ba1cd184_2",
+      "sourceUrl": "https://www.yamaha-motor.co.th/news/detail?url=%E0%B8%A2%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%AE%E0%B9%88%E0%B8%B2-%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B8%A7-all-new-yamaha-aerox-2021-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%AD%E0%B8%AD%E0%B9%82%E0%B8%95%E0%B9%80%E0%B8%A1%E0%B8%95%E0%B8%B4%E0%B8%81-%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%9B%E0%B8%B5-2564",
+      "localPath": "/catalog/cat-mlm-134/67d6716b350b1caf78.jpg",
+      "detectedText": "",
+      "dealerMarkDetected": false
+    }
+  ]
+}

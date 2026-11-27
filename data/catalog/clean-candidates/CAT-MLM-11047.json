@@ -1,0 +1,143 @@
+{
+  "sku": "CAT-MLM-11047",
+  "name": "VINFAST RASAD",
+  "colors": [
+    {
+      "code": "nau-titanium",
+      "name": "Nâu Titanium",
+      "oldImage": "/catalog/cat-mlm-11047/7706b14a82bc03e64b.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://storage.googleapis.com/vinfast-data-01/thiet-ke-xe-VinFast-presidentl_1624849259.jpg",
+          "sourceUrl": "https://vinfastauto.com/vn_vi/4-studio-lung-danh-the-gioi-thiet-ke-xe-vinfast-co-gi-dac-biet",
+          "localPath": "/catalog/cat-mlm-11047/60386f18e1fcd6126a.jpg",
+          "detectedText": "Preaident",
+          "dealerMarkDetected": false,
+          "score": 0.3449,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://tinbanxe.vn/uploads/tin-tuc/2026_01/vinfast-rasad.jpg",
+          "sourceUrl": "https://tinbanxe.vn/7-mau-xe-dien-vinfast-moi-2026-soi-rasad-mo-to-50-000w-ngang-600cc/",
+          "localPath": "/catalog/cat-mlm-11047/b2187122f817a5d80f.jpg",
+          "detectedText": "VINFAST",
+          "dealerMarkDetected": false,
+          "score": 0.3214,
+          "matchingFeatures": 15
+        },
+        {
+          "imageUrl": "https://asset.autocarindia.com/static/news/images/20260810_081254_8d4d130b.jpg",
+          "sourceUrl": "https://www.autocarindia.com/bike-news/vinfast-rasad-electric-maxi-scooter-design-patented-in-india-440443",
+          "localPath": "/catalog/cat-mlm-11047/98593783dd9d4139d6.jpg",
+          "detectedText": "AUTOCAR VINFAST",
+          "dealerMarkDetected": false,
+          "score": 0.3188,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "trang-sua",
+      "name": "Trắng sữa",
+      "oldImage": "/catalog/cat-mlm-11047/5b6619db2f0a5ec9e8.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://storage.googleapis.com/vinfast-data-01/thiet-ke-xe-VinFast-presidentl_1624849259.jpg",
+          "sourceUrl": "https://vinfastauto.com/vn_vi/4-studio-lung-danh-the-gioi-thiet-ke-xe-vinfast-co-gi-dac-biet",
+          "localPath": "/catalog/cat-mlm-11047/60386f18e1fcd6126a.jpg",
+          "detectedText": "Preaident",
+          "dealerMarkDetected": false,
+          "score": 0.3888,
+          "matchingFeatures": 10
+        },
+        {
+          "imageUrl": "https://asset.autocarindia.com/static/news/images/20260810_081254_8d4d130b.jpg",
+          "sourceUrl": "https://www.autocarindia.com/bike-news/vinfast-rasad-electric-maxi-scooter-design-patented-in-india-440443",
+          "localPath": "/catalog/cat-mlm-11047/98593783dd9d4139d6.jpg",
+          "detectedText": "AUTOCAR VINFAST",
+          "dealerMarkDetected": false,
+          "score": 0.3508,
+          "matchingFeatures": 4
+        },
+        {
+          "imageUrl": "https://img-cdn.evfy.in/VinFast%20Rasad%20Revealed.webp",
+          "sourceUrl": "https://www.evfy.in/news/vinfast-rasad-revealed-the-electric-maxi-scooter-ready-to-disrupt-the-market",
+          "localPath": "/catalog/cat-mlm-11047/d42950f9680f077836.webp",
+          "detectedText": "VINFAST VINFAST RASAD REVEALED The Electric Maxi-Scooter VINFAST ReadytoDisrupttheMarket",
+          "dealerMarkDetected": false,
+          "score": 0.3354,
+          "matchingFeatures": 7
+        }
+      ]
+    },
+    {
+      "code": "xanh-cam-thach",
+      "name": "Xanh cẩm thạch",
+      "oldImage": "/catalog/cat-mlm-11047/a0b4828c1f0bb59579.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://storage.googleapis.com/vinfast-data-01/thiet-ke-xe-VinFast-presidentl_1624849259.jpg",
+          "sourceUrl": "https://vinfastauto.com/vn_vi/4-studio-lung-danh-the-gioi-thiet-ke-xe-vinfast-co-gi-dac-biet",
+          "localPath": "/catalog/cat-mlm-11047/60386f18e1fcd6126a.jpg",
+          "detectedText": "Preaident",
+          "dealerMarkDetected": false,
+          "score": 0.392,
+          "matchingFeatures": 11
+        },
+        {
+          "imageUrl": "https://asset.autocarindia.com/static/news/images/20260810_081254_8d4d130b.jpg",
+          "sourceUrl": "https://www.autocarindia.com/bike-news/vinfast-rasad-electric-maxi-scooter-design-patented-in-india-440443",
+          "localPath": "/catalog/cat-mlm-11047/98593783dd9d4139d6.jpg",
+          "detectedText": "AUTOCAR VINFAST",
+          "dealerMarkDetected": false,
+          "score": 0.3591,
+          "matchingFeatures": 7
+        },
+        {
+          "imageUrl": "https://img-cdn.evfy.in/VinFast%20Rasad%20Revealed.webp",
+          "sourceUrl": "https://www.evfy.in/news/vinfast-rasad-revealed-the-electric-maxi-scooter-ready-to-disrupt-the-market",
+          "localPath": "/catalog/cat-mlm-11047/d42950f9680f077836.webp",
+          "detectedText": "VINFAST VINFAST RASAD REVEALED The Electric Maxi-Scooter VINFAST ReadytoDisrupttheMarket",
+          "dealerMarkDetected": false,
+          "score": 0.3268,
+          "matchingFeatures": 6
+        }
+      ]
+    },
+    {
+      "code": "den-bong",
+      "name": "Đen bóng",
+      "oldImage": "/catalog/cat-mlm-11047/af775809fbe590ba83.jpg",
+      "candidates": [
+        {
+          "imageUrl": "https://storage.googleapis.com/vinfast-data-01/thiet-ke-xe-VinFast-presidentl_1624849259.jpg",
+          "sourceUrl": "https://vinfastauto.com/vn_vi/4-studio-lung-danh-the-gioi-thiet-ke-xe-vinfast-co-gi-dac-biet",
+          "localPath": "/catalog/cat-mlm-11047/60386f18e1fcd6126a.jpg",
+          "detectedText": "Preaident",
+          "dealerMarkDetected": false,
+          "score": 0.4058,
+          "matchingFeatures": 15
+        },
+        {
+          "imageUrl": "https://asset.autocarindia.com/static/news/images/20260810_081254_8d4d130b.jpg",
+          "sourceUrl": "https://www.autocarindia.com/bike-news/vinfast-rasad-electric-maxi-scooter-design-patented-in-india-440443",
+          "localPath": "/catalog/cat-mlm-11047/98593783dd9d4139d6.jpg",
+          "detectedText": "AUTOCAR VINFAST",
+          "dealerMarkDetected": false,
+          "score": 0.3545,
+          "matchingFeatures": 8
+        },
+        {
+          "imageUrl": "https://img-cdn.evfy.in/VinFast%20Rasad%20Revealed.webp",
+          "sourceUrl": "https://www.evfy.in/news/vinfast-rasad-revealed-the-electric-maxi-scooter-ready-to-disrupt-the-market",
+          "localPath": "/catalog/cat-mlm-11047/d42950f9680f077836.webp",
+          "detectedText": "VINFAST VINFAST RASAD REVEALED The Electric Maxi-Scooter VINFAST ReadytoDisrupttheMarket",
+          "dealerMarkDetected": false,
+          "score": 0.3342,
+          "matchingFeatures": 8
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}
