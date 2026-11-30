@@ -116,10 +116,21 @@ public class ApiExceptionHandler {
     return response(HttpStatus.UNAUTHORIZED, "Phiên không hợp lệ", request, List.of());
   }
 
+  @ExceptionHandler(org.springframework.web.multipart.MaxUploadSizeExceededException.class)
+  ResponseEntity<ApiError> uploadTooLarge(Exception ex, HttpServletRequest request) {
+    return response(HttpStatus.PAYLOAD_TOO_LARGE, "Ảnh tối đa 8 MB", request, List.of());
+  }
+
   @ExceptionHandler(Exception.class)
   ResponseEntity<ApiError> unexpected(Exception ex, HttpServletRequest request) {
     // Không log message DB vì có thể kèm URI hoặc thông tin nhạy cảm.
-    log.error("Lỗi xử lý {}: {}", request.getRequestURI(), ex.getClass().getSimpleName());
+    Throwable root = ex;
+    for (int depth = 0; depth < 8 && root.getCause() != null; depth++) root = root.getCause();
+    log.error(
+        "Lỗi xử lý {}: {}; nguyên nhân {}",
+        request.getRequestURI(),
+        ex.getClass().getSimpleName(),
+        root.getClass().getSimpleName());
     return response(
         HttpStatus.INTERNAL_SERVER_ERROR, "Có lỗi hệ thống, vui lòng thử lại", request, List.of());
   }

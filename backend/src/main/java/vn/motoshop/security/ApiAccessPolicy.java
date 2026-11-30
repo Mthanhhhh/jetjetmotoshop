@@ -48,8 +48,12 @@ public class ApiAccessPolicy {
             "/api/articles/**",
             "/api/recommendations")) r.add(new Rule(HttpMethod.GET, p, Access.PUBLIC));
     for (String p :
-        List.of("/api/track/events", "/api/track/consent", "/api/chat", "/api/consultations"))
-      r.add(new Rule(HttpMethod.POST, p, Access.PUBLIC));
+        List.of(
+            "/api/track/events",
+            "/api/track/consent",
+            "/api/chat",
+            "/api/chat/handoff",
+            "/api/consultations")) r.add(new Rule(HttpMethod.POST, p, Access.PUBLIC));
     r.add(new Rule(HttpMethod.GET, "/api/chat/history", Access.PUBLIC));
     r.add(new Rule(HttpMethod.DELETE, "/api/chat/*", Access.PUBLIC));
     for (String p : List.of("/api/auth/password/request", "/api/auth/password/reset"))
@@ -58,8 +62,11 @@ public class ApiAccessPolicy {
     r.add(new Rule(HttpMethod.GET, "/api/me", Access.AUTHENTICATED));
     r.add(new Rule(HttpMethod.PATCH, "/api/me", Access.AUTHENTICATED));
     r.add(new Rule(HttpMethod.DELETE, "/api/me/tracking", Access.AUTHENTICATED));
+    r.add(new Rule(null, "/api/me/commerce/notifications/**", Access.AUTHENTICATED));
+    r.add(new Rule(null, "/api/me/commerce/tickets/**", Access.AUTHENTICATED));
     r.add(new Rule(HttpMethod.POST, "/api/products/*/reviews", Access.CUSTOMER));
     r.add(new Rule(HttpMethod.GET, "/api/orders/*/cash-ledger", Access.AUTHENTICATED));
+    r.add(new Rule(HttpMethod.GET, "/api/orders/*/documents", Access.AUTHENTICATED));
     for (String p : List.of("/api/cart/**", "/api/orders/**"))
       r.add(new Rule(null, p, Access.CUSTOMER));
     for (String p :

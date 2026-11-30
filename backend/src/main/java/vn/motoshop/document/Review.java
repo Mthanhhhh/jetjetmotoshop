@@ -21,6 +21,13 @@ public class Review {
   private Instant updatedAt;
   private boolean hidden;
   private String moderationReason;
+  private String adminReply;
+  private Instant repliedAt;
+  private Long repliedBy;
+  private List<Reply> replyHistory = new java.util.ArrayList<>();
+
+  public record Reply(String content, Long actorId, Instant at) {}
+
   private Long moderatedBy;
   private Instant moderatedAt;
 }

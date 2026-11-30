@@ -149,6 +149,9 @@ public class TrackingService {
       Instant now = Instant.now();
       var docs = new ArrayList<UserEvent>();
       for (var r : batch.events()) {
+        if ((r.eventType() == EventType.GUEST_ADD_TO_CART
+                || r.eventType() == EventType.GUEST_REMOVE_FROM_CART)
+            && uid != null) continue;
         Instant ts = r.ts() == null ? now : r.ts();
         if (ts.isBefore(now.minus(Duration.ofDays(180))) || ts.isAfter(now.plusSeconds(300)))
           throw new IllegalArgumentException("Thời gian sự kiện ngoài giới hạn");

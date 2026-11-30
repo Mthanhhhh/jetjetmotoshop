@@ -41,6 +41,19 @@ class StoreBusinessIntegrationTest {
   static String mongoDatabase =
       "motoshop_merge_test_" + UUID.randomUUID().toString().replace("-", "");
 
+  private static String mongoUri(String database) {
+    String configured = System.getenv("TEST_MONGODB_URI");
+    var uri =
+        java.net.URI.create(
+            configured == null || configured.isBlank() ? "mongodb://127.0.0.1:27017" : configured);
+    return uri.getScheme()
+        + "://"
+        + uri.getRawAuthority()
+        + "/"
+        + database
+        + (uri.getRawQuery() == null ? "" : "?" + uri.getRawQuery());
+  }
+
   @DynamicPropertySource
   static void database(DynamicPropertyRegistry registry) throws Exception {
     postgres = EmbeddedPostgres.builder().setPort(0).start();
@@ -55,7 +68,8 @@ class StoreBusinessIntegrationTest {
               "V11__admin_and_account_workflows.sql",
               "V12__paid_order_line_uniqueness.sql",
               "V13__contact_only_prices.sql",
-              "V14__variant_name_snapshot.sql")) {
+              "V14__variant_name_snapshot.sql",
+              "V15__commerce_operations.sql")) {
         try (var input =
                 StoreBusinessIntegrationTest.class.getResourceAsStream("/db/migration/" + file);
             var statement = connection.createStatement()) {
@@ -67,7 +81,7 @@ class StoreBusinessIntegrationTest {
     registry.add("spring.datasource.url", () -> postgres.getJdbcUrl("postgres", "postgres"));
     registry.add("spring.datasource.username", () -> "postgres");
     registry.add("spring.datasource.password", () -> "");
-    registry.add("spring.mongodb.uri", () -> "mongodb://127.0.0.1:27017/" + mongoDatabase);
+    registry.add("spring.mongodb.uri", () -> mongoUri(mongoDatabase));
   }
 
   @Autowired JdbcTemplate jdbc;
@@ -164,14 +178,45 @@ class StoreBusinessIntegrationTest {
   OrderDto order(int quantity) {
     login(customer);
     carts.add(new CartRequests.Item(product, quantity, "black", variant));
-    return checkout.place(request(UUID.randomUUID()));
+    boolean bike =
+        "MOTORBIKE"
+            .equals(
+                jdbc.queryForObject(
+                    "select product_type from product where id=?", String.class, product));
+    var key = UUID.randomUUID();
+    return checkout.place(
+        bike
+            ? new CheckoutRequest(
+                key,
+                OrderType.RETAIL,
+                PaymentMethod.COD,
+                "Customer",
+                "0900000000",
+                "Store",
+                null,
+                null,
+                "PICKUP",
+                Instant.now().plusSeconds(3600))
+            : request(key));
   }
 
   void complete(OrderDto order) {
     login(seller);
     store.collect(order.id(), order.totalAmount(), "receipt-" + order.id());
     orders.transition(order.id(), OrderStatus.CONFIRMED);
-    orders.transition(order.id(), OrderStatus.SHIPPING);
+    if ("PICKUP".equals(order.fulfillmentMethod())) {
+      orders.transition(order.id(), OrderStatus.READY_FOR_PICKUP);
+      if (jdbc.queryForObject(
+              "select count(*) from order_item i join product p on p.id=i.product_id where"
+                  + " i.order_id=? and p.product_type='MOTORBIKE'",
+              Long.class,
+              order.id())
+          > 0)
+        commerce.handover(
+            order.id(),
+            new CommerceOperationsService.Handover(
+                "Buyer", "0900000000", true, true, true, true, true, "Documents", "Tools", null));
+    } else orders.transition(order.id(), OrderStatus.SHIPPING);
     orders.transition(order.id(), OrderStatus.DONE);
   }
 
@@ -182,7 +227,7 @@ class StoreBusinessIntegrationTest {
 
   @AfterAll
   static void cleanup() {
-    try (var client = com.mongodb.client.MongoClients.create("mongodb://127.0.0.1:27017")) {
+    try (var client = com.mongodb.client.MongoClients.create(mongoUri(mongoDatabase))) {
       if (!mongoDatabase.startsWith("motoshop_merge_test_")) throw new IllegalStateException();
       client.getDatabase(mongoDatabase).drop();
     }
@@ -370,7 +415,8 @@ class StoreBusinessIntegrationTest {
     jdbc.update("update vehicle_unit set status='RETURN_INSPECTION' where id=?", oldUnit);
     String suffix = UUID.randomUUID().toString();
     jdbc.update(
-        "insert into vehicle_unit(variant_id,chassis_number,engine_number,status,received_at) select ?, ?||n, ?||n, 'AVAILABLE',now() from generate_series(1,105) n",
+        "insert into vehicle_unit(variant_id,chassis_number,engine_number,status,received_at)"
+            + " select ?, ?||n, ?||n, 'AVAILABLE',now() from generate_series(1,105) n",
         variant,
         "CH" + suffix,
         "EN" + suffix);
@@ -942,10 +988,14 @@ class StoreBusinessIntegrationTest {
     login(seller);
     store.collect(o.id(), o.totalAmount(), "bike" + o.id());
     orders.transition(o.id(), OrderStatus.CONFIRMED);
-    assertThatThrownBy(() -> orders.transition(o.id(), OrderStatus.SHIPPING))
+    assertThatThrownBy(() -> orders.transition(o.id(), OrderStatus.READY_FOR_PICKUP))
         .hasMessageContaining("số khung");
     store.assignVehicle(unit, o.items().getFirst().id());
-    orders.transition(o.id(), OrderStatus.SHIPPING);
+    orders.transition(o.id(), OrderStatus.READY_FOR_PICKUP);
+    commerce.handover(
+        o.id(),
+        new CommerceOperationsService.Handover(
+            "Buyer", "0900000000", true, true, true, true, true, "Documents", "Tools", null));
     orders.transition(o.id(), OrderStatus.DONE);
     login(customer);
     Long claim = store.warranty(o.items().getFirst().id(), unit, "Engine issue");
@@ -1177,7 +1227,8 @@ class StoreBusinessIntegrationTest {
         .isInstanceOf(vn.motoshop.exception.ApiException.class);
     login(customer);
     jdbc.update(
-        "update chat_order_draft set created_at=now()-interval '1 hour',expires_at=now()-interval '1 minute' where id=?",
+        "update chat_order_draft set created_at=now()-interval '1 hour',expires_at=now()-interval"
+            + " '1 minute' where id=?",
         d.id());
     assertThatThrownBy(
             () ->
@@ -1305,5 +1356,386 @@ class StoreBusinessIntegrationTest {
                 chatOrders.confirm(
                     d.id(), new ChatOrderService.Confirm(request(d.id()), true, true)))
         .hasMessageContaining("thay đổi");
+  }
+
+  @Autowired CommerceOperationsService commerce;
+  @Autowired CounterSalesService counter;
+  @Autowired NegotiatedQuoteService negotiated;
+  @Autowired ReservationExpiryService expiration;
+  @Autowired vn.motoshop.api.SaleDocumentsController documents;
+
+  @Test
+  void purchaseReceivingIsAtomicIdempotentAndCalculatesWeightedCost() {
+    login(seller);
+    commerce.openingCost(variant, new BigDecimal("60"), "Opening invoice");
+    Long supplier = commerce.supplier(null, "Local Supplier", "0900000000", null, null, true);
+    Long receipt =
+        commerce.purchase(
+            new CommerceOperationsService.Purchase(
+                supplier,
+                "P-" + UUID.randomUUID(),
+                "Test",
+                List.of(
+                    new CommerceOperationsService.PurchaseLine(
+                        variant, 2, new BigDecimal("100"), List.of()))));
+    commerce.receivePurchase(receipt);
+    commerce.receivePurchase(receipt);
+    assertThat(
+            jdbc.queryForObject(
+                "select stock_quantity from product_variant where id=?", Integer.class, variant))
+        .isEqualTo(7);
+    assertThat(
+            jdbc.queryForObject(
+                "select average_cost from product_variant where id=?", BigDecimal.class, variant))
+        .isEqualByComparingTo("71.43");
+    assertThat(commerce.purchaseDetails(receipt)).hasSize(1);
+    assertThatThrownBy(() -> commerce.cancelPurchase(receipt))
+        .hasMessageContaining("chưa nhập kho");
+  }
+
+  @Test
+  void purchaseRejectsDuplicateChassisWithoutChangingStock() {
+    login(seller);
+    jdbc.update("update product set product_type='MOTORBIKE' where id=?", product);
+    String serial = UUID.randomUUID().toString();
+    Long supplier = commerce.supplier(null, "Supplier", null, null, null, true);
+    Long receipt =
+        commerce.purchase(
+            new CommerceOperationsService.Purchase(
+                supplier,
+                "P-" + serial,
+                null,
+                List.of(
+                    new CommerceOperationsService.PurchaseLine(
+                        variant,
+                        2,
+                        new BigDecimal("70"),
+                        List.of(
+                            new CommerceOperationsService.Serial(serial, "E-" + serial),
+                            new CommerceOperationsService.Serial(serial, "E2-" + serial))))));
+    assertThatThrownBy(() -> commerce.receivePurchase(receipt))
+        .isInstanceOf(RuntimeException.class);
+    assertThat(
+            jdbc.queryForObject(
+                "select stock_quantity from product_variant where id=?", Integer.class, variant))
+        .isEqualTo(5);
+    assertThat(
+            jdbc.queryForObject(
+                "select count(*) from vehicle_unit where variant_id=?", Long.class, variant))
+        .isZero();
+    assertThat(
+            jdbc.queryForObject(
+                "select status from purchase_receipt where id=?", String.class, receipt))
+        .isEqualTo("DRAFT");
+  }
+
+  @Test
+  void negotiatedQuoteSellsUnpublishedPriceWithoutChangingCatalogAndChecksOwner() {
+    login(seller);
+    jdbc.update("update product_variant set price=0 where id=?", variant);
+    Long quote =
+        negotiated.offer(
+            new NegotiatedQuoteService.Offer(
+                customer,
+                variant,
+                1,
+                new BigDecimal("140"),
+                Instant.now().plusSeconds(3600),
+                "Agreed price"));
+    Long other = user("other" + UUID.randomUUID(), "ROLE_CUSTOMER");
+    login(other);
+    assertThatThrownBy(() -> negotiated.prepare(quote)).hasMessageContaining("tìm");
+    login(customer);
+    UUID draft = negotiated.prepare(quote);
+    var o = chatOrders.confirm(draft, new ChatOrderService.Confirm(request(draft), true, true));
+    assertThat(o.totalAmount()).isEqualByComparingTo("140");
+    assertThat(
+            chatOrders
+                .confirm(draft, new ChatOrderService.Confirm(request(draft), true, true))
+                .id())
+        .isEqualTo(o.id());
+    assertThat(
+            jdbc.queryForObject(
+                "select price from product_variant where id=?", BigDecimal.class, variant))
+        .isEqualByComparingTo("0");
+    assertThat(
+            jdbc.queryForObject(
+                "select stock_quantity from product_variant where id=?", Integer.class, variant))
+        .isEqualTo(4);
+    assertThat(
+            jdbc.queryForObject(
+                "select admin_quote_id from order_item where order_id=?", Long.class, o.id()))
+        .isEqualTo(quote);
+  }
+
+  @Test
+  void withdrawnQuoteCannotCreateOrder() {
+    login(seller);
+    Long q =
+        negotiated.offer(
+            new NegotiatedQuoteService.Offer(
+                customer,
+                variant,
+                1,
+                new BigDecimal("110"),
+                Instant.now().plusSeconds(3600),
+                null));
+    login(customer);
+    UUID draft = negotiated.prepare(q);
+    login(seller);
+    negotiated.cancel(q);
+    login(customer);
+    assertThatThrownBy(
+            () ->
+                chatOrders.confirm(draft, new ChatOrderService.Confirm(request(draft), true, true)))
+        .hasMessageContaining("hiệu lực");
+    assertThat(
+            jdbc.queryForObject(
+                "select stock_quantity from product_variant where id=?", Integer.class, variant))
+        .isEqualTo(5);
+  }
+
+  @Test
+  void counterSaleDoesNotConsumeOnlineCartAndRetryIsIdempotent() {
+    login(customer);
+    carts.add(new CartRequests.Item(product, 1, "black", variant));
+    login(seller);
+    UUID key = UUID.randomUUID();
+    var sale =
+        new CounterSalesService.Sale(
+            key,
+            customer,
+            "Buyer",
+            "0900000000",
+            List.of(new CounterSalesService.Line(product, variant, 1, List.of())),
+            new BigDecimal("120"),
+            "At counter");
+    var o = counter.sell(sale);
+    assertThat(counter.sell(sale).id()).isEqualTo(o.id());
+    assertThat(o.status()).isEqualTo("READY_FOR_PICKUP");
+    assertThat(
+            jdbc.queryForObject(
+                "select count(*) from payment where order_id=?", Long.class, o.id()))
+        .isEqualTo(1);
+    assertThat(
+            jdbc.queryForObject(
+                "select count(*) from outbox_event where order_id=? and type='ORDER_PLACED'",
+                Long.class,
+                o.id()))
+        .isZero();
+    assertThat(cartStore.snapshot(customer).items()).hasSize(1);
+    assertThat(jdbc.queryForObject("select channel from orders where id=?", String.class, o.id()))
+        .isEqualTo("COUNTER");
+  }
+
+  @Test
+  void expirationRestoresReservedStockOnceAndPreservesPaidOrder() {
+    var o = order(1);
+    jdbc.update("update orders set reserved_until=now()-interval '1 minute' where id=?", o.id());
+    SecurityContextHolder.clearContext();
+    expiration.expire();
+    expiration.expire();
+    assertThat(jdbc.queryForObject("select status from orders where id=?", String.class, o.id()))
+        .isEqualTo("CANCELLED");
+    assertThat(
+            jdbc.queryForObject(
+                "select stock_quantity from product_variant where id=?", Integer.class, variant))
+        .isEqualTo(5);
+    var paid = order(1);
+    login(seller);
+    store.collect(paid.id(), paid.totalAmount(), "paid-" + paid.id());
+    jdbc.update("update orders set reserved_until=now()-interval '1 minute' where id=?", paid.id());
+    SecurityContextHolder.clearContext();
+    expiration.expire();
+    assertThat(jdbc.queryForObject("select status from orders where id=?", String.class, paid.id()))
+        .isEqualTo("NEW");
+  }
+
+  @Test
+  void appointmentsPreventOverlapAllowRescheduleAndProtectOwner() {
+    login(customer);
+    Instant start = Instant.now().plusSeconds(7200);
+    Long a =
+        commerce.appointment(
+            new CommerceOperationsService.AppointmentInput(
+                product,
+                "CONSULTATION",
+                start,
+                start.plusSeconds(1800),
+                "Buyer",
+                "0900000000",
+                null));
+    assertThatThrownBy(
+            () ->
+                commerce.appointment(
+                    new CommerceOperationsService.AppointmentInput(
+                        product,
+                        "CONSULTATION",
+                        start,
+                        start.plusSeconds(900),
+                        "Buyer",
+                        "0900000000",
+                        null)))
+        .hasMessageContaining("Khung giờ");
+    Long other = user("schedule" + UUID.randomUUID(), "ROLE_CUSTOMER");
+    login(other);
+    assertThatThrownBy(
+            () -> commerce.reschedule(a, start.plusSeconds(3600), start.plusSeconds(5400)))
+        .hasMessageContaining("tìm");
+    login(seller);
+    commerce.appointmentStatus(a, "CONFIRMED");
+    login(customer);
+    commerce.reschedule(a, start.plusSeconds(3600), start.plusSeconds(5400));
+    assertThat(jdbc.queryForObject("select status from appointment where id=?", String.class, a))
+        .isEqualTo("REQUESTED");
+  }
+
+  @Test
+  void customerSupportMessagesArePrivateAndConversationCannotBeForged() {
+    login(customer);
+    Long ticket =
+        commerce.ticket(
+            new CommerceOperationsService.TicketInput(
+                null, null, null, "Need help", "First message"));
+    Long other = user("support" + UUID.randomUUID(), "ROLE_CUSTOMER");
+    login(other);
+    assertThatThrownBy(() -> commerce.messages(ticket)).hasMessageContaining("tìm");
+    login(seller);
+    commerce.message(ticket, "Answer");
+    assertThat(commerce.messages(ticket)).hasSize(2);
+    login(customer);
+    assertThat(commerce.mine("notifications")).isNotEmpty();
+    assertThatThrownBy(
+            () ->
+                commerce.ticket(
+                    new CommerceOperationsService.TicketInput(
+                        null, null, UUID.randomUUID().toString(), "Forged", "Body")))
+        .hasMessageContaining("hội thoại");
+  }
+
+  @Test
+  void passwordResetQueuesEncryptedSecretAndPublicListsNeverExposeIt() {
+    login(customer);
+    accountSecurity.request(users.findById(customer).orElseThrow().getEmail());
+    var notification =
+        jdbc.queryForMap(
+            "select * from store_notification where recipient_id=? order by id desc limit 1",
+            customer);
+    assertThat(notification.get("email_status")).isEqualTo("UNCONFIGURED");
+    assertThat((String) notification.get("encrypted_email_body")).doesNotContain("token=");
+    assertThat(commerce.mine("notifications").getFirst())
+        .doesNotContainKeys("encrypted_email_body", "token_hash");
+    assertThat(
+            jdbc.queryForObject(
+                "select token_hash from password_reset where user_id=?", String.class, customer))
+        .hasSize(64);
+  }
+
+  @Test
+  void profitReportsUnknownCostsInsteadOfInventingProfit() {
+    var o = order(1);
+    complete(o);
+    login(seller);
+    var report = commerce.profit(Instant.now().minusSeconds(3600), Instant.now().plusSeconds(1));
+    assertThat(((Number) report.get("unknown_cost_lines")).longValue()).isPositive();
+    assertThat(report.get("profit")).isNull();
+    assertThat(documents.document(o.id())).isNotNull();
+  }
+
+  @Test
+  void deliveredMotorcycleRequiresHandoverAndServicesHaveIdempotentCashLedger() {
+    login(seller);
+    jdbc.update("update product set product_type='MOTORBIKE' where id=?", product);
+    Long vehicle =
+        store.receiveVehicle(variant, "C-" + UUID.randomUUID(), "E-" + UUID.randomUUID(), false);
+    login(customer);
+    var request =
+        new CheckoutRequest(
+            UUID.randomUUID(),
+            OrderType.RETAIL,
+            PaymentMethod.COD,
+            "Buyer",
+            "0900000000",
+            "Store",
+            null,
+            null,
+            "PICKUP",
+            Instant.now().plusSeconds(3600));
+    var o =
+        orders.place(
+            new CartStore.Snapshot(
+                customer,
+                null,
+                List.of(new vn.motoshop.document.Cart.Line(product, null, 1, variant))),
+            request);
+    login(seller);
+    orders.transition(o.id(), OrderStatus.CONFIRMED);
+    store.assignVehicle(vehicle, o.items().getFirst().id());
+    store.collect(o.id(), o.totalAmount(), "bike-" + o.id());
+    orders.transition(o.id(), OrderStatus.READY_FOR_PICKUP);
+    assertThatThrownBy(() -> orders.transition(o.id(), OrderStatus.DONE))
+        .hasMessageContaining("bàn giao");
+    commerce.handover(
+        o.id(),
+        new CommerceOperationsService.Handover(
+            "Buyer", "0900000000", true, true, true, true, true, "Warranty card", "Tools", null));
+    orders.transition(o.id(), OrderStatus.DONE);
+    login(customer);
+    Long service =
+        commerce.service(
+            new CommerceOperationsService.ServiceInput(
+                vehicle, "MAINTENANCE", 1000, null, "First maintenance"));
+    login(seller);
+    commerce.serviceUpdate(
+        service, new CommerceOperationsService.ServiceUpdate("RECEIVED", null, null, null, null));
+    commerce.serviceUpdate(
+        service,
+        new CommerceOperationsService.ServiceUpdate(
+            "READY", "Checked", new BigDecimal("50"), Instant.now().plusSeconds(86400), List.of()));
+    UUID key = UUID.randomUUID();
+    commerce.collectService(service, new BigDecimal("50"), key, "Cash maintenance");
+    commerce.collectService(service, new BigDecimal("50"), key, "Cash maintenance");
+    assertThat(
+            jdbc.queryForObject(
+                "select count(*) from service_cash_entry where job_id=?", Long.class, service))
+        .isEqualTo(1);
+    Long entry =
+        jdbc.queryForObject(
+            "select id from service_cash_entry where job_id=?", Long.class, service);
+    UUID reverse = UUID.randomUUID();
+    commerce.reverseServiceCash(service, entry, reverse, "Wrong receipt");
+    commerce.reverseServiceCash(service, entry, reverse, "Wrong receipt");
+    assertThatThrownBy(
+            () ->
+                commerce.serviceUpdate(
+                    service,
+                    new CommerceOperationsService.ServiceUpdate(
+                        "RETURNED", null, null, null, null)))
+        .hasMessageContaining("thu đủ");
+    commerce.collectService(service, new BigDecimal("50"), UUID.randomUUID(), "Correct cash");
+    commerce.serviceUpdate(
+        service, new CommerceOperationsService.ServiceUpdate("RETURNED", null, null, null, null));
+    login(customer);
+    assertThat(commerce.serviceDetails(service)).containsKey("history");
+    assertThat(commerce.vehicles()).extracting(row -> row.get("id")).contains(vehicle);
+  }
+
+  @Test
+  void damagedReturnRemovesRevenueButKeepsTheLostCost() {
+    login(seller);
+    commerce.openingCost(variant, new BigDecimal("60"), "Opening invoice");
+    var o = order(1);
+    complete(o);
+    login(customer);
+    Long returned = store.requestReturn(o.items().getFirst().id(), 1, "Damaged product", List.of());
+    login(seller);
+    store.resolveReturn(returned, true, false, "return-cost-" + o.id(), true);
+    jdbc.update("update orders set delivered_at='2021-04-11T12:00:00Z' where id=?", o.id());
+    var report =
+        commerce.profit(
+            Instant.parse("2021-04-11T00:00:00Z"), Instant.parse("2021-04-12T00:00:00Z"));
+    assertThat((BigDecimal) report.get("net_sales")).isEqualByComparingTo("0");
+    assertThat((BigDecimal) report.get("known_cost")).isEqualByComparingTo("60");
+    assertThat((BigDecimal) report.get("profit")).isEqualByComparingTo("-60");
   }
 }

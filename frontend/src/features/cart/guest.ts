@@ -1,3 +1,4 @@
+import { track } from "../tracking/tracker";
 import { create } from "zustand";
 import { sales } from "../../api/sales";
 export interface Line {
@@ -70,6 +71,12 @@ export function guestQuantity(
   colorCode: string | null = null,
   variantId: number | null = null,
 ) {
+  const previous =
+    useGuestCart
+      .getState()
+      .items.find(
+        (i) => lineKey(i) === lineKey({ productId, colorCode, variantId }),
+      )?.quantity || 0;
   const lines = useGuestCart
     .getState()
     .items.filter(
@@ -84,6 +91,15 @@ export function guestQuantity(
     });
   if (lines.length > 100) throw new Error("Giỏ tối đa 100 sản phẩm");
   useGuestCart.getState().set(lines);
+  if (quantity !== previous)
+    track(
+      quantity > previous ? "GUEST_ADD_TO_CART" : "GUEST_REMOVE_FROM_CART",
+      {
+        productId,
+        quantity: Math.abs(Math.min(99, quantity) - previous),
+        ...(colorCode ? { colorCode } : {}),
+      },
+    );
 }
 // Retry merge is explicit: backend merge adds quantities and has no idempotency key.
 let merging: Promise<void> | null = null;

@@ -19,7 +19,7 @@ export default function Reviews() {
   return (
     <>
       <h1>Quản lý đánh giá</h1>
-      <p>Giữ nguyên nội dung khách viết. Chỉ ẩn hoặc khôi phục kèm lý do.</p>
+      <p>Trả lời khách hàng; ẩn hoặc khôi phục đánh giá kèm lý do.</p>
       {error && <p role="alert">{error}</p>}
       {q.isError && <p role="alert">Chưa tải được đánh giá.</p>}
       {q.isPending && <p>Đang tải…</p>}

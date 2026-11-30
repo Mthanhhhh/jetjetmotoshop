@@ -76,6 +76,9 @@ export interface Article {
   createdAt: string;
 }
 export interface Review {
+  images?: string[];
+  adminReply?: string;
+  repliedAt?: string;
   id: string;
   rating: number;
   content: string;
@@ -121,6 +124,8 @@ export interface OrderSummary {
   createdAt: string;
 }
 export interface Order extends OrderSummary {
+  reservedUntil?: string;
+  channel?: "ONLINE" | "COUNTER";
   fulfillmentMethod?: "DELIVERY" | "PICKUP";
   shippingFee?: number;
   paymentReview?: boolean;

@@ -14,6 +14,7 @@ public class AiAuditLog {
   @Id private String id;
   private String conversationId;
   private List<String> tools;
+  private List<String> sources;
   private long latencyMs;
   private String outcome;
   private Instant ts;

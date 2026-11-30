@@ -95,38 +95,45 @@ public class ChatService {
     } else {
       var model = models.getIfAvailable();
       if (model == null) {
-        ownership.release(conversationId);
-        throw new vn.motoshop.exception.ApiException(
-            org.springframework.http.HttpStatus.SERVICE_UNAVAILABLE, "Chưa bật chat model");
+        generated = Flux.just(fallback(message, turn));
+      } else {
+        var memory =
+            MessageWindowChatMemory.builder()
+                .chatMemoryRepository(repository)
+                .maxMessages(20)
+                .build();
+        var client =
+            ChatClient.builder(model, observations, null, null)
+                .defaultSystem(system)
+                .defaultAdvisors(
+                    MessageChatMemoryAdvisor.builder(memory).order(-200).build(),
+                    ToolCallingAdvisor.builder().advisorOrder(-150).build(),
+                    new ToolBudgetAdvisor(turn),
+                    new RagAdvisor(vectors, turn))
+                .build();
+        var context = new HashMap<String, Object>();
+        context.put("turn", turn);
+        context.put("conversationId", conversationId);
+        if (authentication != null
+            && authentication.getPrincipal() instanceof ShopPrincipal principal)
+          context.put("username", principal.getUsername());
+        var request =
+            client
+                .prompt()
+                .user(message)
+                .tools(products)
+                .toolContext(context)
+                .advisors(a -> a.param(ChatMemory.CONVERSATION_ID, conversationId));
+        if (customer) request.tools(orders);
+        generated =
+            request.stream()
+                .content()
+                .onErrorResume(
+                    ex ->
+                        turn.calls.get() >= maxTools
+                            ? Flux.error(ex)
+                            : Flux.just(fallback(message, turn)));
       }
-      var memory =
-          MessageWindowChatMemory.builder()
-              .chatMemoryRepository(repository)
-              .maxMessages(20)
-              .build();
-      var client =
-          ChatClient.builder(model, observations, null, null)
-              .defaultSystem(system)
-              .defaultAdvisors(
-                  MessageChatMemoryAdvisor.builder(memory).order(-200).build(),
-                  ToolCallingAdvisor.builder().advisorOrder(-150).build(),
-                  new ToolBudgetAdvisor(turn),
-                  new RagAdvisor(vectors, turn))
-              .build();
-      var context = new HashMap<String, Object>();
-      context.put("turn", turn);
-      if (authentication != null
-          && authentication.getPrincipal() instanceof ShopPrincipal principal)
-        context.put("username", principal.getUsername());
-      var request =
-          client
-              .prompt()
-              .user(message)
-              .tools(products)
-              .toolContext(context)
-              .advisors(a -> a.param(ChatMemory.CONVERSATION_ID, conversationId));
-      if (customer) request.tools(orders);
-      generated = request.stream().content();
     }
     var output = new StringBuilder();
     var blocked = new AtomicBoolean();
@@ -177,7 +184,16 @@ public class ChatService {
                             output.toString()));
                     repository.saveAll(conversationId, persisted);
                   }
-                  outcome.set("success");
+                  if (turn.tools.contains("catalogFallback")) {
+                    var saved =
+                        new ArrayList<org.springframework.ai.chat.messages.Message>(previous);
+                    saved.add(new org.springframework.ai.chat.messages.UserMessage(message));
+                    saved.add(
+                        new org.springframework.ai.chat.messages.AssistantMessage(
+                            output.toString()));
+                    repository.saveAll(conversationId, saved);
+                  }
+                  outcome.set(turn.tools.contains("catalogFallback") ? "fallback" : "success");
                   var chunks = new ArrayList<Chunk>();
                   if (turn.orderDraft != null)
                     chunks.add(new Chunk("order-draft", Map.of("draft", turn.orderDraft)));
@@ -209,12 +225,37 @@ public class ChatService {
         .doFinally(
             signal -> {
               try {
-                if (!outcome.get().equals("success")) repository.saveAll(conversationId, previous);
+                if (!Set.of("success", "fallback").contains(outcome.get()))
+                  repository.saveAll(conversationId, previous);
                 audit(conversationId, turn, started, outcome.get());
               } finally {
                 ownership.release(conversationId);
               }
             });
+  }
+
+  private String fallback(String message, ChatTurn turn) {
+    turn.tools.add("catalogFallback");
+    try {
+      var context = new org.springframework.ai.chat.model.ToolContext(Map.of("turn", turn));
+      var found =
+          products.searchProducts(
+              message.substring(0, Math.min(message.length(), 300)),
+              null,
+              null,
+              null,
+              null,
+              context);
+      if (!found.isEmpty())
+        return "Tư vấn AI đang tạm gián đoạn. Tôi đã tìm sản phẩm từ danh mục hiện tại ở bên dưới."
+            + " Bạn hãy mở sản phẩm để kiểm tra phiên bản, giá và tồn; hoặc chọn chuyển quản"
+            + " lý để được hỗ trợ. Đơn hàng chỉ được tạo sau bước xác nhận của bạn.";
+    } catch (RuntimeException ex) {
+      /* Catalog remains available through the normal product pages. */
+    }
+    return "Tư vấn AI đang tạm gián đoạn. Bạn vẫn có thể tìm sản phẩm, đặt hàng trên website hoặc"
+        + " chọn chuyển quản lý trong khung chat. Tôi chưa xác minh giá và tồn kho cho yêu"
+        + " cầu này.";
   }
 
   private void audit(String conversationId, ChatTurn turn, long started, String outcome) {
@@ -230,6 +271,7 @@ public class ChatService {
       log.setId(UUID.randomUUID().toString());
       log.setConversationId(conversationId);
       log.setTools(List.copyOf(turn.tools));
+      log.setSources(List.copyOf(turn.sources));
       log.setLatencyMs(latency);
       log.setOutcome(outcome);
       log.setTs(Instant.now());

@@ -1,3 +1,4 @@
+import { AiAuditPanel } from "../../features/admin/AiAuditPanel";
 import { useState } from "react";
 import { create } from "zustand";
 import { adminApi } from "../../api/admin";
@@ -30,7 +31,8 @@ export default function Reindex() {
   }
   return (
     <>
-      <Heading title="Reindex VectorStore" />
+      <Heading title="AI và tìm kiếm" />
+      <AiAuditPanel />
       <div className="card form-stack">
         <h2>Cập nhật không gian tìm kiếm</h2>
         <p>

@@ -11,6 +11,8 @@ const Analytics = lazy(() =>
     default: m.AnalyticsPage,
   })),
 );
+const Commerce = lazy(() => import("../pages/admin/Commerce"));
+const SaleDocumentPage = lazy(() => import("../pages/SaleDocumentPage"));
 const StoreOperations = lazy(() => import("../pages/admin/StoreOperations"));
 const AdminProducts = lazy(() => import("../pages/admin/Products"));
 const ProductEditor = lazy(() => import("../pages/admin/ProductEditor"));
@@ -78,6 +80,7 @@ export function App() {
             <Route path="password-resets" element={<PasswordResets />} />
             <Route path="history" element={<Audit />} />
             <Route path="store" element={<StoreOperations />} />
+            <Route path="commerce" element={<Commerce />} />
             <Route path="products/new" element={<ProductEditor />} />
             <Route path="products/:id/edit" element={<ProductEditor />} />
             <Route path="orders" element={<AdminOrders />} />
@@ -125,6 +128,7 @@ export function App() {
           <Route path="403" element={<StatusPage code={403} />} />
           <Route element={<ProtectedRoute />}>
             <Route path="tai-khoan" element={<ProfilePage />} />
+            <Route path="chung-tu/:id" element={<SaleDocumentPage />} />
             <Route path="ho-so" element={<ProfilePage />} />
           </Route>
           <Route element={<ProtectedRoute roles={["ROLE_ADMIN"]} />}>

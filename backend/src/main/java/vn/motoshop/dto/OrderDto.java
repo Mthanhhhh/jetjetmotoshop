@@ -25,7 +25,9 @@ public record OrderDto(
     String trackingNumber,
     Instant pickupAt,
     Instant deliveredAt,
-    boolean paymentReview) {
+    boolean paymentReview,
+    Instant reservedUntil,
+    String channel) {
   public record Item(
       Long productId,
       String productNameSnapshot,
@@ -84,6 +86,8 @@ public record OrderDto(
         o.getTrackingNumber(),
         o.getPickupAt(),
         o.getDeliveredAt(),
-        o.isPaymentReview());
+        o.isPaymentReview(),
+        o.getReservedUntil(),
+        o.getChannel());
   }
 }

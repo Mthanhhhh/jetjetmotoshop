@@ -37,6 +37,8 @@ export function ChatWidget() {
 }
 function ChatPanel({ userId }: { userId?: number }) {
   const cache = useQueryClient();
+  const [handoff, setHandoff] = useState(false),
+    [handoffNotice, setHandoffNotice] = useState("");
   const [open, setOpen] = useState(false),
     [messages, setMessages] = useState<Message[]>([]),
     [conversation, setConversation] = useState<string>(),
@@ -292,6 +294,66 @@ function ChatPanel({ userId }: { userId?: number }) {
             <ChatOrderDrafts />
             <div ref={end} />
           </div>
+          {conversation && (
+            <div className="chat-handoff">
+              <Button
+                variant="ghost"
+                disabled={busy}
+                onClick={() => setHandoff((v) => !v)}
+              >
+                Chuyển quản lý hỗ trợ
+              </Button>
+              {handoff && (
+                <form
+                  className="form-stack"
+                  onSubmit={async (e) => {
+                    e.preventDefault();
+                    const f = new FormData(e.currentTarget);
+                    setBusy(true);
+                    try {
+                      const res = (
+                        await api.post<{ ticketId: number }>("/chat/handoff", {
+                          conversationId: conversation,
+                          anonymousId: userId ? null : anonymousId(),
+                          name: f.get("name"),
+                          phone: f.get("phone"),
+                          consent: f.get("consent") === "on",
+                        })
+                      ).data;
+                      setHandoffNotice(
+                        `Đã chuyển yêu cầu #${res.ticketId}. Quản lý sẽ liên hệ với bạn.`,
+                      );
+                      setHandoff(false);
+                    } catch (err) {
+                      setError(errorMessage(err));
+                    } finally {
+                      setBusy(false);
+                    }
+                  }}
+                >
+                  <label>
+                    Họ tên
+                    <input name="name" required maxLength={150} />
+                  </label>
+                  <label>
+                    Điện thoại
+                    <input
+                      name="phone"
+                      required
+                      pattern="[+0-9 .()\\-]{8,20}"
+                    />
+                  </label>
+                  <label>
+                    <input name="consent" type="checkbox" required />
+                    Tôi đồng ý chuyển nội dung hội thoại và thông tin liên hệ
+                    cho quản lý.
+                  </label>
+                  <Button disabled={busy}>Gửi yêu cầu hỗ trợ</Button>
+                </form>
+              )}
+              {handoffNotice && <p role="status">{handoffNotice}</p>}
+            </div>
+          )}
           {history.isError && (
             <button
               className="chat-error"

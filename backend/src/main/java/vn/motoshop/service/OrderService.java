@@ -28,6 +28,9 @@ public class OrderService {
   private final ObjectMapper mapper;
   private final BigDecimal shippingFee;
 
+  @Value("${app.orders.reservation-minutes:120}")
+  private long reservationMinutes;
+
   public OrderService(
       OrderRepository orders,
       OrderItemRepository items,
@@ -59,6 +62,43 @@ public class OrderService {
   public OrderDto place(CartStore.Snapshot cart, CheckoutRequest request) {
     Long uid = current.id();
     if (!uid.equals(cart.userId())) throw ApiException.notFound();
+    return create(uid, cart, request, null);
+  }
+
+  @PreAuthorize("hasRole('CUSTOMER')")
+  @Transactional
+  public OrderDto placeQuoted(CartStore.Snapshot cart, CheckoutRequest request, Long quoteId) {
+    var quote = db.find(AdminQuote.class, quoteId, LockModeType.PESSIMISTIC_WRITE);
+    if (quote == null || !quote.getCustomer().getId().equals(current.id()))
+      throw ApiException.notFound();
+    if (quote.getConfirmedOrder() != null) return mine(quote.getConfirmedOrder().getId());
+    if (!"OFFERED".equals(quote.getStatus()) || !quote.getExpiresAt().isAfter(Instant.now()))
+      throw ApiException.conflict("Báo giá đã hết hiệu lực");
+    if (cart.items().size() != 1
+        || !Objects.equals(cart.items().getFirst().variantId(), quote.getVariant().getId())
+        || cart.items().getFirst().quantity() != quote.getQuantity())
+      throw ApiException.conflict("Lựa chọn không khớp báo giá");
+    var order = create(current.id(), cart, request, quote);
+    quote.setConfirmedOrder(db.getReference(Order.class, order.id()));
+    quote.setStatus("ACCEPTED");
+    return order;
+  }
+
+  @PreAuthorize("hasRole('ADMIN')")
+  @Transactional
+  public OrderDto placeCounter(Long customerId, CartStore.Snapshot cart, CheckoutRequest request) {
+    var order = create(customerId, cart, request, null);
+    var stored = db.find(Order.class, order.id());
+    db.createQuery("delete from OutboxEvent e where e.orderId=:id and e.type='ORDER_PLACED'")
+        .setParameter("id", order.id())
+        .executeUpdate();
+    stored.setChannel("COUNTER");
+    stored.setReservedUntil(null);
+    return detail(stored);
+  }
+
+  private OrderDto create(
+      Long uid, CartStore.Snapshot cart, CheckoutRequest request, AdminQuote negotiated) {
     db.find(User.class, uid, LockModeType.PESSIMISTIC_WRITE);
     var previous = orders.findByUser_IdAndCheckoutKey(uid, request.requestId());
     if (previous.isPresent()) return detail(previous.get());
@@ -101,6 +141,7 @@ public class OrderService {
     order.setAddress(request.address());
     order.setNote(request.note());
     order.setCreatedAt(now);
+    order.setReservedUntil(now.plusSeconds(reservationMinutes * 60));
     order.setFulfillmentMethod(
         request.fulfillmentMethod() == null ? "DELIVERY" : request.fulfillmentMethod());
     Long addressId = request.addressId();
@@ -140,16 +181,26 @@ public class OrderService {
     for (var entry : selected.entrySet()) {
       var p = db.find(Product.class, entry.getKey().productId());
       var selection = selections.resolve(p, entry.getKey().variantId(), entry.getKey().colorCode());
+      if (negotiated != null)
+        selection =
+            new SelectionService.Selection(
+                selection.variantId(),
+                selection.colorCode(),
+                selection.colorName(),
+                selection.size(),
+                negotiated.getUnitPrice(),
+                selection.stock(),
+                selection.warrantyMonths());
       var offer =
           PromotionPricing.select(
               selection.price(),
-              promotions.stream()
-                  .filter(promo -> promo.getProduct().getId().equals(p.getId()))
-                  .toList());
+              (negotiated == null ? promotions : List.<Promotion>of())
+                  .stream().filter(promo -> promo.getProduct().getId().equals(p.getId())).toList());
       BigDecimal discount = offer.discount();
       Promotion gift = offer.gift();
       Promotion bestDiscount = offer.bestDiscount();
       var line = line(order, p, selection, entry.getValue(), discount, false);
+      if (negotiated != null) line.setAdminQuoteId(negotiated.getId());
       lines.add(line);
       if (bestDiscount != null) snapshotPromotion(line, bestDiscount, discount);
       total = total.add(line.getUnitPrice().multiply(BigDecimal.valueOf(line.getQuantity())));
@@ -168,6 +219,11 @@ public class OrderService {
     if (total.precision() - total.scale() > 13)
       throw ApiException.conflict("Tổng tiền vượt giới hạn");
     order.setTotalAmount(total);
+    boolean containsBike =
+        lines.stream().anyMatch(i -> i.getProduct().getProductType() == ProductType.MOTORBIKE);
+    if ((containsBike || total.compareTo(new BigDecimal("20000000")) >= 0)
+        && !"PICKUP".equals(order.getFulfillmentMethod()))
+      throw ApiException.conflict("Đơn có xe hoặc từ 20 triệu đồng phải nhận tại cửa hàng");
     items.saveAllAndFlush(lines);
     business.history(order, null, "NEW");
     var outbox = new OutboxEvent();
@@ -231,6 +287,7 @@ public class OrderService {
     item.setGift(gift);
     item.setDiscountApplied(discount);
     item.setUnitPrice(selection.price().subtract(discount));
+    item.setUnitCostSnapshot(variant == null ? null : variant.getAverageCost());
     db.persist(item);
     business.movement(
         product, variant, -quantity, gift ? "GIFT_RESERVED" : "ORDER_RESERVED", order.getId());
@@ -346,6 +403,16 @@ public class OrderService {
       }
     }
     if (next == OrderStatus.DONE) {
+      boolean bike =
+          items.findByOrder_IdOrderById(id).stream()
+              .anyMatch(i -> i.getProduct().getProductType() == ProductType.MOTORBIKE);
+      if (bike
+          && db.createQuery(
+                      "select count(h) from HandoverRecord h where h.order=:o and h.accepted=true",
+                      Long.class)
+                  .setParameter("o", order)
+                  .getSingleResult()
+              == 0) throw ApiException.conflict("Cần lập hồ sơ bàn giao xe trước khi hoàn tất");
       order.setDeliveredAt(Instant.now());
       var completed = new OutboxEvent();
       completed.setType("ORDER_COMPLETED");

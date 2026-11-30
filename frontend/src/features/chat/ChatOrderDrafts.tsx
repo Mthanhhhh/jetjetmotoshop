@@ -49,7 +49,7 @@ export function ChatOrderDrafts() {
     </>
   );
 }
-function DraftCard({ draft: d }: { draft: Draft }) {
+export function DraftCard({ draft: d }: { draft: Draft }) {
   const user = useAuth((s) => s.user),
     cache = useQueryClient();
   const [method, setMethod] = useState(

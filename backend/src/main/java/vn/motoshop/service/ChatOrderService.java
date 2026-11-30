@@ -27,6 +27,7 @@ public class ChatOrderService {
   private final OrderService orders;
   private final ObjectMapper json;
   private final BigDecimal deliveryFee;
+  @Autowired private CartStore carts;
 
   public ChatOrderService(
       EntityManager db,
@@ -99,11 +100,30 @@ public class ChatOrderService {
         d.getExpiresAt(),
         decode(d.getQuoteJson(), Quote.class),
         d.getConfirmedOrder() == null ? null : d.getConfirmedOrder().getId(),
-        "Chỉ nhận tiền mặt. Báo giá có hiệu lực 15 phút, chưa giữ tồn. Đơn có xe hoặc từ 20 triệu đồng chỉ nhận tại cửa hàng; admin xác nhận và gán số khung trước khi bàn giao. Giá, khuyến mãi và tồn sẽ được kiểm tra lại khi xác nhận.");
+        "Chỉ nhận tiền mặt. Báo giá có hiệu lực 15 phút, chưa giữ tồn. Đơn có xe hoặc từ 20 triệu"
+            + " đồng chỉ nhận tại cửa hàng; admin xác nhận và gán số khung trước khi bàn giao. Giá,"
+            + " khuyến mãi và tồn sẽ được kiểm tra lại khi xác nhận.");
   }
 
   public View prepare(List<Input> input) {
-    if (input == null || input.isEmpty() || input.size() > 20)
+    return prepare(input, null);
+  }
+
+  public View prepare(List<Input> input, String conversationId) {
+    return prepareInternal(input, conversationId, null);
+  }
+
+  public View prepareCheckout(CartStore.Snapshot cart) {
+    if (!current.id().equals(cart.userId())) throw ApiException.notFound();
+    var input =
+        cart.items().stream()
+            .map(l -> new Input(l.productId(), l.variantId(), l.quantity()))
+            .toList();
+    return prepareInternal(input, null, cart);
+  }
+
+  private View prepareInternal(List<Input> input, String conversationId, CartStore.Snapshot cart) {
+    if (input == null || input.isEmpty() || input.size() > (cart == null ? 20 : 100))
       throw ApiException.conflict("Chọn 1–20 dòng sản phẩm");
     var u = db.find(User.class, current.id(), LockModeType.PESSIMISTIC_WRITE);
     if (db.createQuery(
@@ -127,7 +147,7 @@ public class ChatOrderService {
         normalized.entrySet().stream()
             .map(e -> new Input(e.getKey().productId(), e.getKey().variantId(), e.getValue()))
             .toList();
-    var quote = quote(canonical);
+    var quote = quote(canonical, cart == null);
     var d = new ChatOrderDraft();
     d.setId(UUID.randomUUID());
     d.setUser(u);
@@ -135,11 +155,13 @@ public class ChatOrderService {
     d.setExpiresAt(d.getCreatedAt().plusSeconds(900));
     d.setLinesJson(encode(canonical));
     d.setQuoteJson(encode(quote));
+    d.setConversationId(conversationId);
+    if (cart != null) d.setCartSnapshotJson(encode(cart));
     db.persist(d);
     return view(d);
   }
 
-  private Quote quote(List<Input> lines) {
+  private Quote quote(List<Input> lines, boolean chat) {
     var result = new ArrayList<QuotedLine>();
     boolean bike = false;
     for (var i : lines) {
@@ -153,13 +175,14 @@ public class ChatOrderService {
         throw ApiException.conflict("Không đủ hàng cho " + p.getName());
       if (p.getProductType() == ProductType.MOTORBIKE) {
         bike = true;
-        if (i.quantity() != 1)
+        if (chat && i.quantity() != 1)
           throw ApiException.conflict(
               "Mỗi báo giá chỉ mua một xe; liên hệ cửa hàng khi cần nhiều xe");
       }
       var offers =
           db.createQuery(
-                  "select p from Promotion p where p.product.id=:id and p.active=true and p.startAt<=:now and p.endAt>:now order by p.id",
+                  "select p from Promotion p where p.product.id=:id and p.active=true and"
+                      + " p.startAt<=:now and p.endAt>:now order by p.id",
                   Promotion.class)
               .setParameter("id", p.getId())
               .setParameter("now", Instant.now())
@@ -197,14 +220,15 @@ public class ChatOrderService {
                 g.getName()));
       }
     }
-    if (result.stream()
-            .filter(
-                l ->
-                    !l.gift()
-                        && db.find(Product.class, l.productId()).getProductType()
-                            == ProductType.MOTORBIKE)
-            .count()
-        > 1) throw ApiException.conflict("Mỗi đơn chat chỉ đặt một xe");
+    if (chat
+        && result.stream()
+                .filter(
+                    l ->
+                        !l.gift()
+                            && db.find(Product.class, l.productId()).getProductType()
+                                == ProductType.MOTORBIKE)
+                .count()
+            > 1) throw ApiException.conflict("Mỗi đơn chat chỉ đặt một xe");
     var total =
         result.stream()
             .map(l -> l.unitPrice().multiply(BigDecimal.valueOf(l.quantity())))
@@ -217,7 +241,9 @@ public class ChatOrderService {
   public List<View> pending() {
     return db
         .createQuery(
-            "select d from ChatOrderDraft d where d.user.id=:uid and d.cancelledAt is null and d.confirmedOrder is null and d.expiresAt>:now order by d.createdAt desc",
+            "select d from ChatOrderDraft d where d.user.id=:uid and d.cartSnapshotJson is null and"
+                + " d.cancelledAt is null and d.confirmedOrder is null and d.expiresAt>:now order"
+                + " by d.createdAt desc",
             ChatOrderDraft.class)
         .setParameter("uid", current.id())
         .setParameter("now", Instant.now())
@@ -258,7 +284,12 @@ public class ChatOrderService {
             lines.stream()
                 .map(l -> new Cart.Line(l.productId(), null, l.quantity(), l.variantId()))
                 .toList());
-    var order = orders.place(snapshot, request);
+    if (d.getCartSnapshotJson() != null)
+      snapshot = decode(d.getCartSnapshotJson(), CartStore.Snapshot.class);
+    var order =
+        d.getAdminQuoteId() == null
+            ? orders.place(snapshot, request)
+            : orders.placeQuoted(snapshot, request, d.getAdminQuoteId());
     var expected =
         q.subtotal()
             .add("PICKUP".equals(request.fulfillmentMethod()) ? BigDecimal.ZERO : q.deliveryFee());
@@ -282,6 +313,21 @@ public class ChatOrderService {
       throw ApiException.conflict(
           "Giá, phiên bản hoặc quà tặng đã thay đổi. Chưa tạo đơn; hãy yêu cầu báo giá mới");
     d.setConfirmedOrder(db.getReference(Order.class, order.id()));
+    if (d.getCartSnapshotJson() != null) {
+      var purchased = snapshot;
+      org.springframework.transaction.support.TransactionSynchronizationManager
+          .registerSynchronization(
+              new org.springframework.transaction.support.TransactionSynchronization() {
+                public void afterCommit() {
+                  try {
+                    carts.removePurchased(purchased);
+                  } catch (RuntimeException ex) {
+                    org.slf4j.LoggerFactory.getLogger(ChatOrderService.class)
+                        .warn("Đơn đã tạo; outbox sẽ thử dọn giỏ lại");
+                  }
+                }
+              });
+    }
     return order;
   }
 

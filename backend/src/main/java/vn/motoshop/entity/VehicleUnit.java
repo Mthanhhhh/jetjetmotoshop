@@ -23,6 +23,9 @@ public class VehicleUnit {
   @Column(unique = true, nullable = false)
   private String engineNumber;
 
+  @Column(precision = 15, scale = 2)
+  private java.math.BigDecimal acquisitionCost;
+
   @ManyToOne private OrderItem orderItem;
   private String status = "AVAILABLE";
   private Instant receivedAt = Instant.now();

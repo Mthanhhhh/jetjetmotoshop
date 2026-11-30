@@ -28,6 +28,9 @@ public class ProductVariant {
   @Column(precision = 15, scale = 2)
   private BigDecimal price;
 
+  @Column(precision = 15, scale = 2)
+  private BigDecimal averageCost;
+
   private int stockQuantity;
   private int warrantyMonths;
   private boolean active = true;

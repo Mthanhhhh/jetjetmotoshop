@@ -110,7 +110,8 @@ function ProductDetails({ slug }: { slug: string }) {
           </div>
           {selected && !selected.image && (
             <p className="fine-print">
-              Ảnh tham khảo mẫu xe; chưa có ảnh riêng cho lựa chọn {selected.name}.
+              Ảnh tham khảo mẫu xe; chưa có ảnh riêng cho lựa chọn{" "}
+              {selected.name}.
             </p>
           )}
         </div>
@@ -296,6 +297,12 @@ function ProductDetails({ slug }: { slug: string }) {
                     {"☆".repeat(5 - r.rating)}
                   </div>
                   <p>{r.content}</p>
+                  {r.adminReply && (
+                    <blockquote>
+                      <strong>MotoShop phản hồi</strong>
+                      <p>{r.adminReply}</p>
+                    </blockquote>
+                  )}
                   <strong>{r.author}</strong>
                   <time>{date(r.createdAt)}</time>
                 </article>

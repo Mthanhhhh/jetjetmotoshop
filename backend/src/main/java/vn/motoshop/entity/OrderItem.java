@@ -29,6 +29,11 @@ public class OrderItem {
   @Column(precision = 15, scale = 2)
   private BigDecimal unitPrice;
 
+  @Column(precision = 15, scale = 2)
+  private BigDecimal unitCostSnapshot;
+
+  private Long adminQuoteId;
+
   private Integer quantity;
 
   @ManyToOne(fetch = FetchType.LAZY)

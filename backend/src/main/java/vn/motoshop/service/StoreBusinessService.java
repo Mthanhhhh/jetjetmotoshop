@@ -16,17 +16,21 @@ import vn.motoshop.security.CurrentUser;
 public class StoreBusinessService {
   private final EntityManager db;
   private final CurrentUser current;
+  private final NotificationService notifications;
 
   @org.springframework.beans.factory.annotation.Value("${app.orders.return-days:7}")
   private int returnDays;
 
-  public StoreBusinessService(EntityManager db, CurrentUser current) {
+  public StoreBusinessService(
+      EntityManager db, CurrentUser current, NotificationService notifications) {
     this.db = db;
     this.current = current;
+    this.notifications = notifications;
   }
 
   public User actor() {
-    return db.getReference(User.class, current.id());
+    Long id = current.optionalId();
+    return id == null ? null : db.getReference(User.class, id);
   }
 
   public <T> T required(Class<T> type, Long id) {
@@ -352,6 +356,17 @@ public class StoreBusinessService {
     if (count >= item.getQuantity()) throw ApiException.conflict("Đã gán đủ xe");
     unit.setOrderItem(item);
     unit.setStatus("RESERVED");
+    var costs =
+        db.createQuery(
+                "select u.acquisitionCost from VehicleUnit u where u.orderItem=:i",
+                BigDecimal.class)
+            .setParameter("i", item)
+            .getResultList();
+    if (costs.size() == item.getQuantity() && costs.stream().allMatch(Objects::nonNull))
+      item.setUnitCostSnapshot(
+          costs.stream()
+              .reduce(BigDecimal.ZERO, BigDecimal::add)
+              .divide(BigDecimal.valueOf(item.getQuantity()), 2, java.math.RoundingMode.HALF_UP));
     var assignment = new VehicleAssignment();
     assignment.setVehicleUnit(unit);
     assignment.setOrderItem(item);
@@ -365,6 +380,12 @@ public class StoreBusinessService {
     h.setPreviousStatus(previous);
     h.setStatus(next);
     db.persist(h);
+    if (order.getUser().isEnabled())
+      notifications.send(
+          order.getUser(),
+          "Đơn #" + order.getId(),
+          "Trạng thái đơn: " + next,
+          "/don-hang/" + order.getId());
   }
 
   private BigDecimal received(Order order) {
@@ -479,7 +500,8 @@ public class StoreBusinessService {
   public Long requestReturn(Long itemId, int quantity, String reason, List<Long> vehicleUnitIds) {
     var item = ownedDeliveredLine(itemId);
     if (db.createQuery(
-                "select count(w) from WarrantyClaim w where w.orderItem=:i and w.status not in ('RETURNED','REJECTED')",
+                "select count(w) from WarrantyClaim w where w.orderItem=:i and w.status not in"
+                    + " ('RETURNED','REJECTED')",
                 Long.class)
             .setParameter("i", item)
             .getSingleResult()
@@ -616,7 +638,8 @@ public class StoreBusinessService {
       if (owned == 0) throw ApiException.conflict("Xe không còn thuộc lần mua này");
     }
     if (db.createQuery(
-                "select count(w) from WarrantyClaim w where w.orderItem=:i and w.status not in ('RETURNED','REJECTED') and (:unit is null or w.vehicleUnit.id=:unit)",
+                "select count(w) from WarrantyClaim w where w.orderItem=:i and w.status not in"
+                    + " ('RETURNED','REJECTED') and (:unit is null or w.vehicleUnit.id=:unit)",
                 Long.class)
             .setParameter("i", item)
             .setParameter("unit", unitId)

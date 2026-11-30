@@ -63,6 +63,7 @@ logging:
     com.google.genai: "OFF"
 
 app:
+  public-url: ${APP_PUBLIC_URL:http://127.0.0.1:5173}
   chat:
     requests-per-minute: ${CHAT_REQUESTS_PER_MINUTE:10}
     max-tool-calls: ${CHAT_MAX_TOOL_CALLS:5}
@@ -87,6 +88,9 @@ app:
       SEARCH: 1.5
       RECO_CLICK: 2.0
       ADD_TO_CART: 4.0
+      GUEST_ADD_TO_CART: 4.0
+      GUEST_REMOVE_FROM_CART: 0.0
+      WISHLIST: 5.0
       PURCHASE: 6.0
       REMOVE_FROM_CART: -1.0
   orders:

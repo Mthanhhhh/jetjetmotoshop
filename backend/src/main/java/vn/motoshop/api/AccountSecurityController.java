@@ -36,7 +36,8 @@ public class AccountSecurityController {
     service.request(body.email());
     return Map.of(
         "message",
-        "Nếu tài khoản tồn tại, yêu cầu đã được ghi nhận. Liên hệ cửa hàng để xác minh và nhận liên kết đặt lại mật khẩu.");
+        "Nếu tài khoản tồn tại, yêu cầu gửi liên kết khôi phục qua email đã được ghi nhận. Kiểm tra"
+            + " hộp thư và thư rác; nếu chưa nhận được, liên hệ cửa hàng.");
   }
 
   @PostMapping("/api/auth/password/reset")

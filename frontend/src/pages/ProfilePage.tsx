@@ -1,3 +1,4 @@
+import { CommercePanel } from "../features/account/CommercePanel";
 import { ChangePassword } from "../features/account/AccountSecurity";
 import { CustomerServices } from "../features/account/CustomerServices";
 import { useState } from "react";
@@ -86,6 +87,7 @@ export default function ProfilePage() {
         </form>
       )}
       <ChangePassword />
+      <CommercePanel />
       <CustomerServices />
     </div>
   );

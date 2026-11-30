@@ -11,7 +11,9 @@ public record ReviewDto(
     String content,
     List<String> images,
     Instant createdAt,
-    String author) {
+    String author,
+    String adminReply,
+    Instant repliedAt) {
   public static ReviewDto from(Review r) {
     return new ReviewDto(
         r.getId(),
@@ -20,6 +22,8 @@ public record ReviewDto(
         r.getContent(),
         r.getImages(),
         r.getCreatedAt(),
-        "Khách hàng đã mua");
+        "Khách hàng đã mua",
+        r.getAdminReply(),
+        r.getRepliedAt());
   }
 }

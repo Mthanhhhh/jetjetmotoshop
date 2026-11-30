@@ -36,14 +36,17 @@ public class OrderTools {
 
   @Tool(
       description =
-          "Chuẩn bị báo giá đặt hàng từ các productId, variantId và số lượng khách đã chọn rõ. Nếu chưa rõ phiên bản/màu/kích cỡ, hỏi lại. Không tạo đơn, không thu tiền. Khách phải xác nhận trên mẫu riêng. Đơn xe hoặc từ 20 triệu phải nhận tại cửa hàng, chỉ một xe mỗi báo giá.")
+          "Chuẩn bị báo giá đặt hàng từ các productId, variantId và số lượng khách đã chọn rõ. Nếu"
+              + " chưa rõ phiên bản/màu/kích cỡ, hỏi lại. Không tạo đơn, không thu tiền. Khách phải"
+              + " xác nhận trên mẫu riêng. Đơn xe hoặc từ 20 triệu phải nhận tại cửa hàng, chỉ một"
+              + " xe mỗi báo giá.")
   public vn.motoshop.service.ChatOrderService.View prepareOrder(
       java.util.List<vn.motoshop.service.ChatOrderService.Input> items, ToolContext context) {
     return authenticated(
         context,
         "prepareOrder",
         () -> {
-          var view = drafts.prepare(items);
+          var view = drafts.prepare(items, (String) context.getContext().get("conversationId"));
           ((ChatTurn) context.getContext().get("turn")).orderDraft = view;
           return view;
         });

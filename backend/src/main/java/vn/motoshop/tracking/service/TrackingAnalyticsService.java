@@ -110,7 +110,13 @@ public class TrackingAnalyticsService {
             .append(
                 "eventType",
                 new Document(
-                    "$in", List.of("PRODUCT_VIEW", "ADD_TO_CART", "CHECKOUT_START", "PURCHASE")));
+                    "$in",
+                    List.of(
+                        "PRODUCT_VIEW",
+                        "ADD_TO_CART",
+                        "GUEST_ADD_TO_CART",
+                        "CHECKOUT_START",
+                        "PURCHASE")));
     var branches = new ArrayList<Document>();
     var types = List.of("PRODUCT_VIEW", "ADD_TO_CART", "CHECKOUT_START", "PURCHASE");
     for (int step = 0; step < 4; step++)
@@ -140,6 +146,16 @@ public class TrackingAnalyticsService {
         aggregate(
             List.of(
                 new Document("$match", match),
+                new Document(
+                    "$set",
+                    new Document(
+                        "eventType",
+                        new Document(
+                            "$cond",
+                            List.of(
+                                new Document("$eq", List.of("$eventType", "GUEST_ADD_TO_CART")),
+                                "ADD_TO_CART",
+                                "$eventType")))),
                 new Document("$sort", new Document("ts", 1).append("_id", 1)),
                 new Document(
                     "$group",

@@ -27,6 +27,7 @@ import vn.motoshop.service.CartStore;
 import vn.motoshop.tracking.service.ProfileBuilder;
 
 @Service
+@org.springframework.transaction.annotation.Transactional(readOnly = true)
 public class RecommendationService {
   private final ProductRepository products;
   private final ProductDetailsRepository details;

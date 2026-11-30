@@ -66,6 +66,7 @@ public class ProductIndexer {
         .build();
   }
 
+  @org.springframework.transaction.annotation.Transactional
   public void index(Long id) {
     var vector = store.getIfAvailable();
     if (vector == null) return;

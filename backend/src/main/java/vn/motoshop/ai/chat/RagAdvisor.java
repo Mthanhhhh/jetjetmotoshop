@@ -33,14 +33,23 @@ public class RagAdvisor implements BaseAdvisor {
     var filter =
         b.and(b.in("type", "FAQ", "POLICY", "ARTICLE", "PRODUCT"), b.eq("status", "ACTIVE"))
             .build();
-    var docs =
-        vector.similaritySearch(
-            SearchRequest.builder()
-                .query(request.prompt().getUserMessage().getText())
-                .topK(5)
-                .similarityThreshold(0.4)
-                .filterExpression(filter)
-                .build());
+    List<org.springframework.ai.document.Document> docs;
+    try {
+      docs =
+          vector.similaritySearch(
+              SearchRequest.builder()
+                  .query(request.prompt().getUserMessage().getText())
+                  .topK(5)
+                  .similarityThreshold(0.4)
+                  .filterExpression(filter)
+                  .build());
+    } catch (RuntimeException ex) {
+      org.slf4j.LoggerFactory.getLogger(getClass())
+          .warn(
+              "RAG tạm dừng, tiếp tục dùng dữ liệu sản phẩm SQL: {}",
+              ex.getClass().getSimpleName());
+      return request;
+    }
     var data = new ArrayList<Map<String, Object>>();
     for (var doc : docs) {
       String source =

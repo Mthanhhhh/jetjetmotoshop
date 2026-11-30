@@ -337,7 +337,7 @@ class ChatIntegrationTest {
     model.mode = "provider-error";
     var reply = chat(null, new Guest(UUID.randomUUID(), null), null, "tư vấn xe máy", "10.91.1.1");
     assertThat(reply.text())
-        .contains("event:error")
+        .contains("event:delta", "event:done", "tạm gián đoạn")
         .doesNotContain("PRIVATE_PROVIDER_SECRET", "IllegalStateException");
     var conversation = db.findById(reply.id().toString(), ChatConversation.class);
     assertThat(conversation.getBusyUntil()).isNull();
@@ -379,6 +379,68 @@ class ChatIntegrationTest {
     assertThat(((AssistantMessage) messages.get(1)).getToolCalls()).containsExactly(call);
     assertThat(((ToolResponseMessage) messages.get(2)).getResponses().getFirst().id())
         .isEqualTo("t1");
+  }
+
+  @Test
+  void guestCanHandoffOnlyTheirConversationAndAdminCanRespond() throws Exception {
+    UUID anon = UUID.randomUUID();
+    var reply = chat(null, new Guest(anon, null), null, "Tôi muốn mua xe Honda", "192.0.2.70");
+    String body =
+        json.writeValueAsString(
+            Map.of(
+                "conversationId",
+                reply.id(),
+                "anonymousId",
+                anon,
+                "name",
+                "Buyer",
+                "phone",
+                "0900000000",
+                "consent",
+                true));
+    var result =
+        mvc.perform(
+                post("/api/chat/handoff")
+                    .cookie(reply.cookie())
+                    .contentType("application/json")
+                    .content(body))
+            .andExpect(status().isOk())
+            .andReturn();
+    Long ticket = json.readTree(result.getResponse().getContentAsString()).get("ticketId").asLong();
+    mvc.perform(
+            post("/api/chat/handoff")
+                .cookie(reply.cookie())
+                .contentType("application/json")
+                .content(body))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.ticketId").value(ticket));
+    assertThat(
+            jdbc.queryForObject(
+                "select count(*) from customer_ticket where conversation_id=?",
+                Long.class,
+                reply.id().toString()))
+        .isEqualTo(1);
+    var attacker = user();
+    mvc.perform(
+            post("/api/chat/handoff")
+                .header("Authorization", token(attacker))
+                .contentType("application/json")
+                .content(body))
+        .andExpect(status().isNotFound());
+    var admin = user();
+    admin.setRole("ROLE_ADMIN");
+    users.save(admin);
+    mvc.perform(
+            post("/api/admin/commerce/tickets/" + ticket + "/messages")
+                .header("Authorization", token(admin))
+                .contentType("application/json")
+                .content("{\"content\":\"Đã gọi khách hẹn tư vấn\"}"))
+        .andExpect(status().isOk());
+    mvc.perform(
+            get("/api/admin/commerce/tickets/" + ticket + "/messages")
+                .header("Authorization", token(admin)))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$[0].content").value(org.hamcrest.Matchers.containsString("Khách:")));
   }
 
   @TestConfiguration(proxyBeanMethods = false)

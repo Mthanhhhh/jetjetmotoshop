@@ -14,13 +14,14 @@ export default function AdminLayout() {
     ["/admin/password-resets", "Khôi phục tài khoản"],
     ["/admin/orders", "Đơn hàng"],
     ["/admin/store", "Kho và hậu mãi"],
+    ["/admin/commerce", "Bán hàng / chăm sóc xe"],
     ["/admin/consultations", "Yêu cầu tư vấn"],
     ["/admin/articles", "Bài viết"],
     ...(user?.role === "ROLE_ADMIN"
       ? [
           ["/admin/users", "Người dùng"],
           ["/admin/analytics", "Analytics hành vi"],
-          ["/admin/ai", "Reindex VectorStore"],
+          ["/admin/ai", "AI / nhật ký tư vấn"],
         ]
       : []),
   ];

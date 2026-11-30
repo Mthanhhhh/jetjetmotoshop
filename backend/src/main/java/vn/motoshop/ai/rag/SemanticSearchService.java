@@ -36,6 +36,18 @@ public class SemanticSearchService {
   public record Hit(ProductDto product, double similarity, String mode) {}
 
   public List<Hit> search(String query, ProductType type, BigDecimal maxPrice) {
+    if (query == null || query.isBlank() || query.strip().length() > 300)
+      throw new IllegalArgumentException("Từ khóa không hợp lệ");
+    try {
+      return searchAvailable(query, type, maxPrice);
+    } catch (RuntimeException ex) {
+      org.slf4j.LoggerFactory.getLogger(getClass())
+          .warn("Tìm kiếm vector tạm lỗi; dùng tìm từ khóa: {}", ex.getClass().getSimpleName());
+      return keyword(query.strip(), type, maxPrice);
+    }
+  }
+
+  private List<Hit> searchAvailable(String query, ProductType type, BigDecimal maxPrice) {
     if (query == null || query.isBlank())
       throw new IllegalArgumentException("Cần từ khóa tìm kiếm");
     String q = query.strip();

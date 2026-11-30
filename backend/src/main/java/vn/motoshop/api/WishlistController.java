@@ -35,6 +35,9 @@ public class WishlistController {
     this.current = current;
   }
 
+  @org.springframework.beans.factory.annotation.Autowired
+  private vn.motoshop.tracking.TrackingPublisher tracking;
+
   public record Input(@NotNull @Positive Long productId, @Positive Long variantId) {}
 
   public record Item(String id, Long productId, Long variantId, java.time.Instant addedAt) {}
@@ -59,14 +62,19 @@ public class WishlistController {
     if (product.getStatus() != ProductStatus.ACTIVE) throw ApiException.notFound();
     if (input.variantId() != null) selections.resolve(product, input.variantId(), null);
     String id = current.id() + ":" + input.productId() + ":" + input.variantId();
-    mongo.upsert(
-        Query.query(Criteria.where("_id").is(id)),
-        new Update()
-            .setOnInsert("userId", current.id())
-            .setOnInsert("productId", input.productId())
-            .setOnInsert("variantId", input.variantId())
-            .setOnInsert("addedAt", java.time.Instant.now()),
-        WishlistItem.class);
+    var result =
+        mongo.upsert(
+            Query.query(Criteria.where("_id").is(id)),
+            new Update()
+                .setOnInsert("userId", current.id())
+                .setOnInsert("productId", input.productId())
+                .setOnInsert("variantId", input.variantId())
+                .setOnInsert("addedAt", java.time.Instant.now()),
+            WishlistItem.class);
+    if (result.getUpsertedId() != null)
+      tracking.publish(
+          new vn.motoshop.tracking.TrackingPublisher.Event(
+              "WISHLIST", current.id(), input.productId(), 1));
     var item = mongo.findById(id, WishlistItem.class);
     return new Item(id, item.getProductId(), item.getVariantId(), item.getAddedAt());
   }

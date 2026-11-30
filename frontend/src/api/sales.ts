@@ -75,7 +75,12 @@ export const sales = {
   me: async () => (await api.get<User>("/me")).data,
   profile: async (body: { fullName: string; phone: string; address: string }) =>
     (await api.patch<User>("/me", body)).data,
-  review: async (id: number, rating: number, content: string) =>
-    (await api.post(`/products/${id}/reviews`, { rating, content, images: [] }))
+  review: async (
+    id: number,
+    rating: number,
+    content: string,
+    images: string[] = [],
+  ) =>
+    (await api.post(`/products/${id}/reviews`, { rating, content, images }))
       .data,
 };

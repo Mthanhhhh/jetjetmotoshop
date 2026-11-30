@@ -18,11 +18,20 @@ public class AccountSecurityService {
   private final EntityManager db;
   private final PasswordEncoder encoder;
   private final CurrentUser current;
+  private final NotificationService notifications;
 
-  public AccountSecurityService(EntityManager db, PasswordEncoder encoder, CurrentUser current) {
+  @org.springframework.beans.factory.annotation.Value("${app.public-url:http://127.0.0.1:5173}")
+  private String publicUrl;
+
+  public AccountSecurityService(
+      EntityManager db,
+      PasswordEncoder encoder,
+      CurrentUser current,
+      NotificationService notifications) {
     this.db = db;
     this.encoder = encoder;
     this.current = current;
+    this.notifications = notifications;
   }
 
   private void change(User u, String password) {
@@ -35,7 +44,8 @@ public class AccountSecurityService {
     u.setPasswordHash(encoder.encode(password));
     u.setCredentialsChangedAt(Instant.now());
     db.createQuery(
-            "update RefreshToken t set t.revokedAt=:now where t.user.id=:id and t.revokedAt is null")
+            "update RefreshToken t set t.revokedAt=:now where t.user.id=:id and t.revokedAt is"
+                + " null")
         .setParameter("now", Instant.now())
         .setParameter("id", u.getId())
         .executeUpdate();
@@ -76,7 +86,24 @@ public class AccountSecurityService {
     p.setId(UUID.randomUUID());
     p.setUser(user);
     p.setCreatedAt(Instant.now());
+    byte[] bytes = new byte[32];
+    new java.security.SecureRandom().nextBytes(bytes);
+    String token = Base64.getUrlEncoder().withoutPadding().encodeToString(bytes);
+    p.setTokenHash(RefreshTokenService.hash(token));
+    p.setExpiresAt(Instant.now().plus(Duration.ofMinutes(15)));
+    p.setVerificationNote("SELF_SERVICE_EMAIL");
     db.persist(p);
+    notifications.sendPrivate(
+        user,
+        "Đặt lại mật khẩu MotoShop",
+        "Yêu cầu khôi phục đã được ghi nhận. Khi email được kết nối, liên kết đặt lại sẽ có hiệu"
+            + " lực 15 phút. Nếu chưa nhận được, vui lòng liên hệ cửa hàng.",
+        "/tai-khoan",
+        "Bạn vừa yêu cầu đặt lại mật khẩu MotoShop. Liên kết một lần, hiệu lực 15 phút:\n"
+            + publicUrl
+            + "/khoi-phuc-mat-khau?token="
+            + token
+            + "\nNếu không phải bạn yêu cầu, hãy bỏ qua email này.");
   }
 
   public record Pending(UUID id, String username, String email, Instant at) {}
@@ -86,7 +113,8 @@ public class AccountSecurityService {
   public List<Pending> pending() {
     return db
         .createQuery(
-            "select p from PasswordReset p join fetch p.user where p.usedAt is null and (p.expiresAt is null or p.expiresAt>:now) order by p.createdAt desc",
+            "select p from PasswordReset p join fetch p.user where p.usedAt is null and"
+                + " (p.expiresAt is null or p.expiresAt>:now) order by p.createdAt desc",
             PasswordReset.class)
         .setParameter("now", Instant.now())
         .setMaxResults(100)

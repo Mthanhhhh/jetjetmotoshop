@@ -9,6 +9,8 @@ public enum EventType {
   ADD_TO_CART,
   REMOVE_FROM_CART,
   WISHLIST,
+  GUEST_ADD_TO_CART,
+  GUEST_REMOVE_FROM_CART,
   CHECKOUT_START,
   PURCHASE,
   ORDER_PLACED,
@@ -19,7 +21,8 @@ public enum EventType {
   CONSULTATION_SUBMIT;
 
   public boolean serverOnly() {
-    return this == CASH_COLLECTED
+    return this == WISHLIST
+        || this == CASH_COLLECTED
         || this == ORDER_PLACED
         || this == ADD_TO_CART
         || this == REMOVE_FROM_CART

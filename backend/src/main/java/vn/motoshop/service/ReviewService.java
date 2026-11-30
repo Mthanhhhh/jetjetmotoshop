@@ -14,6 +14,7 @@ import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.stereotype.Service;
 import vn.motoshop.document.ProductDetails;
 import vn.motoshop.document.Review;
+import vn.motoshop.dto.ManagedReviewDto;
 import vn.motoshop.dto.PageResponse;
 import vn.motoshop.dto.ReviewDto;
 import vn.motoshop.dto.ReviewRequest;
@@ -85,8 +86,8 @@ public class ReviewService {
   }
 
   @PreAuthorize("hasRole('CUSTOMER')")
-  public java.util.List<Review> mine() {
-    return reviews.findByUserId(current.id());
+  public java.util.List<ManagedReviewDto> mine() {
+    return reviews.findByUserId(current.id()).stream().map(ManagedReviewDto::from).toList();
   }
 
   @PreAuthorize("hasRole('CUSTOMER')")
@@ -127,9 +128,11 @@ public class ReviewService {
   }
 
   @PreAuthorize("hasRole('ADMIN')")
-  public PageResponse<Review> all(int page) {
+  public PageResponse<ManagedReviewDto> all(int page) {
     return PageResponse.of(
-        reviews.findAll(PageRequest.of(page, 20, Sort.by("createdAt").descending())));
+        reviews
+            .findAll(PageRequest.of(page, 20, Sort.by("createdAt").descending()))
+            .map(ManagedReviewDto::from));
   }
 
   @PreAuthorize("hasRole('ADMIN')")
@@ -146,6 +149,21 @@ public class ReviewService {
             .set("moderatedAt", Instant.now()),
         Review.class);
     refreshStats(r.getProductId());
+  }
+
+  @PreAuthorize("hasRole('ADMIN')")
+  public void reply(String id, String content) {
+    if (content == null || content.isBlank() || content.length() > 2000)
+      throw ApiException.conflict("Phản hồi cần 1–2000 ký tự");
+    if (!reviews.existsById(id)) throw ApiException.notFound();
+    mongo.updateFirst(
+        Query.query(Criteria.where("_id").is(id)),
+        new Update()
+            .set("adminReply", content.trim())
+            .set("repliedAt", Instant.now())
+            .set("repliedBy", current.id())
+            .push("replyHistory", new Review.Reply(content.trim(), current.id(), Instant.now())),
+        Review.class);
   }
 
   private void refreshStats(Long productId) {

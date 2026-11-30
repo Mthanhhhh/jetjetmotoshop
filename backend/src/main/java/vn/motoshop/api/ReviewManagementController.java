@@ -4,7 +4,6 @@ import jakarta.validation.Valid;
 import jakarta.validation.constraints.*;
 import java.util.*;
 import org.springframework.web.bind.annotation.*;
-import vn.motoshop.document.Review;
 import vn.motoshop.dto.*;
 import vn.motoshop.service.ReviewService;
 
@@ -19,7 +18,7 @@ public class ReviewManagementController {
   public record Moderation(boolean hidden, @NotBlank @Size(max = 1000) String reason) {}
 
   @GetMapping("/api/me/reviews")
-  public List<Review> mine() {
+  public List<ManagedReviewDto> mine() {
     return reviews.mine();
   }
 
@@ -34,12 +33,19 @@ public class ReviewManagementController {
   }
 
   @GetMapping("/api/admin/reviews")
-  public PageResponse<Review> all(@RequestParam(defaultValue = "0") @Min(0) int page) {
+  public PageResponse<ManagedReviewDto> all(@RequestParam(defaultValue = "0") @Min(0) int page) {
     return reviews.all(page);
   }
 
   @PatchMapping("/api/admin/reviews/{id}")
   public void moderate(@PathVariable String id, @RequestBody @Valid Moderation input) {
     reviews.moderate(id, input.hidden(), input.reason());
+  }
+
+  public record Reply(@NotBlank @Size(max = 2000) String content) {}
+
+  @PostMapping("/api/admin/reviews/{id}/reply")
+  public void reply(@PathVariable String id, @RequestBody @Valid Reply input) {
+    reviews.reply(id, input.content());
   }
 }

@@ -1,6 +1,8 @@
 import { api } from "../../api/client";
 import { anonymousId, sessionId, trackingConsent } from "./identity";
 export type ClientEvent =
+  | "GUEST_ADD_TO_CART"
+  | "GUEST_REMOVE_FROM_CART"
   | "PAGE_VIEW"
   | "PRODUCT_VIEW"
   | "PRODUCT_DWELL"
@@ -10,6 +12,7 @@ export type ClientEvent =
   | "RECO_CLICK";
 interface Payload {
   colorCode?: string;
+  quantity?: number;
   productId?: number;
   dwellMs?: number;
   keyword?: string;
@@ -28,9 +31,46 @@ interface TrackEvent extends Payload {
   device: string;
 }
 let queue: { event: TrackEvent; attempts: number }[] = [];
+let inFlight: { event: TrackEvent; attempts: number }[] = [];
 let pending: Promise<void> | null = null;
 let epoch = 0;
 const views = new Map<string, number>();
+const storageKey = "motoshop.tracking.queue";
+function persist() {
+  try {
+    localStorage.setItem(
+      storageKey,
+      JSON.stringify([...inFlight, ...queue].slice(-100)),
+    );
+  } catch {
+    /* Storage can be unavailable in private mode. */
+  }
+}
+function restore() {
+  try {
+    const saved: unknown = JSON.parse(localStorage.getItem(storageKey) || "[]");
+    if (!trackingConsent() || !Array.isArray(saved)) return;
+    const identity = anonymousId();
+    const existing = new Set(queue.map((x) => x.event.eventId));
+    for (const entry of saved)
+      if (
+        entry?.event?.anonymousId === identity &&
+        typeof entry.event.eventId === "string" &&
+        Date.parse(entry.event.ts) > Date.now() - 86400000 &&
+        !existing.has(entry.event.eventId) &&
+        Number.isInteger(entry.attempts) &&
+        entry.attempts >= 0 &&
+        entry.attempts < 3
+      ) {
+        queue.push(entry);
+        existing.add(entry.event.eventId);
+      }
+    queue = queue.slice(-100);
+  } catch {
+    /* Ignore malformed local data. */
+  }
+}
+
 export function track(eventType: ClientEvent, payload: Payload = {}) {
   if (!trackingConsent()) return;
   const id = anonymousId();
@@ -49,6 +89,7 @@ export function track(eventType: ClientEvent, payload: Payload = {}) {
     attempts: 0,
   });
   queue = queue.slice(-100);
+  persist();
   if (queue.length >= 20) void flushTracking();
 }
 export function trackProduct(
@@ -77,7 +118,13 @@ export function trackProduct(
 export function clearTracking() {
   epoch++;
   queue = [];
+  inFlight = [];
   views.clear();
+  try {
+    localStorage.removeItem(storageKey);
+  } catch {
+    /* Optional storage. */
+  }
 }
 export function flushTracking(): Promise<void> {
   if (!trackingConsent()) {
@@ -88,9 +135,15 @@ export function flushTracking(): Promise<void> {
   if (!queue.length) return Promise.resolve();
   const batch = queue.splice(0, 50),
     started = epoch;
+  inFlight = batch;
   pending = api
     .post("/track/events", { events: batch.map((x) => x.event) })
-    .then(() => {})
+    .then(() => {
+      if (started === epoch) {
+        inFlight = [];
+        persist();
+      }
+    })
     .catch(() => {
       if (started === epoch && trackingConsent())
         queue = [
@@ -101,6 +154,8 @@ export function flushTracking(): Promise<void> {
         ].slice(-100);
     })
     .finally(() => {
+      inFlight = [];
+      persist();
       pending = null;
     });
   return pending;
@@ -110,9 +165,10 @@ export function flushTrackingBeacon() {
     clearTracking();
     return;
   }
-  let remaining = 60000;
-  while (queue.length && remaining > 0) {
-    const batch = queue.slice(0, 50);
+  let remaining = 60000,
+    sent = 0;
+  while (queue.length > sent && remaining > 0) {
+    const batch = queue.slice(sent, sent + 50);
     let text = JSON.stringify({ events: batch.map((x) => x.event) });
     while (new Blob([text]).size > remaining && batch.length > 1) {
       batch.pop();
@@ -128,7 +184,8 @@ export function flushTrackingBeacon() {
         )
       )
         break;
-      queue.splice(0, batch.length);
+      sent += batch.length;
+      // Keep the persisted copy until acknowledged after the next load. Beacon only confirms enqueueing.
       remaining -= size;
     } catch {
       break;
@@ -136,6 +193,7 @@ export function flushTrackingBeacon() {
   }
 }
 export function startTracking() {
+  restore();
   const timer = setInterval(() => void flushTracking(), 5000);
   const beacon = flushTrackingBeacon;
   const hidden = () => {
@@ -146,11 +204,13 @@ export function startTracking() {
   };
   document.addEventListener("visibilitychange", hidden);
   window.addEventListener("pagehide", beacon);
+  window.addEventListener("motoshop:logout", clearTracking);
   window.addEventListener("motoshop:consent", consent);
   return () => {
     clearInterval(timer);
     document.removeEventListener("visibilitychange", hidden);
     window.removeEventListener("pagehide", beacon);
+    window.removeEventListener("motoshop:logout", clearTracking);
     window.removeEventListener("motoshop:consent", consent);
   };
 }

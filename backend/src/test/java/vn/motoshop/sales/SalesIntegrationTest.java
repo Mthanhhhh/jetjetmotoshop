@@ -41,6 +41,7 @@ import vn.motoshop.security.JwtService;
 import vn.motoshop.security.ShopPrincipal;
 import vn.motoshop.service.CartService;
 import vn.motoshop.service.CartStore;
+import vn.motoshop.service.ChatOrderService;
 import vn.motoshop.service.CheckoutService;
 import vn.motoshop.service.ConsultationService;
 import vn.motoshop.service.OrderService;
@@ -74,6 +75,7 @@ class SalesIntegrationTest {
   @MockitoSpyBean CartStore cartStore;
   @Autowired CartRepository cartRepository;
   @Autowired CheckoutService checkout;
+  @Autowired ChatOrderService chatOrders;
   @Autowired OrderService orders;
   @Autowired vn.motoshop.service.StoreBusinessService cash;
   @Autowired OrderRepository orderRepository;
@@ -87,6 +89,43 @@ class SalesIntegrationTest {
   @Autowired UserRepository users;
   @Autowired JdbcTemplate jdbc;
   @Autowired PasswordEncoder encoder;
+
+  @Test
+  void reviewManagementResponsesExposeDtosWithoutInternalModerationActors() throws Exception {
+    var document = new vn.motoshop.document.Review();
+    document.setId("dto-" + UUID.randomUUID());
+    document.setUserId(a.getId());
+    document.setProductId(1L);
+    document.setRating(4);
+    document.setContent("DTO contract example");
+    document.setHidden(true);
+    document.setModerationReason("Review under moderation");
+    document.setModeratedBy(seller.getId());
+    document.setRepliedBy(seller.getId());
+    document.setReplyHistory(
+        List.of(
+            new vn.motoshop.document.Review.Reply(
+                "Internal history", seller.getId(), java.time.Instant.now())));
+    reviewRepository.insert(document);
+    try {
+      mvc.perform(get("/api/me/reviews").header("Authorization", bearer(a)))
+          .andExpect(status().isOk())
+          .andExpect(jsonPath("$[0].id").value(document.getId()))
+          .andExpect(jsonPath("$[0].hidden").value(true))
+          .andExpect(jsonPath("$[0].images").isArray())
+          .andExpect(jsonPath("$[0].userId").doesNotExist())
+          .andExpect(jsonPath("$[0].moderatedBy").doesNotExist())
+          .andExpect(jsonPath("$[0].replyHistory").doesNotExist());
+      mvc.perform(get("/api/me/reviews").header("Authorization", bearer(b)))
+          .andExpect(status().isOk())
+          .andExpect(jsonPath("$").isEmpty());
+      mvc.perform(get("/api/admin/reviews").header("Authorization", bearer(a)))
+          .andExpect(status().isForbidden());
+    } finally {
+      reviewRepository.deleteById(document.getId());
+    }
+  }
+
   @MockitoBean TrackingPublisher tracking;
   User a, b, seller;
 
@@ -225,7 +264,7 @@ class SalesIntegrationTest {
   void priceTamperingCannotChangeTotalAndSnapshotsOrRetryDuplicateOrder() throws Exception {
     Long id = product("ACCESSORY", 5, new BigDecimal("120000"));
     add(a, id, 2);
-    UUID key = UUID.randomUUID();
+    UUID key = as(a, () -> chatOrders.prepareCheckout(cartStore.snapshot(a.getId()))).id();
     String body =
         "{\"requestId\":\""
             + key
@@ -293,7 +332,8 @@ class SalesIntegrationTest {
         .isEqualTo(1);
     assertThat(
             jdbc.queryForObject(
-                "select count(*) from outbox_event where type='ORDER_PLACED' and order_id in (select order_id from order_item where product_id=?)",
+                "select count(*) from outbox_event where type='ORDER_PLACED' and order_id in"
+                    + " (select order_id from order_item where product_id=?)",
                 Integer.class,
                 id))
         .isEqualTo(1);

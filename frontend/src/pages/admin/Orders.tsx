@@ -1,3 +1,5 @@
+import { HandoverForm } from "./Commerce";
+import { api } from "../../api/client";
 import { FulfillmentWorkflow } from "../../features/admin/LifecyclePanels";
 import { VehicleAssignment } from "../../features/admin/VehicleAssignment";
 import { CashLedger } from "../../features/admin/CashLedger";
@@ -179,6 +181,25 @@ export function AdminOrderDetail() {
               </p>
             )}
             <FulfillmentWorkflow order={o} />
+            <Link className="button secondary" to={`/chung-tu/${o.id}`}>
+              Xem / in chứng từ bán hàng
+            </Link>
+            {["READY_FOR_PICKUP", "SHIPPING"].includes(o.status) && (
+              <HandoverForm
+                busy={false}
+                orderId={o.id}
+                run={async (path, body) => {
+                  try {
+                    const res = await api.post(path, body);
+                    show("Đã lưu biên bản bàn giao");
+                    return res.data;
+                  } catch (err) {
+                    show(errorMessage(err));
+                    throw err;
+                  }
+                }}
+              />
+            )}
             {orderTransitions(o).length > 0 ? (
               <label>
                 Chuyển trạng thái

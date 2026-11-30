@@ -1,4 +1,5 @@
-import { useState } from "react";
+import axios from "axios";
+import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useCart } from "../hooks/useCart";
@@ -6,12 +7,25 @@ import { useAuth } from "../store/auth";
 import { sales, type Checkout } from "../api/sales";
 import { api, errorMessage } from "../api/client";
 import { Button, State } from "../components/ui";
+import type { Draft } from "../features/chat/ChatOrderDrafts";
 import { money } from "../utils/format";
 export default function CheckoutPage() {
   const cart = useCart(),
     user = useAuth((s) => s.user),
     navigate = useNavigate(),
     cache = useQueryClient();
+  const started = useRef(false);
+  useEffect(() => {
+    if (!started.current) {
+      started.current = true;
+      void api.post("/orders/checkout-start").catch(() => {});
+    }
+  }, []);
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => {
+    const timer = setInterval(() => setNow(Date.now()), 30000);
+    return () => clearInterval(timer);
+  }, []);
   const [addressId, setAddressId] = useState("DEFAULT");
   const addresses = useQuery({
     queryKey: ["addresses", user?.id],
@@ -46,7 +60,21 @@ export default function CheckoutPage() {
       return null;
     }
   });
+  const [preview, setPreview] = useState<Draft | null>(null);
   const items = cart.data?.items || [];
+  async function prepare() {
+    setBusy(true);
+    setError("");
+    try {
+      const d = (await api.post<Draft>("/orders/quote")).data;
+      setPreview(d);
+      if (d.quote.highValue) setFulfillment("PICKUP");
+    } catch (e) {
+      setError(errorMessage(e));
+    } finally {
+      setBusy(false);
+    }
+  }
   async function place(body: Checkout) {
     setBusy(true);
     setError("");
@@ -58,15 +86,22 @@ export default function CheckoutPage() {
       navigate(`/don-hang/${order.id}`, { replace: true });
     } catch (e) {
       setError(errorMessage(e));
+      if (axios.isAxiosError(e) && e.response?.status === 409) {
+        sessionStorage.removeItem(`motoshop.checkout.${user?.id}`);
+        setAttempt(null);
+        setPreview(null);
+        await cache.invalidateQueries({ queryKey: ["cart"] });
+      }
     } finally {
       setBusy(false);
     }
   }
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (!preview) return;
     const f = new FormData(e.currentTarget);
     const body: Checkout = {
-      requestId: crypto.randomUUID(),
+      requestId: preview!.id,
       orderType: "RETAIL",
       paymentMethod: "COD",
       addressId: selectedAddress?.id,
@@ -161,6 +196,7 @@ export default function CheckoutPage() {
               Hình thức nhận hàng
               <select
                 value={fulfillment}
+                disabled={preview?.quote.highValue}
                 onChange={(e) =>
                   setFulfillment(e.target.value as "DELIVERY" | "PICKUP")
                 }
@@ -176,7 +212,7 @@ export default function CheckoutPage() {
                   name="pickupAt"
                   type="datetime-local"
                   required
-                  min={new Date(Date.now() + 60000)
+                  min={new Date(now + 60000)
                     .toLocaleString("sv-SE")
                     .slice(0, 16)
                     .replace(" ", "T")}
@@ -232,25 +268,73 @@ export default function CheckoutPage() {
               <input type="checkbox" required />
               Tôi đã kiểm tra sản phẩm và thông tin nhận hàng.
             </label>
-            <Button disabled={busy}>
-              {busy ? "Đang gửi…" : "Xác nhận đặt hàng"}
-            </Button>
+            {preview ? (
+              <>
+                <p>{preview.policy}</p>
+                <p>
+                  Báo giá hết hạn:{" "}
+                  {new Date(preview.expiresAt).toLocaleTimeString("vi-VN")}
+                </p>
+                <Button disabled={busy || Date.parse(preview.expiresAt) <= now}>
+                  {busy ? "Đang gửi…" : "Xác nhận đặt hàng"}
+                </Button>
+              </>
+            ) : (
+              <p>Hãy xem tổng tiền cuối cùng bên cạnh trước khi xác nhận.</p>
+            )}
           </form>
           <aside className="order-summary">
             <h2>Sản phẩm đã chọn</h2>
-            {items.map((i) => (
-              <p key={`${i.productId}:${i.colorCode || ""}`}>
-                {i.name}
-                {i.colorCode ? ` · ${i.colorName || i.colorCode}` : ""} ×{" "}
-                {i.quantity}
-                <br />
-                <strong>{money(i.subtotal)}</strong>
-              </p>
-            ))}
+            {!preview &&
+              items.map((i) => (
+                <p key={`${i.productId}:${i.colorCode || ""}`}>
+                  {i.name}
+                  {i.colorCode ? ` · ${i.colorName || i.colorCode}` : ""} ×{" "}
+                  {i.quantity}
+                  <br />
+                  <strong>{money(i.subtotal)}</strong>
+                </p>
+              ))}
+            {preview &&
+              preview.quote.items.map((i, n) => (
+                <p key={n}>
+                  {i.name} · {i.variantName || i.color || ""} × {i.quantity}
+                  <br />
+                  <strong>
+                    {i.gift ? "Quà tặng" : money(i.unitPrice * i.quantity)}
+                  </strong>
+                </p>
+              ))}
             <hr />
-            <p>
-              Tổng giá trị <strong>{money(cart.data!.totalAmount)}</strong>
-            </p>
+            {preview && (
+              <>
+                <p>Tiền hàng sau ưu đãi: {money(preview.quote.subtotal)}</p>
+                <p>
+                  Phí giao hàng:{" "}
+                  {money(
+                    fulfillment === "DELIVERY" ? preview.quote.deliveryFee : 0,
+                  )}
+                </p>
+                <p>
+                  <strong>
+                    Tổng thanh toán:{" "}
+                    {money(
+                      preview.quote.subtotal +
+                        (fulfillment === "DELIVERY"
+                          ? preview.quote.deliveryFee
+                          : 0),
+                    )}
+                  </strong>
+                </p>
+              </>
+            )}
+            <Button
+              type="button"
+              disabled={busy}
+              onClick={() => void prepare()}
+            >
+              {preview ? "Cập nhật báo giá" : "Xem tổng tiền cuối cùng"}
+            </Button>
           </aside>
         </div>
       )}

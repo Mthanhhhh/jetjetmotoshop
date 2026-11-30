@@ -19,6 +19,12 @@ public class ChatOrderDraft {
 
   private String linesJson;
   private String quoteJson;
+  private String conversationId;
+
+  @Column(columnDefinition = "text")
+  private String cartSnapshotJson;
+
+  private Long adminQuoteId;
   private Instant createdAt;
   private Instant expiresAt;
   private Instant cancelledAt;

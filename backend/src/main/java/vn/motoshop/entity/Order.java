@@ -35,6 +35,8 @@ public class Order {
   private BigDecimal depositAmount;
 
   private Instant createdAt;
+  private String channel = "ONLINE";
+  private Instant reservedUntil;
   private String fulfillmentMethod = "DELIVERY";
   private BigDecimal shippingFee = BigDecimal.ZERO;
   private String trackingNumber;

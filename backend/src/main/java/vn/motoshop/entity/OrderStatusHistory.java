@@ -17,8 +17,7 @@ public class OrderStatusHistory {
   @ManyToOne(optional = false)
   private Order order;
 
-  @ManyToOne(optional = false)
-  private User changedBy;
+  @ManyToOne private User changedBy;
 
   private String previousStatus;
   private String status;

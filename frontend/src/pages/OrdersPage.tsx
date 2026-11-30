@@ -103,6 +103,11 @@ export function OrderPage() {
         Đơn hàng của tôi
       </Link>
       <h1>Chi tiết đơn {o ? `#${o.id}` : ""}</h1>
+      {o && (
+        <Link className="button secondary" to={`/chung-tu/${o.id}`}>
+          Xem / in chứng từ
+        </Link>
+      )}
       {q.isPending ? (
         <p role="status">Đang tải…</p>
       ) : q.isError || !o ? (
@@ -124,6 +129,12 @@ export function OrderPage() {
             />
             <div className="card order-details">
               <h2>{labels[o.status] || o.status}</h2>
+              {o.status === "NEW" && o.reservedUntil && (
+                <p>
+                  Giữ hàng đến {date(o.reservedUntil)}. Đơn chưa được quản lý
+                  xác nhận và chưa thu tiền sẽ tự hủy sau hạn này.
+                </p>
+              )}
               <p>
                 {date(o.createdAt)} ·{" "}
                 {o.orderType === "DEPOSIT" ? "Đơn cọc cũ" : "Đơn bán hàng"}
