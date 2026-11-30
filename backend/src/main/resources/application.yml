@@ -1,4 +1,8 @@
 spring:
+  servlet:
+    multipart:
+      max-file-size: 8MB
+      max-request-size: 9MB
   autoconfigure:
     exclude:
       - org.springframework.ai.vectorstore.pgvector.autoconfigure.PgVectorStoreAutoConfiguration
@@ -63,6 +67,17 @@ logging:
     com.google.genai: "OFF"
 
 app:
+  starter:
+    enabled: ${STARTER_SEED:false}
+    admin-password: ${STARTER_ADMIN_PASSWORD:}
+    customer-password: ${STARTER_CUSTOMER_PASSWORD:}
+  media:
+    public-map: ${PUBLIC_MEDIA_MAP:}
+  cloudinary:
+    cloud-name: ${CLOUDINARY_CLOUD_NAME:}
+    api-key: ${CLOUDINARY_API_KEY:}
+    api-secret: ${CLOUDINARY_API_SECRET:}
+    folder: ${CLOUDINARY_FOLDER:jetjetmotoshop}
   public-url: ${APP_PUBLIC_URL:http://127.0.0.1:5173}
   chat:
     requests-per-minute: ${CHAT_REQUESTS_PER_MINUTE:10}

@@ -173,7 +173,12 @@ public class SecurityConfig {
             a -> {
               a.dispatcherTypeMatchers(DispatcherType.ERROR)
                   .permitAll()
-                  .requestMatchers(HttpMethod.GET, "/images/**", "/catalog/**")
+                  .requestMatchers(
+                      HttpMethod.GET,
+                      "/images/**",
+                      "/catalog/**",
+                      "/catalog-presentation/**",
+                      "/uploads/**")
                   .permitAll();
               if (docsPublic)
                 a.requestMatchers("/swagger-ui/**", "/swagger-ui.html", "/v3/api-docs/**")

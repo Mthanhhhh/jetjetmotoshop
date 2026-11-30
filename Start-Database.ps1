@@ -1,5 +1,17 @@
 ﻿$ErrorActionPreference='Stop'
 $shopRoot=$PSScriptRoot
+. (Join-Path $shopRoot 'tools/Project-Common.ps1')
+$projectEnvironment = Read-ProjectEnvironment $shopRoot
+if ($projectEnvironment['DATABASE_MODE'] -eq 'docker') {
+    Push-Location $shopRoot
+    try {
+        & docker info --format '{{.ServerVersion}}' *> $null
+        if ($LASTEXITCODE -ne 0) { throw 'Open Docker Desktop, wait until it is ready, then retry.' }
+        & docker compose up -d --wait --wait-timeout 180
+        if ($LASTEXITCODE -ne 0) { throw 'Database startup failed. Check docker compose ps and docker compose logs.' }
+    } finally { Pop-Location }
+    return
+}
 $pgBin=Join-Path $shopRoot '.runtime/postgres/Library/bin'
 $pgData=Join-Path $shopRoot '.runtime/pgdata'
 $env:PATH="$pgBin;$env:PATH"

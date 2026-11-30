@@ -1,0 +1,57 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const folders=[];
+const code=source=>({type:'text/javascript',exec:source.split('\n')});
+function folder(name){const group={name,item:[]};folders.push(group);return group.item;}
+function request(items,name,method,route,status,{body,auth,test='',before=''}={}){
+ const entry={name,request:{method,header:[{key:'X-Requested-With',value:'MotoShop'}],url:'{{baseUrl}}'+route},event:[]};
+ if(body!==undefined){entry.request.header.push({key:'Content-Type',value:'application/json'});entry.request.body={mode:'raw',raw:JSON.stringify(body,null,2),options:{raw:{language:'json'}}};}
+ entry.request.auth=auth?{type:'bearer',bearer:[{key:'token',value:`{{${auth}}}`,type:'string'}]}:{type:'noauth'};
+ if(before)entry.event.push({listen:'prerequest',script:code(before)});
+ entry.event.push({listen:'test',script:code(`pm.test('HTTP ${status}',()=>pm.response.to.have.status(${status}));\n${test}`)});
+ items.push(entry);
+}
+let items=folder('01 Public and expected errors');
+request(items,'Catalog with pagination and sorting','GET','/products?page=0&size=5&sort=priceAsc',200,{test:"pm.test('Paged catalog',()=>{const p=pm.response.json();pm.expect(p.content).to.be.an('array');pm.expect(p.totalElements).to.be.above(0);});"});
+request(items,'Invalid page is rejected','GET','/products?page=-1',400);
+request(items,'Invalid price range is rejected','GET','/products?minPrice=200&maxPrice=100',400);
+request(items,'Unknown product','GET','/products/999999999',404);
+request(items,'Guest cannot read cart','GET','/cart',401);
+request(items,'Guest cannot access admin','GET','/admin/products',401);
+request(items,'Public Cloudinary URL mapping','GET','/media/urls',200,{test:"pm.test('Public media manifest',()=>pm.expect(Object.keys(pm.response.json()).length).to.be.above(0));"});
+request(items,'Validation rejects blank registration','POST','/auth/register',400,{body:{username:'',email:'wrong',password:'a',fullName:''},test:"pm.test('Validation details',()=>pm.expect(pm.response.json().fieldErrors.length).to.be.above(0));"});
+items=folder('02 Fresh test customer and role boundaries');
+const register={username:'{{runUsername}}',email:'{{runUsername}}@example.test',password:'{{runPassword}}',fullName:'LOCALTEST Postman'};
+request(items,'Register a new isolated test customer','POST','/auth/register',201,{body:register,before:"pm.collectionVariables.set('runUsername','postman_'+Date.now());pm.collectionVariables.set('runPassword',pm.variables.replaceIn('{{$guid}}'));"});
+request(items,'Duplicate username is rejected','POST','/auth/register',409,{body:register});
+request(items,'Customer login','POST','/auth/login',200,{body:{username:'{{runUsername}}',password:'{{runPassword}}'},test:"const p=pm.response.json();pm.collectionVariables.set('customerToken',p.accessToken);pm.test('Customer role',()=>pm.expect(p.user.role).to.eql('ROLE_CUSTOMER'));"});
+request(items,'Customer cannot access admin products','GET','/admin/products',403,{auth:'customerToken'});
+request(items,'Customer cannot read admin cash ledger','GET','/admin/orders',403,{auth:'customerToken'});
+request(items,'Quantity zero fails validation','POST','/cart/items',400,{auth:'customerToken',body:{productId:1,quantity:0}});
+request(items,'Missing product cannot enter cart','POST','/cart/items',404,{auth:'customerToken',body:{productId:999999999,quantity:1}});
+items=folder('03 Accessory checkout quote order and cancellation');
+request(items,'Find an accessory with stock','GET','/products?type=ACCESSORY&size=100&sort=priceAsc',200,{test:"const p=pm.response.json().content.find(x=>x.price>0&&x.stockQuantity>0);pm.test('Accessory available',()=>pm.expect(p).to.exist);if(p)pm.collectionVariables.set('productId',p.id);"});
+request(items,'Choose a sellable variant','GET','/products/{{productId}}/variants',200,{test:"const v=pm.response.json().find(x=>x.active&&x.price>0&&x.stockQuantity>0);pm.test('Variant available',()=>pm.expect(v).to.exist);if(v){pm.collectionVariables.set('variantId',v.id);pm.collectionVariables.set('stockBefore',v.stockQuantity);}"});
+request(items,'New customer cart is empty','GET','/cart',200,{auth:'customerToken',test:"pm.test('Empty isolated cart',()=>pm.expect(pm.response.json().items).to.have.lengthOf(0));"});
+request(items,'Add one accessory','POST','/cart/items',200,{auth:'customerToken',body:{productId:'{{productId}}',variantId:'{{variantId}}',quantity:1},test:"pm.test('One cart line',()=>pm.expect(pm.response.json().items).to.have.lengthOf(1));"});
+request(items,'Read current quote','POST','/orders/quote',200,{auth:'customerToken',test:"const q=pm.response.json();pm.collectionVariables.set('draftId',q.id);pm.test('Quote has expiration',()=>pm.expect(Date.parse(q.expiresAt)).to.be.above(Date.now()));"});
+const checkout={requestId:'{{draftId}}',orderType:'RETAIL',paymentMethod:'COD',customerName:'LOCALTEST Postman',phone:'0900000000',address:'LOCALTEST integration address',note:'LOCALTEST API collection',fulfillmentMethod:'DELIVERY'};
+request(items,'Cash only rejects unsupported payment','POST','/orders',400,{auth:'customerToken',body:{...checkout,paymentMethod:'CARD'}});
+request(items,'Confirm the quoted order','POST','/orders',201,{auth:'customerToken',body:checkout,test:"const o=pm.response.json();pm.collectionVariables.set('orderId',o.id);pm.test('Order created',()=>{pm.expect(o.status).to.eql('NEW');pm.expect(o.totalAmount).to.be.above(0);});"});
+request(items,'Repeated confirmation returns the same order','POST','/orders',201,{auth:'customerToken',body:checkout,test:"pm.test('Idempotent order',()=>pm.expect(String(pm.response.json().id)).to.eql(String(pm.collectionVariables.get('orderId'))));"});
+request(items,'Owner reads order','GET','/orders/{{orderId}}',200,{auth:'customerToken'});
+request(items,'Cancel the test order','POST','/orders/{{orderId}}/cancel',200,{auth:'customerToken',test:"pm.test('Order cancelled',()=>pm.expect(pm.response.json().status).to.eql('CANCELLED'));"});
+request(items,'Cancelled order restores stock','GET','/products/{{productId}}/variants',200,{test:"const v=pm.response.json().find(x=>String(x.id)===String(pm.collectionVariables.get('variantId')));pm.test('Stock restored',()=>pm.expect(v.stockQuantity).to.eql(Number(pm.collectionVariables.get('stockBefore'))));"});
+request(items,'Owner review API returns DTO list','GET','/me/reviews',200,{auth:'customerToken',test:"pm.test('Review response list',()=>pm.expect(pm.response.json()).to.be.an('array'));"});
+request(items,'Customer without a completed purchase cannot review','POST','/products/{{productId}}/reviews',403,{auth:'customerToken',body:{rating:5,content:'LOCALTEST must not be published',images:[]}});
+items=folder('04 Admin read only and error responses');
+request(items,'Admin login','POST','/auth/login',200,{body:{username:'{{adminUsername}}',password:'{{adminPassword}}'},before:"if(!pm.environment.get('adminPassword'))throw new Error('Fill the private environment adminPassword; never save a real password in the collection.');",test:"const p=pm.response.json();pm.collectionVariables.set('adminToken',p.accessToken);pm.test('Admin role',()=>pm.expect(p.user.role).to.eql('ROLE_ADMIN'));"});
+for(const [name,route] of [['Admin products','/admin/products?size=5'],['Admin users','/admin/users?size=5'],['Admin order','/admin/orders/{{orderId}}'],['Admin reviews','/admin/reviews'],['Warehouse reconciliation','/admin/products/{{productId}}/reconciliation'],['Suppliers','/admin/commerce/suppliers'],['Media configuration','/admin/media/cloudinary']])request(items,name,'GET',route,200,{auth:'adminToken'});
+request(items,'Invalid order status transition is rejected','PATCH','/admin/orders/{{orderId}}/status',409,{auth:'adminToken',body:{status:'DONE'}});
+request(items,'Unknown management resource is rejected','GET','/admin/commerce/not-a-resource',404,{auth:'adminToken'});
+const collection={info:{name:'MotoShop API verification',description:'Run in order on a demo/test database. Creates one fresh test account and an order, then cancels it and verifies stock restoration. Admin requests are read-only except the deliberately rejected transition. Other business workflows are covered by backend integration tests; this collection is not a replacement for them.',schema:'https://schema.getpostman.com/json/collection/v2.1.0/collection.json'},variable:[{key:'baseUrl',value:'http://127.0.0.1:8080/api'}],item:folders};
+const out=path.join(root,'postman');fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,'MotoShop.postman_collection.json'),JSON.stringify(collection,null,2)+'\n');
+fs.writeFileSync(path.join(out,'MotoShop.postman_environment.json'),JSON.stringify({name:'MotoShop example - fill private current values',values:[{key:'baseUrl',value:'http://127.0.0.1:8080/api',enabled:true},{key:'adminUsername',value:'seller',enabled:true},{key:'adminPassword',value:'',enabled:true,type:'secret'}],_postman_variable_scope:'environment'},null,2)+'\n');
+console.log('Generated',folders.reduce((n,g)=>n+g.item.length,0),'Postman requests without credentials.');

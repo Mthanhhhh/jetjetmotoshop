@@ -1,9 +1,11 @@
 import { useEffect, lazy, Suspense } from "react";
 import { Routes, Route, Navigate } from "react-router-dom";
+import { loadMediaUrls } from "../features/catalog/mediaUrls";
 import { startTracking } from "../features/tracking/tracker";
 import { refreshSession } from "../api/client";
 import { useAuth } from "../store/auth";
 import { Layout } from "../components/Layout";
+const CloudinaryMedia = lazy(() => import("../pages/admin/CloudinaryMedia"));
 const AdminLayout = lazy(() => import("../features/admin/AdminLayout"));
 const Dashboard = lazy(() => import("../pages/admin/Dashboard"));
 const Analytics = lazy(() =>
@@ -51,6 +53,7 @@ export function App() {
   const ready = useAuth((s) => s.ready);
   useEffect(() => {
     void refreshSession().catch(() => {});
+    void loadMediaUrls().catch(() => {});
     return startTracking();
   }, []);
   if (!ready)
@@ -75,6 +78,7 @@ export function App() {
           <Route path="admin" element={<AdminLayout />}>
             <Route index element={<Dashboard />} />
             <Route path="products" element={<AdminProducts />} />
+            <Route path="media" element={<CloudinaryMedia />} />
             <Route path="references" element={<References />} />
             <Route path="reviews" element={<Reviews />} />
             <Route path="password-resets" element={<PasswordResets />} />

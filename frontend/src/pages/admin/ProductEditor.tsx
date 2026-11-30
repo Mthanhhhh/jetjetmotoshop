@@ -1,5 +1,6 @@
+import { MediaUpload } from "../../features/admin/MediaUpload";
 import { parseColorInput } from "../../features/catalog/colorInput";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { adminApi, type AdminProduct, type ProductBody } from "../../api/admin";
@@ -31,6 +32,8 @@ export default function ProductEditor() {
   );
 }
 function Editor({ product, id }: { product?: AdminProduct; id?: string }) {
+  const formRef = useRef<HTMLFormElement>(null);
+  const [uploading, setUploading] = useState(false);
   const [type, setType] = useState<"MOTORBIKE" | "ACCESSORY">(
       product?.type || "MOTORBIKE",
     ),
@@ -53,6 +56,10 @@ function Editor({ product, id }: { product?: AdminProduct; id?: string }) {
     });
   async function save(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (uploading) {
+      setError("Vui lòng chờ tải ảnh xong trước khi lưu");
+      return;
+    }
     setError("");
     const form = new FormData(e.currentTarget),
       text = (key: string) => String(form.get(key) || "").trim(),
@@ -136,7 +143,16 @@ function Editor({ product, id }: { product?: AdminProduct; id?: string }) {
         <Link to="/admin/products">Danh sách sản phẩm</Link>
         {product && <Badge status={product.status} />}
       </Heading>
-      <form className="admin-editor" onSubmit={(e) => void save(e)}>
+      <MediaUpload
+        form={formRef}
+        colors={product?.colors}
+        onBusyChange={setUploading}
+      />
+      <form
+        ref={formRef}
+        className="admin-editor"
+        onSubmit={(e) => void save(e)}
+      >
         <fieldset className="card form-stack">
           <legend>Lõi sản phẩm · PostgreSQL</legend>
           <div className="form-grid">
@@ -408,7 +424,11 @@ function Editor({ product, id }: { product?: AdminProduct; id?: string }) {
           </div>
         )}
         <div className="admin-actions">
-          <Button disabled={busy || brands.isPending || categories.isPending}>
+          <Button
+            disabled={
+              busy || uploading || brands.isPending || categories.isPending
+            }
+          >
             {busy
               ? "Đang đồng bộ…"
               : product?.status === "DRAFT"

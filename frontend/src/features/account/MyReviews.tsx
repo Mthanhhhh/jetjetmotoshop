@@ -1,8 +1,10 @@
+import { ReviewImageEditor } from "../reviews/ReviewImages";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
 import { api, errorMessage } from "../../api/client";
 import { Button } from "../../components/ui";
 export type ManagedReview = {
+  adminReply?: string;
   id: string;
   productId: number;
   rating: number;
@@ -15,6 +17,7 @@ export function MyReviews() {
   const [error, setError] = useState(""),
     [busy, setBusy] = useState(false),
     cache = useQueryClient();
+  const [uploading, setUploading] = useState(false);
   const q = useQuery({
     queryKey: ["my-reviews"],
     queryFn: async () => (await api.get<ManagedReview[]>("/me/reviews")).data,
@@ -31,13 +34,14 @@ export function MyReviews() {
           key={r.id}
           onSubmit={async (e) => {
             e.preventDefault();
+            if (uploading) return;
             const f = new FormData(e.currentTarget);
             setBusy(true);
             try {
               await api.put(`/me/reviews/${r.id}`, {
                 rating: Number(f.get("rating")),
                 content: f.get("content"),
-                images: r.images || [],
+                images: JSON.parse(String(f.get("images") || "[]")) as string[],
               });
               await q.refetch();
               await cache.invalidateQueries({ queryKey: ["reviews"] });
@@ -73,7 +77,14 @@ export function MyReviews() {
               disabled={r.hidden}
             />
           </label>
-          <Button disabled={busy || r.hidden}>Lưu thay đổi</Button>
+          <ReviewImageEditor
+            key={r.id + JSON.stringify(r.images || [])}
+            productId={r.productId}
+            initial={r.images || []}
+            disabled={r.hidden}
+            onBusyChange={setUploading}
+          />
+          <Button disabled={busy || uploading || r.hidden}>Lưu thay đổi</Button>
           <Button
             type="button"
             variant="ghost"

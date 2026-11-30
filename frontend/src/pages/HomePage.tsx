@@ -1,3 +1,4 @@
+import { useMediaUrls, mediaUrl } from "../features/catalog/mediaUrls";
 import { Link } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import {
@@ -15,6 +16,7 @@ import { ProductCard } from "../components/ProductCard";
 import { Skeleton, State } from "../components/ui";
 import { useTitle } from "../hooks/useTitle";
 export default function HomePage() {
+  const urls = useMediaUrls((s) => s.urls);
   useTitle("Chọn xe. Chọn hành trình");
   const query = useQuery({
     queryKey: ["products", "home"],
@@ -61,7 +63,10 @@ export default function HomePage() {
           </div>
           <div className="hero-art hero-cutout-stage">
             <img
-              src="/catalog-presentation/zontes-350vx-banner.png"
+              src={mediaUrl(
+                "/catalog-presentation/zontes-350vx-banner.png",
+                urls,
+              )}
               alt="Zontes 350VX màu xám bạc"
               className="hero-motorcycle"
               loading="eager"

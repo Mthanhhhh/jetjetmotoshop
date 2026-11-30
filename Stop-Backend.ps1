@@ -1,5 +1,8 @@
 ﻿$ErrorActionPreference='Stop'
-$connection=Get-NetTCPConnection -LocalPort 8080 -State Listen -ErrorAction SilentlyContinue | Select-Object -First 1
+. (Join-Path $PSScriptRoot 'tools/Project-Common.ps1')
+$projectEnvironment = Read-ProjectEnvironment $PSScriptRoot
+$backendPort = Get-ProjectSetting $projectEnvironment 'SERVER_PORT' 8080
+$connection=Get-NetTCPConnection -LocalPort $backendPort -State Listen -ErrorAction SilentlyContinue | Select-Object -First 1
 if ($connection) {
     $backendProcess=Get-CimInstance Win32_Process -Filter ("ProcessId="+$connection.OwningProcess)
     $projectPath=[IO.Path]::GetFullPath($PSScriptRoot)
@@ -14,6 +17,6 @@ if ($connection) {
     if ($backendProcess.Name -eq 'java.exe' -and $belongsToProject -and $backendProcess.CommandLine.Contains('vn.motoshop.MotoShopApplication')) {
         Stop-Process -Id $connection.OwningProcess
         Write-Host 'Đã dừng backend của dự án. Có thể bấm Run MotoShop local trong IntelliJ.'
-    } else { throw 'Cổng 8080 thuộc chương trình khác; không dừng chương trình đó.' }
+    } else { throw "Cổng $backendPort thuộc chương trình khác; không dừng chương trình đó." }
 } else { Write-Host 'Backend chưa chạy; có thể bấm Run trong IntelliJ.' }
 

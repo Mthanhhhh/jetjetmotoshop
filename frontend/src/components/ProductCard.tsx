@@ -1,3 +1,4 @@
+import { useMediaUrls, mediaUrl } from "../features/catalog/mediaUrls";
 import { useTrackImpression } from "../hooks/useTrackImpression";
 import { track } from "../features/tracking/tracker";
 import { Link } from "react-router-dom";
@@ -14,6 +15,7 @@ export function ProductImage({
   hero?: boolean;
   className?: string;
 }) {
+  const urls = useMediaUrls((s) => s.urls);
   const fallback =
     product.type === "MOTORBIKE"
       ? "/art/scooter.svg"
@@ -21,16 +23,22 @@ export function ProductImage({
         ? "/art/helmet.svg"
         : "/art/accessory.svg";
   const image = product.thumbnailUrl;
-  const original =
+  const rawOriginal =
     image &&
     !image.includes("placeholder") &&
     /^(https:\/\/|\/(?!\/))/.test(image)
       ? image
       : fallback;
-  const src =
-    product.type === "MOTORBIKE"
-      ? motorcycleCutouts[original] || original
-      : original;
+  const original = mediaUrl(rawOriginal, urls);
+  const derivative =
+    motorcycleCutouts[original] ||
+    Object.entries(motorcycleCutouts).find(
+      ([local]) => mediaUrl(local, urls) === original,
+    )?.[1];
+  const src = mediaUrl(
+    product.type === "MOTORBIKE" ? derivative || original : original,
+    urls,
+  );
   return (
     <img
       className={[

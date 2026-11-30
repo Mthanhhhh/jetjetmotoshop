@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-30",
+  "scope": "Docker only PostgreSQL/pgvector and MongoDB; native backend/frontend",
+  "cleanInstall": {
+    "passed": true,
+    "checks": [
+      "Setup from a copy without .env, .runtime, node_modules or compiled backend",
+      "Flyway and full catalog initialization on empty PostgreSQL/MongoDB",
+      "Generated admin credentials authenticate",
+      "Catalog, MongoDB metadata and Cloudinary images work without private provider keys",
+      "Setup can run again without replacing configuration",
+      "Backend restart does not duplicate seed data",
+      "Frontend starts and proxies to the configured backend port"
+    ],
+    "seed": {
+      "status": "DONE",
+      "products": 442,
+      "variants": 1390,
+      "stockDrifts": 0
+    },
+    "method": "clean working-tree copy without Git operations"
+  },
+  "databasePersistence": {
+    "passed": true,
+    "checks": [
+      "Removed and recreated only the two owned database containers without deleting volumes",
+      "SQL business records and MongoDB documents remained unchanged",
+      "Restarted backend skipped completed seed and preserved generated credentials"
+    ],
+    "before": {
+      "postgres": {
+        "products": 442,
+        "variants": 1390,
+        "users": 3,
+        "orders": 1,
+        "cancelledOrders": 1,
+        "stockDrifts": 0
+      },
+      "mongodb": {
+        "details": 442,
+        "articles": 3,
+        "seedStatus": "DONE"
+      }
+    },
+    "after": {
+      "postgres": {
+        "products": 442,
+        "variants": 1390,
+        "users": 3,
+        "orders": 1,
+        "cancelledOrders": 1,
+        "stockDrifts": 0
+      },
+      "mongodb": {
+        "details": 442,
+        "articles": 3,
+        "seedStatus": "DONE"
+      }
+    }
+  },
+  "backend": {
+    "tests": 284,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1
+  },
+  "frontend": {
+    "passed": 42,
+    "failed": 0,
+    "lint": true,
+    "build": true,
+    "buildBytes": 1075651,
+    "packagedLocalCatalogPhotos": false
+  },
+  "postman": {
+    "requests": 38,
+    "failedRequests": 0,
+    "assertions": 53,
+    "failedAssertions": 0
+  },
+  "browser": {
+    "passed": true,
+    "liveApi": true,
+    "screens": [
+      "development-home-1440",
+      "development-product-1440",
+      "development-home-390",
+      "development-product-390",
+      "production-home-1440",
+      "production-product-1440",
+      "production-home-390",
+      "production-product-390",
+      "admin-media",
+      "admin-reviews"
+    ],
+    "checks": [
+      "development home/product/color images at 1440 and 390px without local catalog photo bundles",
+      "production home/product/color images at 1440 and 390px without local catalog photo bundles",
+      "Generated admin login and media/review DTO screens"
+    ],
+    "errors": []
+  },
+  "backendJar": {
+    "bytes": 203887690,
+    "packagedLocalCatalogPhotos": 0
+  },
+  "gitOperationsPerformed": false,
+  "personalDeclarationsCompleted": false,
+  "existingNativeInstance": {
+    "health": "UP",
+    "businessCountsUnchanged": true,
+    "counts": {
+      "products": 442,
+      "variants": 1390,
+      "orders": 11,
+      "stockDrifts": 0
+    },
+    "managedReviewDtoInOpenApi": true
+  }
+}

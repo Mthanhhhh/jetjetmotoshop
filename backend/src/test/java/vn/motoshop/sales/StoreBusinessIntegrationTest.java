@@ -69,7 +69,8 @@ class StoreBusinessIntegrationTest {
               "V12__paid_order_line_uniqueness.sql",
               "V13__contact_only_prices.sql",
               "V14__variant_name_snapshot.sql",
-              "V15__commerce_operations.sql")) {
+              "V15__commerce_operations.sql",
+              "V16__cloudinary_media.sql")) {
         try (var input =
                 StoreBusinessIntegrationTest.class.getResourceAsStream("/db/migration/" + file);
             var statement = connection.createStatement()) {
@@ -1737,5 +1738,131 @@ class StoreBusinessIntegrationTest {
     assertThat((BigDecimal) report.get("net_sales")).isEqualByComparingTo("0");
     assertThat((BigDecimal) report.get("known_cost")).isEqualByComparingTo("60");
     assertThat((BigDecimal) report.get("profit")).isEqualByComparingTo("-60");
+  }
+
+  @Autowired MediaMigrationService imageMigration;
+  @Autowired MediaService media;
+
+  @Test
+  void imageMigrationUpdatesBothDatabasesIdempotentlyAndKeepsMissingLocalUrls() {
+    String old = "/catalog/image-" + product + ".png",
+        url = "https://res.cloudinary.com/test/image/upload/v1/" + product + ".png";
+    jdbc.update("update product set thumbnail_url=? where id=?", old, product);
+    mongo
+        .getCollection("product_details")
+        .insertOne(
+            new org.bson.Document("_id", "media-" + product)
+                .append("productId", product)
+                .append("revision", 0L)
+                .append("gallery", List.of(old, "/catalog/not-uploaded.png"))
+                .append(
+                    "colors", List.of(new org.bson.Document("code", "black").append("image", old)))
+                .append("description", "Keep description"));
+    mongo
+        .getCollection("reviews")
+        .insertOne(
+            new org.bson.Document("_id", "media-review-" + product)
+                .append("images", List.of(old))
+                .append("content", "Keep review"));
+    imageMigration.rewriteReferences(Map.of(old, url));
+    Long version =
+        jdbc.queryForObject("select version from product where id=?", Long.class, product);
+    imageMigration.rewriteReferences(Map.of(old, url));
+    assertThat(
+            jdbc.queryForObject(
+                "select thumbnail_url from product where id=?", String.class, product))
+        .isEqualTo(url);
+    assertThat(jdbc.queryForObject("select version from product where id=?", Long.class, product))
+        .isEqualTo(version);
+    var detail =
+        mongo
+            .getCollection("product_details")
+            .find(new org.bson.Document("_id", "media-" + product))
+            .first();
+    assertThat(detail.getList("gallery", String.class))
+        .containsExactly(url, "/catalog/not-uploaded.png");
+    assertThat(detail.get("description")).isEqualTo("Keep description");
+    assertThat(((Number) detail.get("revision")).longValue()).isEqualTo(1);
+    assertThat(
+            mongo
+                .getCollection("reviews")
+                .find(new org.bson.Document("_id", "media-review-" + product))
+                .first()
+                .getList("images", String.class))
+        .containsExactly(url);
+  }
+
+  @Test
+  void imageReviewOwnershipIsCheckedAgainstSqlMediaRegistry() {
+    String url = "https://res.cloudinary.com/test/image/upload/owned-" + product + ".png";
+    jdbc.update(
+        "insert into"
+            + " media_asset(cloud_name,public_id,secure_url,checksum,purpose,uploaded_by_id,bytes,width,height,format)"
+            + " values('test',?,?,?,'REVIEW',?,100,100,100,'png')",
+        "owned-" + product,
+        url,
+        "a".repeat(64),
+        customer);
+    media.validateReviewImages(customer, List.of(url), List.of());
+    assertThatThrownBy(() -> media.validateReviewImages(seller, List.of(url), List.of()))
+        .hasMessageContaining("tài khoản của bạn");
+  }
+
+  @Autowired vn.motoshop.config.CloudinaryProperties cloudProperties;
+
+  @org.springframework.test.context.bean.override.mockito.MockitoSpyBean
+  CloudinaryGateway cloudGateway;
+
+  @Test
+  void uploadedMediaResumesAndChangedLocalFilesKeepTheirPreviousUrlAliases() {
+    String oldName = cloudProperties.getCloudName(),
+        oldKey = cloudProperties.getApiKey(),
+        oldSecret = cloudProperties.getApiSecret();
+    try {
+      cloudProperties.setCloudName("media-test");
+      cloudProperties.setApiKey("test-key");
+      cloudProperties.setApiSecret("test-secret");
+      org.mockito.Mockito.doAnswer(
+              invocation -> {
+                byte[] bytes = invocation.getArgument(0);
+                String publicId = invocation.getArgument(1);
+                return new CloudinaryGateway.Uploaded(
+                    publicId,
+                    "https://res.cloudinary.com/media-test/image/upload/v1/" + publicId + ".png",
+                    bytes.length,
+                    100,
+                    100,
+                    "png");
+              })
+          .when(cloudGateway)
+          .upload(
+              org.mockito.ArgumentMatchers.any(byte[].class),
+              org.mockito.ArgumentMatchers.anyString());
+      String local = "/catalog/test-media-" + product + ".png";
+      var first = media.store(new byte[] {1, 2, 3}, "MIGRATION", seller, local);
+      var retry = media.store(new byte[] {1, 2, 3}, "MIGRATION", seller, local);
+      assertThat(retry.get("id")).isEqualTo(first.get("id"));
+      var changed = media.store(new byte[] {4, 5, 6}, "MIGRATION", seller, local);
+      assertThat(changed.get("id")).isEqualTo(first.get("id"));
+      assertThat(changed.get("url")).isNotEqualTo(first.get("url"));
+      assertThat(media.urls())
+          .containsEntry(local, changed.get("url").toString())
+          .containsEntry(first.get("url").toString(), changed.get("url").toString());
+      assertThat(
+              jdbc.queryForObject(
+                  "select count(*) from media_asset where cloud_name='media-test' and"
+                      + " legacy_path=?",
+                  Long.class,
+                  local))
+          .isEqualTo(1);
+      org.mockito.Mockito.verify(cloudGateway, org.mockito.Mockito.times(2))
+          .upload(
+              org.mockito.ArgumentMatchers.any(byte[].class),
+              org.mockito.ArgumentMatchers.anyString());
+    } finally {
+      cloudProperties.setCloudName(oldName);
+      cloudProperties.setApiKey(oldKey);
+      cloudProperties.setApiSecret(oldSecret);
+    }
   }
 }

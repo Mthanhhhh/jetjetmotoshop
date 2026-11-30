@@ -1,0 +1,182 @@
+[
+  {
+    "path": "/catalog/cat-honda-air-blade-160125/b88607282ea8c85e0e.png",
+    "original": [
+      5209,
+      3475,
+      12127779
+    ],
+    "optimized": [
+      5209,
+      3475,
+      7387322
+    ],
+    "resized": false,
+    "pixelsVerified": true
+  },
+  {
+    "path": "/catalog/cat-piaggio-5dab4232c71/1c6552681f2e26b2db.jpg",
+    "original": [
+      9495,
+      6265,
+      19575554
+    ],
+    "optimized": [
+      3840,
+      2534,
+      5125678
+    ],
+    "resized": true,
+    "pixelsVerified": true
+  },
+  {
+    "path": "/catalog/cat-triumph-a4d5e870d2/1009af365d21d3827b.png",
+    "original": [
+      9600,
+      5400,
+      15984858
+    ],
+    "optimized": [
+      3840,
+      2160,
+      1434964
+    ],
+    "resized": true,
+    "pixelsVerified": true
+  },
+  {
+    "path": "/catalog/cat-triumph-a4d5e870d2/292a9301739a63b582.png",
+    "original": [
+      9600,
+      5400,
+      16309831
+    ],
+    "optimized": [
+      3840,
+      2160,
+      1472080
+    ],
+    "resized": true,
+    "pixelsVerified": true
+  },
+  {
+    "path": "/catalog/cat-triumph-a4d5e870d2/37bdfbca2df7f18b36.png",
+    "original": [
+      9600,
+      5400,
+      16390776
+    ],
+    "optimized": [
+      3840,
+      2160,
+      1477200
+    ],
+    "resized": true,
+    "pixelsVerified": true
+  },
+  {
+    "path": "/catalog/cat-vespa-7abdfe731e2/700656c4a6911459a0.png",
+    "original": [
+      5906,
+      4428,
+      11019760
+    ],
+    "optimized": [
+      3840,
+      2879,
+      3152232
+    ],
+    "resized": true,
+    "pixelsVerified": true
+  },
+  {
+    "path": "/catalog/cat-vespa-7abdfe731e2/7a1f069b24c850b8a1.png",
+    "original": [
+      5906,
+      4428,
+      11105297
+    ],
+    "optimized": [
+      3840,
+      2879,
+      2929562
+    ],
+    "resized": true,
+    "pixelsVerified": true
+  },
+  {
+    "path": "/catalog/cat-vespa-7abdfe731e2/d25a2ba11c17693e31.png",
+    "original": [
+      5906,
+      4428,
+      11364650
+    ],
+    "optimized": [
+      3840,
+      2879,
+      3173422
+    ],
+    "resized": true,
+    "pixelsVerified": true
+  },
+  {
+    "path": "/catalog/cat-vespa-bce654700fa/700656c4a6911459a0.png",
+    "original": [
+      5906,
+      4428,
+      11019760
+    ],
+    "optimized": [
+      3840,
+      2879,
+      3152232
+    ],
+    "resized": true,
+    "pixelsVerified": true
+  },
+  {
+    "path": "/catalog/cat-vespa-bce654700fa/7a1f069b24c850b8a1.png",
+    "original": [
+      5906,
+      4428,
+      11105297
+    ],
+    "optimized": [
+      3840,
+      2879,
+      2929562
+    ],
+    "resized": true,
+    "pixelsVerified": true
+  },
+  {
+    "path": "/catalog/cat-vespa-bce654700fa/d25a2ba11c17693e31.png",
+    "original": [
+      5906,
+      4428,
+      11364650
+    ],
+    "optimized": [
+      3840,
+      2879,
+      3173422
+    ],
+    "resized": true,
+    "pixelsVerified": true
+  },
+  {
+    "path": "/catalog/cat-mlm-3440/7c4da87e07b9774ad9.jpg",
+    "original": [
+      6192,
+      4128,
+      5637802
+    ],
+    "optimized": [
+      3840,
+      2560,
+      3394120
+    ],
+    "resized": true,
+    "pixelsVerified": true
+  }
+]

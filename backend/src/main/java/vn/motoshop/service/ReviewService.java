@@ -33,6 +33,7 @@ public class ReviewService {
   private final ProductRepository products;
   private final CurrentUser current;
   private final MongoTemplate mongo;
+  @org.springframework.beans.factory.annotation.Autowired private MediaService media;
 
   public ReviewService(
       ReviewRepository reviews,
@@ -59,6 +60,8 @@ public class ReviewService {
     review.setProductId(productId);
     review.setRating(request.rating());
     review.setContent(request.content());
+    if (request.images() != null && !request.images().isEmpty())
+      media.validateReviewImages(uid, request.images(), List.of());
     review.setImages(request.images() == null ? List.of() : request.images());
     review.setCreatedAt(Instant.now());
     try {
@@ -99,6 +102,8 @@ public class ReviewService {
             .orElseThrow(ApiException::notFound);
     if (r.isHidden())
       throw ApiException.conflict("Đánh giá đã bị ẩn, liên hệ quản lý để được xử lý");
+    if (request.images() != null && !request.images().isEmpty())
+      media.validateReviewImages(current.id(), request.images(), r.getImages());
     var edited =
         mongo.findAndModify(
             Query.query(

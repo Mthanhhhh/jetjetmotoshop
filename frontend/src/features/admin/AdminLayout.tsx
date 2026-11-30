@@ -8,6 +8,7 @@ export default function AdminLayout() {
   const links = [
     ["/admin", "Tổng quan"],
     ["/admin/products", "Sản phẩm"],
+    ["/admin/media", "Ảnh / Cloudinary"],
     ["/admin/references", "Danh mục / Thương hiệu"],
     ["/admin/reviews", "Đánh giá"],
     ["/admin/history", "Tra cứu lịch sử"],

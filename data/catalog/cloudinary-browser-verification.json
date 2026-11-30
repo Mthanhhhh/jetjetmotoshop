@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "liveApi": true,
+  "checks": [
+    "Admin Cloudinary screen",
+    "Home/banner/product/color images on desktop and mobile"
+  ],
+  "errors": []
+}

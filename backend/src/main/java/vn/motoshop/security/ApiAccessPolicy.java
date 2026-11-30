@@ -46,7 +46,8 @@ public class ApiAccessPolicy {
             "/api/brands",
             "/api/categories",
             "/api/articles/**",
-            "/api/recommendations")) r.add(new Rule(HttpMethod.GET, p, Access.PUBLIC));
+            "/api/recommendations",
+            "/api/media/urls")) r.add(new Rule(HttpMethod.GET, p, Access.PUBLIC));
     for (String p :
         List.of(
             "/api/track/events",

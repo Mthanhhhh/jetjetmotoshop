@@ -3763,3 +3763,16 @@ fieldset.color-options {
 .commerce-workspace .form-stack .commerce-lines fieldset.form-stack {
   padding: 16px;
 }
+
+.review-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.review-images img {
+  width: 104px;
+  height: 104px;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}

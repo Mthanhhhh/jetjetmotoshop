@@ -1,3 +1,4 @@
+import { ReviewImageEditor } from "./ReviewImages";
 import { useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { sales } from "../../api/sales";
@@ -9,8 +10,10 @@ export function ReviewForm({ productId }: { productId: number }) {
     [error, setError] = useState(""),
     [busy, setBusy] = useState(false),
     cache = useQueryClient();
+  const [uploading, setUploading] = useState(false);
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (uploading) return;
     const f = new FormData(e.currentTarget);
     setBusy(true);
     setError("");
@@ -19,6 +22,7 @@ export function ReviewForm({ productId }: { productId: number }) {
         productId,
         Number(f.get("rating")),
         String(f.get("content")).trim(),
+        JSON.parse(String(f.get("images") || "[]")) as string[],
       );
       setDone(true);
       await cache.invalidateQueries({ queryKey: ["reviews"] });
@@ -51,12 +55,15 @@ export function ReviewForm({ productId }: { productId: number }) {
         Trải nghiệm của bạn
         <textarea name="content" required minLength={1} maxLength={2000} />
       </label>
+      <ReviewImageEditor productId={productId} onBusyChange={setUploading} />
       {error && (
         <p role="alert" className="field-error">
           {error}
         </p>
       )}
-      <Button disabled={busy}>{busy ? "Đang gửi…" : "Gửi đánh giá"}</Button>
+      <Button disabled={busy || uploading}>
+        {busy ? "Đang gửi…" : "Gửi đánh giá"}
+      </Button>
       <p className="fine-print">
         Mỗi khách chỉ đánh giá một lần cho sản phẩm đã mua và đơn đã hoàn thành.
       </p>

@@ -1,3 +1,4 @@
+import { ReviewImages } from "../features/reviews/ReviewImages";
 import {
   ProductColorPicker,
   ProductGallery,
@@ -297,6 +298,7 @@ function ProductDetails({ slug }: { slug: string }) {
                     {"☆".repeat(5 - r.rating)}
                   </div>
                   <p>{r.content}</p>
+                  <ReviewImages images={r.images || []} />
                   {r.adminReply && (
                     <blockquote>
                       <strong>MotoShop phản hồi</strong>

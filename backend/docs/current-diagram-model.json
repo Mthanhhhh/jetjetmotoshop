@@ -1,0 +1,6146 @@
+{
+  "models": {
+    "Address": {
+      "name": "Address",
+      "table": "address",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "User",
+          "user"
+        ],
+        [
+          "String",
+          "receiverName"
+        ],
+        [
+          "String",
+          "receiverPhone"
+        ],
+        [
+          "String",
+          "fullAddress"
+        ],
+        [
+          "boolean",
+          "defaultAddress"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/Address.java"
+    },
+    "AppliedPromotion": {
+      "name": "AppliedPromotion",
+      "table": "applied_promotion",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "OrderItem",
+          "orderItem"
+        ],
+        [
+          "Promotion",
+          "promotion"
+        ],
+        [
+          "String",
+          "nameSnapshot"
+        ],
+        [
+          "String",
+          "typeSnapshot"
+        ],
+        [
+          "BigDecimal",
+          "discountValueSnapshot"
+        ],
+        [
+          "BigDecimal",
+          "unitDiscount"
+        ],
+        [
+          "String",
+          "giftSkuSnapshot"
+        ],
+        [
+          "Integer",
+          "giftQuantitySnapshot"
+        ],
+        [
+          "Instant",
+          "appliedAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/AppliedPromotion.java"
+    },
+    "Brand": {
+      "name": "Brand",
+      "table": "brand",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "String",
+          "name"
+        ],
+        [
+          "String",
+          "slug"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/Brand.java"
+    },
+    "CashAdjustment": {
+      "name": "CashAdjustment",
+      "table": "cash_adjustment",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Payment",
+          "payment"
+        ],
+        [
+          "Refund",
+          "refund"
+        ],
+        [
+          "Payment",
+          "replacementPayment"
+        ],
+        [
+          "Refund",
+          "replacementRefund"
+        ],
+        [
+          "Order",
+          "order"
+        ],
+        [
+          "User",
+          "actor"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "String",
+          "requestKey"
+        ],
+        [
+          "BigDecimal",
+          "replacementAmount"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/CashAdjustment.java"
+    },
+    "Category": {
+      "name": "Category",
+      "table": "category",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "String",
+          "name"
+        ],
+        [
+          "String",
+          "slug"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/Category.java"
+    },
+    "ChatOrderDraft": {
+      "name": "ChatOrderDraft",
+      "table": "chat_order_draft",
+      "kind": "SQL",
+      "fields": [
+        [
+          "UUID",
+          "id"
+        ],
+        [
+          "User",
+          "user"
+        ],
+        [
+          "String",
+          "linesJson"
+        ],
+        [
+          "String",
+          "quoteJson"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ],
+        [
+          "Instant",
+          "expiresAt"
+        ],
+        [
+          "Instant",
+          "cancelledAt"
+        ],
+        [
+          "Order",
+          "confirmedOrder"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/ChatOrderDraft.java"
+    },
+    "ConsultationRequest": {
+      "name": "ConsultationRequest",
+      "table": "consultation_request",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "User",
+          "user"
+        ],
+        [
+          "Product",
+          "product"
+        ],
+        [
+          "String",
+          "requestType"
+        ],
+        [
+          "String",
+          "customerName"
+        ],
+        [
+          "String",
+          "phone"
+        ],
+        [
+          "String",
+          "note"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/ConsultationRequest.java"
+    },
+    "FulfillmentEvent": {
+      "name": "FulfillmentEvent",
+      "table": "fulfillment_event",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Order",
+          "order"
+        ],
+        [
+          "User",
+          "actor"
+        ],
+        [
+          "String",
+          "type"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/FulfillmentEvent.java"
+    },
+    "InventoryCheck": {
+      "name": "InventoryCheck",
+      "table": "inventory_check",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Product",
+          "product"
+        ],
+        [
+          "ProductVariant",
+          "variant"
+        ],
+        [
+          "User",
+          "actor"
+        ],
+        [
+          "int",
+          "beforeQuantity"
+        ],
+        [
+          "int",
+          "countedQuantity"
+        ],
+        [
+          "int",
+          "productBefore"
+        ],
+        [
+          "int",
+          "productAfter"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/InventoryCheck.java"
+    },
+    "Order": {
+      "name": "Order",
+      "table": "orders",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "User",
+          "user"
+        ],
+        [
+          "UUID",
+          "checkoutKey"
+        ],
+        [
+          "String",
+          "orderType"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "String",
+          "paymentMethod"
+        ],
+        [
+          "String",
+          "customerName"
+        ],
+        [
+          "String",
+          "phone"
+        ],
+        [
+          "String",
+          "address"
+        ],
+        [
+          "String",
+          "note"
+        ],
+        [
+          "BigDecimal",
+          "totalAmount"
+        ],
+        [
+          "BigDecimal",
+          "depositAmount"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ],
+        [
+          "String",
+          "fulfillmentMethod"
+        ],
+        [
+          "BigDecimal",
+          "shippingFee"
+        ],
+        [
+          "String",
+          "trackingNumber"
+        ],
+        [
+          "Instant",
+          "pickupAt"
+        ],
+        [
+          "Instant",
+          "deliveredAt"
+        ],
+        [
+          "boolean",
+          "paymentReview"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/Order.java"
+    },
+    "OrderItem": {
+      "name": "OrderItem",
+      "table": "order_item",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Order",
+          "order"
+        ],
+        [
+          "Product",
+          "product"
+        ],
+        [
+          "String",
+          "productNameSnapshot"
+        ],
+        [
+          "String",
+          "colorCode"
+        ],
+        [
+          "String",
+          "colorName"
+        ],
+        [
+          "BigDecimal",
+          "unitPrice"
+        ],
+        [
+          "Integer",
+          "quantity"
+        ],
+        [
+          "ProductVariant",
+          "variant"
+        ],
+        [
+          "String",
+          "skuSnapshot"
+        ],
+        [
+          "String",
+          "variantNameSnapshot"
+        ],
+        [
+          "String",
+          "sizeSnapshot"
+        ],
+        [
+          "int",
+          "warrantyMonths"
+        ],
+        [
+          "boolean",
+          "gift"
+        ],
+        [
+          "OrderItem",
+          "giftSource"
+        ],
+        [
+          "BigDecimal",
+          "discountApplied"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/OrderItem.java"
+    },
+    "OrderReturnInspection": {
+      "name": "OrderReturnInspection",
+      "table": "order_return_inspection",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "OrderItem",
+          "orderItem"
+        ],
+        [
+          "User",
+          "inspectedBy"
+        ],
+        [
+          "String",
+          "decision"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "Instant",
+          "inspectedAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/OrderReturnInspection.java"
+    },
+    "OrderStatusHistory": {
+      "name": "OrderStatusHistory",
+      "table": "order_status_history",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Order",
+          "order"
+        ],
+        [
+          "User",
+          "changedBy"
+        ],
+        [
+          "String",
+          "previousStatus"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "Instant",
+          "changedAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/OrderStatusHistory.java"
+    },
+    "OutboxEvent": {
+      "name": "OutboxEvent",
+      "table": "outbox_event",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "String",
+          "type"
+        ],
+        [
+          "Long",
+          "orderId"
+        ],
+        [
+          "String",
+          "payload"
+        ],
+        [
+          "int",
+          "attempts"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ],
+        [
+          "Instant",
+          "completedAt"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "Instant",
+          "nextAttemptAt"
+        ],
+        [
+          "String",
+          "lastError"
+        ],
+        [
+          "User",
+          "lastRetriedBy"
+        ],
+        [
+          "Instant",
+          "lastRetriedAt"
+        ],
+        [
+          "String",
+          "retryReason"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/OutboxEvent.java"
+    },
+    "PasswordReset": {
+      "name": "PasswordReset",
+      "table": "password_reset",
+      "kind": "SQL",
+      "fields": [
+        [
+          "UUID",
+          "id"
+        ],
+        [
+          "User",
+          "user"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ],
+        [
+          "String",
+          "tokenHash"
+        ],
+        [
+          "Instant",
+          "expiresAt"
+        ],
+        [
+          "Instant",
+          "usedAt"
+        ],
+        [
+          "User",
+          "issuedBy"
+        ],
+        [
+          "String",
+          "verificationNote"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/PasswordReset.java"
+    },
+    "Payment": {
+      "name": "Payment",
+      "table": "payment",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Order",
+          "order"
+        ],
+        [
+          "User",
+          "collectedBy"
+        ],
+        [
+          "BigDecimal",
+          "amount"
+        ],
+        [
+          "String",
+          "method"
+        ],
+        [
+          "String",
+          "receiptKey"
+        ],
+        [
+          "Instant",
+          "collectedAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/Payment.java"
+    },
+    "PriceHistory": {
+      "name": "PriceHistory",
+      "table": "price_history",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Product",
+          "product"
+        ],
+        [
+          "ProductVariant",
+          "variant"
+        ],
+        [
+          "User",
+          "changedBy"
+        ],
+        [
+          "BigDecimal",
+          "oldPrice"
+        ],
+        [
+          "BigDecimal",
+          "newPrice"
+        ],
+        [
+          "Instant",
+          "changedAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/PriceHistory.java"
+    },
+    "Product": {
+      "name": "Product",
+      "table": "product",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "String",
+          "sku"
+        ],
+        [
+          "String",
+          "name"
+        ],
+        [
+          "String",
+          "slug"
+        ],
+        [
+          "ProductType",
+          "productType"
+        ],
+        [
+          "Brand",
+          "brand"
+        ],
+        [
+          "Category",
+          "category"
+        ],
+        [
+          "BigDecimal",
+          "price"
+        ],
+        [
+          "Integer",
+          "stockQuantity"
+        ],
+        [
+          "ProductStatus",
+          "status"
+        ],
+        [
+          "String",
+          "thumbnailUrl"
+        ],
+        [
+          "Long",
+          "version"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ],
+        [
+          "Instant",
+          "updatedAt"
+        ],
+        [
+          "Set<ProductVariant>",
+          "variants"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/Product.java"
+    },
+    "ProductVariant": {
+      "name": "ProductVariant",
+      "table": "product_variant",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Product",
+          "product"
+        ],
+        [
+          "String",
+          "sku"
+        ],
+        [
+          "String",
+          "name"
+        ],
+        [
+          "String",
+          "colorCode"
+        ],
+        [
+          "String",
+          "colorName"
+        ],
+        [
+          "String",
+          "size"
+        ],
+        [
+          "BigDecimal",
+          "price"
+        ],
+        [
+          "int",
+          "stockQuantity"
+        ],
+        [
+          "int",
+          "warrantyMonths"
+        ],
+        [
+          "boolean",
+          "active"
+        ],
+        [
+          "Long",
+          "version"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/ProductVariant.java"
+    },
+    "Promotion": {
+      "name": "Promotion",
+      "table": "promotion",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Product",
+          "product"
+        ],
+        [
+          "String",
+          "name"
+        ],
+        [
+          "String",
+          "type"
+        ],
+        [
+          "BigDecimal",
+          "discountValue"
+        ],
+        [
+          "Instant",
+          "startAt"
+        ],
+        [
+          "Instant",
+          "endAt"
+        ],
+        [
+          "boolean",
+          "active"
+        ],
+        [
+          "ProductVariant",
+          "giftVariant"
+        ],
+        [
+          "Integer",
+          "giftQuantity"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/Promotion.java"
+    },
+    "RefreshToken": {
+      "name": "RefreshToken",
+      "table": "refresh_token",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "User",
+          "user"
+        ],
+        [
+          "String",
+          "tokenHash"
+        ],
+        [
+          "Instant",
+          "expiresAt"
+        ],
+        [
+          "Instant",
+          "revokedAt"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/RefreshToken.java"
+    },
+    "Refund": {
+      "name": "Refund",
+      "table": "refund",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Order",
+          "order"
+        ],
+        [
+          "User",
+          "refundedBy"
+        ],
+        [
+          "BigDecimal",
+          "amount"
+        ],
+        [
+          "String",
+          "receiptKey"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "ReturnRequest",
+          "returnRequest"
+        ],
+        [
+          "Instant",
+          "refundedAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/Refund.java"
+    },
+    "ReturnRequest": {
+      "name": "ReturnRequest",
+      "table": "return_request",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "OrderItem",
+          "orderItem"
+        ],
+        [
+          "Set<VehicleUnit>",
+          "vehicleUnits"
+        ],
+        [
+          "int",
+          "quantity"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "boolean",
+          "restocked"
+        ],
+        [
+          "boolean",
+          "refundReview"
+        ],
+        [
+          "BigDecimal",
+          "refundAmount"
+        ],
+        [
+          "Instant",
+          "requestedAt"
+        ],
+        [
+          "Instant",
+          "resolvedAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/ReturnRequest.java"
+    },
+    "StockMovement": {
+      "name": "StockMovement",
+      "table": "stock_movement",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "Product",
+          "product"
+        ],
+        [
+          "ProductVariant",
+          "variant"
+        ],
+        [
+          "User",
+          "actor"
+        ],
+        [
+          "int",
+          "quantity"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "Long",
+          "orderId"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/StockMovement.java"
+    },
+    "User": {
+      "name": "User",
+      "table": "users",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "String",
+          "username"
+        ],
+        [
+          "String",
+          "email"
+        ],
+        [
+          "String",
+          "passwordHash"
+        ],
+        [
+          "String",
+          "fullName"
+        ],
+        [
+          "String",
+          "phone"
+        ],
+        [
+          "String",
+          "address"
+        ],
+        [
+          "String",
+          "role"
+        ],
+        [
+          "boolean",
+          "enabled"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ],
+        [
+          "Instant",
+          "credentialsChangedAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/User.java"
+    },
+    "VehicleAssignment": {
+      "name": "VehicleAssignment",
+      "table": "vehicle_assignment",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "VehicleUnit",
+          "vehicleUnit"
+        ],
+        [
+          "OrderItem",
+          "orderItem"
+        ],
+        [
+          "Instant",
+          "assignedAt"
+        ],
+        [
+          "Instant",
+          "returnedAt"
+        ],
+        [
+          "Instant",
+          "cancelledAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/VehicleAssignment.java"
+    },
+    "VehicleInspection": {
+      "name": "VehicleInspection",
+      "table": "vehicle_inspection",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "VehicleUnit",
+          "vehicleUnit"
+        ],
+        [
+          "User",
+          "inspectedBy"
+        ],
+        [
+          "String",
+          "previousStatus"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "String",
+          "reason"
+        ],
+        [
+          "Instant",
+          "inspectedAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/VehicleInspection.java"
+    },
+    "VehicleUnit": {
+      "name": "VehicleUnit",
+      "table": "vehicle_unit",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "ProductVariant",
+          "variant"
+        ],
+        [
+          "String",
+          "chassisNumber"
+        ],
+        [
+          "String",
+          "engineNumber"
+        ],
+        [
+          "OrderItem",
+          "orderItem"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "Instant",
+          "receivedAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/VehicleUnit.java"
+    },
+    "WarrantyClaim": {
+      "name": "WarrantyClaim",
+      "table": "warranty_claim",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "OrderItem",
+          "orderItem"
+        ],
+        [
+          "VehicleUnit",
+          "vehicleUnit"
+        ],
+        [
+          "String",
+          "issue"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "String",
+          "resolution"
+        ],
+        [
+          "Instant",
+          "requestedAt"
+        ],
+        [
+          "Instant",
+          "resolvedAt"
+        ],
+        [
+          "Instant",
+          "receivedAt"
+        ],
+        [
+          "Instant",
+          "repairStartedAt"
+        ],
+        [
+          "Instant",
+          "waitingPartsAt"
+        ],
+        [
+          "Instant",
+          "repairedAt"
+        ],
+        [
+          "Instant",
+          "handedBackAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/WarrantyClaim.java"
+    },
+    "WarrantyHistory": {
+      "name": "WarrantyHistory",
+      "table": "warranty_history",
+      "kind": "SQL",
+      "fields": [
+        [
+          "Long",
+          "id"
+        ],
+        [
+          "WarrantyClaim",
+          "claim"
+        ],
+        [
+          "User",
+          "actor"
+        ],
+        [
+          "String",
+          "previousStatus"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "String",
+          "note"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/entity/WarrantyHistory.java"
+    },
+    "AiAuditLog": {
+      "name": "AiAuditLog",
+      "table": "ai_audit_log",
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "String",
+          "conversationId"
+        ],
+        [
+          "List<String>",
+          "tools"
+        ],
+        [
+          "long",
+          "latencyMs"
+        ],
+        [
+          "String",
+          "outcome"
+        ],
+        [
+          "Instant",
+          "ts"
+        ],
+        [
+          "Instant",
+          "expiresAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/document/AiAuditLog.java"
+    },
+    "Article": {
+      "name": "Article",
+      "table": "articles",
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "String",
+          "slug"
+        ],
+        [
+          "String",
+          "title"
+        ],
+        [
+          "String",
+          "type"
+        ],
+        [
+          "String",
+          "content"
+        ],
+        [
+          "String",
+          "status"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/document/Article.java"
+    },
+    "Cart": {
+      "name": "Cart",
+      "table": "carts",
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "Long",
+          "userId"
+        ],
+        [
+          "Long",
+          "revision"
+        ],
+        [
+          "Instant",
+          "updatedAt"
+        ],
+        [
+          "List<Line>",
+          "items"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/document/Cart.java"
+    },
+    "ChatConversation": {
+      "name": "ChatConversation",
+      "table": "chat_conversations",
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "String",
+          "owner"
+        ],
+        [
+          "Instant",
+          "updatedAt"
+        ],
+        [
+          "Instant",
+          "expiresAt"
+        ],
+        [
+          "Instant",
+          "busyUntil"
+        ],
+        [
+          "String",
+          "lease"
+        ],
+        [
+          "List<StoredMessage>",
+          "messages"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/document/ChatConversation.java"
+    },
+    "ChatGuest": {
+      "name": "ChatGuest",
+      "table": "chat_guests",
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "String",
+          "proofHash"
+        ],
+        [
+          "Instant",
+          "expiresAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/document/ChatGuest.java"
+    },
+    "ProductDetails": {
+      "name": "ProductDetails",
+      "table": "product_details",
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "Long",
+          "productId"
+        ],
+        [
+          "Long",
+          "syncVersion"
+        ],
+        [
+          "Long",
+          "revision"
+        ],
+        [
+          "String",
+          "description"
+        ],
+        [
+          "CatalogSource",
+          "source"
+        ],
+        [
+          "MediaSource",
+          "imageSource"
+        ],
+        [
+          "Map<String, String>",
+          "specLabels"
+        ],
+        [
+          "Map<String, String>",
+          "specs"
+        ],
+        [
+          "List<String>",
+          "features"
+        ],
+        [
+          "List<String>",
+          "gallery"
+        ],
+        [
+          "List<ProductColor>",
+          "colors"
+        ],
+        [
+          "List<Long>",
+          "compatibleModels"
+        ],
+        [
+          "List<Fitment>",
+          "fitments"
+        ],
+        [
+          "List<String>",
+          "tags"
+        ],
+        [
+          "String",
+          "seoTitle"
+        ],
+        [
+          "String",
+          "seoDescription"
+        ],
+        [
+          "long",
+          "reviewCount"
+        ],
+        [
+          "double",
+          "avgRating"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/document/ProductDetails.java"
+    },
+    "Review": {
+      "name": "Review",
+      "table": "reviews",
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "Long",
+          "userId"
+        ],
+        [
+          "Long",
+          "productId"
+        ],
+        [
+          "int",
+          "rating"
+        ],
+        [
+          "String",
+          "content"
+        ],
+        [
+          "List<String>",
+          "images"
+        ],
+        [
+          "Instant",
+          "createdAt"
+        ],
+        [
+          "Instant",
+          "updatedAt"
+        ],
+        [
+          "boolean",
+          "hidden"
+        ],
+        [
+          "String",
+          "moderationReason"
+        ],
+        [
+          "Long",
+          "moderatedBy"
+        ],
+        [
+          "Instant",
+          "moderatedAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/document/Review.java"
+    },
+    "TrackingIdentity": {
+      "name": "TrackingIdentity",
+      "table": "tracking_identities",
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "String",
+          "proofHash"
+        ],
+        [
+          "boolean",
+          "consent"
+        ],
+        [
+          "Long",
+          "userId"
+        ],
+        [
+          "String",
+          "sessionId"
+        ],
+        [
+          "Instant",
+          "updatedAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/document/TrackingIdentity.java"
+    },
+    "TrackingState": {
+      "name": "TrackingState",
+      "table": "tracking_states",
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "Long",
+          "userId"
+        ],
+        [
+          "boolean",
+          "consent"
+        ],
+        [
+          "boolean",
+          "dirty"
+        ],
+        [
+          "String",
+          "anonymousId"
+        ],
+        [
+          "String",
+          "sessionId"
+        ],
+        [
+          "Instant",
+          "updatedAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/document/TrackingState.java"
+    },
+    "UserEvent": {
+      "name": "UserEvent",
+      "table": "user_events",
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "EventType",
+          "eventType"
+        ],
+        [
+          "Instant",
+          "ts"
+        ],
+        [
+          "Long",
+          "userId"
+        ],
+        [
+          "String",
+          "anonymousId"
+        ],
+        [
+          "String",
+          "sessionId"
+        ],
+        [
+          "Long",
+          "productId"
+        ],
+        [
+          "String",
+          "colorCode"
+        ],
+        [
+          "Long",
+          "categoryId"
+        ],
+        [
+          "Long",
+          "brandId"
+        ],
+        [
+          "String",
+          "productType"
+        ],
+        [
+          "String",
+          "keyword"
+        ],
+        [
+          "BigDecimal",
+          "price"
+        ],
+        [
+          "Integer",
+          "quantity"
+        ],
+        [
+          "Long",
+          "dwellMs"
+        ],
+        [
+          "String",
+          "source"
+        ],
+        [
+          "String",
+          "page"
+        ],
+        [
+          "String",
+          "referrer"
+        ],
+        [
+          "String",
+          "device"
+        ],
+        [
+          "String",
+          "userAgent"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/document/UserEvent.java"
+    },
+    "UserProfile": {
+      "name": "UserProfile",
+      "table": "user_profiles",
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "Long",
+          "userId"
+        ],
+        [
+          "Instant",
+          "computedAt"
+        ],
+        [
+          "Map<String, Double>",
+          "categoryScores"
+        ],
+        [
+          "PriceRange",
+          "priceRange"
+        ],
+        [
+          "List<String>",
+          "topKeywords"
+        ],
+        [
+          "List<Long>",
+          "recentProductIds"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/document/UserProfile.java"
+    },
+    "WishlistItem": {
+      "name": "WishlistItem",
+      "table": "wishlist_items",
+      "kind": "MongoDB",
+      "fields": [
+        [
+          "String",
+          "id"
+        ],
+        [
+          "Long",
+          "userId"
+        ],
+        [
+          "Long",
+          "productId"
+        ],
+        [
+          "Long",
+          "variantId"
+        ],
+        [
+          "Instant",
+          "addedAt"
+        ]
+      ],
+      "source": "backend/src/main/java/vn/motoshop/document/WishlistItem.java"
+    }
+  },
+  "tables": {
+    "address": {
+      "columns": [
+        {
+          "table_name": "address",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "address",
+          "column_name": "user_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "address",
+          "column_name": "receiver_name",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "address",
+          "column_name": "receiver_phone",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "address",
+          "column_name": "full_address",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "address",
+          "column_name": "default_address",
+          "data_type": "boolean",
+          "udt_name": "bool",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "address",
+          "conname": "address_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "address",
+          "conname": "address_user_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (user_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "user_id"
+          ]
+        },
+        {
+          "table_name": "address",
+          "conname": "ck_address_text",
+          "contype": "c",
+          "definition": "CHECK (((length(TRIM(BOTH FROM receiver_name)) > 0) AND (length(TRIM(BOTH FROM receiver_phone)) > 0) AND (length(TRIM(BOTH FROM full_address)) > 0)))",
+          "target_table": null,
+          "columns": [
+            "receiver_name",
+            "receiver_phone",
+            "full_address"
+          ]
+        }
+      ]
+    },
+    "application_baseline": {
+      "columns": [
+        {
+          "table_name": "application_baseline",
+          "column_name": "id",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "application_baseline",
+          "column_name": "created_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "application_baseline",
+          "conname": "application_baseline_id_check",
+          "contype": "c",
+          "definition": "CHECK ((id = 1))",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "application_baseline",
+          "conname": "application_baseline_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "applied_promotion": {
+      "columns": [
+        {
+          "table_name": "applied_promotion",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "applied_promotion",
+          "column_name": "order_item_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "applied_promotion",
+          "column_name": "promotion_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "applied_promotion",
+          "column_name": "name_snapshot",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "applied_promotion",
+          "column_name": "type_snapshot",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "applied_promotion",
+          "column_name": "discount_value_snapshot",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "applied_promotion",
+          "column_name": "unit_discount",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "NO",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "applied_promotion",
+          "column_name": "gift_sku_snapshot",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 8
+        },
+        {
+          "table_name": "applied_promotion",
+          "column_name": "gift_quantity_snapshot",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "YES",
+          "ordinal_position": 9
+        },
+        {
+          "table_name": "applied_promotion",
+          "column_name": "applied_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 10
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "applied_promotion",
+          "conname": "applied_promotion_order_item_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (order_item_id) REFERENCES order_item(id)",
+          "target_table": "order_item",
+          "columns": [
+            "order_item_id"
+          ]
+        },
+        {
+          "table_name": "applied_promotion",
+          "conname": "applied_promotion_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "applied_promotion",
+          "conname": "applied_promotion_promotion_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (promotion_id) REFERENCES promotion(id)",
+          "target_table": "promotion",
+          "columns": [
+            "promotion_id"
+          ]
+        },
+        {
+          "table_name": "applied_promotion",
+          "conname": "ck_applied_discount",
+          "contype": "c",
+          "definition": "CHECK (((unit_discount >= (0)::numeric) AND (discount_value_snapshot >= (0)::numeric)))",
+          "target_table": null,
+          "columns": [
+            "unit_discount",
+            "discount_value_snapshot"
+          ]
+        },
+        {
+          "table_name": "applied_promotion",
+          "conname": "ck_applied_type",
+          "contype": "c",
+          "definition": "CHECK (((type_snapshot)::text = ANY ((ARRAY['PERCENTAGE'::character varying, 'FIXED_AMOUNT'::character varying, 'GIFT'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "type_snapshot"
+          ]
+        }
+      ]
+    },
+    "brand": {
+      "columns": [
+        {
+          "table_name": "brand",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "brand",
+          "column_name": "name",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "brand",
+          "column_name": "slug",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "brand",
+          "conname": "brand_name_key",
+          "contype": "u",
+          "definition": "UNIQUE (name)",
+          "target_table": null,
+          "columns": [
+            "name"
+          ]
+        },
+        {
+          "table_name": "brand",
+          "conname": "brand_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "brand",
+          "conname": "brand_slug_key",
+          "contype": "u",
+          "definition": "UNIQUE (slug)",
+          "target_table": null,
+          "columns": [
+            "slug"
+          ]
+        }
+      ]
+    },
+    "cash_adjustment": {
+      "columns": [
+        {
+          "table_name": "cash_adjustment",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "cash_adjustment",
+          "column_name": "payment_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "cash_adjustment",
+          "column_name": "refund_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "cash_adjustment",
+          "column_name": "replacement_payment_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "cash_adjustment",
+          "column_name": "replacement_refund_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "cash_adjustment",
+          "column_name": "order_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "cash_adjustment",
+          "column_name": "actor_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "cash_adjustment",
+          "column_name": "reason",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 8
+        },
+        {
+          "table_name": "cash_adjustment",
+          "column_name": "request_key",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 9
+        },
+        {
+          "table_name": "cash_adjustment",
+          "column_name": "replacement_amount",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "NO",
+          "ordinal_position": 10
+        },
+        {
+          "table_name": "cash_adjustment",
+          "column_name": "created_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 11
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "cash_adjustment",
+          "conname": "cash_adjustment_actor_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (actor_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "actor_id"
+          ]
+        },
+        {
+          "table_name": "cash_adjustment",
+          "conname": "cash_adjustment_order_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (order_id) REFERENCES orders(id)",
+          "target_table": "orders",
+          "columns": [
+            "order_id"
+          ]
+        },
+        {
+          "table_name": "cash_adjustment",
+          "conname": "cash_adjustment_payment_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (payment_id) REFERENCES payment(id)",
+          "target_table": "payment",
+          "columns": [
+            "payment_id"
+          ]
+        },
+        {
+          "table_name": "cash_adjustment",
+          "conname": "cash_adjustment_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "cash_adjustment",
+          "conname": "cash_adjustment_refund_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (refund_id) REFERENCES refund(id)",
+          "target_table": "refund",
+          "columns": [
+            "refund_id"
+          ]
+        },
+        {
+          "table_name": "cash_adjustment",
+          "conname": "cash_adjustment_replacement_payment_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (replacement_payment_id) REFERENCES payment(id)",
+          "target_table": "payment",
+          "columns": [
+            "replacement_payment_id"
+          ]
+        },
+        {
+          "table_name": "cash_adjustment",
+          "conname": "cash_adjustment_replacement_refund_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (replacement_refund_id) REFERENCES refund(id)",
+          "target_table": "refund",
+          "columns": [
+            "replacement_refund_id"
+          ]
+        },
+        {
+          "table_name": "cash_adjustment",
+          "conname": "cash_adjustment_request_key_key",
+          "contype": "u",
+          "definition": "UNIQUE (request_key)",
+          "target_table": null,
+          "columns": [
+            "request_key"
+          ]
+        },
+        {
+          "table_name": "cash_adjustment",
+          "conname": "ck_adjust_replacement_kind",
+          "contype": "c",
+          "definition": "CHECK ((((payment_id IS NOT NULL) AND (replacement_refund_id IS NULL)) OR ((refund_id IS NOT NULL) AND (replacement_payment_id IS NULL))))",
+          "target_table": null,
+          "columns": [
+            "payment_id",
+            "replacement_refund_id",
+            "refund_id",
+            "replacement_payment_id"
+          ]
+        },
+        {
+          "table_name": "cash_adjustment",
+          "conname": "ck_adjustment_amount",
+          "contype": "c",
+          "definition": "CHECK ((replacement_amount >= (0)::numeric))",
+          "target_table": null,
+          "columns": [
+            "replacement_amount"
+          ]
+        },
+        {
+          "table_name": "cash_adjustment",
+          "conname": "ck_adjustment_source",
+          "contype": "c",
+          "definition": "CHECK (((((payment_id IS NOT NULL))::integer + ((refund_id IS NOT NULL))::integer) = 1))",
+          "target_table": null,
+          "columns": [
+            "payment_id",
+            "refund_id"
+          ]
+        },
+        {
+          "table_name": "cash_adjustment",
+          "conname": "fk_adjust_payment_order",
+          "contype": "f",
+          "definition": "FOREIGN KEY (payment_id, order_id) REFERENCES payment(id, order_id)",
+          "target_table": "payment",
+          "columns": [
+            "payment_id",
+            "order_id"
+          ]
+        },
+        {
+          "table_name": "cash_adjustment",
+          "conname": "fk_adjust_refund_order",
+          "contype": "f",
+          "definition": "FOREIGN KEY (refund_id, order_id) REFERENCES refund(id, order_id)",
+          "target_table": "refund",
+          "columns": [
+            "refund_id",
+            "order_id"
+          ]
+        },
+        {
+          "table_name": "cash_adjustment",
+          "conname": "fk_adjust_replacement_payment_order",
+          "contype": "f",
+          "definition": "FOREIGN KEY (replacement_payment_id, order_id) REFERENCES payment(id, order_id)",
+          "target_table": "payment",
+          "columns": [
+            "replacement_payment_id",
+            "order_id"
+          ]
+        },
+        {
+          "table_name": "cash_adjustment",
+          "conname": "fk_adjust_replacement_refund_order",
+          "contype": "f",
+          "definition": "FOREIGN KEY (replacement_refund_id, order_id) REFERENCES refund(id, order_id)",
+          "target_table": "refund",
+          "columns": [
+            "replacement_refund_id",
+            "order_id"
+          ]
+        }
+      ]
+    },
+    "category": {
+      "columns": [
+        {
+          "table_name": "category",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "category",
+          "column_name": "name",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "category",
+          "column_name": "slug",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "category",
+          "conname": "category_name_key",
+          "contype": "u",
+          "definition": "UNIQUE (name)",
+          "target_table": null,
+          "columns": [
+            "name"
+          ]
+        },
+        {
+          "table_name": "category",
+          "conname": "category_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "category",
+          "conname": "category_slug_key",
+          "contype": "u",
+          "definition": "UNIQUE (slug)",
+          "target_table": null,
+          "columns": [
+            "slug"
+          ]
+        }
+      ]
+    },
+    "chat_order_draft": {
+      "columns": [
+        {
+          "table_name": "chat_order_draft",
+          "column_name": "id",
+          "data_type": "uuid",
+          "udt_name": "uuid",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "chat_order_draft",
+          "column_name": "user_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "chat_order_draft",
+          "column_name": "lines_json",
+          "data_type": "text",
+          "udt_name": "text",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "chat_order_draft",
+          "column_name": "quote_json",
+          "data_type": "text",
+          "udt_name": "text",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "chat_order_draft",
+          "column_name": "created_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "chat_order_draft",
+          "column_name": "expires_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "chat_order_draft",
+          "column_name": "cancelled_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "chat_order_draft",
+          "column_name": "confirmed_order_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 8
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "chat_order_draft",
+          "conname": "chat_order_draft_check",
+          "contype": "c",
+          "definition": "CHECK ((expires_at > created_at))",
+          "target_table": null,
+          "columns": [
+            "expires_at",
+            "created_at"
+          ]
+        },
+        {
+          "table_name": "chat_order_draft",
+          "conname": "chat_order_draft_confirmed_order_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (confirmed_order_id) REFERENCES orders(id)",
+          "target_table": "orders",
+          "columns": [
+            "confirmed_order_id"
+          ]
+        },
+        {
+          "table_name": "chat_order_draft",
+          "conname": "chat_order_draft_confirmed_order_id_key",
+          "contype": "u",
+          "definition": "UNIQUE (confirmed_order_id)",
+          "target_table": null,
+          "columns": [
+            "confirmed_order_id"
+          ]
+        },
+        {
+          "table_name": "chat_order_draft",
+          "conname": "chat_order_draft_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "chat_order_draft",
+          "conname": "chat_order_draft_user_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (user_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "user_id"
+          ]
+        }
+      ]
+    },
+    "consultation_request": {
+      "columns": [
+        {
+          "table_name": "consultation_request",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "consultation_request",
+          "column_name": "user_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "consultation_request",
+          "column_name": "product_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "consultation_request",
+          "column_name": "request_type",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "consultation_request",
+          "column_name": "customer_name",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "consultation_request",
+          "column_name": "phone",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "consultation_request",
+          "column_name": "note",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "consultation_request",
+          "column_name": "status",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 8
+        },
+        {
+          "table_name": "consultation_request",
+          "column_name": "created_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 9
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "consultation_request",
+          "conname": "consultation_request_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "consultation_request",
+          "conname": "consultation_request_product_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (product_id) REFERENCES product(id)",
+          "target_table": "product",
+          "columns": [
+            "product_id"
+          ]
+        },
+        {
+          "table_name": "consultation_request",
+          "conname": "consultation_request_request_type_check",
+          "contype": "c",
+          "definition": "CHECK (((request_type)::text = ANY ((ARRAY['TEST_RIDE'::character varying, 'QUOTATION'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "request_type"
+          ]
+        },
+        {
+          "table_name": "consultation_request",
+          "conname": "consultation_request_status_check",
+          "contype": "c",
+          "definition": "CHECK (((status)::text = ANY ((ARRAY['NEW'::character varying, 'CONTACTED'::character varying, 'DONE'::character varying, 'CANCELLED'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "status"
+          ]
+        },
+        {
+          "table_name": "consultation_request",
+          "conname": "consultation_request_user_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (user_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "user_id"
+          ]
+        }
+      ]
+    },
+    "flyway_schema_history": {
+      "columns": [
+        {
+          "table_name": "flyway_schema_history",
+          "column_name": "installed_rank",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "flyway_schema_history",
+          "column_name": "version",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "flyway_schema_history",
+          "column_name": "description",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "flyway_schema_history",
+          "column_name": "type",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "flyway_schema_history",
+          "column_name": "script",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "flyway_schema_history",
+          "column_name": "checksum",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "YES",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "flyway_schema_history",
+          "column_name": "installed_by",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "flyway_schema_history",
+          "column_name": "installed_on",
+          "data_type": "timestamp without time zone",
+          "udt_name": "timestamp",
+          "is_nullable": "NO",
+          "ordinal_position": 8
+        },
+        {
+          "table_name": "flyway_schema_history",
+          "column_name": "execution_time",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 9
+        },
+        {
+          "table_name": "flyway_schema_history",
+          "column_name": "success",
+          "data_type": "boolean",
+          "udt_name": "bool",
+          "is_nullable": "NO",
+          "ordinal_position": 10
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "flyway_schema_history",
+          "conname": "flyway_schema_history_pk",
+          "contype": "p",
+          "definition": "PRIMARY KEY (installed_rank)",
+          "target_table": null,
+          "columns": [
+            "installed_rank"
+          ]
+        }
+      ]
+    },
+    "fulfillment_event": {
+      "columns": [
+        {
+          "table_name": "fulfillment_event",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "fulfillment_event",
+          "column_name": "order_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "fulfillment_event",
+          "column_name": "actor_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "fulfillment_event",
+          "column_name": "type",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "fulfillment_event",
+          "column_name": "reason",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "fulfillment_event",
+          "column_name": "created_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "fulfillment_event",
+          "conname": "fulfillment_event_actor_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (actor_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "actor_id"
+          ]
+        },
+        {
+          "table_name": "fulfillment_event",
+          "conname": "fulfillment_event_order_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (order_id) REFERENCES orders(id)",
+          "target_table": "orders",
+          "columns": [
+            "order_id"
+          ]
+        },
+        {
+          "table_name": "fulfillment_event",
+          "conname": "fulfillment_event_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "inventory_check": {
+      "columns": [
+        {
+          "table_name": "inventory_check",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "inventory_check",
+          "column_name": "product_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "inventory_check",
+          "column_name": "variant_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "inventory_check",
+          "column_name": "actor_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "inventory_check",
+          "column_name": "before_quantity",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "inventory_check",
+          "column_name": "counted_quantity",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "inventory_check",
+          "column_name": "product_before",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "inventory_check",
+          "column_name": "product_after",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 8
+        },
+        {
+          "table_name": "inventory_check",
+          "column_name": "reason",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 9
+        },
+        {
+          "table_name": "inventory_check",
+          "column_name": "created_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 10
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "inventory_check",
+          "conname": "ck_check_count",
+          "contype": "c",
+          "definition": "CHECK ((counted_quantity >= 0))",
+          "target_table": null,
+          "columns": [
+            "counted_quantity"
+          ]
+        },
+        {
+          "table_name": "inventory_check",
+          "conname": "inventory_check_actor_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (actor_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "actor_id"
+          ]
+        },
+        {
+          "table_name": "inventory_check",
+          "conname": "inventory_check_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "inventory_check",
+          "conname": "inventory_check_product_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (product_id) REFERENCES product(id)",
+          "target_table": "product",
+          "columns": [
+            "product_id"
+          ]
+        },
+        {
+          "table_name": "inventory_check",
+          "conname": "inventory_check_variant_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (variant_id) REFERENCES product_variant(id)",
+          "target_table": "product_variant",
+          "columns": [
+            "variant_id"
+          ]
+        }
+      ]
+    },
+    "order_item": {
+      "columns": [
+        {
+          "table_name": "order_item",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "order_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "product_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "product_name_snapshot",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "unit_price",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "quantity",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "color_code",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "color_name",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 8
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "variant_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 9
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "sku_snapshot",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 10
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "size_snapshot",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 11
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "warranty_months",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 12
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "gift",
+          "data_type": "boolean",
+          "udt_name": "bool",
+          "is_nullable": "NO",
+          "ordinal_position": 13
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "discount_applied",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "NO",
+          "ordinal_position": 14
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "gift_source_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 15
+        },
+        {
+          "table_name": "order_item",
+          "column_name": "variant_name_snapshot",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 16
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "order_item",
+          "conname": "ck_item_discount",
+          "contype": "c",
+          "definition": "CHECK ((discount_applied >= (0)::numeric))",
+          "target_table": null,
+          "columns": [
+            "discount_applied"
+          ]
+        },
+        {
+          "table_name": "order_item",
+          "conname": "ck_item_warranty",
+          "contype": "c",
+          "definition": "CHECK ((warranty_months >= 0))",
+          "target_table": null,
+          "columns": [
+            "warranty_months"
+          ]
+        },
+        {
+          "table_name": "order_item",
+          "conname": "ck_order_item_color_code",
+          "contype": "c",
+          "definition": "CHECK (((color_code IS NULL) OR ((color_code)::text ~ '^[a-z0-9][a-z0-9_-]{0,39}$'::text)))",
+          "target_table": null,
+          "columns": [
+            "color_code"
+          ]
+        },
+        {
+          "table_name": "order_item",
+          "conname": "fk_item_variant_product",
+          "contype": "f",
+          "definition": "FOREIGN KEY (variant_id, product_id) REFERENCES product_variant(id, product_id)",
+          "target_table": "product_variant",
+          "columns": [
+            "variant_id",
+            "product_id"
+          ]
+        },
+        {
+          "table_name": "order_item",
+          "conname": "order_item_gift_source_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (gift_source_id) REFERENCES order_item(id)",
+          "target_table": "order_item",
+          "columns": [
+            "gift_source_id"
+          ]
+        },
+        {
+          "table_name": "order_item",
+          "conname": "order_item_order_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (order_id) REFERENCES orders(id)",
+          "target_table": "orders",
+          "columns": [
+            "order_id"
+          ]
+        },
+        {
+          "table_name": "order_item",
+          "conname": "order_item_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "order_item",
+          "conname": "order_item_product_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (product_id) REFERENCES product(id)",
+          "target_table": "product",
+          "columns": [
+            "product_id"
+          ]
+        },
+        {
+          "table_name": "order_item",
+          "conname": "order_item_quantity_check",
+          "contype": "c",
+          "definition": "CHECK ((quantity > 0))",
+          "target_table": null,
+          "columns": [
+            "quantity"
+          ]
+        },
+        {
+          "table_name": "order_item",
+          "conname": "order_item_unit_price_check",
+          "contype": "c",
+          "definition": "CHECK ((unit_price >= (0)::numeric))",
+          "target_table": null,
+          "columns": [
+            "unit_price"
+          ]
+        },
+        {
+          "table_name": "order_item",
+          "conname": "order_item_variant_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (variant_id) REFERENCES product_variant(id)",
+          "target_table": "product_variant",
+          "columns": [
+            "variant_id"
+          ]
+        }
+      ]
+    },
+    "order_return_inspection": {
+      "columns": [
+        {
+          "table_name": "order_return_inspection",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "order_return_inspection",
+          "column_name": "order_item_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "order_return_inspection",
+          "column_name": "inspected_by_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "order_return_inspection",
+          "column_name": "decision",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "order_return_inspection",
+          "column_name": "reason",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "order_return_inspection",
+          "column_name": "inspected_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "order_return_inspection",
+          "conname": "ck_inspection_decision",
+          "contype": "c",
+          "definition": "CHECK (((decision)::text = ANY ((ARRAY['RESTOCK'::character varying, 'REPAIR'::character varying, 'SCRAP'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "decision"
+          ]
+        },
+        {
+          "table_name": "order_return_inspection",
+          "conname": "order_return_inspection_inspected_by_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (inspected_by_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "inspected_by_id"
+          ]
+        },
+        {
+          "table_name": "order_return_inspection",
+          "conname": "order_return_inspection_order_item_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (order_item_id) REFERENCES order_item(id)",
+          "target_table": "order_item",
+          "columns": [
+            "order_item_id"
+          ]
+        },
+        {
+          "table_name": "order_return_inspection",
+          "conname": "order_return_inspection_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "order_status_history": {
+      "columns": [
+        {
+          "table_name": "order_status_history",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "order_status_history",
+          "column_name": "order_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "order_status_history",
+          "column_name": "changed_by_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "order_status_history",
+          "column_name": "previous_status",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "order_status_history",
+          "column_name": "status",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "order_status_history",
+          "column_name": "changed_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "order_status_history",
+          "column_name": "reason",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 7
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "order_status_history",
+          "conname": "order_status_history_changed_by_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (changed_by_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "changed_by_id"
+          ]
+        },
+        {
+          "table_name": "order_status_history",
+          "conname": "order_status_history_order_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (order_id) REFERENCES orders(id)",
+          "target_table": "orders",
+          "columns": [
+            "order_id"
+          ]
+        },
+        {
+          "table_name": "order_status_history",
+          "conname": "order_status_history_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "orders": {
+      "columns": [
+        {
+          "table_name": "orders",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "orders",
+          "column_name": "user_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "orders",
+          "column_name": "order_type",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "orders",
+          "column_name": "status",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "orders",
+          "column_name": "payment_method",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "orders",
+          "column_name": "customer_name",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "orders",
+          "column_name": "phone",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "orders",
+          "column_name": "address",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 8
+        },
+        {
+          "table_name": "orders",
+          "column_name": "note",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 9
+        },
+        {
+          "table_name": "orders",
+          "column_name": "total_amount",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "NO",
+          "ordinal_position": 10
+        },
+        {
+          "table_name": "orders",
+          "column_name": "deposit_amount",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "YES",
+          "ordinal_position": 11
+        },
+        {
+          "table_name": "orders",
+          "column_name": "created_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 12
+        },
+        {
+          "table_name": "orders",
+          "column_name": "checkout_key",
+          "data_type": "uuid",
+          "udt_name": "uuid",
+          "is_nullable": "YES",
+          "ordinal_position": 13
+        },
+        {
+          "table_name": "orders",
+          "column_name": "fulfillment_method",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 14
+        },
+        {
+          "table_name": "orders",
+          "column_name": "shipping_fee",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "NO",
+          "ordinal_position": 15
+        },
+        {
+          "table_name": "orders",
+          "column_name": "tracking_number",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 16
+        },
+        {
+          "table_name": "orders",
+          "column_name": "pickup_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 17
+        },
+        {
+          "table_name": "orders",
+          "column_name": "delivered_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 18
+        },
+        {
+          "table_name": "orders",
+          "column_name": "payment_review",
+          "data_type": "boolean",
+          "udt_name": "bool",
+          "is_nullable": "NO",
+          "ordinal_position": 19
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "orders",
+          "conname": "ck_fulfillment_method",
+          "contype": "c",
+          "definition": "CHECK (((fulfillment_method)::text = ANY ((ARRAY['DELIVERY'::character varying, 'PICKUP'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "fulfillment_method"
+          ]
+        },
+        {
+          "table_name": "orders",
+          "conname": "orders_check",
+          "contype": "c",
+          "definition": "CHECK (((((order_type)::text = 'RETAIL'::text) AND (deposit_amount IS NULL)) OR (((order_type)::text = 'DEPOSIT'::text) AND (deposit_amount IS NOT NULL) AND (deposit_amount > (0)::numeric) AND (deposit_amount <= total_amount))))",
+          "target_table": null,
+          "columns": [
+            "order_type",
+            "deposit_amount",
+            "total_amount"
+          ]
+        },
+        {
+          "table_name": "orders",
+          "conname": "orders_order_type_check",
+          "contype": "c",
+          "definition": "CHECK (((order_type)::text = ANY ((ARRAY['RETAIL'::character varying, 'DEPOSIT'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "order_type"
+          ]
+        },
+        {
+          "table_name": "orders",
+          "conname": "orders_payment_method_check",
+          "contype": "c",
+          "definition": "CHECK (((payment_method)::text = ANY ((ARRAY['COD'::character varying, 'BANKING'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "payment_method"
+          ]
+        },
+        {
+          "table_name": "orders",
+          "conname": "orders_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "orders",
+          "conname": "orders_shipping_fee_check",
+          "contype": "c",
+          "definition": "CHECK ((shipping_fee >= (0)::numeric))",
+          "target_table": null,
+          "columns": [
+            "shipping_fee"
+          ]
+        },
+        {
+          "table_name": "orders",
+          "conname": "orders_status_check",
+          "contype": "c",
+          "definition": "CHECK (((status)::text = ANY ((ARRAY['NEW'::character varying, 'CONFIRMED'::character varying, 'PAID'::character varying, 'SHIPPING'::character varying, 'READY_FOR_PICKUP'::character varying, 'DONE'::character varying, 'CANCELLED'::character varying, 'DELIVERY_FAILED'::character varying, 'NO_SHOW'::character varying, 'RETURN_INSPECTION'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "status"
+          ]
+        },
+        {
+          "table_name": "orders",
+          "conname": "orders_total_amount_check",
+          "contype": "c",
+          "definition": "CHECK ((total_amount >= (0)::numeric))",
+          "target_table": null,
+          "columns": [
+            "total_amount"
+          ]
+        },
+        {
+          "table_name": "orders",
+          "conname": "orders_user_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (user_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "user_id"
+          ]
+        }
+      ]
+    },
+    "outbox_event": {
+      "columns": [
+        {
+          "table_name": "outbox_event",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "outbox_event",
+          "column_name": "type",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "outbox_event",
+          "column_name": "order_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "outbox_event",
+          "column_name": "payload",
+          "data_type": "text",
+          "udt_name": "text",
+          "is_nullable": "YES",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "outbox_event",
+          "column_name": "attempts",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "outbox_event",
+          "column_name": "created_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "outbox_event",
+          "column_name": "completed_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "outbox_event",
+          "column_name": "status",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 8
+        },
+        {
+          "table_name": "outbox_event",
+          "column_name": "next_attempt_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 9
+        },
+        {
+          "table_name": "outbox_event",
+          "column_name": "last_error",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 10
+        },
+        {
+          "table_name": "outbox_event",
+          "column_name": "last_retried_by_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 11
+        },
+        {
+          "table_name": "outbox_event",
+          "column_name": "last_retried_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 12
+        },
+        {
+          "table_name": "outbox_event",
+          "column_name": "retry_reason",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 13
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "outbox_event",
+          "conname": "ck_outbox_attempts",
+          "contype": "c",
+          "definition": "CHECK ((attempts >= 0))",
+          "target_table": null,
+          "columns": [
+            "attempts"
+          ]
+        },
+        {
+          "table_name": "outbox_event",
+          "conname": "ck_outbox_status",
+          "contype": "c",
+          "definition": "CHECK (((status)::text = ANY ((ARRAY['PENDING'::character varying, 'RETRY'::character varying, 'DEAD'::character varying, 'DONE'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "status"
+          ]
+        },
+        {
+          "table_name": "outbox_event",
+          "conname": "fk_outbox_order",
+          "contype": "f",
+          "definition": "FOREIGN KEY (order_id) REFERENCES orders(id)",
+          "target_table": "orders",
+          "columns": [
+            "order_id"
+          ]
+        },
+        {
+          "table_name": "outbox_event",
+          "conname": "outbox_event_last_retried_by_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (last_retried_by_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "last_retried_by_id"
+          ]
+        },
+        {
+          "table_name": "outbox_event",
+          "conname": "outbox_event_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "password_reset": {
+      "columns": [
+        {
+          "table_name": "password_reset",
+          "column_name": "id",
+          "data_type": "uuid",
+          "udt_name": "uuid",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "password_reset",
+          "column_name": "user_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "password_reset",
+          "column_name": "created_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "password_reset",
+          "column_name": "token_hash",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "password_reset",
+          "column_name": "expires_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "password_reset",
+          "column_name": "used_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "password_reset",
+          "column_name": "issued_by",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "password_reset",
+          "column_name": "verification_note",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 8
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "password_reset",
+          "conname": "password_reset_check",
+          "contype": "c",
+          "definition": "CHECK (((expires_at IS NULL) OR (expires_at > created_at)))",
+          "target_table": null,
+          "columns": [
+            "expires_at",
+            "created_at"
+          ]
+        },
+        {
+          "table_name": "password_reset",
+          "conname": "password_reset_issued_by_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (issued_by) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "issued_by"
+          ]
+        },
+        {
+          "table_name": "password_reset",
+          "conname": "password_reset_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "password_reset",
+          "conname": "password_reset_token_hash_key",
+          "contype": "u",
+          "definition": "UNIQUE (token_hash)",
+          "target_table": null,
+          "columns": [
+            "token_hash"
+          ]
+        },
+        {
+          "table_name": "password_reset",
+          "conname": "password_reset_user_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (user_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "user_id"
+          ]
+        }
+      ]
+    },
+    "payment": {
+      "columns": [
+        {
+          "table_name": "payment",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "payment",
+          "column_name": "order_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "payment",
+          "column_name": "collected_by_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "payment",
+          "column_name": "amount",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "payment",
+          "column_name": "method",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "payment",
+          "column_name": "receipt_key",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "payment",
+          "column_name": "collected_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 7
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "payment",
+          "conname": "ck_payment_amount",
+          "contype": "c",
+          "definition": "CHECK ((amount > (0)::numeric))",
+          "target_table": null,
+          "columns": [
+            "amount"
+          ]
+        },
+        {
+          "table_name": "payment",
+          "conname": "ck_payment_method",
+          "contype": "c",
+          "definition": "CHECK (((method)::text = 'CASH'::text))",
+          "target_table": null,
+          "columns": [
+            "method"
+          ]
+        },
+        {
+          "table_name": "payment",
+          "conname": "payment_collected_by_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (collected_by_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "collected_by_id"
+          ]
+        },
+        {
+          "table_name": "payment",
+          "conname": "payment_order_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (order_id) REFERENCES orders(id)",
+          "target_table": "orders",
+          "columns": [
+            "order_id"
+          ]
+        },
+        {
+          "table_name": "payment",
+          "conname": "payment_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "payment",
+          "conname": "payment_receipt_key_key",
+          "contype": "u",
+          "definition": "UNIQUE (receipt_key)",
+          "target_table": null,
+          "columns": [
+            "receipt_key"
+          ]
+        },
+        {
+          "table_name": "payment",
+          "conname": "uq_payment_order",
+          "contype": "u",
+          "definition": "UNIQUE (id, order_id)",
+          "target_table": null,
+          "columns": [
+            "id",
+            "order_id"
+          ]
+        }
+      ]
+    },
+    "price_history": {
+      "columns": [
+        {
+          "table_name": "price_history",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "price_history",
+          "column_name": "product_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "price_history",
+          "column_name": "variant_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "price_history",
+          "column_name": "changed_by_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "price_history",
+          "column_name": "old_price",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "price_history",
+          "column_name": "new_price",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "price_history",
+          "column_name": "changed_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 7
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "price_history",
+          "conname": "ck_history_prices",
+          "contype": "c",
+          "definition": "CHECK (((old_price >= (0)::numeric) AND (new_price >= (0)::numeric)))",
+          "target_table": null,
+          "columns": [
+            "old_price",
+            "new_price"
+          ]
+        },
+        {
+          "table_name": "price_history",
+          "conname": "price_history_changed_by_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (changed_by_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "changed_by_id"
+          ]
+        },
+        {
+          "table_name": "price_history",
+          "conname": "price_history_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "price_history",
+          "conname": "price_history_product_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (product_id) REFERENCES product(id)",
+          "target_table": "product",
+          "columns": [
+            "product_id"
+          ]
+        },
+        {
+          "table_name": "price_history",
+          "conname": "price_history_variant_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (variant_id) REFERENCES product_variant(id)",
+          "target_table": "product_variant",
+          "columns": [
+            "variant_id"
+          ]
+        }
+      ]
+    },
+    "product": {
+      "columns": [
+        {
+          "table_name": "product",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "product",
+          "column_name": "sku",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "product",
+          "column_name": "name",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "product",
+          "column_name": "slug",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "product",
+          "column_name": "product_type",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "product",
+          "column_name": "brand_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "product",
+          "column_name": "category_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "product",
+          "column_name": "price",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "NO",
+          "ordinal_position": 8
+        },
+        {
+          "table_name": "product",
+          "column_name": "stock_quantity",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 9
+        },
+        {
+          "table_name": "product",
+          "column_name": "status",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 10
+        },
+        {
+          "table_name": "product",
+          "column_name": "thumbnail_url",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 11
+        },
+        {
+          "table_name": "product",
+          "column_name": "version",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 12
+        },
+        {
+          "table_name": "product",
+          "column_name": "created_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 13
+        },
+        {
+          "table_name": "product",
+          "column_name": "updated_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 14
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "product",
+          "conname": "product_brand_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (brand_id) REFERENCES brand(id)",
+          "target_table": "brand",
+          "columns": [
+            "brand_id"
+          ]
+        },
+        {
+          "table_name": "product",
+          "conname": "product_category_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (category_id) REFERENCES category(id)",
+          "target_table": "category",
+          "columns": [
+            "category_id"
+          ]
+        },
+        {
+          "table_name": "product",
+          "conname": "product_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "product",
+          "conname": "product_price_check",
+          "contype": "c",
+          "definition": "CHECK ((price >= (0)::numeric))",
+          "target_table": null,
+          "columns": [
+            "price"
+          ]
+        },
+        {
+          "table_name": "product",
+          "conname": "product_product_type_check",
+          "contype": "c",
+          "definition": "CHECK (((product_type)::text = ANY ((ARRAY['MOTORBIKE'::character varying, 'ACCESSORY'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "product_type"
+          ]
+        },
+        {
+          "table_name": "product",
+          "conname": "product_sku_key",
+          "contype": "u",
+          "definition": "UNIQUE (sku)",
+          "target_table": null,
+          "columns": [
+            "sku"
+          ]
+        },
+        {
+          "table_name": "product",
+          "conname": "product_slug_key",
+          "contype": "u",
+          "definition": "UNIQUE (slug)",
+          "target_table": null,
+          "columns": [
+            "slug"
+          ]
+        },
+        {
+          "table_name": "product",
+          "conname": "product_status_check",
+          "contype": "c",
+          "definition": "CHECK (((status)::text = ANY ((ARRAY['DRAFT'::character varying, 'ACTIVE'::character varying, 'ARCHIVED'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "status"
+          ]
+        },
+        {
+          "table_name": "product",
+          "conname": "product_stock_quantity_check",
+          "contype": "c",
+          "definition": "CHECK ((stock_quantity >= 0))",
+          "target_table": null,
+          "columns": [
+            "stock_quantity"
+          ]
+        }
+      ]
+    },
+    "product_variant": {
+      "columns": [
+        {
+          "table_name": "product_variant",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "product_variant",
+          "column_name": "product_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "product_variant",
+          "column_name": "sku",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "product_variant",
+          "column_name": "name",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "product_variant",
+          "column_name": "color_code",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "product_variant",
+          "column_name": "color_name",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "product_variant",
+          "column_name": "size",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "product_variant",
+          "column_name": "price",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "NO",
+          "ordinal_position": 8
+        },
+        {
+          "table_name": "product_variant",
+          "column_name": "stock_quantity",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 9
+        },
+        {
+          "table_name": "product_variant",
+          "column_name": "warranty_months",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 10
+        },
+        {
+          "table_name": "product_variant",
+          "column_name": "active",
+          "data_type": "boolean",
+          "udt_name": "bool",
+          "is_nullable": "NO",
+          "ordinal_position": 11
+        },
+        {
+          "table_name": "product_variant",
+          "column_name": "version",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 12
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "product_variant",
+          "conname": "ck_inactive_variant_stock",
+          "contype": "c",
+          "definition": "CHECK ((active OR (stock_quantity = 0)))",
+          "target_table": null,
+          "columns": [
+            "active",
+            "stock_quantity"
+          ]
+        },
+        {
+          "table_name": "product_variant",
+          "conname": "ck_variant_price",
+          "contype": "c",
+          "definition": "CHECK ((price >= (0)::numeric))",
+          "target_table": null,
+          "columns": [
+            "price"
+          ]
+        },
+        {
+          "table_name": "product_variant",
+          "conname": "ck_variant_stock",
+          "contype": "c",
+          "definition": "CHECK ((stock_quantity >= 0))",
+          "target_table": null,
+          "columns": [
+            "stock_quantity"
+          ]
+        },
+        {
+          "table_name": "product_variant",
+          "conname": "ck_variant_warranty",
+          "contype": "c",
+          "definition": "CHECK (((warranty_months >= 0) AND (warranty_months <= 120)))",
+          "target_table": null,
+          "columns": [
+            "warranty_months"
+          ]
+        },
+        {
+          "table_name": "product_variant",
+          "conname": "product_variant_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "product_variant",
+          "conname": "product_variant_product_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (product_id) REFERENCES product(id)",
+          "target_table": "product",
+          "columns": [
+            "product_id"
+          ]
+        },
+        {
+          "table_name": "product_variant",
+          "conname": "product_variant_sku_key",
+          "contype": "u",
+          "definition": "UNIQUE (sku)",
+          "target_table": null,
+          "columns": [
+            "sku"
+          ]
+        },
+        {
+          "table_name": "product_variant",
+          "conname": "uq_variant_product",
+          "contype": "u",
+          "definition": "UNIQUE (id, product_id)",
+          "target_table": null,
+          "columns": [
+            "id",
+            "product_id"
+          ]
+        }
+      ]
+    },
+    "promotion": {
+      "columns": [
+        {
+          "table_name": "promotion",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "promotion",
+          "column_name": "product_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "promotion",
+          "column_name": "name",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "promotion",
+          "column_name": "type",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "promotion",
+          "column_name": "discount_value",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "promotion",
+          "column_name": "start_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "promotion",
+          "column_name": "end_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "promotion",
+          "column_name": "active",
+          "data_type": "boolean",
+          "udt_name": "bool",
+          "is_nullable": "NO",
+          "ordinal_position": 8
+        },
+        {
+          "table_name": "promotion",
+          "column_name": "gift_variant_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 9
+        },
+        {
+          "table_name": "promotion",
+          "column_name": "gift_quantity",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "YES",
+          "ordinal_position": 10
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "promotion",
+          "conname": "ck_promotion_discount",
+          "contype": "c",
+          "definition": "CHECK (((discount_value >= (0)::numeric) AND (((type)::text <> 'PERCENTAGE'::text) OR (discount_value <= (100)::numeric))))",
+          "target_table": null,
+          "columns": [
+            "discount_value",
+            "type"
+          ]
+        },
+        {
+          "table_name": "promotion",
+          "conname": "ck_promotion_gift",
+          "contype": "c",
+          "definition": "CHECK ((((type)::text <> 'GIFT'::text) OR ((gift_variant_id IS NOT NULL) AND (gift_quantity > 0))))",
+          "target_table": null,
+          "columns": [
+            "type",
+            "gift_variant_id",
+            "gift_quantity"
+          ]
+        },
+        {
+          "table_name": "promotion",
+          "conname": "ck_promotion_period",
+          "contype": "c",
+          "definition": "CHECK ((start_at < end_at))",
+          "target_table": null,
+          "columns": [
+            "start_at",
+            "end_at"
+          ]
+        },
+        {
+          "table_name": "promotion",
+          "conname": "ck_promotion_type",
+          "contype": "c",
+          "definition": "CHECK (((type)::text = ANY ((ARRAY['PERCENTAGE'::character varying, 'FIXED_AMOUNT'::character varying, 'GIFT'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "type"
+          ]
+        },
+        {
+          "table_name": "promotion",
+          "conname": "promotion_gift_variant_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (gift_variant_id) REFERENCES product_variant(id)",
+          "target_table": "product_variant",
+          "columns": [
+            "gift_variant_id"
+          ]
+        },
+        {
+          "table_name": "promotion",
+          "conname": "promotion_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "promotion",
+          "conname": "promotion_product_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (product_id) REFERENCES product(id)",
+          "target_table": "product",
+          "columns": [
+            "product_id"
+          ]
+        }
+      ]
+    },
+    "refresh_token": {
+      "columns": [
+        {
+          "table_name": "refresh_token",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "refresh_token",
+          "column_name": "user_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "refresh_token",
+          "column_name": "token_hash",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "refresh_token",
+          "column_name": "expires_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "refresh_token",
+          "column_name": "revoked_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "refresh_token",
+          "column_name": "created_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "refresh_token",
+          "conname": "refresh_token_check",
+          "contype": "c",
+          "definition": "CHECK ((expires_at > created_at))",
+          "target_table": null,
+          "columns": [
+            "expires_at",
+            "created_at"
+          ]
+        },
+        {
+          "table_name": "refresh_token",
+          "conname": "refresh_token_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "refresh_token",
+          "conname": "refresh_token_token_hash_key",
+          "contype": "u",
+          "definition": "UNIQUE (token_hash)",
+          "target_table": null,
+          "columns": [
+            "token_hash"
+          ]
+        },
+        {
+          "table_name": "refresh_token",
+          "conname": "refresh_token_user_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (user_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "user_id"
+          ]
+        }
+      ]
+    },
+    "refund": {
+      "columns": [
+        {
+          "table_name": "refund",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "refund",
+          "column_name": "order_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "refund",
+          "column_name": "refunded_by_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "refund",
+          "column_name": "amount",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "refund",
+          "column_name": "receipt_key",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "refund",
+          "column_name": "reason",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "refund",
+          "column_name": "refunded_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "refund",
+          "column_name": "return_request_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 8
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "refund",
+          "conname": "ck_refund_amount",
+          "contype": "c",
+          "definition": "CHECK ((amount > (0)::numeric))",
+          "target_table": null,
+          "columns": [
+            "amount"
+          ]
+        },
+        {
+          "table_name": "refund",
+          "conname": "refund_order_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (order_id) REFERENCES orders(id)",
+          "target_table": "orders",
+          "columns": [
+            "order_id"
+          ]
+        },
+        {
+          "table_name": "refund",
+          "conname": "refund_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "refund",
+          "conname": "refund_receipt_key_key",
+          "contype": "u",
+          "definition": "UNIQUE (receipt_key)",
+          "target_table": null,
+          "columns": [
+            "receipt_key"
+          ]
+        },
+        {
+          "table_name": "refund",
+          "conname": "refund_refunded_by_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (refunded_by_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "refunded_by_id"
+          ]
+        },
+        {
+          "table_name": "refund",
+          "conname": "refund_return_request_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (return_request_id) REFERENCES return_request(id)",
+          "target_table": "return_request",
+          "columns": [
+            "return_request_id"
+          ]
+        },
+        {
+          "table_name": "refund",
+          "conname": "uq_refund_order",
+          "contype": "u",
+          "definition": "UNIQUE (id, order_id)",
+          "target_table": null,
+          "columns": [
+            "id",
+            "order_id"
+          ]
+        }
+      ]
+    },
+    "return_request": {
+      "columns": [
+        {
+          "table_name": "return_request",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "return_request",
+          "column_name": "order_item_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "return_request",
+          "column_name": "quantity",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "return_request",
+          "column_name": "reason",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "return_request",
+          "column_name": "status",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "return_request",
+          "column_name": "restocked",
+          "data_type": "boolean",
+          "udt_name": "bool",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "return_request",
+          "column_name": "refund_amount",
+          "data_type": "numeric",
+          "udt_name": "numeric",
+          "is_nullable": "YES",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "return_request",
+          "column_name": "requested_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 8
+        },
+        {
+          "table_name": "return_request",
+          "column_name": "resolved_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 9
+        },
+        {
+          "table_name": "return_request",
+          "column_name": "refund_review",
+          "data_type": "boolean",
+          "udt_name": "bool",
+          "is_nullable": "NO",
+          "ordinal_position": 10
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "return_request",
+          "conname": "ck_return_completed",
+          "contype": "c",
+          "definition": "CHECK ((((status)::text = 'PENDING'::text) OR (resolved_at IS NOT NULL)))",
+          "target_table": null,
+          "columns": [
+            "status",
+            "resolved_at"
+          ]
+        },
+        {
+          "table_name": "return_request",
+          "conname": "ck_return_quantity",
+          "contype": "c",
+          "definition": "CHECK ((quantity > 0))",
+          "target_table": null,
+          "columns": [
+            "quantity"
+          ]
+        },
+        {
+          "table_name": "return_request",
+          "conname": "ck_return_refund",
+          "contype": "c",
+          "definition": "CHECK ((((status)::text <> 'REFUNDED'::text) OR ((refund_amount IS NOT NULL) AND (refund_amount >= (0)::numeric))))",
+          "target_table": null,
+          "columns": [
+            "status",
+            "refund_amount"
+          ]
+        },
+        {
+          "table_name": "return_request",
+          "conname": "ck_return_status",
+          "contype": "c",
+          "definition": "CHECK (((status)::text = ANY ((ARRAY['PENDING'::character varying, 'REFUNDED'::character varying, 'REJECTED'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "status"
+          ]
+        },
+        {
+          "table_name": "return_request",
+          "conname": "return_request_order_item_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (order_item_id) REFERENCES order_item(id)",
+          "target_table": "order_item",
+          "columns": [
+            "order_item_id"
+          ]
+        },
+        {
+          "table_name": "return_request",
+          "conname": "return_request_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "return_vehicle_unit": {
+      "columns": [
+        {
+          "table_name": "return_vehicle_unit",
+          "column_name": "return_request_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "return_vehicle_unit",
+          "column_name": "vehicle_unit_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "return_vehicle_unit",
+          "conname": "return_vehicle_unit_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (return_request_id, vehicle_unit_id)",
+          "target_table": null,
+          "columns": [
+            "return_request_id",
+            "vehicle_unit_id"
+          ]
+        },
+        {
+          "table_name": "return_vehicle_unit",
+          "conname": "return_vehicle_unit_return_request_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (return_request_id) REFERENCES return_request(id)",
+          "target_table": "return_request",
+          "columns": [
+            "return_request_id"
+          ]
+        },
+        {
+          "table_name": "return_vehicle_unit",
+          "conname": "return_vehicle_unit_vehicle_unit_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (vehicle_unit_id) REFERENCES vehicle_unit(id)",
+          "target_table": "vehicle_unit",
+          "columns": [
+            "vehicle_unit_id"
+          ]
+        }
+      ]
+    },
+    "stock_movement": {
+      "columns": [
+        {
+          "table_name": "stock_movement",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "stock_movement",
+          "column_name": "product_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "stock_movement",
+          "column_name": "variant_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "stock_movement",
+          "column_name": "actor_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "stock_movement",
+          "column_name": "quantity",
+          "data_type": "integer",
+          "udt_name": "int4",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "stock_movement",
+          "column_name": "reason",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "stock_movement",
+          "column_name": "order_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "stock_movement",
+          "column_name": "created_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 8
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "stock_movement",
+          "conname": "ck_movement_nonzero",
+          "contype": "c",
+          "definition": "CHECK ((quantity <> 0))",
+          "target_table": null,
+          "columns": [
+            "quantity"
+          ]
+        },
+        {
+          "table_name": "stock_movement",
+          "conname": "fk_movement_order",
+          "contype": "f",
+          "definition": "FOREIGN KEY (order_id) REFERENCES orders(id)",
+          "target_table": "orders",
+          "columns": [
+            "order_id"
+          ]
+        },
+        {
+          "table_name": "stock_movement",
+          "conname": "stock_movement_actor_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (actor_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "actor_id"
+          ]
+        },
+        {
+          "table_name": "stock_movement",
+          "conname": "stock_movement_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "stock_movement",
+          "conname": "stock_movement_product_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (product_id) REFERENCES product(id)",
+          "target_table": "product",
+          "columns": [
+            "product_id"
+          ]
+        },
+        {
+          "table_name": "stock_movement",
+          "conname": "stock_movement_variant_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (variant_id) REFERENCES product_variant(id)",
+          "target_table": "product_variant",
+          "columns": [
+            "variant_id"
+          ]
+        }
+      ]
+    },
+    "users": {
+      "columns": [
+        {
+          "table_name": "users",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "users",
+          "column_name": "username",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "users",
+          "column_name": "email",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "users",
+          "column_name": "password_hash",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "users",
+          "column_name": "full_name",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "users",
+          "column_name": "phone",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "users",
+          "column_name": "address",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "users",
+          "column_name": "role",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 8
+        },
+        {
+          "table_name": "users",
+          "column_name": "enabled",
+          "data_type": "boolean",
+          "udt_name": "bool",
+          "is_nullable": "NO",
+          "ordinal_position": 9
+        },
+        {
+          "table_name": "users",
+          "column_name": "created_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 10
+        },
+        {
+          "table_name": "users",
+          "column_name": "credentials_changed_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 11
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "users",
+          "conname": "users_email_key",
+          "contype": "u",
+          "definition": "UNIQUE (email)",
+          "target_table": null,
+          "columns": [
+            "email"
+          ]
+        },
+        {
+          "table_name": "users",
+          "conname": "users_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "users",
+          "conname": "users_role_check",
+          "contype": "c",
+          "definition": "CHECK (((role)::text = ANY ((ARRAY['ROLE_CUSTOMER'::character varying, 'ROLE_ADMIN'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "role"
+          ]
+        },
+        {
+          "table_name": "users",
+          "conname": "users_username_key",
+          "contype": "u",
+          "definition": "UNIQUE (username)",
+          "target_table": null,
+          "columns": [
+            "username"
+          ]
+        }
+      ]
+    },
+    "vector_store": {
+      "columns": [
+        {
+          "table_name": "vector_store",
+          "column_name": "id",
+          "data_type": "uuid",
+          "udt_name": "uuid",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "vector_store",
+          "column_name": "content",
+          "data_type": "text",
+          "udt_name": "text",
+          "is_nullable": "YES",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "vector_store",
+          "column_name": "metadata",
+          "data_type": "jsonb",
+          "udt_name": "jsonb",
+          "is_nullable": "YES",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "vector_store",
+          "column_name": "embedding",
+          "data_type": "USER-DEFINED",
+          "udt_name": "vector",
+          "is_nullable": "YES",
+          "ordinal_position": 4
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "vector_store",
+          "conname": "vector_store_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "vehicle_assignment": {
+      "columns": [
+        {
+          "table_name": "vehicle_assignment",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "vehicle_assignment",
+          "column_name": "vehicle_unit_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "vehicle_assignment",
+          "column_name": "order_item_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "vehicle_assignment",
+          "column_name": "assigned_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "vehicle_assignment",
+          "column_name": "returned_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "vehicle_assignment",
+          "column_name": "cancelled_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 6
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "vehicle_assignment",
+          "conname": "vehicle_assignment_order_item_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (order_item_id) REFERENCES order_item(id)",
+          "target_table": "order_item",
+          "columns": [
+            "order_item_id"
+          ]
+        },
+        {
+          "table_name": "vehicle_assignment",
+          "conname": "vehicle_assignment_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "vehicle_assignment",
+          "conname": "vehicle_assignment_vehicle_unit_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (vehicle_unit_id) REFERENCES vehicle_unit(id)",
+          "target_table": "vehicle_unit",
+          "columns": [
+            "vehicle_unit_id"
+          ]
+        },
+        {
+          "table_name": "vehicle_assignment",
+          "conname": "vehicle_assignment_vehicle_unit_id_order_item_id_key",
+          "contype": "u",
+          "definition": "UNIQUE (vehicle_unit_id, order_item_id)",
+          "target_table": null,
+          "columns": [
+            "vehicle_unit_id",
+            "order_item_id"
+          ]
+        }
+      ]
+    },
+    "vehicle_inspection": {
+      "columns": [
+        {
+          "table_name": "vehicle_inspection",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "vehicle_inspection",
+          "column_name": "vehicle_unit_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "vehicle_inspection",
+          "column_name": "inspected_by_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "vehicle_inspection",
+          "column_name": "previous_status",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "vehicle_inspection",
+          "column_name": "status",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "vehicle_inspection",
+          "column_name": "reason",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "vehicle_inspection",
+          "column_name": "inspected_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 7
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "vehicle_inspection",
+          "conname": "ck_vehicle_inspection_status",
+          "contype": "c",
+          "definition": "CHECK (((status)::text = ANY ((ARRAY['AVAILABLE'::character varying, 'WAITING_REPAIR'::character varying, 'SCRAPPED'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "status"
+          ]
+        },
+        {
+          "table_name": "vehicle_inspection",
+          "conname": "vehicle_inspection_inspected_by_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (inspected_by_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "inspected_by_id"
+          ]
+        },
+        {
+          "table_name": "vehicle_inspection",
+          "conname": "vehicle_inspection_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "vehicle_inspection",
+          "conname": "vehicle_inspection_vehicle_unit_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (vehicle_unit_id) REFERENCES vehicle_unit(id)",
+          "target_table": "vehicle_unit",
+          "columns": [
+            "vehicle_unit_id"
+          ]
+        }
+      ]
+    },
+    "vehicle_unit": {
+      "columns": [
+        {
+          "table_name": "vehicle_unit",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "vehicle_unit",
+          "column_name": "variant_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "vehicle_unit",
+          "column_name": "chassis_number",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "vehicle_unit",
+          "column_name": "engine_number",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "vehicle_unit",
+          "column_name": "order_item_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "vehicle_unit",
+          "column_name": "status",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "vehicle_unit",
+          "column_name": "received_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 7
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "vehicle_unit",
+          "conname": "ck_vehicle_status",
+          "contype": "c",
+          "definition": "CHECK (((status)::text = ANY ((ARRAY['AVAILABLE'::character varying, 'RESERVED'::character varying, 'DELIVERED'::character varying, 'RETURN_INSPECTION'::character varying, 'WAITING_REPAIR'::character varying, 'SCRAPPED'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "status"
+          ]
+        },
+        {
+          "table_name": "vehicle_unit",
+          "conname": "vehicle_unit_chassis_number_key",
+          "contype": "u",
+          "definition": "UNIQUE (chassis_number)",
+          "target_table": null,
+          "columns": [
+            "chassis_number"
+          ]
+        },
+        {
+          "table_name": "vehicle_unit",
+          "conname": "vehicle_unit_engine_number_key",
+          "contype": "u",
+          "definition": "UNIQUE (engine_number)",
+          "target_table": null,
+          "columns": [
+            "engine_number"
+          ]
+        },
+        {
+          "table_name": "vehicle_unit",
+          "conname": "vehicle_unit_order_item_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (order_item_id) REFERENCES order_item(id)",
+          "target_table": "order_item",
+          "columns": [
+            "order_item_id"
+          ]
+        },
+        {
+          "table_name": "vehicle_unit",
+          "conname": "vehicle_unit_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "vehicle_unit",
+          "conname": "vehicle_unit_variant_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (variant_id) REFERENCES product_variant(id)",
+          "target_table": "product_variant",
+          "columns": [
+            "variant_id"
+          ]
+        }
+      ]
+    },
+    "warranty_claim": {
+      "columns": [
+        {
+          "table_name": "warranty_claim",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "warranty_claim",
+          "column_name": "order_item_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "warranty_claim",
+          "column_name": "vehicle_unit_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "YES",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "warranty_claim",
+          "column_name": "issue",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "warranty_claim",
+          "column_name": "status",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "warranty_claim",
+          "column_name": "resolution",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "warranty_claim",
+          "column_name": "requested_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 7
+        },
+        {
+          "table_name": "warranty_claim",
+          "column_name": "resolved_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 8
+        },
+        {
+          "table_name": "warranty_claim",
+          "column_name": "received_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 9
+        },
+        {
+          "table_name": "warranty_claim",
+          "column_name": "repair_started_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 10
+        },
+        {
+          "table_name": "warranty_claim",
+          "column_name": "waiting_parts_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 11
+        },
+        {
+          "table_name": "warranty_claim",
+          "column_name": "repaired_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 12
+        },
+        {
+          "table_name": "warranty_claim",
+          "column_name": "handed_back_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "YES",
+          "ordinal_position": 13
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "warranty_claim",
+          "conname": "ck_warranty_repair_times",
+          "contype": "c",
+          "definition": "CHECK (((repaired_at IS NULL) OR (repair_started_at IS NULL) OR (repaired_at >= repair_started_at)))",
+          "target_table": null,
+          "columns": [
+            "repaired_at",
+            "repair_started_at"
+          ]
+        },
+        {
+          "table_name": "warranty_claim",
+          "conname": "ck_warranty_return_times",
+          "contype": "c",
+          "definition": "CHECK (((handed_back_at IS NULL) OR (repaired_at IS NULL) OR (handed_back_at >= repaired_at)))",
+          "target_table": null,
+          "columns": [
+            "handed_back_at",
+            "repaired_at"
+          ]
+        },
+        {
+          "table_name": "warranty_claim",
+          "conname": "ck_warranty_status",
+          "contype": "c",
+          "definition": "CHECK (((status)::text = ANY ((ARRAY['PENDING'::character varying, 'RECEIVED'::character varying, 'IN_REPAIR'::character varying, 'WAITING_PARTS'::character varying, 'REPAIRED'::character varying, 'RETURNED'::character varying, 'REJECTED'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "status"
+          ]
+        },
+        {
+          "table_name": "warranty_claim",
+          "conname": "warranty_claim_order_item_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (order_item_id) REFERENCES order_item(id)",
+          "target_table": "order_item",
+          "columns": [
+            "order_item_id"
+          ]
+        },
+        {
+          "table_name": "warranty_claim",
+          "conname": "warranty_claim_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        },
+        {
+          "table_name": "warranty_claim",
+          "conname": "warranty_claim_vehicle_unit_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (vehicle_unit_id) REFERENCES vehicle_unit(id)",
+          "target_table": "vehicle_unit",
+          "columns": [
+            "vehicle_unit_id"
+          ]
+        }
+      ]
+    },
+    "warranty_history": {
+      "columns": [
+        {
+          "table_name": "warranty_history",
+          "column_name": "id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 1
+        },
+        {
+          "table_name": "warranty_history",
+          "column_name": "claim_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 2
+        },
+        {
+          "table_name": "warranty_history",
+          "column_name": "actor_id",
+          "data_type": "bigint",
+          "udt_name": "int8",
+          "is_nullable": "NO",
+          "ordinal_position": 3
+        },
+        {
+          "table_name": "warranty_history",
+          "column_name": "previous_status",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "YES",
+          "ordinal_position": 4
+        },
+        {
+          "table_name": "warranty_history",
+          "column_name": "status",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 5
+        },
+        {
+          "table_name": "warranty_history",
+          "column_name": "note",
+          "data_type": "character varying",
+          "udt_name": "varchar",
+          "is_nullable": "NO",
+          "ordinal_position": 6
+        },
+        {
+          "table_name": "warranty_history",
+          "column_name": "created_at",
+          "data_type": "timestamp with time zone",
+          "udt_name": "timestamptz",
+          "is_nullable": "NO",
+          "ordinal_position": 7
+        }
+      ],
+      "constraints": [
+        {
+          "table_name": "warranty_history",
+          "conname": "ck_warranty_history_status",
+          "contype": "c",
+          "definition": "CHECK (((status)::text = ANY ((ARRAY['PENDING'::character varying, 'RECEIVED'::character varying, 'IN_REPAIR'::character varying, 'WAITING_PARTS'::character varying, 'REPAIRED'::character varying, 'RETURNED'::character varying, 'REJECTED'::character varying])::text[])))",
+          "target_table": null,
+          "columns": [
+            "status"
+          ]
+        },
+        {
+          "table_name": "warranty_history",
+          "conname": "warranty_history_actor_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (actor_id) REFERENCES users(id)",
+          "target_table": "users",
+          "columns": [
+            "actor_id"
+          ]
+        },
+        {
+          "table_name": "warranty_history",
+          "conname": "warranty_history_claim_id_fkey",
+          "contype": "f",
+          "definition": "FOREIGN KEY (claim_id) REFERENCES warranty_claim(id)",
+          "target_table": "warranty_claim",
+          "columns": [
+            "claim_id"
+          ]
+        },
+        {
+          "table_name": "warranty_history",
+          "conname": "warranty_history_pkey",
+          "contype": "p",
+          "definition": "PRIMARY KEY (id)",
+          "target_table": null,
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    }
+  }
+}
