@@ -54,7 +54,7 @@ try{
  const login=await fetch(`http://127.0.0.1:${backendPort}/api/auth/login`,{method:'POST',headers:{'Content-Type':'application/json','X-Requested-With':'MotoShop'},body:JSON.stringify({username:credentials.sellerUsername,password:credentials.sellerPassword})});assert(login.ok);const token=(await login.json()).accessToken;
  report.checks.push('Generated admin credentials authenticate');
  assert.equal((await api('/products?size=1')).totalElements,442);
- const photo=await api('/products/honda-air-blade-160125');assert(photo.thumbnailUrl.startsWith('https://res.cloudinary.com/'));assert(photo.gallery.length);assert(photo.source?.url);
+ const photo=await api('/products/honda-air-blade-160125');assert(photo.thumbnailUrl.startsWith('https://res.cloudinary.com/'));assert(photo.gallery.length);
  const mediaUrls=await api('/media/urls');
  assert.equal(Object.keys(mediaUrls).length,1737);
  const presentation=Object.entries(mediaUrls).filter(([legacy])=>legacy.startsWith('/catalog-presentation/'));

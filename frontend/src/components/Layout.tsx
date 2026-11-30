@@ -1,42 +1,40 @@
-import { usePageTracking } from "../hooks/usePageTracking";
-import { clearTracking } from "../features/tracking/tracker";
-import { rotateIdentity } from "../features/tracking/identity";
-import { ChatWidget } from "../features/chat/ChatWidget";
+import { useQueryClient } from "@tanstack/react-query";
+import {
+  Bike,
+  LogOut,
+  MapPin,
+  Menu,
+  Phone,
+  Search,
+  ShieldCheck,
+  SlidersHorizontal,
+  UserRound,
+  X,
+} from "lucide-react";
 import { useEffect, useState } from "react";
 import {
   Link,
   NavLink,
   Outlet,
-  useNavigate,
   useLocation,
+  useNavigate,
 } from "react-router-dom";
-import {
-  Search,
-  Menu,
-  X,
-  UserRound,
-  LogOut,
-  ShieldCheck,
-  Phone,
-  MapPin,
-  Bike,
-  SlidersHorizontal,
-} from "lucide-react";
-import { useQueryClient } from "@tanstack/react-query";
-import { useAuth } from "../store/auth";
-import { logout, errorMessage, api } from "../api/client";
-import { Button, Toast, useToast } from "./ui";
+import { api, errorMessage, logout } from "../api/client";
+import { ChatWidget } from "../features/chat/ChatWidget";
 import {
   anonymousId,
+  rotateIdentity,
   sessionId,
   trackingConsent,
 } from "../features/tracking/identity";
+import { clearTracking } from "../features/tracking/tracker";
+import { usePageTracking } from "../hooks/usePageTracking";
+import { useAuth } from "../store/auth";
+import { Button, Toast, useToast } from "./ui";
 const links = [
   ["/xe-may", "Xe máy"],
   ["/phu-kien", "Phụ kiện"],
   ["/gioi-thieu", "Về MotoShop"],
-  ["/tin-tuc", "Góc đam mê"],
-  ["/chinh-sach", "Chính sách"],
 ];
 export function Layout() {
   usePageTracking();
@@ -79,7 +77,7 @@ export function Layout() {
       <div className="announcement">
         <span>KHỞI ĐẦU CHO MỌI HÀNH TRÌNH</span>
         <span>
-          <MapPin size={13} /> Môi trường chạy thử · Danh mục từ nguồn công khai
+          <MapPin size={13} /> Xe máy & phụ kiện · Đồng hành cùng bạn
         </span>
       </div>
       <header className="header">
@@ -192,29 +190,28 @@ export function Layout() {
               Sẵn sàng cho hành trình của riêng bạn.
             </p>
             <p className="fine-print">
-              Danh mục tham khảo từ website hãng và nhà bán lẻ. Giá được ghi
-              nhận tại thời điểm thu thập; tồn kho dùng để chạy thử.
+              Thông tin sản phẩm được tổng hợp từ hãng và nhà phân phối. Liên hệ
+              cửa hàng để xác nhận giá và tình trạng hàng.
             </p>
           </div>
           <div>
             <h3>Khám phá</h3>
             <Link to="/xe-may">Xe máy</Link>
             <Link to="/phu-kien">Phụ kiện</Link>
-            <Link to="/tin-tuc">Góc đam mê</Link>
           </div>
           <div>
             <h3>Đồng hành</h3>
             <Link to="/gioi-thieu">Về MotoShop</Link>
-            <Link to="/chinh-sach">Chính sách & bảo hành</Link>
+
             <Link to="/lien-he">Liên hệ cửa hàng</Link>
           </div>
           <div>
             <h3>Ghé thăm chúng tôi</h3>
             <p>
-              <MapPin size={17} /> Không gian cửa hàng demo, TP. Hồ Chí Minh
+              <MapPin size={17} /> Liên hệ để được hướng dẫn đến cửa hàng
             </p>
             <p>
-              <Phone size={17} /> Liên hệ qua trang tư vấn
+              <Phone size={17} /> Liên hệ cửa hàng
             </p>
             <span className="footer-pill">THIẾT KẾ CHO NHỮNG HÀNH TRÌNH</span>
           </div>

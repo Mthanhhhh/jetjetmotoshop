@@ -1,22 +1,20 @@
-import { HandoverForm } from "./Commerce";
-import { api } from "../../api/client";
-import { FulfillmentWorkflow } from "../../features/admin/LifecyclePanels";
-import { VehicleAssignment } from "../../features/admin/VehicleAssignment";
-import { CashLedger } from "../../features/admin/CashLedger";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { adminApi } from "../../api/admin";
 import { errorMessage } from "../../api/client";
 import { Pagination, State, useToast } from "../../components/ui";
 import {
-  Heading,
   Badge,
   Confirm,
+  Heading,
   statusLabel,
 } from "../../features/admin/common";
+import { CashLedger } from "../../features/admin/CashLedger";
+import { FulfillmentWorkflow } from "../../features/admin/LifecyclePanels";
+import { VehicleAssignment } from "../../features/admin/VehicleAssignment";
 import { orderTransitions } from "../../features/admin/orderTransitions";
-import { money, date } from "../../utils/format";
+import { date, money } from "../../utils/format";
 export default function Orders() {
   const [page, setPage] = useState(0);
   const q = useQuery({
@@ -54,11 +52,7 @@ export default function Orders() {
                       {o.orderType === "DEPOSIT"
                         ? "Đơn cọc cũ"
                         : "Đơn bán hàng"}
-                      <small>
-                        {o.paymentMethod === "COD"
-                          ? "COD"
-                          : "Chuyển khoản mô phỏng"}
-                      </small>
+                      <small>Tiền mặt</small>
                     </td>
                     <td>
                       {money(o.totalAmount)}
@@ -123,6 +117,7 @@ export function AdminOrderDetail() {
       <Heading title={`Đơn hàng ${o ? `#${o.id}` : ""}`}>
         <Link to="/admin/orders">Danh sách đơn</Link>
       </Heading>
+
       {q.isPending ? (
         <p role="status">Đang tải…</p>
       ) : q.isError || !o ? (
@@ -173,33 +168,17 @@ export function AdminOrderDetail() {
             {o.orderType === "DEPOSIT" && (
               <p>Cọc: {money(o.depositAmount)}. PAID chỉ xác nhận cọc.</p>
             )}
-            <p>{o.paymentMethod === "COD" ? "COD" : "Chuyển khoản mô phỏng"}</p>
+            <p>Thanh toán tiền mặt</p>
             {o.paymentReview && (
               <p role="alert">
-                Đơn đã giao còn thiếu tiền sau điều chỉnh. Cần đối chiếu phiếu
-                thu.
+                Đơn đã giao còn thiếu tiền sau điều chỉnh. Cần đối chiếu số tiền
+                đã nhận.
               </p>
             )}
             <FulfillmentWorkflow order={o} />
             <Link className="button secondary" to={`/chung-tu/${o.id}`}>
               Xem / in chứng từ bán hàng
             </Link>
-            {["READY_FOR_PICKUP", "SHIPPING"].includes(o.status) && (
-              <HandoverForm
-                busy={false}
-                orderId={o.id}
-                run={async (path, body) => {
-                  try {
-                    const res = await api.post(path, body);
-                    show("Đã lưu biên bản bàn giao");
-                    return res.data;
-                  } catch (err) {
-                    show(errorMessage(err));
-                    throw err;
-                  }
-                }}
-              />
-            )}
             {orderTransitions(o).length > 0 ? (
               <label>
                 Chuyển trạng thái
@@ -218,7 +197,11 @@ export function AdminOrderDetail() {
                 </select>
               </label>
             ) : (
-              <p>Đơn đã kết thúc.</p>
+              <p>
+                {["DONE", "CANCELLED"].includes(o.status)
+                  ? "Đơn đã kết thúc."
+                  : "Tiếp tục xử lý giao nhận bên trên."}
+              </p>
             )}
           </aside>
         </div>

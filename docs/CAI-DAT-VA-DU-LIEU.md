@@ -12,7 +12,6 @@ Compose chỉ có `postgres` (PostgreSQL 16 + pgvector) và `mongo` (MongoDB 8.0
 | `db/migration` trong backend | Flyway tạo và nâng cấp cấu trúc SQL, có lịch sử phiên bản |
 | `StarterDataInitializer` | Java chạy trong profile `starter`, có `STARTER_SEED=true`, để nạp bộ mẫu vào hai CSDL |
 | `data/starter/catalog.json` | Danh mục công khai và số lượng tồn **mô phỏng**, không phải tồn kho của hãng |
-| `data/starter/articles.json` | Chính sách demo phù hợp luồng hiện có |
 | `data/starter/media-urls.json` | URL Cloudinary công khai, không chứa API key/secret |
 
 ## Trình tự trên máy mới
@@ -45,7 +44,7 @@ Khởi tạo không tạo khách hàng thật, đơn hàng thật, chat, trackin
 | Backend chưa hiện sản phẩm | Đọc `.runtime/starter-ready.json` và log; chờ kết thúc seed, không chỉ dựa vào cổng HTTP đã mở |
 | Đổi mật khẩu `.env` rồi database báo sai mật khẩu | Mật khẩu trong volume cũ không tự đổi theo biến môi trường; khôi phục cấu hình đúng hoặc đổi mật khẩu trong database có chủ đích |
 | Muốn chạy IntelliJ | JDK 21, working directory `backend`, profile `local,starter`; Docker vẫn phải mở hai database trước |
-| Không có Gemini/SMTP/Cloudinary Secret | Nghiệp vụ cơ bản và ảnh công khai chạy; chức năng phụ thuộc dịch vụ yêu cầu cấu hình riêng |
+| Không có Gemini/Cloudinary Secret | Nghiệp vụ cơ bản và ảnh công khai chạy; chức năng phụ thuộc dịch vụ yêu cầu cấu hình riêng |
 
 ## Hồ sơ và giới hạn kiểm tra
 

@@ -28,5 +28,6 @@ public class VehicleUnit {
 
   @ManyToOne private OrderItem orderItem;
   private String status = "AVAILABLE";
+  private Instant recoveredAt;
   private Instant receivedAt = Instant.now();
 }

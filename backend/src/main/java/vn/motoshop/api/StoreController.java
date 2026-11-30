@@ -185,9 +185,13 @@ public class StoreController {
       @NotNull @DecimalMin("0.01") @Digits(integer = 13, fraction = 2) BigDecimal amount,
       @NotBlank @Size(max = 100) String receiptKey) {}
 
-  @PostMapping("/admin/orders/{id}/cash-receipts")
-  public Long cash(@PathVariable Long id, @RequestBody @Valid CashInput r) {
-    return store.collect(id, r.amount(), r.receiptKey());
+  public record CashConfirmation(
+      @NotNull @DecimalMin("0") @Digits(integer = 13, fraction = 2) BigDecimal receivedTotal,
+      @NotNull @DecimalMin("0") @Digits(integer = 13, fraction = 2) BigDecimal expectedReceived) {}
+
+  @PostMapping("/admin/orders/{id}/cash-received")
+  public Long cash(@PathVariable Long id, @RequestBody @Valid CashConfirmation input) {
+    return store.confirmCash(id, input.receivedTotal(), input.expectedReceived());
   }
 
   @PostMapping("/admin/orders/{id}/cash-refunds")
@@ -411,37 +415,6 @@ public class StoreController {
         .toList();
   }
 
-  public record HistoryView(String previousStatus, String status, Long actorId, Instant at) {}
-
-  @GetMapping({"/admin/orders/{id}/history", "/orders/{id}/history"})
-  @PreAuthorize("hasAnyRole('ADMIN','CUSTOMER')")
-  @Transactional(readOnly = true)
-  public List<HistoryView> history(@PathVariable Long id) {
-    var order = store.required(Order.class, id);
-    if (!org.springframework.security.core.context.SecurityContextHolder.getContext()
-            .getAuthentication()
-            .getAuthorities()
-            .stream()
-            .anyMatch(a -> a.getAuthority().equals("ROLE_ADMIN"))
-        && !order.getUser().getId().equals(current.id()))
-      throw vn.motoshop.exception.ApiException.notFound();
-    return db
-        .createQuery(
-            "select h from OrderStatusHistory h where h.order.id=:id order by h.id",
-            OrderStatusHistory.class)
-        .setParameter("id", id)
-        .getResultList()
-        .stream()
-        .map(
-            h ->
-                new HistoryView(
-                    h.getPreviousStatus(),
-                    h.getStatus(),
-                    h.getChangedBy().getId(),
-                    h.getChangedAt()))
-        .toList();
-  }
-
   public record StockView(
       Long id,
       Long productId,
@@ -472,66 +445,6 @@ public class StoreController {
                     m.getOrderId(),
                     m.getCreatedAt()))
         .toList();
-  }
-
-  public record FitmentInput(
-      @NotNull @Positive Long vehicleId,
-      @Min(1900) @Max(2200) Integer modelYear,
-      @Positive Long variantId) {}
-
-  @PutMapping("/admin/products/{id}/fitments")
-  @PreAuthorize("hasRole('ADMIN')")
-  @Transactional(readOnly = true)
-  public void fitments(
-      @PathVariable Long id, @RequestBody @Valid @Size(max = 100) List<@Valid FitmentInput> input) {
-    var accessory = store.required(Product.class, id);
-    if (accessory.getProductType() != ProductType.ACCESSORY)
-      throw ApiException.conflict("Chỉ phụ kiện có tương thích");
-    for (var fit : input) {
-      var vehicle = store.required(Product.class, fit.vehicleId());
-      if (vehicle.getProductType() != ProductType.MOTORBIKE
-          || vehicle.getStatus() != ProductStatus.ACTIVE)
-        throw ApiException.conflict("Mẫu xe không hợp lệ");
-      if (fit.variantId() != null
-          && !store
-              .required(ProductVariant.class, fit.variantId())
-              .getProduct()
-              .getId()
-              .equals(fit.vehicleId())) throw ApiException.conflict("Phiên bản không thuộc mẫu xe");
-    }
-    var query =
-        org.springframework.data.mongodb.core.query.Query.query(
-            org.springframework.data.mongodb.core.query.Criteria.where("productId").is(id));
-    var update =
-        new org.springframework.data.mongodb.core.query.Update()
-            .setOnInsert("_id", "product-" + id)
-            .set("productId", id)
-            .set(
-                "fitments",
-                input.stream()
-                    .map(
-                        f ->
-                            new vn.motoshop.document.ProductDetails.Fitment(
-                                f.vehicleId(), f.modelYear(), f.variantId()))
-                    .toList())
-            .set(
-                "compatibleModels", input.stream().map(FitmentInput::vehicleId).distinct().toList())
-            .inc("revision", 1);
-    mongo.upsert(query, update, vn.motoshop.document.ProductDetails.class);
-  }
-
-  @GetMapping("/products/{id}/fitments")
-  @PreAuthorize("permitAll()")
-  @Transactional(readOnly = true)
-  public List<vn.motoshop.document.ProductDetails.Fitment> fitments(@PathVariable Long id) {
-    if (store.required(Product.class, id).getStatus() != ProductStatus.ACTIVE)
-      throw ApiException.notFound();
-    var document =
-        mongo.findOne(
-            org.springframework.data.mongodb.core.query.Query.query(
-                org.springframework.data.mongodb.core.query.Criteria.where("productId").is(id)),
-            vn.motoshop.document.ProductDetails.class);
-    return document == null || document.getFitments() == null ? List.of() : document.getFitments();
   }
 
   public record PriceView(

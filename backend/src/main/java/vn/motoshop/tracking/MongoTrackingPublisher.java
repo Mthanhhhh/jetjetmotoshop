@@ -22,9 +22,4 @@ public class MongoTrackingPublisher implements TrackingPublisher {
     }
   }
 
-  @org.springframework.transaction.event.TransactionalEventListener(
-      phase = org.springframework.transaction.event.TransactionPhase.AFTER_COMMIT)
-  public void consultation(vn.motoshop.service.ConsultationService.Submitted event) {
-    publish(new Event("CONSULTATION_SUBMIT", event.userId(), event.productId(), null));
-  }
 }

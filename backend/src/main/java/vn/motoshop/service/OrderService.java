@@ -102,8 +102,8 @@ public class OrderService {
     db.find(User.class, uid, LockModeType.PESSIMISTIC_WRITE);
     var previous = orders.findByUser_IdAndCheckoutKey(uid, request.requestId());
     if (previous.isPresent()) return detail(previous.get());
-    if (request.paymentMethod() != PaymentMethod.COD || request.orderType() != OrderType.RETAIL)
-      throw ApiException.conflict("Cửa hàng nhận tiền mặt, chọn đơn RETAIL và phương thức COD");
+    if (!"CASH".equals(request.paymentMethod()) || request.orderType() != OrderType.RETAIL)
+      throw ApiException.conflict("Cửa hàng nhận tiền mặt, chọn đơn RETAIL và thanh toán tiền mặt");
     if (cart.items().isEmpty()) throw ApiException.conflict("Giỏ hàng đang trống");
     Instant now = Instant.now();
     var selected = new TreeMap<Cart.Key, Integer>();
@@ -134,7 +134,6 @@ public class OrderService {
     order.setUser(db.getReference(User.class, uid));
     order.setCheckoutKey(request.requestId());
     order.setOrderType("RETAIL");
-    order.setPaymentMethod("COD");
     order.setStatus("NEW");
     order.setCustomerName(request.customerName());
     order.setPhone(request.phone());
@@ -225,7 +224,6 @@ public class OrderService {
         && !"PICKUP".equals(order.getFulfillmentMethod()))
       throw ApiException.conflict("Đơn có xe hoặc từ 20 triệu đồng phải nhận tại cửa hàng");
     items.saveAllAndFlush(lines);
-    business.history(order, null, "NEW");
     var outbox = new OutboxEvent();
     outbox.setType("ORDER_PLACED");
     outbox.setOrderId(order.getId());
@@ -388,7 +386,6 @@ public class OrderService {
         || next == OrderStatus.SHIPPING
         || next == OrderStatus.READY_FOR_PICKUP) {
       if (next == OrderStatus.DONE
-          && "COD".equals(order.getPaymentMethod())
           && business.outstanding(order).signum() != 0)
         throw ApiException.conflict("Cần ghi nhận đủ tiền mặt trước khi hoàn tất");
       for (var item : items.findByOrder_IdOrderById(id)) {
@@ -403,16 +400,6 @@ public class OrderService {
       }
     }
     if (next == OrderStatus.DONE) {
-      boolean bike =
-          items.findByOrder_IdOrderById(id).stream()
-              .anyMatch(i -> i.getProduct().getProductType() == ProductType.MOTORBIKE);
-      if (bike
-          && db.createQuery(
-                      "select count(h) from HandoverRecord h where h.order=:o and h.accepted=true",
-                      Long.class)
-                  .setParameter("o", order)
-                  .getSingleResult()
-              == 0) throw ApiException.conflict("Cần lập hồ sơ bàn giao xe trước khi hoàn tất");
       order.setDeliveredAt(Instant.now());
       var completed = new OutboxEvent();
       completed.setType("ORDER_COMPLETED");
@@ -425,7 +412,6 @@ public class OrderService {
           .executeUpdate();
     }
     order.setStatus(next.name());
-    business.history(order, old, next.name());
     return detail(order);
   }
 
@@ -447,6 +433,5 @@ public class OrderService {
         .executeUpdate();
     String old = order.getStatus();
     order.setStatus("CANCELLED");
-    business.history(order, old, "CANCELLED");
   }
 }

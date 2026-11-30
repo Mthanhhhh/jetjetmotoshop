@@ -19,7 +19,6 @@ public class NegotiatedQuoteService {
   private final EntityManager db;
   private final CurrentUser current;
   private final ObjectMapper json;
-  private final NotificationService notifications;
 
   @org.springframework.beans.factory.annotation.Value("${app.orders.delivery-fee:0}")
   private BigDecimal deliveryFee;
@@ -27,12 +26,10 @@ public class NegotiatedQuoteService {
   public NegotiatedQuoteService(
       EntityManager db,
       CurrentUser current,
-      @Qualifier("importObjectMapper") ObjectMapper json,
-      NotificationService notifications) {
+      @Qualifier("importObjectMapper") ObjectMapper json) {
     this.db = db;
     this.current = current;
     this.json = json;
-    this.notifications = notifications;
   }
 
   public record Offer(
@@ -72,15 +69,6 @@ public class NegotiatedQuoteService {
     q.setIssuedBy(db.getReference(User.class, current.id()));
     q.setNote(r.note());
     db.persist(q);
-    notifications.send(
-        u,
-        "Báo giá #" + q.getId(),
-        v.getProduct().getName()
-            + " · "
-            + r.unitPrice()
-            + " đ; xem và chấp nhận trước "
-            + r.expiresAt(),
-        "/tai-khoan");
     return q.getId();
   }
 

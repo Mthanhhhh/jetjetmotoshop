@@ -1,5 +1,5 @@
-import { useParams } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
+import { useParams } from "react-router-dom";
 import { api, errorMessage } from "../api/client";
 import { Button } from "../components/ui";
 import { display, type Row } from "../features/account/CommercePanel";
@@ -14,11 +14,9 @@ export default function SaleDocumentPage() {
         await api.get<{
           order: Row;
           lines: Row[];
-          payments: Row[];
+          cash: Row;
           refunds: Row[];
-          corrections: Row[];
           vehicles: Row[];
-          handover: Row[];
           notice: string;
         }>(`/orders/${id}/documents`)
       ).data,
@@ -79,16 +77,13 @@ export default function SaleDocumentPage() {
       </div>
       <p>Phí giao hàng: {money(Number(d.order.shipping_fee))}</p>
       <h2>Tổng thanh toán: {money(Number(d.order.total_amount))}</h2>
-      <h2>Phiếu thu tiền mặt</h2>
-      {d.payments.length ? (
-        d.payments.map((p) => (
-          <p key={String(p.id)}>
-            Phiếu thu #{String(p.id)} · {display(p.collected_at)} ·{" "}
-            {money(Number(p.amount))} · Mã đối chiếu {String(p.receipt_key)}
-          </p>
-        ))
-      ) : (
-        <p>Chưa có phiếu thu.</p>
+      <h2>Tiền mặt đã nhận</h2>
+      <p>{money(Number(d.cash.cash_received))}</p>
+      {d.cash.cash_received_at && (
+        <p>
+          Xác nhận gần nhất: {display(d.cash.cash_received_at)} ·{" "}
+          {String(d.cash.received_by || "")}
+        </p>
       )}
       <h2>Phiếu hoàn tiền</h2>
       {d.refunds.length ? (
@@ -101,23 +96,7 @@ export default function SaleDocumentPage() {
       ) : (
         <p>Không có phiếu hoàn.</p>
       )}
-      {d.corrections.length > 0 && (
-        <>
-          <h2>Điều chỉnh phiếu</h2>
-          {d.corrections.map((c) => (
-            <p key={String(c.id)}>
-              #{String(c.id)} · {String(c.reason)} · {display(c.created_at)} ·
-              Phiếu thu {display(c.payment_id)} →{" "}
-              {display(c.replacement_payment_id)}; phiếu hoàn{" "}
-              {display(c.refund_id)} → {display(c.replacement_refund_id)}
-            </p>
-          ))}
-          <p>
-            Các phiếu gốc được giữ để đối chiếu; số dư thực tế xem trong sổ tiền
-            mặt của đơn.
-          </p>
-        </>
-      )}
+
       {d.vehicles.length > 0 && (
         <>
           <h2>Xe bàn giao</h2>
@@ -128,26 +107,6 @@ export default function SaleDocumentPage() {
             </p>
           ))}
         </>
-      )}
-      <h2>Biên bản bàn giao</h2>
-      {d.handover.length ? (
-        d.handover.map((h, n) => (
-          <section key={n}>
-            <p>
-              Người nhận: {String(h.receiver_name)} · {String(h.receiver_phone)}
-            </p>
-            <p>
-              Đã đối chiếu người nhận, tình trạng xe/hàng, giấy tờ, phụ kiện;
-              khách đã đồng ý nhận.
-            </p>
-            <p>Giấy tờ: {String(h.documents || "—")}</p>
-            <p>Phụ kiện: {String(h.accessories || "—")}</p>
-            <p>Ghi chú: {String(h.note || "—")}</p>
-            <p>Ngày xác nhận: {display(h.created_at)}</p>
-          </section>
-        ))
-      ) : (
-        <p>Chưa lập biên bản bàn giao.</p>
       )}
       <p className="fine-print">{d.notice}</p>
       <div className="commerce-signatures">

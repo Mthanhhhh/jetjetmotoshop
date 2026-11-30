@@ -35,9 +35,7 @@ public record ProductDto(
     String seoDescription,
     long reviewCount,
     double avgRating,
-    ProductDetails.CatalogSource source,
-    Map<String, String> specLabels,
-    ProductDetails.MediaSource imageSource) {
+    Map<String, String> specLabels) {
   public record ReferenceDto(Long id, String name, String slug) {}
 
   private static List<ProductColor> catalogColors(Product p, ProductDetails d) {
@@ -125,8 +123,6 @@ public record ProductDto(
         d == null ? null : d.getSeoDescription(),
         d == null ? 0 : d.getReviewCount(),
         d == null ? 0 : d.getAvgRating(),
-        d == null ? null : d.getSource(),
-        d == null || d.getSpecLabels() == null ? Map.of() : d.getSpecLabels(),
-        d == null ? null : d.getImageSource());
+        d == null || d.getSpecLabels() == null ? Map.of() : d.getSpecLabels());
   }
 }

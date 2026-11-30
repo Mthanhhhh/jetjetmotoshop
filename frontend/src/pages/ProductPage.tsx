@@ -1,22 +1,22 @@
-import { ReviewImages } from "../features/reviews/ReviewImages";
+import { useQuery } from "@tanstack/react-query";
+import axios from "axios";
+import { Check, MapPin, ShieldCheck, Star } from "lucide-react";
+import { useState } from "react";
+import { Link, useParams } from "react-router-dom";
+import { catalog } from "../api/catalog";
+import { ProductCard } from "../components/ProductCard";
+import { Button, Modal, Pagination, Skeleton, State } from "../components/ui";
+import { AddToCart } from "../features/cart/AddToCart";
 import {
   ProductColorPicker,
   ProductGallery,
 } from "../features/catalog/ProductColors";
-import { useProductColor } from "../hooks/useProductColor";
-import { AddToCart } from "../features/cart/AddToCart";
-import { useState } from "react";
-import { Link, useParams } from "react-router-dom";
-import { useQuery } from "@tanstack/react-query";
-import { Star, ShieldCheck, MapPin, Check, Info } from "lucide-react";
-import axios from "axios";
-import { catalog } from "../api/catalog";
-import { ProductCard } from "../components/ProductCard";
-import { Button, Modal, Pagination, Skeleton, State } from "../components/ui";
-import { money, productName, date } from "../utils/format";
 import { Recommendations } from "../features/reco/Recommendations";
+import { ReviewImages } from "../features/reviews/ReviewImages";
+import { useProductColor } from "../hooks/useProductColor";
 import { useTitle } from "../hooks/useTitle";
 import { useTrackProductView } from "../hooks/useTrackProductView";
+import { date, money, productName } from "../utils/format";
 export default function ProductPage() {
   const { slug = "" } = useParams();
   return <ProductDetails key={slug} slug={slug} />;
@@ -87,28 +87,9 @@ function ProductDetails({ slug }: { slug: string }) {
               product={p}
               color={selected}
             />
-            <span className="visual-label">
-              {p.source ? "ẢNH SẢN PHẨM TỪ NGUỒN" : "ẢNH SẢN PHẨM"}
-            </span>
+            <span className="visual-label">ẢNH SẢN PHẨM</span>
           </div>
-          <div className="image-note">
-            <Info size={16} />
-            {p.imageSource || p.source ? (
-              <span>
-                Ảnh từ{" "}
-                <a
-                  href={(p.imageSource || p.source)!.url}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  {(p.imageSource || p.source)!.name}
-                </a>
-                .
-              </span>
-            ) : (
-              "Ảnh và thông tin sản phẩm đang được cập nhật."
-            )}
-          </div>
+
           {selected && !selected.image && (
             <p className="fine-print">
               Ảnh tham khảo mẫu xe; chưa có ảnh riêng cho lựa chọn{" "}
@@ -132,15 +113,11 @@ function ProductDetails({ slug }: { slug: string }) {
               ? `${p.colors.length > 1 ? "Từ " : ""}${money(p.price)}`
               : "Liên hệ báo giá"}
           </div>
-          {p.source && (
-            <p className="fine-print">
-              {p.source.priceKind} · Cập nhật {date(p.source.retrievedAt)}.
-            </p>
-          )}
+
           <span className={`stock ${p.stockQuantity ? "in-stock" : ""}`}>
             <Check size={16} />
             {p.stockQuantity
-              ? `${p.tags.includes("local-test-inventory") ? "Tồn chạy thử:" : "Còn"} ${p.stockQuantity} sản phẩm`
+              ? `Còn ${p.stockQuantity} sản phẩm`
               : "Tạm hết hàng"}
           </span>
           <p className="product-description">
@@ -156,7 +133,7 @@ function ProductDetails({ slug }: { slug: string }) {
             <AddToCart product={p} colorCode={selected?.code ?? null} />
             <Button onClick={() => setOpen(true)}>
               {p.type === "MOTORBIKE"
-                ? "Đăng ký tư vấn / lái thử"
+                ? "Liên hệ cửa hàng"
                 : "Hỏi thêm về sản phẩm"}
             </Button>
             <Link className="button secondary" to="/lien-he">
@@ -172,8 +149,7 @@ function ProductDetails({ slug }: { slug: string }) {
             </span>
           </div>
           <p className="fine-print">
-            {p.source?.warrantyNote ||
-              "Điều kiện bảo hành cần được xác nhận theo từng sản phẩm."}
+            Điều kiện bảo hành cần được xác nhận theo từng sản phẩm.
           </p>
         </div>
       </section>
@@ -329,11 +305,11 @@ function ProductDetails({ slug }: { slug: string }) {
         onClose={() => setOpen(false)}
       >
         <p>
-          Gửi yêu cầu tư vấn cho <strong>{productName(p.name)}</strong>. Cửa
-          hàng sẽ giúp bạn xác nhận thông số, giá và lịch lái thử.
+          Tìm hiểu thêm về <strong>{productName(p.name)}</strong>. Cửa hàng sẽ
+          giúp bạn xác nhận thông số và giá.
         </p>
         <Link className="button primary" to={`/lien-he?productId=${p.id}`}>
-          Điền yêu cầu tư vấn
+          Liên hệ cửa hàng
         </Link>
       </Modal>
     </div>

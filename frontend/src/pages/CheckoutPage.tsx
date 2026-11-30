@@ -103,7 +103,7 @@ export default function CheckoutPage() {
     const body: Checkout = {
       requestId: preview!.id,
       orderType: "RETAIL",
-      paymentMethod: "COD",
+      paymentMethod: "CASH",
       addressId: selectedAddress?.id,
       fulfillmentMethod: fulfillment,
       pickupAt:

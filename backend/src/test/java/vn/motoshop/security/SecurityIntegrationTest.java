@@ -460,7 +460,6 @@ class SecurityIntegrationTest {
   static Stream<Matrix> matrix() {
     return Stream.of(
         new Matrix("GET", "/api/products", Set.of("GUEST", "CUSTOMER", "SELLER", "ADMIN")),
-        new Matrix("GET", "/api/articles", Set.of("GUEST", "CUSTOMER", "SELLER", "ADMIN")),
         new Matrix(
             "GET", "/api/products/1/reviews", Set.of("GUEST", "CUSTOMER", "SELLER", "ADMIN")),
         new Matrix("POST", "/api/track/events", Set.of("GUEST", "CUSTOMER", "SELLER", "ADMIN")),
@@ -469,19 +468,13 @@ class SecurityIntegrationTest {
         new Matrix("GET", "/api/cart", Set.of("CUSTOMER")),
         new Matrix("POST", "/api/orders", Set.of("CUSTOMER")),
         new Matrix("POST", "/api/products/1/reviews", Set.of("CUSTOMER")),
-        new Matrix("POST", "/api/consultations", Set.of("GUEST", "CUSTOMER", "SELLER", "ADMIN")),
         new Matrix("DELETE", "/api/admin/products/1", Set.of("ADMIN")),
-        new Matrix("POST", "/api/admin/articles", Set.of("ADMIN")),
-        new Matrix("PUT", "/api/admin/articles/test", Set.of("ADMIN")),
-        new Matrix("DELETE", "/api/admin/articles/test", Set.of("ADMIN")),
         new Matrix("PATCH", "/api/admin/users/1/role", Set.of("ADMIN")),
         new Matrix("GET", "/api/admin/analytics/top-products", Set.of("ADMIN")),
         new Matrix("GET", "/api/admin/analytics/top-keywords", Set.of("ADMIN")),
         new Matrix("GET", "/api/admin/analytics/recommendation-ctr", Set.of("ADMIN")),
         new Matrix("GET", "/api/admin/products", Set.of("ADMIN")),
         new Matrix("GET", "/api/admin/orders/stats", Set.of("ADMIN")),
-        new Matrix("GET", "/api/admin/articles", Set.of("ADMIN")),
-        new Matrix("GET", "/api/admin/consultations", Set.of("ADMIN")),
         new Matrix("GET", "/api/admin/users", Set.of("ADMIN")),
         new Matrix("GET", "/api/admin/analytics/funnel", Set.of("ADMIN")),
         new Matrix("POST", "/api/admin/import/products", Set.of("ADMIN")),
@@ -550,15 +543,12 @@ class SecurityIntegrationTest {
   static class FuturePolicyProbe {
     @GetMapping({
       "/api/products",
-      "/api/articles",
       "/api/admin/products",
       "/api/admin/users",
       "/api/products/{id}/reviews",
       "/api/recommendations",
       "/api/cart",
       "/api/admin/orders/stats",
-      "/api/admin/articles",
-      "/api/admin/consultations",
       "/api/admin/analytics/funnel"
     })
     Map<String, String> read() {
@@ -570,7 +560,6 @@ class SecurityIntegrationTest {
       "/api/chat",
       "/api/orders",
       "/api/products/{id}/reviews",
-      "/api/consultations",
       "/api/admin/ai/reindex",
       "/api/admin/import/products"
     })

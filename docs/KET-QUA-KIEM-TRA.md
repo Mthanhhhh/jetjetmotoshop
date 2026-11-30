@@ -39,7 +39,7 @@ Postman tạo một tài khoản và đơn thử rồi hủy đơn để kiểm 
 4. Luyện giải thích toàn bộ luồng chính và sửa code không dùng AI; ghi kết quả thực hiện trong `BAO-VE.md`.
 5. Các thao tác Git, phân công cho thành viên, commit và push do người dùng/nhóm tự thực hiện sau. Không có thao tác Git trong lượt hoàn thiện này.
 
-Sơ đồ, công cụ cào dữ liệu và ảnh gốc được giữ lại theo yêu cầu để dọn/tách sau. Gmail vẫn là cấu hình tùy chọn chưa yêu cầu kích hoạt. Không cam kết điểm số vì tài liệu không nêu tỷ trọng/công thức chấm và phần bảo vệ là đánh giá cá nhân.
+Sơ đồ, công cụ cào dữ liệu và ảnh gốc được giữ lại theo yêu cầu để dọn/tách sau. Chức năng khôi phục mật khẩu và cấu hình SMTP đã được bỏ trong lần thu gọn sau báo cáo này. Không cam kết điểm số vì tài liệu không nêu tỷ trọng/công thức chấm và phần bảo vệ là đánh giá cá nhân.
 
 ## Kiểm tra sau khi dọn project ngày 30/11/2026
 

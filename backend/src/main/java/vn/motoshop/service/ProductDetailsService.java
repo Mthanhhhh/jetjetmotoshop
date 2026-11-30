@@ -53,11 +53,6 @@ public class ProductDetailsService {
     d.setGallery(orEmpty(r.gallery()));
     d.setColors(orEmpty(r.colors()));
     d.setCompatibleModels(orEmpty(r.compatibleModels()));
-    if (d.getFitments() != null)
-      d.setFitments(
-          d.getFitments().stream()
-              .filter(f -> orEmpty(r.compatibleModels()).contains(f.vehicleId()))
-              .toList());
     d.setTags(orEmpty(r.tags()));
     d.setSeoTitle(r.seoTitle());
     d.setSeoDescription(r.seoDescription());

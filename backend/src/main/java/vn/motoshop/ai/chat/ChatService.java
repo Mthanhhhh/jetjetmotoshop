@@ -248,13 +248,13 @@ public class ChatService {
               context);
       if (!found.isEmpty())
         return "Tư vấn AI đang tạm gián đoạn. Tôi đã tìm sản phẩm từ danh mục hiện tại ở bên dưới."
-            + " Bạn hãy mở sản phẩm để kiểm tra phiên bản, giá và tồn; hoặc chọn chuyển quản"
-            + " lý để được hỗ trợ. Đơn hàng chỉ được tạo sau bước xác nhận của bạn.";
+            + " Bạn hãy mở sản phẩm để kiểm tra phiên bản, giá và tồn; hoặc liên hệ trực tiếp"
+            + " cửa hàng để được hỗ trợ. Đơn hàng chỉ được tạo sau bước xác nhận của bạn.";
     } catch (RuntimeException ex) {
       /* Catalog remains available through the normal product pages. */
     }
     return "Tư vấn AI đang tạm gián đoạn. Bạn vẫn có thể tìm sản phẩm, đặt hàng trên website hoặc"
-        + " chọn chuyển quản lý trong khung chat. Tôi chưa xác minh giá và tồn kho cho yêu"
+        + " liên hệ trực tiếp cửa hàng. Tôi chưa xác minh giá và tồn kho cho yêu"
         + " cầu này.";
   }
 

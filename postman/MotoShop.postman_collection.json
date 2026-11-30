@@ -798,7 +798,7 @@
             "url": "{{baseUrl}}/orders",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"requestId\": \"{{draftId}}\",\n  \"orderType\": \"RETAIL\",\n  \"paymentMethod\": \"COD\",\n  \"customerName\": \"LOCALTEST Postman\",\n  \"phone\": \"0900000000\",\n  \"address\": \"LOCALTEST integration address\",\n  \"note\": \"LOCALTEST API collection\",\n  \"fulfillmentMethod\": \"DELIVERY\"\n}",
+              "raw": "{\n  \"requestId\": \"{{draftId}}\",\n  \"orderType\": \"RETAIL\",\n  \"paymentMethod\": \"CASH\",\n  \"customerName\": \"LOCALTEST Postman\",\n  \"phone\": \"0900000000\",\n  \"address\": \"LOCALTEST integration address\",\n  \"note\": \"LOCALTEST API collection\",\n  \"fulfillmentMethod\": \"DELIVERY\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -846,7 +846,7 @@
             "url": "{{baseUrl}}/orders",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"requestId\": \"{{draftId}}\",\n  \"orderType\": \"RETAIL\",\n  \"paymentMethod\": \"COD\",\n  \"customerName\": \"LOCALTEST Postman\",\n  \"phone\": \"0900000000\",\n  \"address\": \"LOCALTEST integration address\",\n  \"note\": \"LOCALTEST API collection\",\n  \"fulfillmentMethod\": \"DELIVERY\"\n}",
+              "raw": "{\n  \"requestId\": \"{{draftId}}\",\n  \"orderType\": \"RETAIL\",\n  \"paymentMethod\": \"CASH\",\n  \"customerName\": \"LOCALTEST Postman\",\n  \"phone\": \"0900000000\",\n  \"address\": \"LOCALTEST integration address\",\n  \"note\": \"LOCALTEST API collection\",\n  \"fulfillmentMethod\": \"DELIVERY\"\n}",
               "options": {
                 "raw": {
                   "language": "json"

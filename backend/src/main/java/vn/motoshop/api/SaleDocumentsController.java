@@ -23,7 +23,7 @@ public class SaleDocumentsController {
     var rows =
         db.queryForList(
             "select"
-                + " id,user_id,customer_name,phone,address,status,payment_method,fulfillment_method,total_amount,shipping_fee,created_at,delivered_at,channel"
+                + " id,user_id,customer_name,phone,address,status,fulfillment_method,total_amount,shipping_fee,created_at,delivered_at,channel"
                 + " from orders where id=?",
             id);
     if (rows.isEmpty()) throw ApiException.notFound();
@@ -45,37 +45,19 @@ public class SaleDocumentsController {
                 + " id,product_name_snapshot,variant_name_snapshot,sku_snapshot,color_name,size_snapshot,quantity,unit_price,discount_applied,gift"
                 + " from order_item where order_id=? order by id",
             id));
-    result.put(
-        "payments",
-        db.queryForList(
-            "select id,amount,method,receipt_key,collected_at from payment where order_id=? order"
-                + " by id",
-            id));
+    result.put("cash", db.queryForMap(
+        "select o.cash_received,o.cash_received_at,u.full_name as received_by from orders o left join users u on u.id=o.cash_received_by_id where o.id=?", id));
     result.put(
         "refunds",
         db.queryForList(
-            "select id,amount,receipt_key,reason,refunded_at from refund where order_id=? order by"
+            "select id,amount,receipt_key,reason,refunded_at from refund where order_id=? and voided=false order by"
                 + " id",
-            id));
-    result.put(
-        "corrections",
-        db.queryForList(
-            "select"
-                + " id,payment_id,refund_id,replacement_payment_id,replacement_refund_id,reason,created_at"
-                + " from cash_adjustment where order_id=? order by id",
             id));
     result.put(
         "vehicles",
         db.queryForList(
             "select u.chassis_number,u.engine_number,i.variant_name_snapshot from vehicle_unit u"
                 + " join order_item i on i.id=u.order_item_id where i.order_id=?",
-            id));
-    result.put(
-        "handover",
-        db.queryForList(
-            "select"
-                + " receiver_name,receiver_phone,checklist_json,documents,accessories,note,accepted,created_at"
-                + " from handover_record where order_id=?",
             id));
     result.put("notice", "Chứng từ bán hàng nội bộ; không thay thế hóa đơn điện tử.");
     return result;

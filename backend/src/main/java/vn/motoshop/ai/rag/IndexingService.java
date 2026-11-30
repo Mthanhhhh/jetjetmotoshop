@@ -11,10 +11,8 @@ import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.event.*;
 import vn.motoshop.ai.config.VectorProperties;
-import vn.motoshop.document.Article;
 import vn.motoshop.entity.Product;
 import vn.motoshop.entity.ProductStatus;
-import vn.motoshop.mongo.ArticleRepository;
 import vn.motoshop.repository.ProductRepository;
 import vn.motoshop.service.ProductChangedEvent;
 
@@ -22,28 +20,22 @@ import vn.motoshop.service.ProductChangedEvent;
 public class IndexingService {
   private static final Logger log = LoggerFactory.getLogger(IndexingService.class);
   private final ProductIndexer productIndexer;
-  private final ArticleIndexer articleIndexer;
   private final ProductRepository products;
-  private final ArticleRepository articles;
   private final JdbcTemplate jdbc;
   private final VectorProperties properties;
 
   public IndexingService(
       ProductIndexer productIndexer,
-      ArticleIndexer articleIndexer,
       ProductRepository products,
-      ArticleRepository articles,
       JdbcTemplate jdbc,
       VectorProperties properties) {
     this.productIndexer = productIndexer;
-    this.articleIndexer = articleIndexer;
     this.products = products;
-    this.articles = articles;
     this.jdbc = jdbc;
     this.properties = properties;
   }
 
-  public record Result(int products, int articles) {}
+  public record Result(int products) {}
 
   @PreAuthorize("hasRole('ADMIN')")
   public synchronized Result reindex() {
@@ -59,7 +51,7 @@ public class IndexingService {
   }
 
   private Result rebuild(boolean onlyMissing) {
-    int count = 0, articleCount = 0;
+    int count = 0;
     Page<Product> page;
     int n = 0;
     do {
@@ -89,16 +81,7 @@ public class IndexingService {
         if (p.getStatus() == ProductStatus.ACTIVE) count++;
       }
     } while (page.hasNext());
-    Page<Article> articlePage;
-    n = 0;
-    do {
-      articlePage = articles.findAll(PageRequest.of(n++, 100, Sort.by("id")));
-      for (var a : articlePage) {
-        retry(() -> articleIndexer.index(a));
-        articleCount++;
-      }
-    } while (articlePage.hasNext());
-    return new Result(count, articleCount);
+    return new Result(count);
   }
 
   private void retry(Runnable action) {

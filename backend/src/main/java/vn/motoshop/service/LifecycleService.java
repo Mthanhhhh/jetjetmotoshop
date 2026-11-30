@@ -38,22 +38,6 @@ public class LifecycleService {
   private void status(Order order, String next, String reason) {
     String previous = order.getStatus();
     order.setStatus(next);
-    var h = new OrderStatusHistory();
-    h.setOrder(order);
-    h.setChangedBy(store.actor());
-    h.setPreviousStatus(previous);
-    h.setStatus(next);
-    h.setReason(reason);
-    db.persist(h);
-  }
-
-  private void fulfillment(Order order, String type, String reason) {
-    var event = new FulfillmentEvent();
-    event.setOrder(order);
-    event.setActor(store.actor());
-    event.setType(type);
-    event.setReason(reason);
-    db.persist(event);
   }
 
   public void reportFailure(Long orderId, String reason) {
@@ -68,7 +52,6 @@ public class LifecycleService {
         && order.getPickupAt().isAfter(Instant.now()))
       throw ApiException.conflict("Lịch nhận chưa đến hạn");
     status(order, next, reason);
-    fulfillment(order, next, reason);
   }
 
   public void receiveFailedOrder(Long orderId, String reason) {
@@ -86,7 +69,6 @@ public class LifecycleService {
       unit.setStatus("RETURN_INSPECTION");
     }
     status(order, "RETURN_INSPECTION", reason);
-    fulfillment(order, "GOODS_RECEIVED_BACK", reason);
   }
 
   public record LineDecision(Long itemId, String decision, String reason) {}
@@ -113,12 +95,6 @@ public class LifecycleService {
     for (var item : items) {
       lockProduct(item.getProduct().getId());
       var decision = byId.get(item.getId());
-      var record = new OrderReturnInspection();
-      record.setOrderItem(item);
-      record.setInspectedBy(store.actor());
-      record.setDecision(decision.decision());
-      record.setReason(decision.reason());
-      db.persist(record);
       if (item.getProduct().getProductType() == ProductType.MOTORBIKE) {
         var units =
             db.createQuery("select u from VehicleUnit u where u.orderItem=:i", VehicleUnit.class)
@@ -137,7 +113,6 @@ public class LifecycleService {
         .setParameter("o", order)
         .executeUpdate();
     status(order, "CANCELLED", "Đã kiểm tra hàng nhận lại");
-    fulfillment(order, "RETURN_INSPECTED", "Đã kết luận từng dòng hàng");
   }
 
   public void inspectVehicle(Long unitId, String decision, String reason) {
@@ -166,15 +141,9 @@ public class LifecycleService {
           default -> throw ApiException.conflict("Kết luận xe không hợp lệ");
         };
     if (unit.getStatus().equals(next)) throw ApiException.conflict("Xe đã ở trạng thái này");
-    var audit = new VehicleInspection();
-    audit.setVehicleUnit(unit);
-    audit.setInspectedBy(store.actor());
-    audit.setPreviousStatus(unit.getStatus());
-    audit.setStatus(next);
-    audit.setReason(reason);
-    db.persist(audit);
     unit.setStatus(next);
     if ("AVAILABLE".equals(next)) {
+      unit.setRecoveredAt(Instant.now());
       var variant = unit.getVariant();
       var product = variant.getProduct();
       variant.setStockQuantity(Math.addExact(variant.getStockQuantity(), 1));
@@ -220,13 +189,6 @@ public class LifecycleService {
       case "REJECTED" -> claim.setResolvedAt(now);
       default -> {}
     }
-    var h = new WarrantyHistory();
-    h.setClaim(claim);
-    h.setActor(store.actor());
-    h.setPreviousStatus(previous);
-    h.setStatus(next);
-    h.setNote(reason);
-    db.persist(h);
   }
 
   public record Reconciliation(
@@ -307,202 +269,16 @@ public class LifecycleService {
     return new Reconciliation(productId, product.getStockQuantity(), sum, balances);
   }
 
-  public Long stocktake(Long variantId, int countedAvailable, String reason) {
-    note(reason);
-    var variant = store.required(ProductVariant.class, variantId);
-    var product = lockProduct(variant.getProduct().getId());
-    db.refresh(variant);
-    if (countedAvailable < 0) throw ApiException.conflict("Tồn bán kiểm kê phải không âm");
-    if (product.getProductType() == ProductType.MOTORBIKE
-        && countedAvailable != expectedVehicleStock(variant))
-      throw ApiException.conflict(
-          "Tồn kiểm kê xe phải khớp số khung và các đơn đang giữ; hãy đăng ký/kiểm tra xe thiếu"
-              + " trước");
-    var audit = new InventoryCheck();
-    audit.setProduct(product);
-    audit.setVariant(variant);
-    audit.setActor(store.actor());
-    audit.setBeforeQuantity(variant.getStockQuantity());
-    audit.setCountedQuantity(countedAvailable);
-    audit.setProductBefore(product.getStockQuantity());
-    audit.setReason(reason);
-    int delta = countedAvailable - variant.getStockQuantity();
-    variant.setStockQuantity(countedAvailable);
-    db.flush();
-    long total =
-        db.createQuery(
-                "select coalesce(sum(v.stockQuantity),0) from ProductVariant v where v.product=:p",
-                Long.class)
-            .setParameter("p", product)
-            .getSingleResult();
-    product.setStockQuantity(Math.toIntExact(total));
-    audit.setProductAfter(product.getStockQuantity());
-    if (delta != 0) store.movement(product, variant, delta, "STOCKTAKE", null);
-    db.persist(audit);
-    return audit.getId();
-  }
-
-  public Long reconcileProductTotal(Long productId, String reason) {
-    note(reason);
-    var product = lockProduct(productId);
-    long configured =
-        db.createQuery("select count(v) from ProductVariant v where v.product=:p", Long.class)
-            .setParameter("p", product)
-            .getSingleResult();
-    if (configured == 0) throw ApiException.conflict("Cần tạo biến thể trước khi đối soát tổng");
-    long total =
-        db.createQuery(
-                "select coalesce(sum(v.stockQuantity),0) from ProductVariant v where v.product=:p",
-                Long.class)
-            .setParameter("p", product)
-            .getSingleResult();
-    var audit = new InventoryCheck();
-    audit.setProduct(product);
-    audit.setActor(store.actor());
-    audit.setBeforeQuantity(product.getStockQuantity());
-    audit.setCountedQuantity(Math.toIntExact(total));
-    audit.setProductBefore(product.getStockQuantity());
-    audit.setProductAfter(Math.toIntExact(total));
-    audit.setReason(reason);
-    product.setStockQuantity(Math.toIntExact(total));
-    db.persist(audit);
-    return audit.getId();
-  }
-
-  private BigDecimal received(Order order) {
-    BigDecimal sum =
-        db.createQuery(
-                "select coalesce(sum(p.amount),0) from Payment p where p.order=:o",
-                BigDecimal.class)
-            .setParameter("o", order)
-            .getSingleResult();
-    BigDecimal reversed =
-        db.createQuery(
-                "select coalesce(sum(a.payment.amount),0) from CashAdjustment a where a.order=:o"
-                    + " and a.payment is not null",
-                BigDecimal.class)
-            .setParameter("o", order)
-            .getSingleResult();
-    return sum.subtract(reversed);
-  }
+  private BigDecimal received(Order order) { return order.getCashReceived(); }
 
   private BigDecimal refunded(Order order) {
-    BigDecimal sum =
-        db.createQuery(
-                "select coalesce(sum(r.amount),0) from Refund r where r.order=:o", BigDecimal.class)
-            .setParameter("o", order)
-            .getSingleResult();
-    BigDecimal reversed =
-        db.createQuery(
-                "select coalesce(sum(a.refund.amount),0) from CashAdjustment a where a.order=:o and"
-                    + " a.refund is not null",
-                BigDecimal.class)
-            .setParameter("o", order)
-            .getSingleResult();
-    return sum.subtract(reversed);
-  }
-
-  public Long correctCash(
-      String kind, Long sourceId, BigDecimal replacementAmount, String key, String reason) {
-    note(reason);
-    if (replacementAmount == null
-        || replacementAmount.signum() < 0
-        || replacementAmount.scale() > 2)
-      throw ApiException.conflict("Số tiền thay thế phải không âm và tối đa hai chữ số thập phân");
-    Payment payment = null;
-    Refund refund = null;
-    Order order;
-    if ("RECEIPT".equals(kind)) {
-      payment = store.required(Payment.class, sourceId);
-      order = store.lockedOrder(payment.getOrder().getId());
-    } else if ("REFUND".equals(kind)) {
-      refund = store.required(Refund.class, sourceId);
-      order = store.lockedOrder(refund.getOrder().getId());
-    } else throw ApiException.conflict("Loại phiếu không hợp lệ");
-    var existing =
-        db.createQuery(
-                "select a from CashAdjustment a where a.requestKey=:key", CashAdjustment.class)
-            .setParameter("key", key)
-            .getResultStream()
-            .findFirst();
-    if (existing.isPresent()) {
-      var previous = existing.get();
-      boolean same =
-          payment != null
-              ? previous.getPayment() != null && previous.getPayment().getId().equals(sourceId)
-              : previous.getRefund() != null && previous.getRefund().getId().equals(sourceId);
-      if (!same
-          || previous.getReplacementAmount().compareTo(replacementAmount) != 0
-          || !reason.equals(previous.getReason()))
-        throw ApiException.conflict("Mã yêu cầu điều chỉnh đã dùng cho nội dung khác");
-      return previous.getId();
-    }
-    String field = payment != null ? "payment" : "refund";
-    long corrections =
-        db.createQuery(
-                "select count(a) from CashAdjustment a where a." + field + ".id=:id", Long.class)
-            .setParameter("id", sourceId)
-            .getSingleResult();
-    if (corrections > 0)
-      throw ApiException.conflict("Phiếu đã được đảo; hãy điều chỉnh phiếu thay thế nếu cần");
-    var adjustment = new CashAdjustment();
-    adjustment.setOrder(order);
-    adjustment.setActor(store.actor());
-    adjustment.setPayment(payment);
-    adjustment.setRefund(refund);
-    adjustment.setReason(reason);
-    adjustment.setRequestKey(key);
-    adjustment.setReplacementAmount(replacementAmount);
-    db.persist(adjustment);
-    if (replacementAmount.signum() > 0) {
-      if (payment != null) {
-        var replacement = new Payment();
-        replacement.setOrder(order);
-        replacement.setCollectedBy(store.actor());
-        replacement.setAmount(replacementAmount);
-        replacement.setReceiptKey(key + ":replacement");
-        db.persist(replacement);
-        adjustment.setReplacementPayment(replacement);
-      } else {
-        if (refund.getReturnRequest() != null
-            && replacementAmount.compareTo(refund.getReturnRequest().getRefundAmount()) > 0)
-          throw ApiException.conflict("Vượt quyền hoàn của yêu cầu trả hàng");
-        var replacement = new Refund();
-        replacement.setOrder(order);
-        replacement.setRefundedBy(store.actor());
-        replacement.setAmount(replacementAmount);
-        replacement.setReceiptKey(key + ":replacement");
-        replacement.setReason(refund.getReason());
-        replacement.setReturnRequest(refund.getReturnRequest());
-        db.persist(replacement);
-        adjustment.setReplacementRefund(replacement);
-      }
-    }
-    BigDecimal netReceived = received(order), netRefunded = refunded(order);
-    if (netReceived.compareTo(order.getTotalAmount()) > 0 || netRefunded.compareTo(netReceived) > 0)
-      throw ApiException.conflict("Điều chỉnh làm số thu/hoàn vượt giới hạn của đơn");
-    order.setPaymentReview(
-        "DONE".equals(order.getStatus()) && store.outstanding(order).signum() > 0);
-    if (refund != null && refund.getReturnRequest() != null)
-      refreshReturnBalance(refund.getReturnRequest());
-    return adjustment.getId();
+    return db.createQuery("select coalesce(sum(r.amount),0) from Refund r where r.order=:o and r.voided=false", BigDecimal.class)
+        .setParameter("o", order).getSingleResult();
   }
 
   private BigDecimal returnPaid(ReturnRequest request) {
-    BigDecimal sum =
-        db.createQuery(
-                "select coalesce(sum(r.amount),0) from Refund r where r.returnRequest=:r",
-                BigDecimal.class)
-            .setParameter("r", request)
-            .getSingleResult();
-    BigDecimal reversed =
-        db.createQuery(
-                "select coalesce(sum(a.refund.amount),0) from CashAdjustment a where"
-                    + " a.refund.returnRequest=:r",
-                BigDecimal.class)
-            .setParameter("r", request)
-            .getSingleResult();
-    return sum.subtract(reversed);
+    return db.createQuery("select coalesce(sum(r.amount),0) from Refund r where r.returnRequest=:r and r.voided=false", BigDecimal.class)
+        .setParameter("r", request).getSingleResult();
   }
 
   private void refreshReturnBalance(ReturnRequest request) {

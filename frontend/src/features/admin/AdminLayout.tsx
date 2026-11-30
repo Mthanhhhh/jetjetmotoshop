@@ -1,23 +1,22 @@
+import { Link, NavLink, Outlet } from "react-router-dom";
 import { Toast } from "../../components/ui";
-import { NavLink, Outlet, Link } from "react-router-dom";
-import { useAuth } from "../../store/auth";
 import { useTitle } from "../../hooks/useTitle";
+import { useAuth } from "../../store/auth";
 export default function AdminLayout() {
   useTitle("Quản trị MotoShop");
   const user = useAuth((s) => s.user);
   const links = [
     ["/admin", "Tổng quan"],
     ["/admin/products", "Sản phẩm"],
-    ["/admin/media", "Ảnh / Cloudinary"],
+
     ["/admin/references", "Danh mục / Thương hiệu"],
     ["/admin/reviews", "Đánh giá"],
-    ["/admin/history", "Tra cứu lịch sử"],
-    ["/admin/password-resets", "Khôi phục tài khoản"],
+    ["/admin/history", "Giá và chứng từ"],
+
     ["/admin/orders", "Đơn hàng"],
     ["/admin/store", "Kho và hậu mãi"],
     ["/admin/commerce", "Bán hàng / chăm sóc xe"],
-    ["/admin/consultations", "Yêu cầu tư vấn"],
-    ["/admin/articles", "Bài viết"],
+
     ...(user?.role === "ROLE_ADMIN"
       ? [
           ["/admin/users", "Người dùng"],

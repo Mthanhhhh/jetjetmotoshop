@@ -6,11 +6,9 @@ import org.springframework.boot.*;
 import org.springframework.context.annotation.Profile;
 import org.springframework.data.domain.*;
 import org.springframework.stereotype.Component;
-import vn.motoshop.document.Article;
 import vn.motoshop.document.ProductDetails;
 import vn.motoshop.entity.Product;
 import vn.motoshop.entity.ProductType;
-import vn.motoshop.mongo.ArticleRepository;
 import vn.motoshop.mongo.ProductDetailsRepository;
 import vn.motoshop.repository.ProductRepository;
 
@@ -19,13 +17,11 @@ import vn.motoshop.repository.ProductRepository;
 public class DevDataSeeder implements ApplicationRunner {
   private final ProductRepository products;
   private final ProductDetailsRepository details;
-  private final ArticleRepository articles;
 
   public DevDataSeeder(
-      ProductRepository products, ProductDetailsRepository details, ArticleRepository articles) {
+      ProductRepository products, ProductDetailsRepository details) {
     this.products = products;
     this.details = details;
-    this.articles = articles;
   }
 
   public void run(ApplicationArguments args) {
@@ -123,36 +119,6 @@ public class DevDataSeeder implements ApplicationRunner {
                 .toList();
         details.saveAll(docs);
       } while (batch.hasNext());
-    }
-    if (articles.count() == 0) {
-      var titles =
-          List.of(
-              "Giới thiệu MotoShop",
-              "Chính sách bảo hành",
-              "Chính sách đổi trả",
-              "Hướng dẫn trả góp",
-              "Giờ mở cửa",
-              "Hướng dẫn chọn xe",
-              "Chọn mũ bảo hiểm",
-              "Bảo dưỡng xe máy",
-              "Chính sách giao hàng",
-              "Đặt cọc xe máy",
-              "Câu hỏi thường gặp",
-              "Liên hệ cửa hàng");
-      for (int i = 0; i < titles.size(); i++) {
-        var a = new Article();
-        a.setId("demo-article-" + i);
-        a.setSlug("bai-viet-demo-" + (i + 1));
-        a.setTitle(titles.get(i));
-        a.setType(i == 10 ? "FAQ" : i >= 1 && i <= 4 ? "POLICY" : "ARTICLE");
-        a.setStatus("ACTIVE");
-        a.setCreatedAt(Instant.now());
-        a.setContent(
-            titles.get(i)
-                + " — Nội dung minh họa hư cấu cho học tập. Vui lòng liên hệ cửa hàng để xác nhận"
-                + " chính sách thực tế.");
-        articles.save(a);
-      }
     }
   }
 }

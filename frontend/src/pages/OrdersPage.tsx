@@ -1,13 +1,13 @@
-import { HistoryPanel } from "../features/account/HistoryPanel";
-import { AfterSales } from "../features/orders/AfterSales";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { sales } from "../api/sales";
 import { errorMessage } from "../api/client";
-import { Button, Pagination, State, Modal, useToast } from "../components/ui";
-import { money, date } from "../utils/format";
+import { sales } from "../api/sales";
+import { Button, Modal, Pagination, State, useToast } from "../components/ui";
+import { HistoryPanel } from "../features/account/HistoryPanel";
+import { AfterSales } from "../features/orders/AfterSales";
 import { ReviewForm } from "../features/reviews/ReviewForm";
+import { date, money } from "../utils/format";
 const labels: Record<string, string> = {
   NEW: "Chờ xử lý",
   DELIVERY_FAILED: "Giao thất bại",
@@ -116,10 +116,6 @@ export function OrderPage() {
         <div className="shopping-layout">
           <div>
             <HistoryPanel
-              title="Lịch sử đơn hàng"
-              path={`/orders/${o.id}/history`}
-            />
-            <HistoryPanel
               title="Ưu đãi đã áp dụng"
               path={`/orders/${o.id}/applied-promotions`}
             />
@@ -204,11 +200,7 @@ export function OrderPage() {
                 </p>
               </>
             )}
-            <p>
-              {o.paymentMethod === "COD"
-                ? "Thanh toán khi nhận hàng"
-                : "Chuyển khoản mô phỏng · không chuyển tiền thật"}
-            </p>
+            <p>Thanh toán tiền mặt</p>
             {o.status === "NEW" && (
               <div className="form-stack">
                 <Button

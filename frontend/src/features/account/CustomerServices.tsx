@@ -1,13 +1,12 @@
-import { AddressEditor } from "./AddressEditor";
-import { MyReviews } from "./MyReviews";
-import { ChatOrderDrafts } from "../chat/ChatOrderDrafts";
-import { HistoryPanel } from "./HistoryPanel";
+import { useQuery } from "@tanstack/react-query";
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { useQuery } from "@tanstack/react-query";
 import { api, errorMessage } from "../../api/client";
-import { useAuth } from "../../store/auth";
 import { Button, useToast } from "../../components/ui";
+import { useAuth } from "../../store/auth";
+import { ChatOrderDrafts } from "../chat/ChatOrderDrafts";
+import { AddressEditor } from "./AddressEditor";
+import { MyReviews } from "./MyReviews";
 
 export function CustomerServices() {
   const user = useAuth((s) => s.user),
@@ -194,10 +193,6 @@ export function CustomerServices() {
               Bảo hành đơn #{r.orderId} · {r.issue} · {r.status}
               {r.resolution ? " · " + r.resolution : ""}
             </p>
-            <HistoryPanel
-              title="Tiến độ bảo hành"
-              path={`/me/warranty/${r.id}/history`}
-            />
           </div>
         ))}
         {requests.data &&

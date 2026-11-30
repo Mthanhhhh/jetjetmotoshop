@@ -13,11 +13,9 @@ import org.springframework.context.annotation.*;
 import org.springframework.data.mongodb.core.MongoTemplate;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.test.context.*;
-import vn.motoshop.ai.rag.ArticleIndexer;
 import vn.motoshop.ai.rag.DocumentIds;
 import vn.motoshop.ai.rag.ProductIndexer;
 import vn.motoshop.ai.rag.SemanticSearchService;
-import vn.motoshop.document.Article;
 import vn.motoshop.document.TrackingState;
 import vn.motoshop.document.UserEvent;
 import vn.motoshop.document.UserProfile;
@@ -61,8 +59,6 @@ class VectorIntegrationTest {
 
   @Autowired ProductIndexer indexer;
   @Autowired vn.motoshop.ai.rag.IndexingService indexing;
-  @Autowired vn.motoshop.service.ArticleService articles;
-  @Autowired ArticleIndexer articleIndexer;
   @Autowired SemanticSearchService search;
   @Autowired RecommendationService recommendations;
   @Autowired ProductFacade facade;
@@ -80,16 +76,6 @@ class VectorIntegrationTest {
   @AfterEach
   void clearSecurity() {
     org.springframework.security.core.context.SecurityContextHolder.clearContext();
-  }
-
-  @Test
-  void articleKindIsFilteredBeforePagination() {
-    assertThat(articles.list(0, 1, "news").content())
-        .hasSize(1)
-        .allSatisfy(a -> assertThat(a.type()).isEqualTo("ARTICLE"));
-    assertThat(articles.list(0, 1, "policies").content())
-        .hasSize(1)
-        .allSatisfy(a -> assertThat(a.type()).isIn("FAQ", "POLICY"));
   }
 
   @Test
@@ -232,22 +218,6 @@ class VectorIntegrationTest {
                 String.class,
                 DocumentIds.of("product-1")))
         .contains("Mô tả mới");
-  }
-
-  @Test
-  void articleReindexDoesNotDuplicateChunks() {
-    var a = new Article();
-    a.setId("test-policy");
-    a.setTitle("Bảo hành");
-    a.setSlug("test-policy");
-    a.setType("POLICY");
-    a.setStatus("ACTIVE");
-    a.setContent("Chính sách bảo hành minh họa. ".repeat(100));
-    articleIndexer.index(a);
-    long count = jdbc.queryForObject("select count(*) from vector_store", Long.class);
-    articleIndexer.index(a);
-    assertThat(jdbc.queryForObject("select count(*) from vector_store", Long.class))
-        .isEqualTo(count);
   }
 
   @Test

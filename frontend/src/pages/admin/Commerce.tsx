@@ -1,16 +1,10 @@
-import { useState, type ReactNode } from "react";
-import { useSearchParams, Link } from "react-router-dom";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { useState, type ReactNode } from "react";
+import { Link, useSearchParams } from "react-router-dom";
 import { api, errorMessage } from "../../api/client";
 import { Button } from "../../components/ui";
+import { display, type Row } from "../../features/account/CommercePanel";
 import { money } from "../../utils/format";
-import {
-  display,
-  RescheduleForm,
-  ServiceDetails,
-  TicketThread,
-  type Row,
-} from "../../features/account/CommercePanel";
 
 type Variant = {
   id: number;
@@ -41,31 +35,15 @@ type Choices = {
 };
 const tabs: Record<string, string> = {
   counter: "Bán tại quầy",
-  purchases: "Mua hàng / nhập kho",
-  suppliers: "Nhà cung cấp",
+  stock: "Nhập kho",
+
   quotes: "Báo giá riêng",
-  appointments: "Lịch hẹn",
-  services: "Dịch vụ xe",
-  tickets: "Chăm sóc khách",
-  handovers: "Hồ sơ bàn giao",
+
   profit: "Giá vốn / lợi nhuận",
-  notifications: "Thông báo",
-  audit: "Nhật ký quản trị",
+
   reconciliation: "Đối soát dữ liệu",
 };
 const columns: Record<string, [string, string][]> = {
-  suppliers: [
-    ["name", "Nhà cung cấp"],
-    ["phone", "Điện thoại"],
-    ["email", "Email"],
-    ["active", "Đang dùng"],
-  ],
-  purchases: [
-    ["reference", "Mã phiếu"],
-    ["supplier_id", "Nhà cung cấp"],
-    ["status", "Trạng thái"],
-    ["created_at", "Ngày lập"],
-  ],
   quotes: [
     ["customer_id", "Khách hàng"],
     ["variant_id", "Phiên bản"],
@@ -73,47 +51,6 @@ const columns: Record<string, [string, string][]> = {
     ["unit_price", "Đơn giá"],
     ["status", "Trạng thái"],
     ["expires_at", "Hết hạn"],
-  ],
-  appointments: [
-    ["customer_name", "Khách hàng"],
-    ["phone", "Điện thoại"],
-    ["starts_at", "Bắt đầu"],
-    ["ends_at", "Kết thúc"],
-    ["status", "Trạng thái"],
-  ],
-  services: [
-    ["customer_id", "Khách hàng"],
-    ["vehicle_id", "Xe"],
-    ["issue", "Yêu cầu"],
-    ["status", "Trạng thái"],
-    ["amount_received", "Đã thu"],
-  ],
-  tickets: [
-    ["subject", "Yêu cầu"],
-    ["contact_name", "Người liên hệ"],
-    ["contact_phone", "Điện thoại"],
-    ["status", "Trạng thái"],
-    ["updated_at", "Cập nhật"],
-  ],
-  notifications: [
-    ["title", "Tiêu đề"],
-    ["content", "Nội dung"],
-    ["email_status", "Email"],
-    ["created_at", "Ngày tạo"],
-  ],
-  audit: [
-    ["actor_id", "Người thực hiện"],
-    ["action", "Thao tác"],
-    ["resource", "Đối tượng"],
-    ["summary", "Kết quả"],
-    ["created_at", "Thời gian"],
-  ],
-  handovers: [
-    ["order_id", "Đơn hàng"],
-    ["receiver_name", "Người nhận"],
-    ["receiver_phone", "Điện thoại"],
-    ["accepted", "Đã xác nhận"],
-    ["created_at", "Ngày bàn giao"],
   ],
 };
 function Field({
@@ -161,7 +98,9 @@ function Field({
 }
 export default function Commerce() {
   const [params, setParams] = useSearchParams(),
-    tab = params.get("tab") || "counter",
+    tab = Object.hasOwn(tabs, params.get("tab") || "")
+      ? params.get("tab")!
+      : "counter",
     cache = useQueryClient();
   const [error, setError] = useState(""),
     [notice, setNotice] = useState(""),
@@ -182,11 +121,7 @@ export default function Commerce() {
   });
   const selected =
     q.data?.find((row) => row.id === selectedBackup?.id) || selectedBackup;
-  const suppliers = useQuery({
-    queryKey: ["commerce-suppliers"],
-    queryFn: async () =>
-      (await api.get<Row[]>("/admin/commerce/suppliers")).data,
-  });
+
   async function run(
     path: string,
     body?: unknown,
@@ -202,8 +137,6 @@ export default function Commerce() {
       setNotice("Đã lưu thành công.");
       await cache.invalidateQueries({ queryKey: ["admin-commerce"] });
       await cache.invalidateQueries({ queryKey: ["commerce-choices"] });
-      await cache.invalidateQueries({ queryKey: ["commerce-suppliers"] });
-      await cache.invalidateQueries({ queryKey: ["service-details"] });
       return res.data;
     } catch (err) {
       setError(errorMessage(err));
@@ -245,7 +178,7 @@ export default function Commerce() {
   return (
     <div className="commerce-workspace">
       <h1>Vận hành cửa hàng</h1>
-      <p>Quản lý bán hàng, nhập kho và chăm sóc xe sau bàn giao.</p>
+      <p>Quản lý bán hàng và nhập kho.</p>
       <nav className="commerce-tabs" aria-label="Nghiệp vụ cửa hàng">
         {Object.entries(tabs).map(([key, label]) => (
           <Button
@@ -303,14 +236,7 @@ export default function Commerce() {
                             ? choices.data?.customers.find(
                                 (c) => c.id === Number(row[k]),
                               )?.full_name || `Khách #${row[k]}`
-                            : k === "supplier_id"
-                              ? String(
-                                  suppliers.data?.find((s) => s.id === row[k])
-                                    ?.name || row[k],
-                                )
-                              : ["unit_price", "amount_received"].includes(k)
-                                ? money(Number(row[k]))
-                                : display(row[k])}
+                            : display(row[k])}
                       </td>
                     ))}
                     <td>
@@ -399,7 +325,7 @@ export default function Commerce() {
             </Field>
             <Field label="Tên khách nhận" name="customerName" />
             <Field label="Điện thoại" name="phone" />
-            <LineEditor choices={choices.data} mode="counter" />
+            <LineEditor choices={choices.data} />
             <Field
               label="Tiền mặt đã nhận"
               name="cashReceived"
@@ -436,134 +362,9 @@ export default function Commerce() {
           )}
         </>
       )}
-      {tab === "suppliers" && (
-        <form
-          className="card form-stack"
-          key={String(selected?.id || "new")}
-          onSubmit={(e) => {
-            e.preventDefault();
-            const f = new FormData(e.currentTarget);
-            safe(
-              `/admin/commerce/suppliers${selected ? `/${selected.id}` : ""}`,
-              {
-                name: f.get("name"),
-                phone: f.get("phone"),
-                email: f.get("email") || null,
-                address: f.get("address"),
-                active: f.get("active") === "on",
-              },
-              selected ? "put" : "post",
-            );
-          }}
-        >
-          <h3>{selected ? "Sửa nhà cung cấp" : "Thêm nhà cung cấp"}</h3>
-          {["name", "phone", "email", "address"].map((n, i) => (
-            <Field
-              key={n}
-              label={["Tên nhà cung cấp", "Điện thoại", "Email", "Địa chỉ"][i]}
-              name={n}
-              required={n === "name"}
-              defaultValue={String(selected?.[n] || "")}
-            />
-          ))}
-          <label>
-            <input
-              type="checkbox"
-              name="active"
-              defaultChecked={selected ? !!selected.active : true}
-            />{" "}
-            Đang hợp tác
-          </label>
-          <Button disabled={busy}>Lưu nhà cung cấp</Button>
-          <Button
-            variant="ghost"
-            type="button"
-            onClick={() => setSelected(null)}
-          >
-            Tạo mới
-          </Button>
-        </form>
-      )}
-      {tab === "purchases" && (
-        <>
-          <form
-            className="card form-stack"
-            onSubmit={(e) => {
-              e.preventDefault();
-              const f = new FormData(e.currentTarget);
-              safe("/admin/commerce/purchases", {
-                supplierId: Number(f.get("supplierId")),
-                reference: f.get("reference"),
-                note: f.get("note"),
-                lines: f.getAll("variantId").map((v, n) => ({
-                  variantId: Number(v),
-                  quantity: Number(f.getAll("quantity")[n]),
-                  unitCost: Number(f.getAll("unitCost")[n]),
-                  serials: String(f.getAll("serials")[n] || "")
-                    .split("\n")
-                    .filter((s) => s.trim())
-                    .map((s) => {
-                      const [chassisNumber, engineNumber] = s
-                        .split(",")
-                        .map((x) => x.trim());
-                      return { chassisNumber, engineNumber };
-                    }),
-                })),
-              });
-            }}
-          >
-            <h3>Lập phiếu nhập</h3>
-            <Field label="Nhà cung cấp" name="supplierId">
-              <option value="">Chọn nhà cung cấp</option>
-              {suppliers.data
-                ?.filter((s) => s.active)
-                .map((s) => (
-                  <option key={String(s.id)} value={String(s.id)}>
-                    {String(s.name)}
-                  </option>
-                ))}
-            </Field>
-            <Field label="Mã phiếu từ nhà cung cấp" name="reference" />
-            <LineEditor choices={choices.data} mode="purchase" />
-            <Field
-              label="Ghi chú"
-              name="note"
-              type="textarea"
-              required={false}
-            />
-            <Button disabled={busy}>Lưu phiếu nháp</Button>
-          </form>
-          {selected && (
-            <>
-              <PurchaseLines id={Number(selected.id)} />
-              {selected.status === "DRAFT" && (
-                <div className="commerce-tabs">
-                  <Button
-                    disabled={busy}
-                    onClick={() =>
-                      safe(`/admin/commerce/purchases/${selected.id}/receive`)
-                    }
-                  >
-                    Xác nhận hàng đã nhận và nhập kho
-                  </Button>
-                  <Button
-                    variant="ghost"
-                    disabled={busy}
-                    onClick={() =>
-                      safe(
-                        `/admin/commerce/purchases/${selected.id}`,
-                        undefined,
-                        "delete",
-                      )
-                    }
-                  >
-                    Hủy phiếu nháp
-                  </Button>
-                </div>
-              )}
-            </>
-          )}
-        </>
+
+      {tab === "stock" && (
+        <StockReceiptForm choices={choices.data} run={run} busy={busy} />
       )}
       {tab === "quotes" && (
         <form
@@ -619,104 +420,7 @@ export default function Commerce() {
           )}
         </form>
       )}
-      {tab === "appointments" && selected && (
-        <section className="card form-stack">
-          <h3>Xử lý lịch #{String(selected.id)}</h3>
-          <RescheduleForm id={Number(selected.id)} admin />
-          <p>
-            {display(selected.starts_at)} — {display(selected.ends_at)}
-          </p>
-          <p>{String(selected.note || "")}</p>
-          <StateForm
-            busy={busy}
-            states={
-              selected.status === "REQUESTED"
-                ? ["CONFIRMED", "CANCELLED"]
-                : selected.status === "CONFIRMED"
-                  ? ["DONE", "NO_SHOW", "CANCELLED"]
-                  : []
-            }
-            submit={(status) =>
-              safe(
-                `/admin/commerce/appointments/${selected.id}`,
-                { status },
-                "patch",
-              )
-            }
-          />
-        </section>
-      )}
-      {tab === "tickets" && selected && (
-        <section className="card form-stack">
-          <TicketThread
-            key={String(selected.id)}
-            id={Number(selected.id)}
-            admin
-          />
-          <StateForm
-            busy={busy}
-            states={["OPEN", "IN_PROGRESS", "RESOLVED", "CLOSED"]}
-            submit={(status) =>
-              safe(
-                `/admin/commerce/tickets/${selected.id}`,
-                { status },
-                "patch",
-              )
-            }
-          />
-        </section>
-      )}
-      {tab === "services" && (
-        <form
-          className="card form-stack"
-          onSubmit={(e) => {
-            e.preventDefault();
-            const f = new FormData(e.currentTarget);
-            safe("/admin/commerce/services", {
-              vehicleId: Number(f.get("vehicleId")),
-              kind: f.get("kind"),
-              odometer: Number(f.get("odometer")),
-              issue: f.get("issue"),
-              scheduledAt: f.get("scheduledAt")
-                ? new Date(String(f.get("scheduledAt"))).toISOString()
-                : null,
-            });
-          }}
-        >
-          <h3>Tiếp nhận dịch vụ tại cửa hàng</h3>
-          <Field label="Xe đã bán / khách hàng" name="vehicleId">
-            <option value="">Chọn xe</option>
-            {choices.data?.deliveredVehicles.map((v) => (
-              <option key={v.id} value={v.id}>
-                {v.name} · {v.chassis_number} · {v.customer_name}
-              </option>
-            ))}
-          </Field>
-          <Field label="Dịch vụ" name="kind">
-            <option value="MAINTENANCE">Bảo dưỡng</option>
-            <option value="REPAIR">Sửa chữa</option>
-          </Field>
-          <Field label="Số km hiện tại" name="odometer" type="number" />
-          <Field
-            label="Lịch dự kiến (nếu có)"
-            name="scheduledAt"
-            type="datetime-local"
-            required={false}
-          />
-          <Field label="Tình trạng / yêu cầu" name="issue" type="textarea" />
-          <Button disabled={busy}>Lập phiếu dịch vụ</Button>
-        </form>
-      )}
-      {tab === "services" && selected && (
-        <ServiceEditor
-          key={String(selected.id)}
-          row={selected}
-          choices={choices.data}
-          run={run}
-          busy={busy}
-        />
-      )}
-      {tab === "handovers" && <HandoverForm run={run} busy={busy} />}
+
       {tab === "profit" && (
         <>
           <Profit />
@@ -742,92 +446,15 @@ export default function Commerce() {
             <Field label="Căn cứ điều chỉnh" name="reason" type="textarea" />
             <Button disabled={busy}>Lưu giá vốn</Button>
           </form>
-          <form
-            className="card form-stack"
-            onSubmit={(e) => {
-              e.preventDefault();
-              const f = new FormData(e.currentTarget);
-              safe("/admin/commerce/expenses", {
-                orderId: f.get("orderId") ? Number(f.get("orderId")) : null,
-                amount: Number(f.get("amount")),
-                category: f.get("category"),
-                note: f.get("note"),
-              });
-            }}
-          >
-            <h3>Ghi nhận chi phí</h3>
-            <Field
-              label="Mã đơn liên quan (nếu có)"
-              name="orderId"
-              type="number"
-              required={false}
-            />
-            <Field label="Số tiền" name="amount" type="number" />
-            <Field label="Loại chi phí" name="category" />
-            <Field label="Nội dung / căn cứ" name="note" type="textarea" />
-            <Button disabled={busy}>Lưu chi phí</Button>
-          </form>
         </>
       )}
-      {tab === "notifications" && selected && (
-        <section className="card form-stack">
-          <h3>{String(selected.title)}</h3>
-          <p>{String(selected.content)}</p>
-          <p>{display(selected.email_status)}</p>
-          {selected.email_status !== "SENT" &&
-            selected.email_status !== "NONE" && (
-              <Button
-                disabled={busy}
-                onClick={() =>
-                  safe(`/admin/commerce/notifications/${selected.id}/retry`)
-                }
-              >
-                Đưa vào hàng đợi gửi lại khi email đã kết nối
-              </Button>
-            )}
-        </section>
-      )}
+
       {tab === "reconciliation" && <Reconciliation />}
     </div>
   );
 }
-function StateForm({
-  states,
-  busy,
-  submit,
-}: {
-  states: string[];
-  busy: boolean;
-  submit: (s: string) => void;
-}) {
-  return states.length ? (
-    <form
-      className="form-stack"
-      onSubmit={(e) => {
-        e.preventDefault();
-        submit(String(new FormData(e.currentTarget).get("status")));
-      }}
-    >
-      <Field label="Bước xử lý tiếp theo" name="status">
-        {states.map((s) => (
-          <option key={s} value={s}>
-            {display(s)}
-          </option>
-        ))}
-      </Field>
-      <Button disabled={busy}>Cập nhật trạng thái</Button>
-    </form>
-  ) : (
-    <p>Phiếu đã kết thúc.</p>
-  );
-}
-function LineEditor({
-  choices,
-  mode,
-}: {
-  choices?: Choices;
-  mode: "purchase" | "counter" | "service";
-}) {
+
+function LineEditor({ choices }: { choices?: Choices }) {
   const [lines, setLines] = useState<{ key: number; variant: string }[]>([
     { key: 0, variant: "" },
   ]);
@@ -851,16 +478,12 @@ function LineEditor({
               }
             >
               <option value="">Chọn phiên bản</option>
-              {choices?.variants
-                .filter(
-                  (v) => mode !== "service" || v.product_type === "ACCESSORY",
-                )
-                .map((v) => (
-                  <option key={v.id} value={v.id}>
-                    {v.product_name} · {v.name} · {v.color_name} {v.size} · tồn{" "}
-                    {v.stock_quantity}
-                  </option>
-                ))}
+              {choices?.variants.map((v) => (
+                <option key={v.id} value={v.id}>
+                  {v.product_name} · {v.name} · {v.color_name} {v.size} · tồn{" "}
+                  {v.stock_quantity}
+                </option>
+              ))}
             </select>
           </label>
           <Field
@@ -869,54 +492,33 @@ function LineEditor({
             type="number"
             defaultValue={1}
           />
-          {mode === "purchase" ? (
-            <>
-              <Field
-                label="Giá nhập một đơn vị"
-                name="unitCost"
-                type="number"
-              />
-              <Field
-                label="Số khung, số máy (mỗi xe một dòng; phụ kiện để trống)"
-                name="serials"
-                type="textarea"
-                required={false}
-              />
-            </>
-          ) : mode === "counter" ? (
-            choices?.variants.find((v) => v.id === Number(line.variant))
-              ?.product_type === "MOTORBIKE" ? (
-              <label>
-                Xe có sẵn (giữ Ctrl để chọn nhiều)
-                <select
-                  multiple
-                  aria-label={`Xe cho dòng ${n + 1}`}
-                  onChange={(e) => {
-                    const hidden = e.currentTarget
-                      .nextElementSibling as HTMLInputElement;
-                    hidden.value = Array.from(e.currentTarget.selectedOptions)
-                      .map((o) => o.value)
-                      .join(",");
-                  }}
-                >
-                  {choices?.vehicles
-                    .filter((v) => v.variant_id === Number(line.variant))
-                    .map((v) => (
-                      <option key={v.id} value={v.id}>
-                        {v.chassis_number} · {v.engine_number}
-                      </option>
-                    ))}
-                </select>
-                <input type="hidden" name="vehicleIds" defaultValue="" />
-              </label>
-            ) : (
-              <input type="hidden" name="vehicleIds" value="" />
-            )
+          {choices?.variants.find((v) => v.id === Number(line.variant))
+            ?.product_type === "MOTORBIKE" ? (
+            <label>
+              Xe có sẵn (giữ Ctrl để chọn nhiều)
+              <select
+                multiple
+                aria-label={`Xe cho dòng ${n + 1}`}
+                onChange={(e) => {
+                  const hidden = e.currentTarget
+                    .nextElementSibling as HTMLInputElement;
+                  hidden.value = Array.from(e.currentTarget.selectedOptions)
+                    .map((o) => o.value)
+                    .join(",");
+                }}
+              >
+                {choices?.vehicles
+                  .filter((v) => v.variant_id === Number(line.variant))
+                  .map((v) => (
+                    <option key={v.id} value={v.id}>
+                      {v.chassis_number} · {v.engine_number}
+                    </option>
+                  ))}
+              </select>
+              <input type="hidden" name="vehicleIds" defaultValue="" />
+            </label>
           ) : (
-            <>
-              <Field label="Mô tả hạng mục" name="description" />
-              <Field label="Giá bán linh kiện" name="unitPrice" type="number" />
-            </>
+            <input type="hidden" name="vehicleIds" value="" />
           )}
           {lines.length > 1 && (
             <Button
@@ -943,259 +545,7 @@ function LineEditor({
     </div>
   );
 }
-function PurchaseLines({ id }: { id: number }) {
-  const q = useQuery({
-    queryKey: ["purchase-lines", id],
-    queryFn: async () =>
-      (await api.get<Row[]>(`/admin/commerce/purchases/${id}/lines`)).data,
-  });
-  return (
-    <section className="card">
-      <h3>Dòng nhập kho #{id}</h3>
-      {q.isError && <Button onClick={() => void q.refetch()}>Tải lại</Button>}
-      {q.data?.map((l) => (
-        <p key={String(l.id)}>
-          {String(l.product_name)} · {String(l.variant_name)} ×{" "}
-          {String(l.quantity)} · giá nhập {money(Number(l.unit_cost))}
-        </p>
-      ))}
-    </section>
-  );
-}
-type Run = (
-  p: string,
-  b?: unknown,
-  m?: "post" | "put" | "patch" | "delete",
-) => Promise<unknown>;
-function ServiceEditor({
-  row,
-  choices,
-  run,
-  busy,
-}: {
-  row: Row;
-  choices?: Choices;
-  run: Run;
-  busy: boolean;
-}) {
-  const [status, setStatus] = useState(""),
-    [hasParts, setHasParts] = useState(false);
-  const [cashKey, setCashKey] = useState(crypto.randomUUID());
-  const transitions: Record<string, string[]> = {
-    REQUESTED: ["SCHEDULED", "RECEIVED", "CANCELLED"],
-    SCHEDULED: ["RECEIVED", "CANCELLED"],
-    RECEIVED: ["IN_REPAIR", "WAITING_PARTS", "READY"],
-    IN_REPAIR: ["WAITING_PARTS", "READY"],
-    WAITING_PARTS: ["IN_REPAIR", "READY"],
-    READY: ["RETURNED"],
-  };
-  return (
-    <section className="card form-stack">
-      <ServiceDetails id={Number(row.id)} admin />
-      <form
-        className="form-stack"
-        onSubmit={(e) => {
-          e.preventDefault();
-          const f = new FormData(e.currentTarget);
-          void run(
-            `/admin/commerce/services/${row.id}`,
-            {
-              status,
-              scheduledAt: f.get("scheduledAt")
-                ? new Date(String(f.get("scheduledAt"))).toISOString()
-                : null,
-              resolution: f.get("resolution"),
-              laborFee: Number(f.get("laborFee") || 0),
-              nextDueAt: f.get("nextDueAt")
-                ? new Date(String(f.get("nextDueAt"))).toISOString()
-                : null,
-              parts:
-                status === "READY"
-                  ? f
-                      .getAll("variantId")
-                      .filter(Boolean)
-                      .map((v, n) => ({
-                        variantId: Number(v),
-                        description: f.getAll("description")[n],
-                        quantity: Number(f.getAll("quantity")[n]),
-                        unitPrice: Number(f.getAll("unitPrice")[n]),
-                      }))
-                  : [],
-            },
-            "patch",
-          ).catch(() => {});
-        }}
-      >
-        <label>
-          Bước xử lý
-          <select
-            value={status}
-            onChange={(e) => setStatus(e.target.value)}
-            required
-          >
-            <option value="">Chọn bước</option>
-            {transitions[String(row.status)]?.map((s) => (
-              <option key={s} value={s}>
-                {display(s)}
-              </option>
-            ))}
-          </select>
-        </label>
-        {status === "SCHEDULED" && (
-          <Field
-            label="Thời gian xác nhận hẹn nhận xe"
-            name="scheduledAt"
-            type="datetime-local"
-          />
-        )}
-        {status === "READY" && (
-          <>
-            <Field label="Kết quả xử lý" name="resolution" type="textarea" />
-            <Field
-              label="Tiền công"
-              name="laborFee"
-              type="number"
-              defaultValue={0}
-            />
-            <Field
-              label="Lịch bảo dưỡng tiếp"
-              name="nextDueAt"
-              type="datetime-local"
-              required={false}
-            />
-            <label>
-              <input
-                type="checkbox"
-                checked={hasParts}
-                onChange={(e) => setHasParts(e.target.checked)}
-              />{" "}
-              Có thay linh kiện
-            </label>
-            {hasParts && <LineEditor choices={choices} mode="service" />}
-          </>
-        )}
-        <Button disabled={busy || !status}>Lưu bước xử lý</Button>
-      </form>
-      {row.status === "READY" && (
-        <form
-          className="form-stack"
-          onSubmit={async (e) => {
-            e.preventDefault();
-            const f = new FormData(e.currentTarget);
-            try {
-              await run(`/admin/commerce/services/${row.id}/cash`, {
-                requestKey: cashKey,
-                amount: Number(f.get("amount")),
-                reason: f.get("reason"),
-              });
-              setCashKey(crypto.randomUUID());
-            } catch {
-              /* Preserve retry key. */
-            }
-          }}
-        >
-          <h4>Thu tiền dịch vụ</h4>
-          <Field label="Số tiền nhận" name="amount" type="number" />
-          <Field label="Nội dung thu" name="reason" />
-          <Button disabled={busy}>Ghi phiếu thu tiền mặt</Button>
-        </form>
-      )}
-      {row.status !== "RETURNED" && (
-        <form
-          className="form-stack"
-          onSubmit={(e) => {
-            e.preventDefault();
-            const f = new FormData(e.currentTarget);
-            void run(
-              `/admin/commerce/services/${row.id}/cash/${f.get("entryId")}/reverse`,
-              { requestKey: crypto.randomUUID(), reason: f.get("reason") },
-            ).catch(() => {});
-          }}
-        >
-          <h4>Đảo phiếu thu nhập sai</h4>
-          <Field
-            label="Mã phiếu thu trong sổ tiền"
-            name="entryId"
-            type="number"
-          />
-          <Field label="Lý do đảo" name="reason" />
-          <Button disabled={busy} variant="ghost">
-            Đảo phiếu, giữ lịch sử
-          </Button>
-        </form>
-      )}
-    </section>
-  );
-}
-export function HandoverForm({
-  run,
-  busy,
-  orderId,
-}: {
-  run: Run;
-  busy: boolean;
-  orderId?: number;
-}) {
-  return (
-    <form
-      className="card form-stack"
-      onSubmit={(e) => {
-        e.preventDefault();
-        const f = new FormData(e.currentTarget);
-        void run(
-          `/admin/commerce/orders/${orderId || f.get("orderId")}/handover`,
-          Object.fromEntries([
-            ...Array.from(f.entries()),
-            ...[
-              "identityChecked",
-              "vehicleChecked",
-              "documentsChecked",
-              "accessoriesChecked",
-              "accepted",
-            ].map((k) => [k, f.get(k) === "on"]),
-          ]),
-        ).catch(() => {});
-      }}
-    >
-      <h3>Lập biên bản bàn giao</h3>
-      {!orderId && (
-        <Field
-          label="Mã đơn đã sẵn sàng nhận / đang giao"
-          name="orderId"
-          type="number"
-        />
-      )}
-      <Field label="Người nhận" name="receiverName" />
-      <Field label="Điện thoại" name="receiverPhone" />
-      {[
-        ["identityChecked", "Đã đối chiếu người nhận"],
-        ["vehicleChecked", "Đã kiểm tra xe / hàng và số khung, số máy"],
-        ["documentsChecked", "Đã kiểm tra giấy tờ"],
-        ["accessoriesChecked", "Đã đối chiếu phụ kiện, quà tặng"],
-        ["accepted", "Khách đã kiểm tra và đồng ý nhận"],
-      ].map(([k, l]) => (
-        <label key={k}>
-          <input name={k} type="checkbox" required />
-          {l}
-        </label>
-      ))}
-      <Field
-        label="Giấy tờ đã giao"
-        name="documents"
-        type="textarea"
-        required={false}
-      />
-      <Field
-        label="Phụ kiện đã giao"
-        name="accessories"
-        type="textarea"
-        required={false}
-      />
-      <Field label="Ghi chú" name="note" type="textarea" required={false} />
-      <Button disabled={busy}>Lưu biên bản bàn giao</Button>
-    </form>
-  );
-}
+
 function Profit() {
   const [range, setRange] = useState<{ from: string; to: string } | null>(null);
   const q = useQuery({
@@ -1206,10 +556,10 @@ function Profit() {
   });
   return (
     <section className="card form-stack">
-      <h3>Lợi nhuận bán hàng theo ngày hoàn tất</h3>
+      <h3>Lợi nhuận gộp theo ngày hoàn tất</h3>
       <p>
-        Doanh thu dòng hàng đã trừ hàng trả; giá vốn chốt lúc bán, cộng chi phí
-        phát sinh trong kỳ. Phí giao hàng không nằm trong doanh thu dòng hàng.
+        Doanh thu dòng hàng đã trừ hàng trả; giá vốn chốt lúc bán. Phí giao hàng
+        không nằm trong doanh thu dòng hàng.
       </p>
       <form
         className="commerce-tabs"
@@ -1233,11 +583,9 @@ function Profit() {
           {[
             ["Doanh thu thuần", q.data.net_sales],
             ["Giá vốn hàng bán đã xác định", q.data.known_cost],
-            ["Doanh thu dịch vụ", q.data.service_sales],
-            ["Giá vốn linh kiện dịch vụ", q.data.service_cost],
-            ["Chi phí", q.data.expenses],
+
             ["Dòng thiếu giá vốn", q.data.unknown_cost_lines],
-            ["Lợi nhuận", q.data.profit],
+            ["Lợi nhuận gộp", q.data.profit],
           ].map(([label, value]) => (
             <div key={String(label)}>
               <dt>{label}</dt>
@@ -1275,8 +623,8 @@ function Reconciliation() {
   return (
     <section className="form-stack">
       <p>
-        Đối chiếu trước khi sửa. Mở sản phẩm để bổ sung nội dung; dùng kiểm kê
-        có lý do khi tồn lệch; cập nhật chỉ mục AI sau khi nội dung đúng.
+        Đối chiếu trước khi sửa. Mở sản phẩm để bổ sung nội dung; kiểm tra
+        nhập/xuất kho khi tồn lệch; cập nhật chỉ mục AI sau khi nội dung đúng.
       </p>
       <Button onClick={() => void q.refetch()}>Chạy đối soát lại</Button>
       {q.isError && <p role="alert">{errorMessage(q.error)}</p>}
@@ -1306,5 +654,97 @@ function Reconciliation() {
       <Link to="/admin/store">Mở kiểm kê kho</Link>
       <Link to="/admin/ai">Quản lý chỉ mục AI</Link>
     </section>
+  );
+}
+
+function StockReceiptForm({
+  choices,
+  run,
+  busy,
+}: {
+  choices?: Choices;
+  run: (path: string, body?: unknown) => Promise<unknown>;
+  busy: boolean;
+}) {
+  const [variant, setVariant] = useState("");
+  const [requestKey, setRequestKey] = useState(() => crypto.randomUUID());
+  const selected = choices?.variants.find((v) => v.id === Number(variant));
+  return (
+    <form
+      className="card form-stack"
+      onSubmit={async (e) => {
+        e.preventDefault();
+        const form = e.currentTarget,
+          f = new FormData(form);
+        try {
+          await run("/admin/commerce/stock-receipts", {
+            requestKey,
+            variantId: Number(variant),
+            quantity: Number(f.get("quantity")),
+            unitCost: Number(f.get("unitCost")),
+            note: f.get("note"),
+            serials: String(f.get("serials") || "")
+              .split("\n")
+              .filter((s) => s.trim())
+              .map((s) => {
+                const [chassisNumber, engineNumber] = s
+                  .split(",")
+                  .map((v) => v.trim());
+                return { chassisNumber, engineNumber };
+              }),
+          });
+          form.reset();
+          setVariant("");
+          setRequestKey(crypto.randomUUID());
+        } catch {
+          /* The shared action displays the server error and keeps the request key for retry. */
+        }
+      }}
+    >
+      <h3>Nhập hàng trực tiếp</h3>
+      <label>
+        Sản phẩm / phiên bản
+        <select
+          required
+          value={variant}
+          onChange={(e) => setVariant(e.target.value)}
+        >
+          <option value="">Chọn phiên bản</option>
+          {choices?.variants.map((v) => (
+            <option key={v.id} value={v.id}>
+              {v.product_name} · {v.name} · {v.color_name} {v.size} · tồn{" "}
+              {v.stock_quantity}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label>
+        Số lượng nhập
+        <input
+          type="number"
+          name="quantity"
+          min={1}
+          max={selected?.product_type === "MOTORBIKE" ? 100 : 9999}
+          step={1}
+          defaultValue={1}
+          required
+        />
+      </label>
+      <label>
+        Giá vốn một đơn vị
+        <input type="number" name="unitCost" min={0} step="0.01" required />
+      </label>
+      {selected?.product_type === "MOTORBIKE" && (
+        <label>
+          Số khung, số máy (mỗi xe một dòng)
+          <textarea name="serials" required placeholder="Số khung, Số máy" />
+        </label>
+      )}
+      <label>
+        Ghi chú nhập hàng
+        <textarea name="note" maxLength={1000} />
+      </label>
+      <Button disabled={busy}>Xác nhận nhập kho</Button>
+    </form>
   );
 }

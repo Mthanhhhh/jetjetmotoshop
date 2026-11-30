@@ -30,7 +30,6 @@ const labels: Record<string, string> = {
   kind: "Loại phiếu",
   amount: "Số tiền",
   createdAt: "Thời gian",
-  paymentId: "Phiếu thu",
   refundId: "Phiếu hoàn",
   replacementId: "Phiếu thay thế",
   replacementAmount: "Số tiền thay thế",

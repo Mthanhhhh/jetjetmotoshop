@@ -67,6 +67,8 @@ class ContextStartupTest {
 
   @Test
   void contextStartsWithBothDatabasesAndMigration() throws Exception {
+    assertThat(applicationContext.getBean(jakarta.persistence.EntityManagerFactory.class).getMetamodel().getEntities()).hasSize(21);
+    assertThat(jdbc.queryForObject("select to_regclass(quote_ident(current_schema())||'.admin_audit') is null", Boolean.class)).isTrue();
     assertThat(applicationContext.getBeansOfType(vn.motoshop.service.DemoUserSeeder.class))
         .isEmpty();
     assertThat(jdbc.queryForObject("select count(*) from application_baseline", Integer.class))
@@ -208,8 +210,8 @@ class ContextStartupTest {
     Long oid =
         jdbc.queryForObject(
             "insert into"
-                + " orders(user_id,order_type,payment_method,customer_name,phone,address,total_amount)"
-                + " values (?,'RETAIL','COD','Demo','0900000000','Demo',1000000) returning id",
+                + " orders(user_id,order_type,customer_name,phone,address,total_amount)"
+                + " values (?,'RETAIL','Demo','0900000000','Demo',1000000) returning id",
             Long.class,
             uid);
     jdbc.update(
@@ -277,8 +279,6 @@ class ContextStartupTest {
             "/api/products?brandId=1&minPrice=100&maxPrice=45000000",
             "/api/brands",
             "/api/categories",
-            "/api/articles",
-            "/api/articles/bai-viet-demo-1",
             "/v3/api-docs",
             "/swagger-ui/index.html")) assertThat(get(path).statusCode()).as(path).isEqualTo(200);
     assertThat(get("/api/products?size=101").statusCode()).isEqualTo(400);
@@ -300,19 +300,15 @@ class ContextStartupTest {
   }
 
   @Autowired vn.motoshop.config.DevDataSeeder seeder;
-  @Autowired vn.motoshop.mongo.ArticleRepository articles;
 
   @Test
   void mongoIndexesAndSeedAreIdempotent() {
     long productCount = products.count(),
-        detailCount = details.count(),
-        articleCount = articles.count();
+        detailCount = details.count();
     seeder.run(new org.springframework.boot.DefaultApplicationArguments(new String[0]));
     assertThat(products.count()).isEqualTo(productCount);
     assertThat(details.count()).isEqualTo(detailCount);
-    assertThat(articles.count()).isEqualTo(articleCount);
     assertThat(detailCount).isGreaterThanOrEqualTo(70);
-    assertThat(articleCount).isEqualTo(12);
     assertThat(mongoTemplate.indexOps(vn.motoshop.document.ProductDetails.class).getIndexInfo())
         .anySatisfy(
             index -> {
@@ -485,4 +481,41 @@ class ContextStartupTest {
                 Boolean.class))
         .isFalse();
   }
+  @Test
+  void compactMongoMetadataPreservesPhotosCurrentReplyAndBasicCompatibility() {
+    var detailsId = "compact-metadata-test";
+    var reviewId = "compact-review-test";
+    var photo = "https://res.cloudinary.com/example/image/upload/product.png";
+    var product = new org.bson.Document("_id", detailsId).append("productId", 999991L)
+        .append("source", new org.bson.Document("name", "Original source"))
+        .append("imageSource", new org.bson.Document("url", "https://example.test/source"))
+        .append("gallery", java.util.List.of(photo))
+        .append("compatibleModels", java.util.List.of(1L))
+        .append("fitments", java.util.List.of(new org.bson.Document("vehicleId", 2L).append("modelYear", 2025)));
+    var review = new org.bson.Document("_id", reviewId).append("userId", 999991L).append("productId", 999991L)
+        .append("adminReply", "Latest reply").append("images", java.util.List.of(photo))
+        .append("replyHistory", java.util.List.of(new org.bson.Document("content", "Old reply")));
+    try {
+      mongoTemplate.getCollection("product_details").insertOne(product);
+      mongoTemplate.getCollection("reviews").insertOne(review);
+      mongoTemplate.getCollection("setup_state").deleteOne(new org.bson.Document("_id", "compact-domain-v18"));
+      var cleanup = applicationContext.getBean(vn.motoshop.config.RetiredContentCleanup.class);
+      cleanup.run(null);
+      var after = mongoTemplate.getCollection("product_details").find(new org.bson.Document("_id", detailsId)).first();
+      assertThat(after).doesNotContainKeys("source", "imageSource", "fitments");
+      assertThat(after.getList("gallery", String.class)).containsExactly(photo);
+      assertThat(after.getList("compatibleModels", Long.class)).containsExactly(1L, 2L);
+      var latest = mongoTemplate.getCollection("reviews").find(new org.bson.Document("_id", reviewId)).first();
+      assertThat(latest).doesNotContainKey("replyHistory");
+      assertThat(latest.getString("adminReply")).isEqualTo("Latest reply");
+      assertThat(latest.getList("images", String.class)).containsExactly(photo);
+      cleanup.run(null);
+      assertThat(mongoTemplate.getCollection("retired_feature_data").countDocuments(
+          new org.bson.Document("_id", "product_details:" + detailsId))).isEqualTo(1);
+    } finally {
+      mongoTemplate.getCollection("product_details").deleteOne(new org.bson.Document("_id", detailsId));
+      mongoTemplate.getCollection("reviews").deleteOne(new org.bson.Document("_id", reviewId));
+    }
+  }
+
 }

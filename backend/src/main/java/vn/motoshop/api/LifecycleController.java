@@ -86,32 +86,6 @@ public class LifecycleController {
     return lifecycle.reconcile(id);
   }
 
-  public record Stocktake(
-      @Min(0) int countedAvailable, @NotBlank @Size(max = 1000) String reason) {}
-
-  @PostMapping("/admin/variants/{id}/stocktake")
-  public Long stocktake(@PathVariable Long id, @RequestBody @Valid Stocktake r) {
-    return lifecycle.stocktake(id, r.countedAvailable(), r.reason());
-  }
-
-  @PostMapping("/admin/products/{id}/reconcile-total")
-  public Long reconcileTotal(@PathVariable Long id, @RequestBody @Valid Reason r) {
-    return lifecycle.reconcileProductTotal(id, r.reason());
-  }
-
-  public record CashCorrection(
-      @NotNull @DecimalMin("0") @Digits(integer = 13, fraction = 2) BigDecimal replacementAmount,
-      @NotBlank @Size(max = 100) String requestKey,
-      @NotBlank @Size(max = 1000) String reason) {}
-
-  @PostMapping("/admin/cash/{kind}/{id}/corrections")
-  public Long correct(
-      @PathVariable @Pattern(regexp = "RECEIPT|REFUND") String kind,
-      @PathVariable Long id,
-      @RequestBody @Valid CashCorrection r) {
-    return lifecycle.correctCash(kind, id, r.replacementAmount(), r.requestKey(), r.reason());
-  }
-
   @PostMapping("/admin/returns/{id}/refund-settlement")
   public Long settleReturn(@PathVariable Long id, @RequestBody @Valid StoreController.CashInput r) {
     return lifecycle.settleReturnRefund(id, r.amount(), r.receiptKey());
@@ -173,39 +147,11 @@ public class LifecycleController {
   @GetMapping("/admin/orders/{id}/cash-documents")
   @Transactional(readOnly = true)
   public List<ReceiptView> cashDocuments(@PathVariable Long id) {
-    store.required(Order.class, id);
+    var order = store.required(Order.class, id);
     var result = new ArrayList<ReceiptView>();
-    var reversedPayments =
-        new HashSet<>(
-            db.createQuery(
-                    "select a.payment.id from CashAdjustment a where a.order.id=:id and a.payment"
-                        + " is not null",
-                    Long.class)
-                .setParameter("id", id)
-                .getResultList());
-    var reversedRefunds =
-        new HashSet<>(
-            db.createQuery(
-                    "select a.refund.id from CashAdjustment a where a.order.id=:id and a.refund is"
-                        + " not null",
-                    Long.class)
-                .setParameter("id", id)
-                .getResultList());
-    db.createQuery("select p from Payment p where p.order.id=:id", Payment.class)
-        .setParameter("id", id)
-        .getResultList()
-        .forEach(
-            p ->
-                result.add(
-                    new ReceiptView(
-                        p.getId(),
-                        "RECEIPT",
-                        p.getAmount(),
-                        p.getReceiptKey(),
-                        null,
-                        reversedPayments.contains(p.getId()),
-                        null,
-                        p.getCollectedAt())));
+    if (order.getCashReceived().signum() > 0)
+      result.add(new ReceiptView(order.getId(), "CASH_TOTAL", order.getCashReceived(), null,
+          "Tổng tiền mặt đã nhận", false, null, order.getCashReceivedAt()));
     db.createQuery("select r from Refund r where r.order.id=:id", Refund.class)
         .setParameter("id", id)
         .getResultList()
@@ -218,70 +164,11 @@ public class LifecycleController {
                         r.getAmount(),
                         r.getReceiptKey(),
                         r.getReason(),
-                        reversedRefunds.contains(r.getId()),
+                        r.isVoided(),
                         r.getReturnRequest() == null ? null : r.getReturnRequest().getId(),
                         r.getRefundedAt())));
     result.sort(Comparator.comparing(ReceiptView::at));
     return result;
-  }
-
-  public record CorrectionView(
-      Long id,
-      Long paymentId,
-      Long refundId,
-      BigDecimal replacementAmount,
-      String reason,
-      Long actorId,
-      Instant at) {}
-
-  @GetMapping("/admin/orders/{id}/cash-corrections")
-  @Transactional(readOnly = true)
-  public List<CorrectionView> corrections(@PathVariable Long id) {
-    return db
-        .createQuery(
-            "select a from CashAdjustment a where a.order.id=:id order by a.id",
-            CashAdjustment.class)
-        .setParameter("id", id)
-        .getResultList()
-        .stream()
-        .map(
-            a ->
-                new CorrectionView(
-                    a.getId(),
-                    a.getPayment() == null ? null : a.getPayment().getId(),
-                    a.getRefund() == null ? null : a.getRefund().getId(),
-                    a.getReplacementAmount(),
-                    a.getReason(),
-                    a.getActor().getId(),
-                    a.getCreatedAt()))
-        .toList();
-  }
-
-  public record WarrantyEvent(
-      String previousStatus, String status, String note, Long actorId, Instant at) {}
-
-  @GetMapping({"/admin/warranty/{id}/history", "/me/warranty/{id}/history"})
-  @PreAuthorize("hasAnyRole('CUSTOMER','ADMIN')")
-  @Transactional(readOnly = true)
-  public List<WarrantyEvent> warrantyHistory(@PathVariable Long id) {
-    var claim = store.required(WarrantyClaim.class, id);
-    ensureOrderAccess(claim.getOrderItem().getOrder());
-    return db
-        .createQuery(
-            "select h from WarrantyHistory h where h.claim.id=:id order by h.id",
-            WarrantyHistory.class)
-        .setParameter("id", id)
-        .getResultList()
-        .stream()
-        .map(
-            h ->
-                new WarrantyEvent(
-                    h.getPreviousStatus(),
-                    h.getStatus(),
-                    h.getNote(),
-                    h.getActor().getId(),
-                    h.getCreatedAt()))
-        .toList();
   }
 
   public record PromotionView(
@@ -319,83 +206,6 @@ public class LifecycleController {
                     a.getGiftSkuSnapshot(),
                     a.getGiftQuantitySnapshot(),
                     a.getAppliedAt()))
-        .toList();
-  }
-
-  public record AuditView(Long id, String type, String reason, Long actorId, Instant at) {}
-
-  @GetMapping("/admin/orders/{id}/fulfillment-history")
-  @Transactional(readOnly = true)
-  public List<AuditView> fulfillmentHistory(@PathVariable Long id) {
-    return db
-        .createQuery(
-            "select e from FulfillmentEvent e where e.order.id=:id order by e.id",
-            FulfillmentEvent.class)
-        .setParameter("id", id)
-        .getResultList()
-        .stream()
-        .map(
-            e ->
-                new AuditView(
-                    e.getId(), e.getType(), e.getReason(), e.getActor().getId(), e.getCreatedAt()))
-        .toList();
-  }
-
-  @GetMapping("/admin/vehicle-units/{id}/inspections")
-  @Transactional(readOnly = true)
-  public List<AuditView> vehicleHistory(@PathVariable Long id) {
-    return db
-        .createQuery(
-            "select e from VehicleInspection e where e.vehicleUnit.id=:id order by e.id",
-            VehicleInspection.class)
-        .setParameter("id", id)
-        .getResultList()
-        .stream()
-        .map(
-            e ->
-                new AuditView(
-                    e.getId(),
-                    e.getStatus(),
-                    e.getReason(),
-                    e.getInspectedBy().getId(),
-                    e.getInspectedAt()))
-        .toList();
-  }
-
-  public record CheckView(
-      Long id,
-      Long variantId,
-      int beforeQuantity,
-      int countedQuantity,
-      int productBefore,
-      int productAfter,
-      String reason,
-      Long actorId,
-      Instant at) {}
-
-  @GetMapping("/admin/products/{id}/stocktakes")
-  @Transactional(readOnly = true)
-  public List<CheckView> checks(@PathVariable Long id) {
-    return db
-        .createQuery(
-            "select c from InventoryCheck c where c.product.id=:id order by c.id desc",
-            InventoryCheck.class)
-        .setParameter("id", id)
-        .setMaxResults(100)
-        .getResultList()
-        .stream()
-        .map(
-            c ->
-                new CheckView(
-                    c.getId(),
-                    c.getVariant() == null ? null : c.getVariant().getId(),
-                    c.getBeforeQuantity(),
-                    c.getCountedQuantity(),
-                    c.getProductBefore(),
-                    c.getProductAfter(),
-                    c.getReason(),
-                    c.getActor().getId(),
-                    c.getCreatedAt()))
         .toList();
   }
 

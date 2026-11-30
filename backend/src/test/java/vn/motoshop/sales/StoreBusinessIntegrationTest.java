@@ -70,7 +70,9 @@ class StoreBusinessIntegrationTest {
               "V13__contact_only_prices.sql",
               "V14__variant_name_snapshot.sql",
               "V15__commerce_operations.sql",
-              "V16__cloudinary_media.sql")) {
+              "V16__cloudinary_media.sql",
+              "V17__trim_optional_features.sql",
+              "V18__compact_domain.sql", "V19__cash_on_order.sql")) {
         try (var input =
                 StoreBusinessIntegrationTest.class.getResourceAsStream("/db/migration/" + file);
             var statement = connection.createStatement()) {
@@ -173,7 +175,7 @@ class StoreBusinessIntegrationTest {
 
   CheckoutRequest request(UUID key) {
     return new CheckoutRequest(
-        key, OrderType.RETAIL, PaymentMethod.COD, "Customer", "0900000000", "Address", null);
+        key, OrderType.RETAIL, "CASH", "Customer", "0900000000", "Address", null);
   }
 
   OrderDto order(int quantity) {
@@ -190,7 +192,7 @@ class StoreBusinessIntegrationTest {
             ? new CheckoutRequest(
                 key,
                 OrderType.RETAIL,
-                PaymentMethod.COD,
+                "CASH",
                 "Customer",
                 "0900000000",
                 "Store",
@@ -203,20 +205,10 @@ class StoreBusinessIntegrationTest {
 
   void complete(OrderDto order) {
     login(seller);
-    store.collect(order.id(), order.totalAmount(), "receipt-" + order.id());
+    store.confirmCash(order.id(), order.totalAmount(), BigDecimal.ZERO);
     orders.transition(order.id(), OrderStatus.CONFIRMED);
     if ("PICKUP".equals(order.fulfillmentMethod())) {
       orders.transition(order.id(), OrderStatus.READY_FOR_PICKUP);
-      if (jdbc.queryForObject(
-              "select count(*) from order_item i join product p on p.id=i.product_id where"
-                  + " i.order_id=? and p.product_type='MOTORBIKE'",
-              Long.class,
-              order.id())
-          > 0)
-        commerce.handover(
-            order.id(),
-            new CommerceOperationsService.Handover(
-                "Buyer", "0900000000", true, true, true, true, true, "Documents", "Tools", null));
     } else orders.transition(order.id(), OrderStatus.SHIPPING);
     orders.transition(order.id(), OrderStatus.DONE);
   }
@@ -394,7 +386,7 @@ class StoreBusinessIntegrationTest {
             new CheckoutRequest(
                 UUID.randomUUID(),
                 OrderType.RETAIL,
-                PaymentMethod.COD,
+                "CASH",
                 "Ignored",
                 "0900000000",
                 null,
@@ -459,12 +451,6 @@ class StoreBusinessIntegrationTest {
         .isEqualTo(5);
     assertThatThrownBy(() -> lifecycle.inspectVehicle(unit, "RESTOCK", "Duplicate"))
         .isInstanceOf(vn.motoshop.exception.ApiException.class);
-    assertThat(
-            jdbc.queryForObject(
-                "select count(*) from vehicle_inspection where vehicle_unit_id=?",
-                Integer.class,
-                unit))
-        .isEqualTo(2);
   }
 
   @Test
@@ -508,12 +494,6 @@ class StoreBusinessIntegrationTest {
         .isEqualTo(5);
     assertThatThrownBy(() -> lifecycle.inspectFailedOrder(order.id(), List.of()))
         .isInstanceOf(vn.motoshop.exception.ApiException.class);
-    assertThat(
-            jdbc.queryForObject(
-                "select count(*) from fulfillment_event where order_id=?",
-                Integer.class,
-                order.id()))
-        .isEqualTo(3);
   }
 
   @Test
@@ -543,7 +523,7 @@ class StoreBusinessIntegrationTest {
             new CheckoutRequest(
                 UUID.randomUUID(),
                 OrderType.RETAIL,
-                PaymentMethod.COD,
+                "CASH",
                 "Customer",
                 "0900000000",
                 null,
@@ -586,10 +566,6 @@ class StoreBusinessIntegrationTest {
         .isEqualTo("RETURNED");
     assertThat(
             jdbc.queryForObject(
-                "select count(*) from warranty_history where claim_id=?", Integer.class, claim))
-        .isEqualTo(7);
-    assertThat(
-            jdbc.queryForObject(
                 "select handed_back_at is not null and received_at is not null and repaired_at is"
                     + " not null from warranty_claim where id=?",
                 Boolean.class,
@@ -622,131 +598,10 @@ class StoreBusinessIntegrationTest {
   }
 
   @Test
-  void refundCorrectionLinksReturnAndCanSettleDifference() {
-    var order = order(2);
-    complete(order);
-    login(customer);
-    Long request = store.requestReturn(order.items().getFirst().id(), 1, "Return", null);
-    login(seller);
-    store.resolveReturn(request, true, false, "refund-" + request, true);
-    Long refund =
-        jdbc.queryForObject("select id from refund where return_request_id=?", Long.class, request);
-    Long correction =
-        lifecycle.correctCash(
-            "REFUND", refund, new BigDecimal("60"), "correction-" + request, "Wrong amount");
-    assertThat(
-            lifecycle.correctCash(
-                "REFUND", refund, new BigDecimal("60"), "correction-" + request, "Wrong amount"))
-        .isEqualTo(correction);
-    assertThat(
-            jdbc.queryForObject(
-                "select refund_review from return_request where id=?", Boolean.class, request))
-        .isTrue();
-    lifecycle.settleReturnRefund(request, new BigDecimal("60"), "settle-" + request);
-    Long replacementRefund =
-        jdbc.queryForObject(
-            "select replacement_refund_id from cash_adjustment where id=?", Long.class, correction);
-    assertThatThrownBy(
-            () ->
-                lifecycle.correctCash(
-                    "REFUND",
-                    replacementRefund,
-                    new BigDecimal("100"),
-                    "over-return-" + request,
-                    "Too much"))
-        .hasMessageContaining("vượt quyền hoàn");
-    assertThat(
-            jdbc.queryForObject(
-                "select count(*) from cash_adjustment where refund_id=?",
-                Integer.class,
-                replacementRefund))
-        .isZero();
-    assertThat(
-            jdbc.queryForObject(
-                "select refund_review from return_request where id=?", Boolean.class, request))
-        .isFalse();
-    assertThat(
-            jdbc.queryForObject("select amount from refund where id=?", BigDecimal.class, refund))
-        .isEqualByComparingTo("120");
-    assertThatThrownBy(
-            () ->
-                lifecycle.correctCash(
-                    "REFUND", refund, BigDecimal.ZERO, "again-" + request, "Duplicate"))
-        .hasMessageContaining("đã được đảo");
-  }
-
-  @Test
-  void receiptCorrectionUpdatesBalanceAndCashReport() {
-    Instant from = Instant.now();
-    var order = order(1);
-    complete(order);
-    login(seller);
-    Long receipt =
-        jdbc.queryForObject("select id from payment where order_id=?", Long.class, order.id());
-    lifecycle.correctCash(
-        "RECEIPT", receipt, new BigDecimal("80"), "receipt-correct-" + receipt, "Actually eighty");
-    assertThat(orders.admin(order.id()).paymentReview()).isTrue();
-    store.collect(order.id(), new BigDecimal("40"), "remaining-" + receipt);
-    assertThat(orders.admin(order.id()).paymentReview()).isFalse();
-    assertThat(
-            store.ledger(order.id()).stream()
-                .filter(l -> l.kind().equals("REVERSE_RECEIPT"))
-                .toList())
-        .hasSize(1);
-    assertThat(
-            dashboard.get(from, Instant.now().plusSeconds(1)).revenue().stream()
-                .map(v -> v.amount())
-                .reduce(BigDecimal.ZERO, BigDecimal::add))
-        .isEqualByComparingTo("120");
-  }
-
-  @Test
-  void correctionCannotMakeRefundUnfunded() {
-    var order = order(1);
-    complete(order);
-    login(customer);
-    Long request = store.requestReturn(order.items().getFirst().id(), 1, "Return", null);
-    login(seller);
-    store.resolveReturn(request, true, false, "refund-full-" + request, true);
-    Long receipt =
-        jdbc.queryForObject("select id from payment where order_id=?", Long.class, order.id());
-    assertThatThrownBy(
-            () ->
-                lifecycle.correctCash(
-                    "RECEIPT", receipt, new BigDecimal("80"), "bad-" + receipt, "Wrong"))
-        .hasMessageContaining("vượt giới hạn");
-    assertThat(
-            jdbc.queryForObject(
-                "select count(*) from cash_adjustment where payment_id=?", Integer.class, receipt))
-        .isZero();
-  }
-
-  @Test
-  void stocktakeDetectsAndAuditsDrift() {
-    login(seller);
-    jdbc.update("update product set stock_quantity=999 where id=?", product);
-    var balance = lifecycle.reconcile(product);
-    assertThat(balance.productStock()).isEqualTo(999);
-    assertThat(balance.variantStock()).isEqualTo(5);
-    lifecycle.reconcileProductTotal(product, "Aggregate repair");
-    lifecycle.stocktake(variant, 3, "Counted three");
-    assertThat(
-            jdbc.queryForObject(
-                "select stock_quantity from product where id=?", Integer.class, product))
-        .isEqualTo(3);
-    assertThat(
-            jdbc.queryForObject(
-                "select count(*) from inventory_check where product_id=?", Integer.class, product))
-        .isEqualTo(2);
-  }
-
-  @Test
   void vehicleCountAccountsForUnassignedReservations() {
     registeredBike();
     login(seller);
     assertThat(lifecycle.reconcile(product).variants().getFirst().difference()).isEqualTo(4);
-    assertThatThrownBy(() -> lifecycle.stocktake(variant, 5, "Unregistered"))
-        .hasMessageContaining("số khung");
     for (int n = 0; n < 4; n++) {
       String suffix = UUID.randomUUID().toString().substring(0, 8);
       store.receiveVehicle(variant, "CH" + suffix, "EN" + suffix, false);
@@ -838,28 +693,7 @@ class StoreBusinessIntegrationTest {
     assertThat(wishlist.list(0)).isEmpty();
   }
 
-  @Test
-  void compatibilityKeepsModelYearAndVariantAndCanBeQueried() {
-    String suffix = UUID.randomUUID().toString().substring(0, 8);
-    Long bike =
-        jdbc.queryForObject(
-            "insert into"
-                + " product(sku,name,slug,product_type,brand_id,category_id,price,stock_quantity,status)"
-                + " select ?,?,?,'MOTORBIKE',brand_id,category_id,100,0,'ACTIVE' from product where"
-                + " id=? returning id",
-            Long.class,
-            "BIKE" + suffix,
-            "Bike",
-            "bike" + suffix,
-            product);
-    login(seller);
-    api.fitments(
-        product, List.of(new vn.motoshop.api.StoreController.FitmentInput(bike, 2026, null)));
-    var result = api.fitments(product);
-    assertThat(result).hasSize(1);
-    assertThat(result.getFirst().modelYear()).isEqualTo(2026);
-    assertThat(result.getFirst().vehicleId()).isEqualTo(bike);
-  }
+
 
   @Test
   void stockTransferKeepsProductTotalAndTracksBothMovements() {
@@ -942,7 +776,7 @@ class StoreBusinessIntegrationTest {
   void cancelledPaidOrderHasSeparateCashRefund() {
     var o = order(1);
     login(seller);
-    store.collect(o.id(), o.totalAmount(), "paid" + o.id());
+    store.confirmCash(o.id(), o.totalAmount(), BigDecimal.ZERO);
     orders.transition(o.id(), OrderStatus.CANCELLED);
     Long refund = store.refundCancelled(o.id(), o.totalAmount(), "refund" + o.id());
     assertThat(store.refundCancelled(o.id(), o.totalAmount(), "refund" + o.id())).isEqualTo(refund);
@@ -960,7 +794,7 @@ class StoreBusinessIntegrationTest {
             new CheckoutRequest(
                 UUID.randomUUID(),
                 OrderType.RETAIL,
-                PaymentMethod.COD,
+                "CASH",
                 "Customer",
                 "0900000000",
                 null,
@@ -971,7 +805,7 @@ class StoreBusinessIntegrationTest {
     store.address(address, "Changed", "0900000001", "Changed address", true);
     assertThat(orders.mine(o.id()).address()).isEqualTo("Saved address");
     login(seller);
-    store.collect(o.id(), o.totalAmount(), "pickup" + o.id());
+    store.confirmCash(o.id(), o.totalAmount(), BigDecimal.ZERO);
     orders.transition(o.id(), OrderStatus.CONFIRMED);
     assertThatThrownBy(() -> orders.transition(o.id(), OrderStatus.SHIPPING))
         .hasMessageContaining("trạng thái");
@@ -987,16 +821,12 @@ class StoreBusinessIntegrationTest {
     Long unit = store.receiveVehicle(variant, "CHASSIS" + suffix, "ENGINE" + suffix, false);
     var o = order(1);
     login(seller);
-    store.collect(o.id(), o.totalAmount(), "bike" + o.id());
+    store.confirmCash(o.id(), o.totalAmount(), BigDecimal.ZERO);
     orders.transition(o.id(), OrderStatus.CONFIRMED);
     assertThatThrownBy(() -> orders.transition(o.id(), OrderStatus.READY_FOR_PICKUP))
         .hasMessageContaining("số khung");
     store.assignVehicle(unit, o.items().getFirst().id());
     orders.transition(o.id(), OrderStatus.READY_FOR_PICKUP);
-    commerce.handover(
-        o.id(),
-        new CommerceOperationsService.Handover(
-            "Buyer", "0900000000", true, true, true, true, true, "Documents", "Tools", null));
     orders.transition(o.id(), OrderStatus.DONE);
     login(customer);
     Long claim = store.warranty(o.items().getFirst().id(), unit, "Engine issue");
@@ -1064,11 +894,44 @@ class StoreBusinessIntegrationTest {
     orders.transition(o.id(), OrderStatus.SHIPPING);
     assertThatThrownBy(() -> orders.transition(o.id(), OrderStatus.DONE))
         .hasMessageContaining("tiền mặt");
-    Long receipt = store.collect(o.id(), o.totalAmount(), "r" + o.id());
-    assertThat(store.collect(o.id(), o.totalAmount(), "r" + o.id())).isEqualTo(receipt);
-    assertThatThrownBy(() -> store.collect(o.id(), BigDecimal.ONE, "extra" + o.id()))
+    Long receipt = store.confirmCash(o.id(), o.totalAmount(), BigDecimal.ZERO);
+    assertThat(store.confirmCash(o.id(), o.totalAmount(), BigDecimal.ZERO)).isEqualTo(receipt);
+    assertThatThrownBy(() -> store.confirmCash(o.id(), BigDecimal.ONE, o.totalAmount()))
         .hasMessageContaining("vượt");
     assertThat(orders.transition(o.id(), OrderStatus.DONE).status()).isEqualTo("DONE");
+  }
+
+  @Test
+  void revenueRecognizesCompletedOrdersRatherThanUnfinishedCashCollections() {
+    var o = order(1);
+    login(seller);
+    store.confirmCash(o.id(),o.totalAmount(),BigDecimal.ZERO);
+    var from = Instant.parse("2050-01-01T00:00:00Z");
+    var to = Instant.parse("2050-01-05T00:00:00Z");
+    jdbc.update("update orders set cash_received_at='2050-01-02T10:00:00Z' where id=?",o.id());
+    assertThat(dashboard.get(from,to).revenue()).isEmpty();
+    orders.transition(o.id(),OrderStatus.CONFIRMED);
+    orders.transition(o.id(),OrderStatus.SHIPPING);
+    orders.transition(o.id(),OrderStatus.DONE);
+    jdbc.update("update orders set delivered_at='2050-01-03T10:00:00Z' where id=?",o.id());
+    var revenue=dashboard.get(from,to).revenue();
+    assertThat(revenue).hasSize(1);
+    assertThat(revenue.getFirst().day()).isEqualTo("2050-01-03");
+    assertThat(revenue.getFirst().amount()).isEqualByComparingTo(o.totalAmount());
+  }
+
+  @Test
+  void cumulativeCashRejectsStaleAmountsAndDuplicateConfirmationDoesNotEmitAgain() {
+    var o = order(1);
+    login(seller);
+    store.confirmCash(o.id(), new BigDecimal("20"), BigDecimal.ZERO);
+    store.confirmCash(o.id(), new BigDecimal("60"), new BigDecimal("20"));
+    store.confirmCash(o.id(), new BigDecimal("60"), BigDecimal.ZERO);
+    assertThat(jdbc.queryForObject("select cash_received from orders where id=?", BigDecimal.class,o.id())).isEqualByComparingTo("60");
+    assertThat(jdbc.queryForObject("select count(*) from outbox_event where order_id=? and type='CASH_COLLECTED'", Long.class,o.id())).isEqualTo(2);
+    assertThatThrownBy(() -> store.confirmCash(o.id(), new BigDecimal("80"), new BigDecimal("20"))).hasMessageContaining("tải lại");
+    assertThatThrownBy(() -> store.confirmCash(o.id(), new BigDecimal("40"), new BigDecimal("60"))).hasMessageContaining("giảm");
+    assertThatThrownBy(() -> store.confirmCash(o.id(), o.totalAmount().add(BigDecimal.ONE), new BigDecimal("60"))).hasMessageContaining("vượt");
   }
 
   @Test
@@ -1120,14 +983,14 @@ class StoreBusinessIntegrationTest {
                     new CheckoutRequest(
                         UUID.randomUUID(),
                         OrderType.RETAIL,
-                        PaymentMethod.BANKING,
+                        "BANKING",
                         "Customer",
                         "0900000000",
                         "Address",
                         null)))
         .hasMessageContaining("tiền mặt");
     var o = checkout.place(request(UUID.randomUUID()));
-    assertThatThrownBy(() -> store.collect(o.id(), BigDecimal.ONE, "unauthorized"))
+    assertThatThrownBy(() -> store.confirmCash(o.id(), BigDecimal.ONE, o.totalAmount()))
         .isInstanceOf(org.springframework.security.access.AccessDeniedException.class);
   }
 
@@ -1253,7 +1116,7 @@ class StoreBusinessIntegrationTest {
         new CheckoutRequest(
             d.id(),
             OrderType.RETAIL,
-            PaymentMethod.COD,
+            "CASH",
             "Customer",
             "0900000000",
             "Store",
@@ -1283,28 +1146,7 @@ class StoreBusinessIntegrationTest {
         .hasMessageContaining("hủy");
   }
 
-  @Test
-  void passwordResetRequiresAdminAndIsSingleUseInvalidatingOldCredentials() {
-    String hash = passwordEncoder.encode("Original123!");
-    jdbc.update("update users set password_hash=? where id=?", hash, customer);
-    login(customer);
-    String oldToken = jwt.issue(customer);
-    String email = users.findById(customer).orElseThrow().getEmail();
-    accountSecurity.request(email);
-    UUID id =
-        jdbc.queryForObject("select id from password_reset where user_id=?", UUID.class, customer);
-    assertThatThrownBy(() -> accountSecurity.issue(id, "verified"))
-        .isInstanceOf(org.springframework.security.access.AccessDeniedException.class);
-    login(seller);
-    String token = accountSecurity.issue(id, "Verified registered email and phone in person");
-    SecurityContextHolder.clearContext();
-    accountSecurity.reset(token, "Updated123!");
-    var user = users.findById(customer).orElseThrow();
-    assertThat(passwordEncoder.matches("Updated123!", user.getPasswordHash())).isTrue();
-    assertThat(jwt.credentialsValid(oldToken, user.getCredentialsChangedAt())).isFalse();
-    assertThatThrownBy(() -> accountSecurity.reset(token, "Another123!"))
-        .hasMessageContaining("hết hạn");
-  }
+
 
   @Test
   void changePasswordChecksOldPasswordAndRevokesRefreshTokens() {
@@ -1365,70 +1207,9 @@ class StoreBusinessIntegrationTest {
   @Autowired ReservationExpiryService expiration;
   @Autowired vn.motoshop.api.SaleDocumentsController documents;
 
-  @Test
-  void purchaseReceivingIsAtomicIdempotentAndCalculatesWeightedCost() {
-    login(seller);
-    commerce.openingCost(variant, new BigDecimal("60"), "Opening invoice");
-    Long supplier = commerce.supplier(null, "Local Supplier", "0900000000", null, null, true);
-    Long receipt =
-        commerce.purchase(
-            new CommerceOperationsService.Purchase(
-                supplier,
-                "P-" + UUID.randomUUID(),
-                "Test",
-                List.of(
-                    new CommerceOperationsService.PurchaseLine(
-                        variant, 2, new BigDecimal("100"), List.of()))));
-    commerce.receivePurchase(receipt);
-    commerce.receivePurchase(receipt);
-    assertThat(
-            jdbc.queryForObject(
-                "select stock_quantity from product_variant where id=?", Integer.class, variant))
-        .isEqualTo(7);
-    assertThat(
-            jdbc.queryForObject(
-                "select average_cost from product_variant where id=?", BigDecimal.class, variant))
-        .isEqualByComparingTo("71.43");
-    assertThat(commerce.purchaseDetails(receipt)).hasSize(1);
-    assertThatThrownBy(() -> commerce.cancelPurchase(receipt))
-        .hasMessageContaining("chưa nhập kho");
-  }
 
-  @Test
-  void purchaseRejectsDuplicateChassisWithoutChangingStock() {
-    login(seller);
-    jdbc.update("update product set product_type='MOTORBIKE' where id=?", product);
-    String serial = UUID.randomUUID().toString();
-    Long supplier = commerce.supplier(null, "Supplier", null, null, null, true);
-    Long receipt =
-        commerce.purchase(
-            new CommerceOperationsService.Purchase(
-                supplier,
-                "P-" + serial,
-                null,
-                List.of(
-                    new CommerceOperationsService.PurchaseLine(
-                        variant,
-                        2,
-                        new BigDecimal("70"),
-                        List.of(
-                            new CommerceOperationsService.Serial(serial, "E-" + serial),
-                            new CommerceOperationsService.Serial(serial, "E2-" + serial))))));
-    assertThatThrownBy(() -> commerce.receivePurchase(receipt))
-        .isInstanceOf(RuntimeException.class);
-    assertThat(
-            jdbc.queryForObject(
-                "select stock_quantity from product_variant where id=?", Integer.class, variant))
-        .isEqualTo(5);
-    assertThat(
-            jdbc.queryForObject(
-                "select count(*) from vehicle_unit where variant_id=?", Long.class, variant))
-        .isZero();
-    assertThat(
-            jdbc.queryForObject(
-                "select status from purchase_receipt where id=?", String.class, receipt))
-        .isEqualTo("DRAFT");
-  }
+
+
 
   @Test
   void negotiatedQuoteSellsUnpublishedPriceWithoutChangingCatalogAndChecksOwner() {
@@ -1516,8 +1297,8 @@ class StoreBusinessIntegrationTest {
     assertThat(o.status()).isEqualTo("READY_FOR_PICKUP");
     assertThat(
             jdbc.queryForObject(
-                "select count(*) from payment where order_id=?", Long.class, o.id()))
-        .isEqualTo(1);
+                "select cash_received from orders where id=?", BigDecimal.class, o.id()))
+        .isEqualByComparingTo("120");
     assertThat(
             jdbc.queryForObject(
                 "select count(*) from outbox_event where order_id=? and type='ORDER_PLACED'",
@@ -1544,92 +1325,12 @@ class StoreBusinessIntegrationTest {
         .isEqualTo(5);
     var paid = order(1);
     login(seller);
-    store.collect(paid.id(), paid.totalAmount(), "paid-" + paid.id());
+    store.confirmCash(paid.id(), paid.totalAmount(), BigDecimal.ZERO);
     jdbc.update("update orders set reserved_until=now()-interval '1 minute' where id=?", paid.id());
     SecurityContextHolder.clearContext();
     expiration.expire();
     assertThat(jdbc.queryForObject("select status from orders where id=?", String.class, paid.id()))
         .isEqualTo("NEW");
-  }
-
-  @Test
-  void appointmentsPreventOverlapAllowRescheduleAndProtectOwner() {
-    login(customer);
-    Instant start = Instant.now().plusSeconds(7200);
-    Long a =
-        commerce.appointment(
-            new CommerceOperationsService.AppointmentInput(
-                product,
-                "CONSULTATION",
-                start,
-                start.plusSeconds(1800),
-                "Buyer",
-                "0900000000",
-                null));
-    assertThatThrownBy(
-            () ->
-                commerce.appointment(
-                    new CommerceOperationsService.AppointmentInput(
-                        product,
-                        "CONSULTATION",
-                        start,
-                        start.plusSeconds(900),
-                        "Buyer",
-                        "0900000000",
-                        null)))
-        .hasMessageContaining("Khung giờ");
-    Long other = user("schedule" + UUID.randomUUID(), "ROLE_CUSTOMER");
-    login(other);
-    assertThatThrownBy(
-            () -> commerce.reschedule(a, start.plusSeconds(3600), start.plusSeconds(5400)))
-        .hasMessageContaining("tìm");
-    login(seller);
-    commerce.appointmentStatus(a, "CONFIRMED");
-    login(customer);
-    commerce.reschedule(a, start.plusSeconds(3600), start.plusSeconds(5400));
-    assertThat(jdbc.queryForObject("select status from appointment where id=?", String.class, a))
-        .isEqualTo("REQUESTED");
-  }
-
-  @Test
-  void customerSupportMessagesArePrivateAndConversationCannotBeForged() {
-    login(customer);
-    Long ticket =
-        commerce.ticket(
-            new CommerceOperationsService.TicketInput(
-                null, null, null, "Need help", "First message"));
-    Long other = user("support" + UUID.randomUUID(), "ROLE_CUSTOMER");
-    login(other);
-    assertThatThrownBy(() -> commerce.messages(ticket)).hasMessageContaining("tìm");
-    login(seller);
-    commerce.message(ticket, "Answer");
-    assertThat(commerce.messages(ticket)).hasSize(2);
-    login(customer);
-    assertThat(commerce.mine("notifications")).isNotEmpty();
-    assertThatThrownBy(
-            () ->
-                commerce.ticket(
-                    new CommerceOperationsService.TicketInput(
-                        null, null, UUID.randomUUID().toString(), "Forged", "Body")))
-        .hasMessageContaining("hội thoại");
-  }
-
-  @Test
-  void passwordResetQueuesEncryptedSecretAndPublicListsNeverExposeIt() {
-    login(customer);
-    accountSecurity.request(users.findById(customer).orElseThrow().getEmail());
-    var notification =
-        jdbc.queryForMap(
-            "select * from store_notification where recipient_id=? order by id desc limit 1",
-            customer);
-    assertThat(notification.get("email_status")).isEqualTo("UNCONFIGURED");
-    assertThat((String) notification.get("encrypted_email_body")).doesNotContain("token=");
-    assertThat(commerce.mine("notifications").getFirst())
-        .doesNotContainKeys("encrypted_email_body", "token_hash");
-    assertThat(
-            jdbc.queryForObject(
-                "select token_hash from password_reset where user_id=?", String.class, customer))
-        .hasSize(64);
   }
 
   @Test
@@ -1644,7 +1345,7 @@ class StoreBusinessIntegrationTest {
   }
 
   @Test
-  void deliveredMotorcycleRequiresHandoverAndServicesHaveIdempotentCashLedger() {
+  void deliveredMotorcycleCompletesWithCashAndAssignedChassis() {
     login(seller);
     jdbc.update("update product set product_type='MOTORBIKE' where id=?", product);
     Long vehicle =
@@ -1654,7 +1355,7 @@ class StoreBusinessIntegrationTest {
         new CheckoutRequest(
             UUID.randomUUID(),
             OrderType.RETAIL,
-            PaymentMethod.COD,
+            "CASH",
             "Buyer",
             "0900000000",
             "Store",
@@ -1672,53 +1373,10 @@ class StoreBusinessIntegrationTest {
     login(seller);
     orders.transition(o.id(), OrderStatus.CONFIRMED);
     store.assignVehicle(vehicle, o.items().getFirst().id());
-    store.collect(o.id(), o.totalAmount(), "bike-" + o.id());
+    store.confirmCash(o.id(), o.totalAmount(), BigDecimal.ZERO);
     orders.transition(o.id(), OrderStatus.READY_FOR_PICKUP);
-    assertThatThrownBy(() -> orders.transition(o.id(), OrderStatus.DONE))
-        .hasMessageContaining("bàn giao");
-    commerce.handover(
-        o.id(),
-        new CommerceOperationsService.Handover(
-            "Buyer", "0900000000", true, true, true, true, true, "Warranty card", "Tools", null));
     orders.transition(o.id(), OrderStatus.DONE);
-    login(customer);
-    Long service =
-        commerce.service(
-            new CommerceOperationsService.ServiceInput(
-                vehicle, "MAINTENANCE", 1000, null, "First maintenance"));
-    login(seller);
-    commerce.serviceUpdate(
-        service, new CommerceOperationsService.ServiceUpdate("RECEIVED", null, null, null, null));
-    commerce.serviceUpdate(
-        service,
-        new CommerceOperationsService.ServiceUpdate(
-            "READY", "Checked", new BigDecimal("50"), Instant.now().plusSeconds(86400), List.of()));
-    UUID key = UUID.randomUUID();
-    commerce.collectService(service, new BigDecimal("50"), key, "Cash maintenance");
-    commerce.collectService(service, new BigDecimal("50"), key, "Cash maintenance");
-    assertThat(
-            jdbc.queryForObject(
-                "select count(*) from service_cash_entry where job_id=?", Long.class, service))
-        .isEqualTo(1);
-    Long entry =
-        jdbc.queryForObject(
-            "select id from service_cash_entry where job_id=?", Long.class, service);
-    UUID reverse = UUID.randomUUID();
-    commerce.reverseServiceCash(service, entry, reverse, "Wrong receipt");
-    commerce.reverseServiceCash(service, entry, reverse, "Wrong receipt");
-    assertThatThrownBy(
-            () ->
-                commerce.serviceUpdate(
-                    service,
-                    new CommerceOperationsService.ServiceUpdate(
-                        "RETURNED", null, null, null, null)))
-        .hasMessageContaining("thu đủ");
-    commerce.collectService(service, new BigDecimal("50"), UUID.randomUUID(), "Correct cash");
-    commerce.serviceUpdate(
-        service, new CommerceOperationsService.ServiceUpdate("RETURNED", null, null, null, null));
-    login(customer);
-    assertThat(commerce.serviceDetails(service)).containsKey("history");
-    assertThat(commerce.vehicles()).extracting(row -> row.get("id")).contains(vehicle);
+
   }
 
   @Test
@@ -1740,73 +1398,7 @@ class StoreBusinessIntegrationTest {
     assertThat((BigDecimal) report.get("profit")).isEqualByComparingTo("-60");
   }
 
-  @Autowired MediaMigrationService imageMigration;
   @Autowired MediaService media;
-
-  @Test
-  void imageMigrationUpdatesBothDatabasesIdempotentlyAndKeepsMissingLocalUrls() {
-    String old = "/catalog/image-" + product + ".png",
-        url = "https://res.cloudinary.com/test/image/upload/v1/" + product + ".png";
-    jdbc.update("update product set thumbnail_url=? where id=?", old, product);
-    mongo
-        .getCollection("product_details")
-        .insertOne(
-            new org.bson.Document("_id", "media-" + product)
-                .append("productId", product)
-                .append("revision", 0L)
-                .append("gallery", List.of(old, "/catalog/not-uploaded.png"))
-                .append(
-                    "colors", List.of(new org.bson.Document("code", "black").append("image", old)))
-                .append("description", "Keep description"));
-    mongo
-        .getCollection("reviews")
-        .insertOne(
-            new org.bson.Document("_id", "media-review-" + product)
-                .append("images", List.of(old))
-                .append("content", "Keep review"));
-    imageMigration.rewriteReferences(Map.of(old, url));
-    Long version =
-        jdbc.queryForObject("select version from product where id=?", Long.class, product);
-    imageMigration.rewriteReferences(Map.of(old, url));
-    assertThat(
-            jdbc.queryForObject(
-                "select thumbnail_url from product where id=?", String.class, product))
-        .isEqualTo(url);
-    assertThat(jdbc.queryForObject("select version from product where id=?", Long.class, product))
-        .isEqualTo(version);
-    var detail =
-        mongo
-            .getCollection("product_details")
-            .find(new org.bson.Document("_id", "media-" + product))
-            .first();
-    assertThat(detail.getList("gallery", String.class))
-        .containsExactly(url, "/catalog/not-uploaded.png");
-    assertThat(detail.get("description")).isEqualTo("Keep description");
-    assertThat(((Number) detail.get("revision")).longValue()).isEqualTo(1);
-    assertThat(
-            mongo
-                .getCollection("reviews")
-                .find(new org.bson.Document("_id", "media-review-" + product))
-                .first()
-                .getList("images", String.class))
-        .containsExactly(url);
-  }
-
-  @Test
-  void imageReviewOwnershipIsCheckedAgainstSqlMediaRegistry() {
-    String url = "https://res.cloudinary.com/test/image/upload/owned-" + product + ".png";
-    jdbc.update(
-        "insert into"
-            + " media_asset(cloud_name,public_id,secure_url,checksum,purpose,uploaded_by_id,bytes,width,height,format)"
-            + " values('test',?,?,?,'REVIEW',?,100,100,100,'png')",
-        "owned-" + product,
-        url,
-        "a".repeat(64),
-        customer);
-    media.validateReviewImages(customer, List.of(url), List.of());
-    assertThatThrownBy(() -> media.validateReviewImages(seller, List.of(url), List.of()))
-        .hasMessageContaining("tài khoản của bạn");
-  }
 
   @Autowired vn.motoshop.config.CloudinaryProperties cloudProperties;
 
@@ -1814,55 +1406,94 @@ class StoreBusinessIntegrationTest {
   CloudinaryGateway cloudGateway;
 
   @Test
-  void uploadedMediaResumesAndChangedLocalFilesKeepTheirPreviousUrlAliases() {
-    String oldName = cloudProperties.getCloudName(),
-        oldKey = cloudProperties.getApiKey(),
-        oldSecret = cloudProperties.getApiSecret();
-    try {
-      cloudProperties.setCloudName("media-test");
-      cloudProperties.setApiKey("test-key");
-      cloudProperties.setApiSecret("test-secret");
-      org.mockito.Mockito.doAnswer(
-              invocation -> {
-                byte[] bytes = invocation.getArgument(0);
-                String publicId = invocation.getArgument(1);
-                return new CloudinaryGateway.Uploaded(
-                    publicId,
-                    "https://res.cloudinary.com/media-test/image/upload/v1/" + publicId + ".png",
-                    bytes.length,
-                    100,
-                    100,
-                    "png");
-              })
-          .when(cloudGateway)
-          .upload(
-              org.mockito.ArgumentMatchers.any(byte[].class),
-              org.mockito.ArgumentMatchers.anyString());
-      String local = "/catalog/test-media-" + product + ".png";
-      var first = media.store(new byte[] {1, 2, 3}, "MIGRATION", seller, local);
-      var retry = media.store(new byte[] {1, 2, 3}, "MIGRATION", seller, local);
-      assertThat(retry.get("id")).isEqualTo(first.get("id"));
-      var changed = media.store(new byte[] {4, 5, 6}, "MIGRATION", seller, local);
-      assertThat(changed.get("id")).isEqualTo(first.get("id"));
-      assertThat(changed.get("url")).isNotEqualTo(first.get("url"));
-      assertThat(media.urls())
-          .containsEntry(local, changed.get("url").toString())
-          .containsEntry(first.get("url").toString(), changed.get("url").toString());
-      assertThat(
-              jdbc.queryForObject(
-                  "select count(*) from media_asset where cloud_name='media-test' and"
-                      + " legacy_path=?",
-                  Long.class,
-                  local))
-          .isEqualTo(1);
-      org.mockito.Mockito.verify(cloudGateway, org.mockito.Mockito.times(2))
-          .upload(
-              org.mockito.ArgumentMatchers.any(byte[].class),
-              org.mockito.ArgumentMatchers.anyString());
-    } finally {
-      cloudProperties.setCloudName(oldName);
-      cloudProperties.setApiKey(oldKey);
-      cloudProperties.setApiSecret(oldSecret);
+  void trimMigrationArchivesOldRecordsAndPreservesEffectiveCashBalance() throws Exception {
+    String schema = "trim_test_" + UUID.randomUUID().toString().replace("-", "");
+    try (var connection = postgres.getPostgresDatabase().getConnection();
+        var statement = connection.createStatement()) {
+      statement.execute("create schema " + schema);
+      statement.execute("set search_path to " + schema + ",public");
+      try {
+        for (String file : List.of("V2__core_schema.sql", "V4__sales_workflows.sql",
+            "V8__order_item_colors.sql", "V9__store_business.sql", "V10__business_completion.sql",
+            "V11__admin_and_account_workflows.sql", "V12__paid_order_line_uniqueness.sql",
+            "V13__contact_only_prices.sql", "V14__variant_name_snapshot.sql",
+            "V15__commerce_operations.sql", "V16__cloudinary_media.sql")) {
+          try (var input = getClass().getResourceAsStream("/db/migration/" + file)) {
+            statement.execute(new String(Objects.requireNonNull(input).readAllBytes(), StandardCharsets.UTF_8));
+          }
+        }
+        statement.execute("insert into users(username,email,password_hash,full_name,role) values ('upgrade','upgrade@example.test','hash','Upgrade','ROLE_ADMIN')");
+        statement.execute("insert into orders(user_id,order_type,status,payment_method,customer_name,phone,address,total_amount) values (1,'RETAIL','NEW','COD','Upgrade','0900000000','Store',100)");
+        statement.execute("insert into payment(order_id,collected_by_id,amount,method,receipt_key,collected_at) values (1,1,100,'CASH','wrong',now()),(1,1,80,'CASH','replacement',now())");
+        statement.execute("insert into cash_adjustment(payment_id,replacement_payment_id,order_id,actor_id,reason,request_key,replacement_amount,created_at) values(1,2,1,1,'Fix old receipt','legacy-fix',80,now())");
+        statement.execute("insert into admin_audit(actor_id,action,resource,summary,created_at) values(1,'UPDATE','product','Old audit',now())");
+        try (var input = getClass().getResourceAsStream("/db/migration/V17__trim_optional_features.sql")) {
+          statement.execute(new String(Objects.requireNonNull(input).readAllBytes(), StandardCharsets.UTF_8));
+        }
+        statement.execute("insert into supplier(name,active) values ('Legacy supplier',true)");
+        try (var input = getClass().getResourceAsStream("/db/migration/V18__compact_domain.sql")) {
+          statement.execute(new String(Objects.requireNonNull(input).readAllBytes(), StandardCharsets.UTF_8));
+        }
+        try (var rows = statement.executeQuery("select count(*) from retired_feature_data where source_table='supplier'")) {
+          rows.next(); assertThat(rows.getInt(1)).isEqualTo(1);
+        }
+        try (var rows = statement.executeQuery("select to_regclass('" + schema + ".password_reset') is null and to_regclass('" + schema + ".handover_record') is null")) {
+          rows.next(); assertThat(rows.getBoolean(1)).isTrue();
+        }
+        try (var input = getClass().getResourceAsStream("/db/migration/V19__cash_on_order.sql")) { statement.execute(new String(input.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8)); }
+        try (var rows = statement.executeQuery("select count(*) from retired_feature_data where source_table='payment'")) { rows.next(); assertThat(rows.getLong(1)).isEqualTo(2); }
+        try (var rows = statement.executeQuery("select to_regclass('" + schema + ".payment') is null")) { rows.next(); assertThat(rows.getBoolean(1)).isTrue(); }
+        try (var rows = statement.executeQuery("select cash_received from orders where id=1")) {
+          rows.next(); assertThat(rows.getBigDecimal(1)).isEqualByComparingTo("80");
+        }
+        try (var rows = statement.executeQuery("select count(*) from retired_feature_data where source_table in ('cash_adjustment','admin_audit')")) {
+          rows.next(); assertThat(rows.getInt(1)).isEqualTo(2);
+        }
+        try (var rows = statement.executeQuery("select to_regclass('" + schema + ".cash_adjustment') is null and to_regclass('" + schema + ".admin_audit') is null")) {
+          rows.next(); assertThat(rows.getBoolean(1)).isTrue();
+        }
+      } finally {
+        if (!schema.matches("trim_test_[a-f0-9]{32}")) throw new IllegalStateException("Invalid test schema");
+        statement.execute("set search_path to public");
+        statement.execute("drop schema " + schema + " cascade");
+      }
     }
   }
+
+  @Test
+  void directStockReceiptIsAtomicIdempotentAndCalculatesWeightedCost() {
+    login(seller);
+    commerce.openingCost(variant, new BigDecimal("60"), "Opening cost");
+    var key = UUID.randomUUID();
+    var input = new CommerceOperationsService.StockReceipt(key, variant, 2, new BigDecimal("100"), List.of(), "Received goods");
+    Long id = commerce.receiveStock(input);
+    assertThat(commerce.receiveStock(input)).isEqualTo(id);
+    assertThat(jdbc.queryForObject("select stock_quantity from product_variant where id=?", Integer.class, variant)).isEqualTo(7);
+    assertThat(jdbc.queryForObject("select average_cost from product_variant where id=?", BigDecimal.class, variant)).isEqualByComparingTo("71.43");
+    assertThat(jdbc.queryForObject("select count(*) from stock_movement where receipt_key=?", Long.class, key)).isEqualTo(1);
+    assertThatThrownBy(() -> commerce.receiveStock(new CommerceOperationsService.StockReceipt(key, variant, 3, new BigDecimal("100"), List.of(), "Received goods"))).hasMessageContaining("nội dung khác");
+    login(customer);
+    assertThatThrownBy(() -> commerce.receiveStock(input)).isInstanceOf(org.springframework.security.access.AccessDeniedException.class);
+  }
+
+  @Test
+  void directVehicleReceiptRejectsDuplicateSerialsWithoutChangingStock() {
+    login(seller);
+    jdbc.update("update product set product_type='MOTORBIKE' where id=?", product);
+    String serial = UUID.randomUUID().toString();
+    var bad = new CommerceOperationsService.StockReceipt(UUID.randomUUID(), variant, 2, new BigDecimal("70"),
+        List.of(new CommerceOperationsService.Serial(serial,"E1"+serial), new CommerceOperationsService.Serial(serial,"E2"+serial)), null);
+    assertThatThrownBy(() -> commerce.receiveStock(bad)).isInstanceOf(RuntimeException.class);
+    assertThat(jdbc.queryForObject("select stock_quantity from product_variant where id=?", Integer.class, variant)).isEqualTo(5);
+    assertThat(jdbc.queryForObject("select count(*) from vehicle_unit where variant_id=?", Long.class, variant)).isZero();
+    var good = new CommerceOperationsService.StockReceipt(UUID.randomUUID(), variant, 1, new BigDecimal("70"),
+        List.of(new CommerceOperationsService.Serial(serial,"E1"+serial)), null);
+    Long id = commerce.receiveStock(good);
+    assertThat(commerce.receiveStock(good)).isEqualTo(id);
+    assertThat(jdbc.queryForObject("select acquisition_cost from vehicle_unit where variant_id=?", BigDecimal.class, variant)).isEqualByComparingTo("70");
+    assertThat(jdbc.queryForObject("select stock_quantity from product_variant where id=?", Integer.class, variant)).isEqualTo(6);
+    assertThatThrownBy(() -> commerce.receiveStock(new CommerceOperationsService.StockReceipt(UUID.randomUUID(), variant, 1, new BigDecimal("70"),good.serials(),null))).isInstanceOf(RuntimeException.class);
+    assertThat(jdbc.queryForObject("select stock_quantity from product_variant where id=?", Integer.class, variant)).isEqualTo(6);
+  }
+
 }

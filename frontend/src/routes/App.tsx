@@ -1,11 +1,11 @@
-import { useEffect, lazy, Suspense } from "react";
-import { Routes, Route, Navigate } from "react-router-dom";
+import { lazy, Suspense, useEffect } from "react";
+import { Navigate, Route, Routes } from "react-router-dom";
+import { refreshSession } from "../api/client";
+import { Layout } from "../components/Layout";
 import { loadMediaUrls } from "../features/catalog/mediaUrls";
 import { startTracking } from "../features/tracking/tracker";
-import { refreshSession } from "../api/client";
 import { useAuth } from "../store/auth";
-import { Layout } from "../components/Layout";
-const CloudinaryMedia = lazy(() => import("../pages/admin/CloudinaryMedia"));
+
 const AdminLayout = lazy(() => import("../features/admin/AdminLayout"));
 const Dashboard = lazy(() => import("../pages/admin/Dashboard"));
 const Analytics = lazy(() =>
@@ -24,12 +24,13 @@ const AdminOrder = lazy(() =>
     default: m.AdminOrderDetail,
   })),
 );
-const AdminConsultations = lazy(() => import("../pages/admin/Consultations"));
-const AdminArticles = lazy(() => import("../pages/admin/Articles"));
-import { PasswordRecovery } from "../features/account/AccountSecurity";
+
+import { AboutPage } from "../pages/ContentPages";
+import { StatusPage } from "../pages/StatusPage";
+import { ProtectedRoute } from "./ProtectedRoute";
 const References = lazy(() => import("../pages/admin/References"));
 const Reviews = lazy(() => import("../pages/admin/Reviews"));
-const PasswordResets = lazy(() => import("../pages/admin/PasswordResets"));
+
 const Audit = lazy(() => import("../pages/admin/Audit"));
 const AdminUsers = lazy(() => import("../pages/admin/Users"));
 const Reindex = lazy(() => import("../pages/admin/Reindex"));
@@ -46,9 +47,6 @@ const OrderPage = lazy(() =>
 );
 const ProfilePage = lazy(() => import("../pages/ProfilePage"));
 const ContactPage = lazy(() => import("../pages/ContactPage"));
-import { AboutPage, ArticlesPage, ArticlePage } from "../pages/ContentPages";
-import { StatusPage } from "../pages/StatusPage";
-import { ProtectedRoute } from "./ProtectedRoute";
 export function App() {
   const ready = useAuth((s) => s.ready);
   useEffect(() => {
@@ -78,10 +76,10 @@ export function App() {
           <Route path="admin" element={<AdminLayout />}>
             <Route index element={<Dashboard />} />
             <Route path="products" element={<AdminProducts />} />
-            <Route path="media" element={<CloudinaryMedia />} />
+
             <Route path="references" element={<References />} />
             <Route path="reviews" element={<Reviews />} />
-            <Route path="password-resets" element={<PasswordResets />} />
+
             <Route path="history" element={<Audit />} />
             <Route path="store" element={<StoreOperations />} />
             <Route path="commerce" element={<Commerce />} />
@@ -89,8 +87,7 @@ export function App() {
             <Route path="products/:id/edit" element={<ProductEditor />} />
             <Route path="orders" element={<AdminOrders />} />
             <Route path="orders/:id" element={<AdminOrder />} />
-            <Route path="consultations" element={<AdminConsultations />} />
-            <Route path="articles" element={<AdminArticles />} />
+
             <Route element={<ProtectedRoute roles={["ROLE_ADMIN"]} />}>
               <Route path="users" element={<AdminUsers />} />
               <Route path="analytics" element={<Analytics />} />
@@ -109,14 +106,9 @@ export function App() {
           <Route path="tim-kiem" element={<SearchPage />} />
           <Route path="san-pham/:slug" element={<ProductPage />} />
           <Route path="gioi-thieu" element={<AboutPage />} />
-          <Route path="tin-tuc" element={<ArticlesPage key="news" />} />
-          <Route
-            path="chinh-sach"
-            element={<ArticlesPage key="policies" policies />}
-          />
-          <Route path="bai-viet/:slug" element={<ArticlePage />} />
+
           <Route path="lien-he" element={<ContactPage />} />
-          <Route path="khoi-phuc-mat-khau" element={<PasswordRecovery />} />
+
           <Route path="dang-nhap" element={<AuthPage key="login" />} />
           <Route
             path="dang-ky"

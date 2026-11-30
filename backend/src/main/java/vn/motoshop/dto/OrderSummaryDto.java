@@ -19,7 +19,7 @@ public record OrderSummaryDto(
         o.getUser().getId(),
         o.getOrderType(),
         o.getStatus(),
-        o.getPaymentMethod(),
+        "CASH",
         o.getTotalAmount(),
         o.getDepositAmount(),
         o.getCreatedAt());

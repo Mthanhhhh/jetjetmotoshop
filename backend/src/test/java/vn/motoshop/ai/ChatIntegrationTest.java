@@ -381,68 +381,6 @@ class ChatIntegrationTest {
         .isEqualTo("t1");
   }
 
-  @Test
-  void guestCanHandoffOnlyTheirConversationAndAdminCanRespond() throws Exception {
-    UUID anon = UUID.randomUUID();
-    var reply = chat(null, new Guest(anon, null), null, "Tôi muốn mua xe Honda", "192.0.2.70");
-    String body =
-        json.writeValueAsString(
-            Map.of(
-                "conversationId",
-                reply.id(),
-                "anonymousId",
-                anon,
-                "name",
-                "Buyer",
-                "phone",
-                "0900000000",
-                "consent",
-                true));
-    var result =
-        mvc.perform(
-                post("/api/chat/handoff")
-                    .cookie(reply.cookie())
-                    .contentType("application/json")
-                    .content(body))
-            .andExpect(status().isOk())
-            .andReturn();
-    Long ticket = json.readTree(result.getResponse().getContentAsString()).get("ticketId").asLong();
-    mvc.perform(
-            post("/api/chat/handoff")
-                .cookie(reply.cookie())
-                .contentType("application/json")
-                .content(body))
-        .andExpect(status().isOk())
-        .andExpect(jsonPath("$.ticketId").value(ticket));
-    assertThat(
-            jdbc.queryForObject(
-                "select count(*) from customer_ticket where conversation_id=?",
-                Long.class,
-                reply.id().toString()))
-        .isEqualTo(1);
-    var attacker = user();
-    mvc.perform(
-            post("/api/chat/handoff")
-                .header("Authorization", token(attacker))
-                .contentType("application/json")
-                .content(body))
-        .andExpect(status().isNotFound());
-    var admin = user();
-    admin.setRole("ROLE_ADMIN");
-    users.save(admin);
-    mvc.perform(
-            post("/api/admin/commerce/tickets/" + ticket + "/messages")
-                .header("Authorization", token(admin))
-                .contentType("application/json")
-                .content("{\"content\":\"Đã gọi khách hẹn tư vấn\"}"))
-        .andExpect(status().isOk());
-    mvc.perform(
-            get("/api/admin/commerce/tickets/" + ticket + "/messages")
-                .header("Authorization", token(admin)))
-        .andExpect(status().isOk())
-        .andExpect(jsonPath("$[0].content").value(org.hamcrest.Matchers.containsString("Khách:")));
-  }
-
   @TestConfiguration(proxyBeanMethods = false)
   static class FakeConfig {
     @Bean

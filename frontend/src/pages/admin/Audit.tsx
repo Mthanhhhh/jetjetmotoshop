@@ -2,15 +2,9 @@ import { useState } from "react";
 import { Button } from "../../components/ui";
 import { HistoryPanel } from "../../features/account/HistoryPanel";
 const types = [
-  ["orders", "history", "Trạng thái đơn hàng"],
-  ["orders", "fulfillment-history", "Giao nhận và hàng hoàn"],
   ["orders", "applied-promotions", "Ưu đãi đã áp dụng"],
-  ["orders", "cash-documents", "Phiếu thu / hoàn"],
-  ["orders", "cash-corrections", "Điều chỉnh tiền mặt"],
+  ["orders", "cash-documents", "Tiền mặt / hoàn tiền"],
   ["products", "price-history", "Lịch sử giá"],
-  ["products", "stocktakes", "Lịch sử kiểm kê"],
-  ["vehicle-units", "inspections", "Kiểm tra xe"],
-  ["warranty", "history", "Xử lý bảo hành"],
 ];
 export default function Audit() {
   const [kind, setKind] = useState(0),
@@ -20,7 +14,7 @@ export default function Audit() {
     );
   return (
     <>
-      <h1>Tra cứu lịch sử</h1>
+      <h1>Giá và chứng từ</h1>
       <form
         className="card form-stack"
         onSubmit={(e) => {

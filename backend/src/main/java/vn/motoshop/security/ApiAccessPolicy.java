@@ -45,26 +45,19 @@ public class ApiAccessPolicy {
             "/api/products/**",
             "/api/brands",
             "/api/categories",
-            "/api/articles/**",
             "/api/recommendations",
             "/api/media/urls")) r.add(new Rule(HttpMethod.GET, p, Access.PUBLIC));
     for (String p :
         List.of(
             "/api/track/events",
             "/api/track/consent",
-            "/api/chat",
-            "/api/chat/handoff",
-            "/api/consultations")) r.add(new Rule(HttpMethod.POST, p, Access.PUBLIC));
+            "/api/chat")) r.add(new Rule(HttpMethod.POST, p, Access.PUBLIC));
     r.add(new Rule(HttpMethod.GET, "/api/chat/history", Access.PUBLIC));
     r.add(new Rule(HttpMethod.DELETE, "/api/chat/*", Access.PUBLIC));
-    for (String p : List.of("/api/auth/password/request", "/api/auth/password/reset"))
-      r.add(new Rule(HttpMethod.POST, p, Access.PUBLIC));
     r.add(new Rule(HttpMethod.POST, "/api/me/password", Access.AUTHENTICATED));
     r.add(new Rule(HttpMethod.GET, "/api/me", Access.AUTHENTICATED));
     r.add(new Rule(HttpMethod.PATCH, "/api/me", Access.AUTHENTICATED));
     r.add(new Rule(HttpMethod.DELETE, "/api/me/tracking", Access.AUTHENTICATED));
-    r.add(new Rule(null, "/api/me/commerce/notifications/**", Access.AUTHENTICATED));
-    r.add(new Rule(null, "/api/me/commerce/tickets/**", Access.AUTHENTICATED));
     r.add(new Rule(HttpMethod.POST, "/api/products/*/reviews", Access.CUSTOMER));
     r.add(new Rule(HttpMethod.GET, "/api/orders/*/cash-ledger", Access.AUTHENTICATED));
     r.add(new Rule(HttpMethod.GET, "/api/orders/*/documents", Access.AUTHENTICATED));
@@ -77,9 +70,7 @@ public class ApiAccessPolicy {
     for (String p :
         List.of(
             "/api/admin/products/**",
-            "/api/admin/orders/**",
-            "/api/admin/articles/**",
-            "/api/admin/consultations/**")) r.add(new Rule(null, p, Access.ADMIN));
+            "/api/admin/orders/**")) r.add(new Rule(null, p, Access.ADMIN));
     r.add(new Rule(null, "/api/admin/**", Access.ADMIN));
     r.add(new Rule(null, "/api/me/**", Access.CUSTOMER));
     r.add(new Rule(null, "/api/order-items/**", Access.CUSTOMER));

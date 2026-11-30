@@ -3,7 +3,7 @@ import type { Cart, Order, OrderSummary, Page, User } from "./types";
 export interface Checkout {
   requestId: string;
   orderType: "RETAIL" | "DEPOSIT";
-  paymentMethod: "COD";
+  paymentMethod: "CASH";
   customerName: string;
   phone: string;
   address: string;

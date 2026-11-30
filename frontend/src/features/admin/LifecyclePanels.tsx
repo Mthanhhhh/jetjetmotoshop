@@ -1,8 +1,8 @@
-import { useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { useState } from "react";
 import { api, errorMessage } from "../../api/client";
-import { Button, useToast } from "../../components/ui";
 import type { Order } from "../../api/types";
+import { Button, useToast } from "../../components/ui";
 
 export function FulfillmentWorkflow({ order }: { order: Order }) {
   const show = useToast((s) => s.show),
@@ -109,18 +109,8 @@ export function WarrantyWorkflow({
   onSaved: () => Promise<unknown>;
 }) {
   const show = useToast((s) => s.show),
-    [busy, setBusy] = useState(false),
-    [open, setOpen] = useState(false);
-  const history = useQuery({
-    queryKey: ["warranty-history", claim.id],
-    enabled: open,
-    queryFn: async () =>
-      (
-        await api.get<{ status: string; note: string; at: string }[]>(
-          `/admin/warranty/${claim.id}/history`,
-        )
-      ).data,
-  });
+    [busy, setBusy] = useState(false);
+
   return (
     <div className="order-line form-stack">
       <strong>
@@ -141,7 +131,7 @@ export function WarrantyWorkflow({
                 reason: data.get("reason"),
               });
               await onSaved();
-              await history.refetch();
+
               show("Đã ghi nhận bước bảo hành.");
             } catch (error) {
               show(errorMessage(error));
@@ -167,16 +157,6 @@ export function WarrantyWorkflow({
           <Button disabled={busy}>Lưu bước xử lý</Button>
         </form>
       )}
-      <details onToggle={(e) => setOpen(e.currentTarget.open)}>
-        <summary>Lịch sử bảo hành</summary>
-        {history.isError && <p role="alert">Chưa tải được lịch sử.</p>}
-        {history.data?.map((h, i) => (
-          <p key={i}>
-            {new Date(h.at).toLocaleString("vi-VN")} ·{" "}
-            {labels[h.status] || h.status} · {h.note}
-          </p>
-        ))}
-      </details>
     </div>
   );
 }
@@ -197,8 +177,6 @@ type Reconciliation = {
   variants: Balance[];
 };
 export function ReconciliationPanel({ productId }: { productId: string }) {
-  const show = useToast((s) => s.show),
-    [busy, setBusy] = useState(false);
   const q = useQuery({
     queryKey: ["reconciliation", productId],
     enabled: Number(productId) > 0,
@@ -212,7 +190,7 @@ export function ReconciliationPanel({ productId }: { productId: string }) {
   if (!Number(productId)) return null;
   return (
     <details>
-      <summary>Đối soát và kiểm kê tồn bán</summary>
+      <summary>Đối soát tồn kho</summary>
       {q.isError ? (
         <p role="alert">Chưa tải được đối soát.</p>
       ) : (
@@ -235,73 +213,8 @@ export function ReconciliationPanel({ productId }: { productId: string }) {
                     ? ` · Tồn theo hồ sơ xe ${v.expectedSellable} · Chênh ${v.difference}`
                     : ""}
                 </p>
-                <form
-                  className="form-stack"
-                  onSubmit={async (e) => {
-                    e.preventDefault();
-                    const data = new FormData(e.currentTarget);
-                    setBusy(true);
-                    try {
-                      await api.post(
-                        `/admin/variants/${v.variantId}/stocktake`,
-                        {
-                          countedAvailable: Number(data.get("count")),
-                          reason: data.get("reason"),
-                        },
-                      );
-                      await q.refetch();
-                      show("Đã ghi kiểm kê.");
-                    } catch (error) {
-                      show(errorMessage(error));
-                    } finally {
-                      setBusy(false);
-                    }
-                  }}
-                >
-                  <label>
-                    Số hàng kiểm kê còn bán được, đã trừ hàng giữ cho đơn
-                    <input
-                      name="count"
-                      type="number"
-                      min="0"
-                      required
-                      defaultValue={v.recordedSellable}
-                    />
-                  </label>
-                  <label>
-                    Lý do điều chỉnh
-                    <textarea name="reason" required maxLength={1000} />
-                  </label>
-                  <Button disabled={busy}>Ghi nhận kiểm kê</Button>
-                </form>
               </div>
             ))}
-            <form
-              className="form-stack"
-              onSubmit={async (e) => {
-                e.preventDefault();
-                const data = new FormData(e.currentTarget);
-                setBusy(true);
-                try {
-                  await api.post(
-                    `/admin/products/${productId}/reconcile-total`,
-                    { reason: data.get("reason") },
-                  );
-                  await q.refetch();
-                  show("Đã đồng bộ tồn tổng theo biến thể.");
-                } catch (error) {
-                  show(errorMessage(error));
-                } finally {
-                  setBusy(false);
-                }
-              }}
-            >
-              <label>
-                Lý do đối soát tổng
-                <textarea name="reason" required maxLength={1000} />
-              </label>
-              <Button disabled={busy}>Đồng bộ tồn tổng</Button>
-            </form>
           </>
         )
       )}

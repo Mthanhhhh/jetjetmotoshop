@@ -22,7 +22,11 @@ public class Order {
   private java.util.UUID checkoutKey;
   private String orderType;
   private String status;
-  private String paymentMethod;
+  @Column(precision = 15, scale = 2, nullable = false)
+  private BigDecimal cashReceived = BigDecimal.ZERO;
+  private Instant cashReceivedAt;
+  @ManyToOne(fetch = FetchType.LAZY)
+  private User cashReceivedBy;
   private String customerName;
   private String phone;
   private String address;

@@ -6,7 +6,6 @@ import org.springframework.data.domain.Sort;
 import org.springframework.data.mongodb.core.MongoTemplate;
 import org.springframework.data.mongodb.core.index.Index;
 import vn.motoshop.document.AiAuditLog;
-import vn.motoshop.document.Article;
 import vn.motoshop.document.Cart;
 import vn.motoshop.document.ChatConversation;
 import vn.motoshop.document.ChatGuest;
@@ -96,25 +95,5 @@ public class MongoIndexes implements SmartInitializingSingleton {
     mongo
         .indexOps(ProductDetails.class)
         .createIndex(new Index().on("compatibleModels", Sort.Direction.ASC));
-    mongo.indexOps(Article.class).createIndex(new Index().on("slug", Sort.Direction.ASC).unique());
-    mongo
-        .indexOps(Article.class)
-        .createIndex(
-            new Index()
-                .on("status", Sort.Direction.ASC)
-                .on("createdAt", Sort.Direction.DESC)
-                .on("slug", Sort.Direction.ASC));
-    mongo
-        .indexOps(Article.class)
-        .createIndex(
-            new Index()
-                .on("status", Sort.Direction.ASC)
-                .on("type", Sort.Direction.ASC)
-                .on("createdAt", Sort.Direction.DESC)
-                .on("slug", Sort.Direction.ASC));
-    mongo
-        .indexOps(Article.class)
-        .createIndex(
-            new Index().on("status", Sort.Direction.ASC).on("createdAt", Sort.Direction.DESC));
   }
 }

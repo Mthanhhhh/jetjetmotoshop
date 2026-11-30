@@ -1,18 +1,18 @@
-import { flushTracking } from "../features/tracking/tracker";
-import { mergeGuestCart } from "../features/cart/guest";
-import { useState } from "react";
-import { Link, useNavigate, useLocation } from "react-router-dom";
-import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { z } from "zod";
-import { Eye, EyeOff, ShieldCheck, Bike } from "lucide-react";
 import { useQueryClient } from "@tanstack/react-query";
-import { sessionApi, errorMessage } from "../api/client";
+import { Bike, Eye, EyeOff, ShieldCheck } from "lucide-react";
+import { useState } from "react";
+import { useForm } from "react-hook-form";
+import { Link, useLocation, useNavigate } from "react-router-dom";
+import { z } from "zod";
+import { errorMessage, sessionApi } from "../api/client";
 import type { TokenResponse } from "../api/types";
-import { useAuth } from "../store/auth";
-import { anonymousId } from "../features/tracking/identity";
 import { Button, useToast } from "../components/ui";
+import { mergeGuestCart } from "../features/cart/guest";
+import { anonymousId } from "../features/tracking/identity";
+import { flushTracking } from "../features/tracking/tracker";
 import { useTitle } from "../hooks/useTitle";
+import { useAuth } from "../store/auth";
 const loginSchema = z.object({
   username: z.string().min(1, "Nhập tên đăng nhập").max(50, "Tối đa 50 ký tự"),
   password: z.string().min(1, "Nhập mật khẩu").max(72, "Tối đa 72 ký tự"),
@@ -192,7 +192,7 @@ function LoginForm() {
           {error}
         </p>
       )}
-      <Link to="/khoi-phuc-mat-khau">Quên mật khẩu?</Link>
+
       <Button className="full-width" disabled={form.formState.isSubmitting}>
         {form.formState.isSubmitting ? "Đang đăng nhập…" : "Đăng nhập"}
       </Button>

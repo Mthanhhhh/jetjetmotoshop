@@ -35,7 +35,6 @@ export interface ProductColor {
   gallery: string[];
 }
 export interface Product {
-  imageSource?: { name: string; url: string } | null;
   source?: {
     name: string;
     url: string;
@@ -67,13 +66,6 @@ export interface Product {
   reviewCount: number;
   avgRating: number;
   detailsAvailable: boolean;
-}
-export interface Article {
-  slug: string;
-  title: string;
-  type: string;
-  content: string;
-  createdAt: string;
 }
 export interface Review {
   images?: string[];
@@ -118,7 +110,7 @@ export interface OrderSummary {
   userId: number;
   orderType: "RETAIL" | "DEPOSIT";
   status: string;
-  paymentMethod: "COD";
+  paymentMethod: "CASH";
   totalAmount: number;
   depositAmount: number;
   createdAt: string;

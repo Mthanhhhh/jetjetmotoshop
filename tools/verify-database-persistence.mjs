@@ -15,7 +15,7 @@ const shell=script=>run(ps,['-NoProfile','-ExecutionPolicy','Bypass','-File',pat
 async function snapshot(){
  const sql="select json_build_object('products',(select count(*) from product),'variants',(select count(*) from product_variant),'users',(select count(*) from users),'orders',(select count(*) from orders),'cancelledOrders',(select count(*) from orders where status='CANCELLED'),'stockDrifts',(select count(*) from product p where p.stock_quantity<>(select coalesce(sum(v.stock_quantity),0) from product_variant v where v.product_id=p.id)));";
  const postgres=JSON.parse(await run('docker',['compose','exec','-T','postgres','psql','-U','motoshop','-d','motoshop','-At','-c',sql]));
- const js='const d=db.getSiblingDB("motoshop");print(JSON.stringify({details:d.product_details.countDocuments({}),articles:d.articles.countDocuments({}),seedStatus:d.setup_state.findOne({_id:"starter-catalog-v1"}).status}));';
+ const js='const d=db.getSiblingDB("motoshop");print(JSON.stringify({details:d.product_details.countDocuments({}),seedStatus:d.setup_state.findOne({_id:"starter-catalog-v1"}).status}));';
  const mongodb=JSON.parse(await run('docker',['compose','exec','-T','mongo','sh','-c',`mongosh --quiet --username root --password "$MONGO_INITDB_ROOT_PASSWORD" --authenticationDatabase admin --eval '${js}'`]));
  return {postgres,mongodb};
 }

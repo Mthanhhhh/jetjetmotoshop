@@ -45,11 +45,6 @@ public class AiAuditController {
                       "select id,created_at,expires_at,cancelled_at,confirmed_order_id from"
                           + " chat_order_draft where conversation_id=? order by created_at desc",
                       log.getConversationId()));
-              row.put(
-                  "tickets",
-                  db.queryForList(
-                      "select id,status from customer_ticket where conversation_id=? order by id",
-                      log.getConversationId()));
               return row;
             })
         .toList();

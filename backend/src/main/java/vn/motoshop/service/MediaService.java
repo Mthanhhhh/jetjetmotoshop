@@ -5,7 +5,6 @@ import java.security.*;
 import java.util.*;
 import javax.imageio.ImageIO;
 import org.springframework.http.HttpStatus;
-import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Service;
 import org.springframework.web.multipart.MultipartFile;
 import vn.motoshop.config.CloudinaryProperties;
@@ -15,12 +14,14 @@ import vn.motoshop.exception.ApiException;
 public class MediaService {
   private final CloudinaryGateway cloud;
   private final CloudinaryProperties config;
-  private final JdbcTemplate db;
 
   @org.springframework.beans.factory.annotation.Value("${app.media.public-map:}")
   private String publicMapFile;
 
   private Map<String, String> publicUrls = Map.of();
+  private final com.github.benmanes.caffeine.cache.Cache<Long, java.util.concurrent.atomic.AtomicInteger> reviewUploads =
+      com.github.benmanes.caffeine.cache.Caffeine.newBuilder().maximumSize(10000)
+          .expireAfterWrite(java.time.Duration.ofHours(24)).build();
 
   @jakarta.annotation.PostConstruct
   void loadPublicUrls() throws IOException {
@@ -41,10 +42,9 @@ public class MediaService {
     }
   }
 
-  public MediaService(CloudinaryGateway cloud, CloudinaryProperties config, JdbcTemplate db) {
+  public MediaService(CloudinaryGateway cloud, CloudinaryProperties config) {
     this.cloud = cloud;
     this.config = config;
-    this.db = db;
   }
 
   public static String hash(byte[] data) {
@@ -63,21 +63,20 @@ public class MediaService {
               + " CLOUDINARY_API_SECRET vào .env của backend rồi khởi động lại.");
   }
 
-  public Map<String, Object> upload(MultipartFile file, String purpose, Long owner)
-      throws IOException {
+  public Map<String, Object> upload(MultipartFile file, String purpose, Long owner) throws IOException {
     requireConfigured();
     byte[] bytes = file.getBytes();
     validate(bytes);
-    if ("REVIEW".equals(purpose)
-        && db.queryForObject(
-                "select count(*) from media_asset where uploaded_by_id=? and purpose='REVIEW' and"
-                    + " created_at>now()-interval '24 hours'",
-                Integer.class,
-                owner)
-            >= 20)
-      throw ApiException.conflict(
-          "Bạn đã tải đủ 20 ảnh đánh giá hôm nay; vui lòng thử lại ngày sau");
-    return store(bytes, purpose, owner, null);
+    java.util.concurrent.atomic.AtomicInteger quota = null;
+    if ("REVIEW".equals(purpose)) {
+      quota = reviewUploads.get(owner, key -> new java.util.concurrent.atomic.AtomicInteger());
+      if (quota.incrementAndGet() > 20) {
+        quota.decrementAndGet();
+        throw ApiException.conflict("Bạn đã tải đủ 20 ảnh đánh giá; vui lòng thử lại sau");
+      }
+    }
+    try { return store(bytes, purpose, owner, null); }
+    catch (RuntimeException ex) { if (quota != null) quota.decrementAndGet(); throw ex; }
   }
 
   public static void validate(byte[] bytes) throws IOException {
@@ -109,106 +108,33 @@ public class MediaService {
     }
   }
 
-  // No overwrite: retrying the same bytes has the same public ID and never replaces another image.
   public Map<String, Object> store(byte[] bytes, String purpose, Long owner, String legacyPath) {
     requireConfigured();
-    if (owner == null || !Set.of("CATALOG", "REVIEW", "MIGRATION").contains(purpose))
+    if (owner == null || !Set.of("CATALOG", "REVIEW").contains(purpose) || legacyPath != null)
       throw new IllegalArgumentException("Loại ảnh không hợp lệ");
-    String digest = hash(bytes);
-    String publicId =
-        config.folder()
-            + "/"
-            + (legacyPath == null
-                ? purpose.toLowerCase(Locale.ROOT) + "/" + owner + "/" + digest
-                : "catalog/"
-                    + hash(
-                        (legacyPath + ":" + digest)
-                            .getBytes(java.nio.charset.StandardCharsets.UTF_8)));
-    var existing =
-        db.queryForList(
-            "select * from media_asset where cloud_name=? and public_id=?",
-            config.getCloudName(),
-            publicId);
-    if (!existing.isEmpty()) return view(existing.getFirst());
+    String publicId = config.folder() + "/" + purpose.toLowerCase(Locale.ROOT) + "/" + owner + "/" + hash(bytes);
     var uploaded = cloud.upload(bytes, publicId);
-    // Network upload occurs before this short database write, outside a SQL transaction.
-    String conflict =
-        legacyPath == null
-            ? "on conflict(cloud_name,public_id) do nothing"
-            : "on conflict(cloud_name,legacy_path) do update set previous_urls=case when"
-                  + " media_asset.secure_url<>excluded.secure_url then"
-                  + " array_append(media_asset.previous_urls,media_asset.secure_url) else"
-                  + " media_asset.previous_urls"
-                  + " end,public_id=excluded.public_id,secure_url=excluded.secure_url,checksum=excluded.checksum,bytes=excluded.bytes,width=excluded.width,height=excluded.height,format=excluded.format";
-    db.update(
-        "insert into"
-            + " media_asset(cloud_name,public_id,secure_url,legacy_path,checksum,purpose,uploaded_by_id,bytes,width,height,format)"
-            + " values(?,?,?,?,?,?,?,?,?,?,?) "
-            + conflict,
-        config.getCloudName(),
-        publicId,
-        uploaded.url(),
-        legacyPath,
-        digest,
-        purpose,
-        owner,
-        uploaded.bytes(),
-        uploaded.width(),
-        uploaded.height(),
-        uploaded.format());
-    return view(
-        db.queryForMap(
-            "select * from media_asset where cloud_name=? and public_id=?",
-            config.getCloudName(),
-            publicId));
+    return Map.of("id", uploaded.publicId(), "url", uploaded.url(), "publicId", uploaded.publicId(),
+        "width", uploaded.width(), "height", uploaded.height(), "bytes", uploaded.bytes(), "format", uploaded.format());
   }
 
-  private Map<String, Object> view(Map<String, Object> row) {
-    return Map.of(
-        "id",
-        row.get("id"),
-        "url",
-        row.get("secure_url"),
-        "publicId",
-        row.get("public_id"),
-        "width",
-        row.get("width"),
-        "height",
-        row.get("height"),
-        "bytes",
-        row.get("bytes"),
-        "format",
-        row.get("format"));
-  }
-
-  public Map<String, String> urls() {
-    var result = new LinkedHashMap<String, String>(publicUrls);
-    db.query(
-        "select legacy_path,secure_url,previous_urls from media_asset where cloud_name=? and"
-            + " legacy_path is not null",
-        rs -> {
-          result.put(rs.getString(1), rs.getString(2));
-          var prior = rs.getArray(3);
-          if (prior != null)
-            for (String url : (String[]) prior.getArray()) result.put(url, rs.getString(2));
-        },
-        config.getCloudName());
-    return result;
-  }
+  public Map<String, String> urls() { return publicUrls; }
 
   public void validateReviewImages(Long owner, List<String> urls, List<String> previous) {
     if (urls == null) return;
+    String suffix = "/" + config.folder() + "/review/" + owner + "/";
     for (String url : urls) {
       if (previous != null && previous.contains(url)) continue;
-      Integer count =
-          db.queryForObject(
-              "select count(*) from media_asset where uploaded_by_id=? and purpose='REVIEW' and"
-                  + " secure_url=?",
-              Integer.class,
-              owner,
-              url);
-      if (count == null || count == 0)
+      try {
+        var uri = java.net.URI.create(url);
+        String path = uri.getPath();
+        if (!"https".equals(uri.getScheme()) || !"res.cloudinary.com".equals(uri.getHost())
+            || !path.startsWith("/" + config.getCloudName() + "/image/upload/")
+            || !path.matches(".*" + java.util.regex.Pattern.quote(suffix) + "[a-f0-9]{64}\\.[a-zA-Z0-9]+"))
+          throw new IllegalArgumentException();
+      } catch (IllegalArgumentException ex) {
         throw ApiException.conflict("Ảnh đánh giá phải được tải lên từ tài khoản của bạn");
+      }
     }
   }
 }

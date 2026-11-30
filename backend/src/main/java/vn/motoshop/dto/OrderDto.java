@@ -52,7 +52,7 @@ public record OrderDto(
         o.getUser().getId(),
         o.getOrderType(),
         o.getStatus(),
-        o.getPaymentMethod(),
+        "CASH",
         o.getCustomerName(),
         o.getPhone(),
         o.getAddress(),

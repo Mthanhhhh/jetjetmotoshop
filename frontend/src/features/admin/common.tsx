@@ -1,6 +1,9 @@
 import type { ReactNode } from "react";
 import { Button, Modal } from "../../components/ui";
 export const statusLabel: Record<string, string> = {
+  CASH_TOTAL: "Tổng tiền mặt đã nhận",
+  CASH_REFUND: "Hoàn tiền mặt",
+  REFUND: "Hoàn tiền mặt",
   NEW: "Chờ xử lý",
   DELIVERY_FAILED: "Giao thất bại",
   NO_SHOW: "Khách không đến nhận",

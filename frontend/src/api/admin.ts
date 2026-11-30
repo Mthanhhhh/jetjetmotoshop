@@ -25,26 +25,7 @@ export type ProductBody = Pick<
   | "seoTitle"
   | "seoDescription"
 > & { brandId: number; categoryId: number };
-export interface Consultation {
-  id: number;
-  productId: number;
-  productName: string;
-  requestType: string;
-  customerName: string;
-  phone: string;
-  note: string;
-  status: string;
-  createdAt: string;
-}
-export interface AdminArticle {
-  id: string;
-  slug: string;
-  title: string;
-  type: string;
-  content: string;
-  status: string;
-  createdAt: string;
-}
+
 export interface SalesStats {
   from: string;
   to: string;
@@ -90,37 +71,7 @@ export const adminApi = {
     (await api.get<Order>(`/admin/orders/${id}`)).data,
   orderStatus: async (id: number, status: string) =>
     (await api.patch<Order>(`/admin/orders/${id}/status`, { status })).data,
-  consultations: async (page: number) =>
-    (
-      await api.get<Page<Consultation>>("/admin/consultations", {
-        params: { page, size: 12 },
-      })
-    ).data,
-  consultationStatus: async (id: number, status: string) =>
-    (
-      await api.patch<Consultation>(`/admin/consultations/${id}/status`, {
-        status,
-      })
-    ).data,
-  articles: async (page: number) =>
-    (
-      await api.get<Page<AdminArticle>>("/admin/articles", {
-        params: { page, size: 12 },
-      })
-    ).data,
-  saveArticle: async (
-    body: Omit<AdminArticle, "id" | "createdAt">,
-    id?: string,
-  ) =>
-    (id
-      ? await api.put<AdminArticle>(
-          `/admin/articles/${encodeURIComponent(id)}`,
-          body,
-        )
-      : await api.post<AdminArticle>("/admin/articles", body)
-    ).data,
-  archiveArticle: async (id: string) =>
-    api.delete(`/admin/articles/${encodeURIComponent(id)}`),
+
   users: async (page: number) =>
     (await api.get<Page<User>>("/admin/users", { params: { page, size: 12 } }))
       .data,
@@ -156,10 +107,9 @@ export const adminApi = {
   },
   reindex: async (onlyMissing = false) =>
     (
-      await api.post<{ products: number; articles: number }>(
-        "/admin/ai/reindex",
-        undefined,
-        { timeout: 900000, params: { onlyMissing } },
-      )
+      await api.post<{ products: number }>("/admin/ai/reindex", undefined, {
+        timeout: 900000,
+        params: { onlyMissing },
+      })
     ).data,
 };

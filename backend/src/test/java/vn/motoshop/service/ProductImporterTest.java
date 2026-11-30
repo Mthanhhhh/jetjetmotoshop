@@ -397,8 +397,6 @@ class ProductImporterTest {
         null,
         0,
         0.0,
-        null,
-        java.util.Map.of(),
-        null);
+        java.util.Map.of());
   }
 }

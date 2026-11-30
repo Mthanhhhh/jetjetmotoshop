@@ -104,7 +104,7 @@ public class CounterSalesService {
         new CheckoutRequest(
             r.requestId(),
             OrderType.RETAIL,
-            PaymentMethod.COD,
+            "CASH",
             r.customerName(),
             r.phone(),
             "Mua trực tiếp tại cửa hàng",
@@ -132,7 +132,7 @@ public class CounterSalesService {
         for (Long id : input.vehicleIds()) store.assignVehicle(id, item.getId());
       }
     if (r.cashReceived() != null && r.cashReceived().signum() > 0)
-      store.collect(order.id(), r.cashReceived(), "COUNTER-" + r.requestId());
+      store.confirmCash(order.id(), r.cashReceived(), BigDecimal.ZERO);
     orders.transition(order.id(), OrderStatus.READY_FOR_PICKUP);
     return orders.admin(order.id());
   }

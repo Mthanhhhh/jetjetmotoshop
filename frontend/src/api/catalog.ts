@@ -1,12 +1,5 @@
 import { api } from "./client";
-import type {
-  Article,
-  Page,
-  Product,
-  Reference,
-  Review,
-  Recommendation,
-} from "./types";
+import type { Page, Product, Reference, Review, Recommendation } from "./types";
 export type Filters = {
   type?: string;
   brandId?: string;
@@ -30,14 +23,7 @@ export const catalog = {
   categories: async () =>
     (await api.get<Page<Reference>>("/categories", { params: { size: 100 } }))
       .data.content,
-  articles: async (page = 0, kind?: "news" | "policies") =>
-    (
-      await api.get<Page<Article>>("/articles", {
-        params: { page, size: 12, kind },
-      })
-    ).data,
-  article: async (slug: string) =>
-    (await api.get<Article>(`/articles/${encodeURIComponent(slug)}`)).data,
+
   reviews: async (id: number, page = 0) =>
     (
       await api.get<Page<Review>>(`/products/${id}/reviews`, {

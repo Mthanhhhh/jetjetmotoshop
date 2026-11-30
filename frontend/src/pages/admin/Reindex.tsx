@@ -1,10 +1,10 @@
-import { AiAuditPanel } from "../../features/admin/AiAuditPanel";
 import { useState } from "react";
 import { create } from "zustand";
 import { adminApi } from "../../api/admin";
 import { errorMessage } from "../../api/client";
 import { Button } from "../../components/ui";
-import { Heading, Confirm } from "../../features/admin/common";
+import { AiAuditPanel } from "../../features/admin/AiAuditPanel";
+import { Confirm, Heading } from "../../features/admin/common";
 const job = create<{ busy: boolean; result: string; error: string }>(() => ({
   busy: false,
   result: "",
@@ -19,7 +19,7 @@ export default function Reindex() {
     try {
       const r = await adminApi.reindex(onlyMissing);
       job.setState({
-        result: `Hoàn tất: ${r.products} sản phẩm công khai và ${r.articles} bài viết đã được xử lý.`,
+        result: `Hoàn tất: ${r.products} sản phẩm công khai đã được xử lý.`,
       });
     } catch (e) {
       job.setState({
@@ -36,9 +36,9 @@ export default function Reindex() {
       <div className="card form-stack">
         <h2>Cập nhật không gian tìm kiếm</h2>
         <p>
-          Đọc sản phẩm SQL, thông số và bài viết Mongo để cập nhật vector bằng
-          model embedding đang cấu hình. Không đổi số chiều và không xóa/reset
-          toàn bảng. Thao tác có thể dùng quota nhà cung cấp và mất vài phút.
+          Đọc sản phẩm SQL, thông số Mongo để cập nhật vector bằng model
+          embedding đang cấu hình. Không đổi số chiều và không xóa/reset toàn
+          bảng. Thao tác có thể dùng quota nhà cung cấp và mất vài phút.
         </p>
         <Button disabled={busy} onClick={() => setConfirm(true)}>
           {busy ? "Đang reindex…" : "Reindex dữ liệu hiện tại"}
@@ -69,8 +69,8 @@ export default function Reindex() {
         onConfirm={() => void run()}
         busy={busy}
       >
-        Toàn bộ catalog/bài viết được xử lý theo quyền ADMIN. Giữ nguyên
-        model/số chiều hiện tại; không có thao tác reset database.
+        Toàn bộ sản phẩm được xử lý theo quyền ADMIN. Giữ nguyên model/số chiều
+        hiện tại; không có thao tác reset database.
       </Confirm>
     </>
   );

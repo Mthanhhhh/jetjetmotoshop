@@ -15,6 +15,8 @@ public class Refund {
   @GeneratedValue(strategy = GenerationType.IDENTITY)
   private Long id;
 
+  private boolean voided;
+
   @ManyToOne(optional = false)
   private Order order;
 

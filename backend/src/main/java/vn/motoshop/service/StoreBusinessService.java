@@ -16,16 +16,14 @@ import vn.motoshop.security.CurrentUser;
 public class StoreBusinessService {
   private final EntityManager db;
   private final CurrentUser current;
-  private final NotificationService notifications;
 
   @org.springframework.beans.factory.annotation.Value("${app.orders.return-days:7}")
   private int returnDays;
 
   public StoreBusinessService(
-      EntityManager db, CurrentUser current, NotificationService notifications) {
+      EntityManager db, CurrentUser current) {
     this.db = db;
     this.current = current;
-    this.notifications = notifications;
   }
 
   public User actor() {
@@ -245,7 +243,7 @@ public class StoreBusinessService {
     db.persist(h);
   }
 
-  public void movement(
+  public StockMovement movement(
       Product p, ProductVariant variant, int quantity, String reason, Long orderId) {
     var m = new StockMovement();
     m.setProduct(p);
@@ -255,6 +253,7 @@ public class StoreBusinessService {
     m.setOrderId(orderId);
     m.setActor(actor());
     db.persist(m);
+    return m;
   }
 
   @PreAuthorize("hasRole('ADMIN')")
@@ -373,83 +372,41 @@ public class StoreBusinessService {
     db.persist(assignment);
   }
 
-  public void history(Order order, String previous, String next) {
-    var h = new OrderStatusHistory();
-    h.setOrder(order);
-    h.setChangedBy(actor());
-    h.setPreviousStatus(previous);
-    h.setStatus(next);
-    db.persist(h);
-    if (order.getUser().isEnabled())
-      notifications.send(
-          order.getUser(),
-          "Đơn #" + order.getId(),
-          "Trạng thái đơn: " + next,
-          "/don-hang/" + order.getId());
-  }
-
-  private BigDecimal received(Order order) {
-    return db.createQuery(
-            "select coalesce(sum(p.amount),0) from Payment p where p.order=:o", BigDecimal.class)
-        .setParameter("o", order)
-        .getSingleResult()
-        .subtract(
-            db.createQuery(
-                    "select coalesce(sum(a.payment.amount),0) from CashAdjustment a where"
-                        + " a.order=:o and a.payment is not null",
-                    BigDecimal.class)
-                .setParameter("o", order)
-                .getSingleResult());
-  }
+  private BigDecimal received(Order order) { return order.getCashReceived(); }
 
   private BigDecimal refunded(Order order) {
-    return db.createQuery(
-            "select coalesce(sum(r.amount),0) from Refund r where r.order=:o", BigDecimal.class)
-        .setParameter("o", order)
-        .getSingleResult()
-        .subtract(
-            db.createQuery(
-                    "select coalesce(sum(a.refund.amount),0) from CashAdjustment a where a.order=:o"
-                        + " and a.refund is not null",
-                    BigDecimal.class)
-                .setParameter("o", order)
-                .getSingleResult());
+    return db.createQuery("select coalesce(sum(r.amount),0) from Refund r where r.order=:o and r.voided=false", BigDecimal.class)
+        .setParameter("o", order).getSingleResult();
   }
 
   public BigDecimal outstanding(Order order) {
     return order.getTotalAmount().subtract(received(order));
   }
 
+
+
   @PreAuthorize("hasRole('ADMIN')")
-  public Long collect(Long orderId, BigDecimal amount, String key) {
+  public Long confirmCash(Long orderId, BigDecimal receivedTotal, BigDecimal expectedReceived) {
     var order = lockedOrder(orderId);
-    var existing =
-        db.createQuery("select p from Payment p where p.receiptKey=:key", Payment.class)
-            .setParameter("key", key)
-            .getResultStream()
-            .findFirst();
-    if (existing.isPresent()) {
-      var p = existing.get();
-      if (!p.getOrder().getId().equals(orderId) || p.getAmount().compareTo(amount) != 0)
-        throw ApiException.conflict("Mã phiếu thu đã dùng cho giao dịch khác");
-      return p.getId();
-    }
-    if ("CANCELLED".equals(order.getStatus())
-        || amount.signum() <= 0
-        || amount.compareTo(outstanding(order)) > 0)
-      throw ApiException.conflict("Số tiền thu vượt số phải trả hoặc đơn đã hủy");
-    var p = new Payment();
-    p.setOrder(order);
-    p.setAmount(amount);
-    p.setCollectedBy(actor());
-    p.setReceiptKey(key);
-    db.persist(p);
-    order.setPaymentReview(outstanding(order).signum() > 0 && "DONE".equals(order.getStatus()));
+    if (receivedTotal == null || expectedReceived == null || receivedTotal.signum() < 0
+        || expectedReceived.signum() < 0 || receivedTotal.scale() > 2
+        || receivedTotal.precision() - receivedTotal.scale() > 13)
+      throw ApiException.conflict("Tổng tiền mặt không hợp lệ");
+    BigDecimal before = order.getCashReceived();
+    // A repeated confirmation is a no-op, even when the original response was lost.
+    if (receivedTotal.compareTo(before) == 0) return orderId;
+    if (before.compareTo(expectedReceived) != 0)
+      throw ApiException.conflict("Số tiền đã thay đổi; tải lại đơn trước khi xác nhận");
+    if ("CANCELLED".equals(order.getStatus()) || receivedTotal.compareTo(before) < 0
+        || receivedTotal.compareTo(order.getTotalAmount()) > 0)
+      throw ApiException.conflict("Không được giảm tiền đã nhận, thu vượt tổng đơn hoặc thu đơn đã hủy");
+    order.setCashReceived(receivedTotal);
+    order.setCashReceivedAt(Instant.now());
+    order.setCashReceivedBy(actor());
+    order.setPaymentReview("DONE".equals(order.getStatus()) && outstanding(order).signum() > 0);
     var event = new OutboxEvent();
-    event.setOrderId(orderId);
-    event.setType("CASH_COLLECTED");
-    db.persist(event);
-    return p.getId();
+    event.setOrderId(orderId); event.setType("CASH_COLLECTED"); db.persist(event);
+    return orderId;
   }
 
   private Long cashRefund(
@@ -657,12 +614,6 @@ public class StoreBusinessService {
     claim.setVehicleUnit(unit);
     claim.setIssue(issue);
     db.persist(claim);
-    var history = new WarrantyHistory();
-    history.setClaim(claim);
-    history.setActor(actor());
-    history.setStatus("PENDING");
-    history.setNote(issue);
-    db.persist(history);
     return claim.getId();
   }
 
@@ -726,30 +677,13 @@ public class StoreBusinessService {
             .anyMatch(a -> a.getAuthority().equals("ROLE_ADMIN"));
     if (!seller && !order.getUser().getId().equals(current.id())) throw ApiException.notFound();
     var list = new ArrayList<Ledger>();
-    db.createQuery("select p from Payment p where p.order=:o", Payment.class)
-        .setParameter("o", order)
-        .getResultList()
-        .forEach(
-            p ->
-                list.add(new Ledger(p.getId(), "CASH_RECEIPT", p.getAmount(), p.getCollectedAt())));
-    db.createQuery("select r from Refund r where r.order=:o", Refund.class)
+    if (order.getCashReceived().signum() > 0)
+      list.add(new Ledger(order.getId(), "CASH_TOTAL", order.getCashReceived(), order.getCashReceivedAt()));
+    db.createQuery("select r from Refund r where r.order=:o and r.voided=false", Refund.class)
         .setParameter("o", order)
         .getResultList()
         .forEach(
             r -> list.add(new Ledger(r.getId(), "CASH_REFUND", r.getAmount(), r.getRefundedAt())));
-    db.createQuery("select a from CashAdjustment a where a.order=:o", CashAdjustment.class)
-        .setParameter("o", order)
-        .getResultList()
-        .forEach(
-            a ->
-                list.add(
-                    new Ledger(
-                        a.getId(),
-                        a.getPayment() != null ? "REVERSE_RECEIPT" : "REVERSE_REFUND",
-                        a.getPayment() != null
-                            ? a.getPayment().getAmount()
-                            : a.getRefund().getAmount(),
-                        a.getCreatedAt())));
     list.sort(Comparator.comparing(Ledger::at));
     return list;
   }

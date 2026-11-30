@@ -51,7 +51,7 @@ class ChatFallbackTest {
         .containsExactly("meta", "delta", "done");
     assertThat(chunks.toString())
         .contains("tạm gián đoạn", "chưa xác minh")
-        .doesNotContain("token=", "api-key");
+        .doesNotContain("token=", "api-key", "chuyển quản lý");
     verify(ownership).release("test-conversation");
     verify(memory).saveAll(eq("test-conversation"), argThat(messages -> messages.size() == 2));
   }

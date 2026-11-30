@@ -22,5 +22,8 @@ public class StockMovement {
   private int quantity;
   private String reason;
   private Long orderId;
+  private java.util.UUID receiptKey;
+  private String receiptPayload;
+  private java.math.BigDecimal unitCost;
   private Instant createdAt = Instant.now();
 }

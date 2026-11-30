@@ -11,13 +11,11 @@ import vn.motoshop.entity.*;
 public class ReservationExpiryService {
   private final EntityManager db;
   private final StoreBusinessService store;
-  private final NotificationService notifications;
 
   public ReservationExpiryService(
-      EntityManager db, StoreBusinessService store, NotificationService notifications) {
+      EntityManager db, StoreBusinessService store) {
     this.db = db;
     this.store = store;
-    this.notifications = notifications;
   }
 
   @Scheduled(fixedDelayString = "${app.orders.expiry-poll-ms:60000}")
@@ -25,8 +23,7 @@ public class ReservationExpiryService {
   public void expire() {
     var rows =
         db.createNativeQuery(
-                "select * from orders where status='NEW'and reserved_until<=now()and not"
-                    + " exists(select 1 from payment p where p.order_id=orders.id) order by id"
+                "select * from orders where status='NEW' and reserved_until<=now() and cash_received=0 order by id"
                     + " limit 25 for update skip locked",
                 Order.class)
             .getResultList();
@@ -51,18 +48,7 @@ public class ReservationExpiryService {
           .setParameter("o", o)
           .executeUpdate();
       o.setStatus("CANCELLED");
-      var history = new OrderStatusHistory();
-      history.setOrder(o);
-      history.setPreviousStatus("NEW");
-      history.setStatus("CANCELLED");
-      history.setReason("SYSTEM:RESERVATION_EXPIRED");
-      history.setChangedAt(Instant.now());
-      db.persist(history);
-      notifications.send(
-          o.getUser(),
-          "Đơn #" + o.getId() + " hết hạn giữ hàng",
-          "Đơn chưa được xác nhận và chưa thu tiền đã được hủy; hàng được trả lại kho.",
-          "/don-hang/" + o.getId());
+
     }
   }
 }

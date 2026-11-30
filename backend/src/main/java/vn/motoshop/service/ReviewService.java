@@ -166,8 +166,7 @@ public class ReviewService {
         new Update()
             .set("adminReply", content.trim())
             .set("repliedAt", Instant.now())
-            .set("repliedBy", current.id())
-            .push("replyHistory", new Review.Reply(content.trim(), current.id(), Instant.now())),
+            .set("repliedBy", current.id()),
         Review.class);
   }
 

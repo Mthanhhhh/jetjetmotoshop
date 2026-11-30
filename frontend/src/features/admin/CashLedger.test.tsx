@@ -9,24 +9,22 @@ function renderLedger(kind: "RECEIPT" | "REFUND", cancelled: boolean) {
   client.setQueryData(
     ["cash-ledger", 1],
     [
-      { id: 1, kind: "CASH_RECEIPT", amount: 120, at: "2026-11-27T00:00:00Z" },
+      {
+        id: 1,
+        kind: "CASH_TOTAL",
+        amount: cancelled ? 120 : 80,
+        at: "2026-11-27T00:00:00Z",
+      },
       ...(kind === "REFUND"
         ? [
             {
               id: 2,
               kind: "CASH_REFUND",
-              amount: 120,
+              amount: 80,
               at: "2026-11-27T00:00:00Z",
             },
           ]
         : []),
-      {
-        id: 3,
-        kind: "REVERSE_" + kind,
-        amount: 120,
-        at: "2026-11-27T00:00:00Z",
-      },
-      { id: 4, kind: "CASH_" + kind, amount: 80, at: "2026-11-27T00:00:00Z" },
     ],
   );
   client.setQueryData(["cash-documents", 1], []);
@@ -41,20 +39,22 @@ function renderLedger(kind: "RECEIPT" | "REFUND", cancelled: boolean) {
   return container;
 }
 
-it("allows refunding the remaining 40 after a refund of 120 is corrected to 80", () => {
+it("limits refunds to the remaining collected cash", () => {
   const view = renderLedger("REFUND", true);
   expect(view.querySelector('input[name="amount"]')?.getAttribute("max")).toBe(
     "40",
   );
-  expect(view.textContent).toContain("Đảo phiếu hoàn");
+
   expect(view.textContent).toContain("Xác nhận đã hoàn tiền");
 });
 
-it("collects only the remaining 40 after a receipt of 120 is corrected to 80", () => {
+it("uses the cumulative total for cash confirmation", () => {
   const view = renderLedger("RECEIPT", false);
   expect(view.querySelector('input[name="amount"]')?.getAttribute("max")).toBe(
-    "40",
+    "120",
   );
-  expect(view.textContent).toContain("Đảo phiếu thu");
+  expect(view.querySelector('input[name="amount"]')?.getAttribute("min")).toBe(
+    "81",
+  );
   expect(view.textContent).toContain("Xác nhận đã nhận tiền");
 });

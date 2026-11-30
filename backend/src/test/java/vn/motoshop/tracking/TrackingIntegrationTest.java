@@ -29,7 +29,6 @@ import vn.motoshop.document.UserProfile;
 import vn.motoshop.dto.CartRequests;
 import vn.motoshop.dto.CheckoutRequest;
 import vn.motoshop.entity.OrderType;
-import vn.motoshop.entity.PaymentMethod;
 import vn.motoshop.entity.User;
 import vn.motoshop.repository.UserRepository;
 import vn.motoshop.security.JwtService;
@@ -419,14 +418,14 @@ class TrackingIntegrationTest {
                     new CheckoutRequest(
                         UUID.randomUUID(),
                         OrderType.RETAIL,
-                        PaymentMethod.COD,
+                        "CASH",
                         "Khách demo",
                         "0900000000",
                         "Demo",
                         null)));
     assertThat(result.status()).isEqualTo("NEW");
     var admin = users.findByUsernameIgnoreCase("admin1").orElseThrow();
-    as(admin, () -> cash.collect(result.id(), result.totalAmount(), "track-cash-" + result.id()));
+    as(admin, () -> cash.confirmCash(result.id(), result.totalAmount(), java.math.BigDecimal.ZERO));
     as(admin, () -> orders.transition(result.id(), vn.motoshop.entity.OrderStatus.CONFIRMED));
     as(admin, () -> orders.transition(result.id(), vn.motoshop.entity.OrderStatus.SHIPPING));
     as(admin, () -> orders.transition(result.id(), vn.motoshop.entity.OrderStatus.DONE));
@@ -710,29 +709,7 @@ class TrackingIntegrationTest {
         .isZero();
   }
 
-  @Test
-  void guestConsultationProducesServerEventOnlyAfterConsent() throws Exception {
-    var b = consent(null, true);
-    mvc.perform(
-            post("/api/consultations")
-                .cookie(b.cookie())
-                .contentType("application/json")
-                .content(
-                    "{\"productId\":1,\"requestType\":\"TEST_RIDE\",\"customerName\":\"Khách"
-                        + " demo\",\"phone\":\"0900000000\"}"))
-        .andExpect(status().isCreated());
-    var e =
-        db.findOne(
-            Query.query(
-                Criteria.where("anonymousId")
-                    .is(b.anonymous().toString())
-                    .and("eventType")
-                    .is(EventType.CONSULTATION_SUBMIT)),
-            UserEvent.class);
-    assertThat(e).isNotNull();
-    assertThat(e.getUserId()).isNull();
-    assertThat(e.getKeyword()).isNull();
-  }
+
 
   @Test
   void analyticsUseVietnamDayBoundariesAndZeroCtrIsSafe() {
@@ -791,12 +768,6 @@ class TrackingIntegrationTest {
               new Document("owner", "phase10-plan")
                   .append("updatedAt", now)
                   .append("expiresAt", Date.from(Instant.now().plusSeconds(3600))));
-      db.getCollection("articles")
-          .insertOne(
-              new Document("slug", "phase10-plan-" + i)
-                  .append("status", "ACTIVE")
-                  .append("type", "ARTICLE")
-                  .append("createdAt", now));
     }
     explain(
         "product_details",
@@ -814,11 +785,6 @@ class TrackingIntegrationTest {
         new Document("owner", "phase10-plan"),
         new Document("updatedAt", -1),
         "owner_1_updatedAt_-1");
-    explain(
-        "articles",
-        new Document("status", "ACTIVE"),
-        new Document("createdAt", -1).append("slug", 1),
-        "status_1_createdAt_-1_slug_1");
   }
 
   private void explain(String collection, Document filter, Document sort, String index) {

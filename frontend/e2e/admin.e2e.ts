@@ -3,7 +3,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 const password =
   process.env.E2E_DEMO_PASSWORD ||
   JSON.parse(readFileSync("../.cache/phase9-roles.json", "utf8")).password;
-const fixtures = { orderId: 0, consultationId: 0 };
+const fixtures = { orderId: 0 };
 test.beforeAll(async ({ request }) => {
   const login = await request.post("/api/auth/login", {
     data: { username: "customer1", password },
@@ -22,7 +22,7 @@ test.beforeAll(async ({ request }) => {
     data: {
       requestId: crypto.randomUUID(),
       orderType: "RETAIL",
-      paymentMethod: "COD",
+      paymentMethod: "CASH",
       customerName: "PHASE9 E2E TEST",
       phone: "0900000000",
       address: "PHASE9 E2E test address",
@@ -31,18 +31,7 @@ test.beforeAll(async ({ request }) => {
   });
   expect(order.status()).toBe(201);
   fixtures.orderId = (await order.json()).id;
-  const consultation = await request.post("/api/consultations", {
-    headers,
-    data: {
-      productId: 1,
-      requestType: "TEST_RIDE",
-      customerName: "PHASE9 E2E TEST",
-      phone: "0900000000",
-      note: "PHASE9_E2E_TEST_ONLY",
-    },
-  });
-  expect(consultation.status()).toBe(201);
-  fixtures.consultationId = (await consultation.json()).id;
+
 });
 async function login(page: Page, user: string) {
   await page.goto("/dang-nhap");
@@ -201,24 +190,9 @@ test("phase9 seller creates SQL plus Mongo motorbike and helmet, public details 
     .selectOption("DONE");
   await page.getByRole("button", { name: "Xác nhận", exact: true }).click();
   await expect(page.locator(".admin-badge")).toHaveText("Hoàn thành");
-  await page.goto("/admin/consultations");
-  await page
-    .getByLabel(`Xử lý yêu cầu ${fixtures.consultationId}`)
-    .selectOption("CONTACTED");
-  await page.getByRole("button", { name: "Xác nhận", exact: true }).click();
-  await expect(
-    page.getByLabel(`Xử lý yêu cầu ${fixtures.consultationId}`),
-  ).toBeVisible();
-  await page
-    .getByLabel(`Xử lý yêu cầu ${fixtures.consultationId}`)
-    .selectOption("DONE");
-  await page.getByRole("button", { name: "Xác nhận", exact: true }).click();
-  await expect(
-    page.getByLabel(`Xử lý yêu cầu ${fixtures.consultationId}`),
-  ).toHaveCount(0);
   expect(errors).toEqual([]);
 });
-test("phase9 admin has full dashboard, articles and users", async ({
+test("phase9 admin has dashboard, AI and users", async ({
   page,
 }) => {
   const errors: string[] = [];
@@ -244,32 +218,6 @@ test("phase9 admin has full dashboard, articles and users", async ({
     path: "../docs/screenshots/phase9-dashboard-desktop.png",
     fullPage: true,
   });
-  await page.goto("/admin/articles");
-  await page
-    .getByRole("button", { name: "Thêm bài viết", exact: true })
-    .click();
-  const slug = `phase9-ui-article-${Date.now()}`;
-  await page.getByLabel("Tiêu đề", { exact: true }).fill("PHASE9 UI ARTICLE");
-  await page.getByLabel("Slug bài viết", { exact: true }).fill(slug);
-  await page
-    .getByLabel("Nội dung", { exact: true })
-    .fill(
-      "Nội dung bài viết thử nghiệm PHASE9 UI, không phải chính sách cửa hàng thật.",
-    );
-  await page
-    .getByLabel("Trạng thái bài", { exact: true })
-    .selectOption("ACTIVE");
-  await page.getByRole("button", { name: "Lưu bài viết", exact: true }).click();
-  await expect(page.getByRole("dialog")).toHaveCount(0);
-  await page
-    .getByRole("button", { name: "Thêm bài viết", exact: true })
-    .click();
-  await expect(page.getByLabel("Tiêu đề", { exact: true })).toHaveValue("");
-  await page.getByRole("button", { name: "Đóng", exact: true }).click();
-  await page.goto(`/bai-viet/${slug}`);
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-    "PHASE9 UI ARTICLE",
-  );
   await page.goto("/admin/users");
   await expect(
     page.getByRole("heading", { name: "Người dùng", exact: true }),

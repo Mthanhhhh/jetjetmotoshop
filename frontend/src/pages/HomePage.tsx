@@ -1,19 +1,19 @@
-import { useMediaUrls, mediaUrl } from "../features/catalog/mediaUrls";
-import { Link } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import {
+  Bike,
+  CircleCheck,
+  HardHat,
+  MapPin,
   ShieldCheck,
   Wrench,
-  MapPin,
-  Bike,
-  HardHat,
   Zap,
-  CircleCheck,
 } from "lucide-react";
+import { Link } from "react-router-dom";
 import { catalog } from "../api/catalog";
-import { Recommendations } from "../features/reco/Recommendations";
 import { ProductCard } from "../components/ProductCard";
 import { Skeleton, State } from "../components/ui";
+import { mediaUrl, useMediaUrls } from "../features/catalog/mediaUrls";
+import { Recommendations } from "../features/reco/Recommendations";
 import { useTitle } from "../hooks/useTitle";
 export default function HomePage() {
   const urls = useMediaUrls((s) => s.urls);
@@ -23,10 +23,7 @@ export default function HomePage() {
     queryFn: () =>
       catalog.products({ type: "MOTORBIKE", size: 4, sort: "newest" }),
   });
-  const articles = useQuery({
-    queryKey: ["articles", "news", 0],
-    queryFn: () => catalog.articles(0, "news"),
-  });
+
   return (
     <>
       <section className="hero">
@@ -191,40 +188,6 @@ export default function HomePage() {
               KHÁM PHÁ.
             </span>
           </div>
-        </section>
-        <section className="section">
-          <div className="section-head">
-            <div>
-              <span className="eyebrow">HIỂU XE. YÊU HÀNH TRÌNH.</span>
-              <h2>Góc đam mê</h2>
-            </div>
-            <Link className="text-link" to="/tin-tuc">
-              Tất cả bài viết
-            </Link>
-          </div>
-          {articles.data && (
-            <div className="article-grid">
-              {articles.data.content
-                .filter((a) => a.type === "ARTICLE")
-                .slice(0, 3)
-                .map((a, i) => (
-                  <Link
-                    className="article-card"
-                    key={a.slug}
-                    to={`/bai-viet/${a.slug}`}
-                  >
-                    <div className={`article-art art-${i}`}>
-                      <Bike size={60} />
-                      <span>CHUYỆN TRÊN ĐƯỜNG</span>
-                    </div>
-                    <span className="eyebrow">GÓC ĐAM MÊ</span>
-                    <h3>{a.title}</h3>
-                    <p>{a.content.slice(0, 110)}</p>
-                    <span className="text-link">Đọc câu chuyện</span>
-                  </Link>
-                ))}
-            </div>
-          )}
         </section>
       </div>
     </>

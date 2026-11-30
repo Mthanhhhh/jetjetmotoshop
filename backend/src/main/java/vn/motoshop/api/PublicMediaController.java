@@ -13,17 +13,14 @@ import vn.motoshop.service.*;
 @RestController
 public class PublicMediaController {
   private final MediaService media;
-  private final MediaMigrationService migration;
   private final CurrentUser current;
   private final OrderItemRepository purchases;
 
   public PublicMediaController(
       MediaService media,
-      MediaMigrationService migration,
       CurrentUser current,
       OrderItemRepository purchases) {
     this.media = media;
-    this.migration = migration;
     this.current = current;
     this.purchases = purchases;
   }
@@ -31,19 +28,6 @@ public class PublicMediaController {
   @GetMapping("/api/media/urls")
   public Map<String, String> urls() {
     return media.urls();
-  }
-
-  @GetMapping("/api/admin/media/cloudinary")
-  @PreAuthorize("hasRole('ADMIN')")
-  public Object status() throws java.io.IOException {
-    return migration.status();
-  }
-
-  @PostMapping("/api/admin/media/cloudinary/migrate")
-  @PreAuthorize("hasRole('ADMIN')")
-  @ResponseStatus(org.springframework.http.HttpStatus.ACCEPTED)
-  public void migrate() throws java.io.IOException {
-    migration.start(current.id());
   }
 
   @PostMapping(
@@ -59,9 +43,4 @@ public class PublicMediaController {
     return media.upload(file, "REVIEW", current.id());
   }
 
-  @PostMapping("/api/admin/media/cloudinary/stop")
-  @PreAuthorize("hasRole('ADMIN')")
-  public void stop() {
-    migration.stop();
-  }
 }

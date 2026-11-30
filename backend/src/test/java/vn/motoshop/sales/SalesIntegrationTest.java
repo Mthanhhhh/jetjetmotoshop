@@ -24,12 +24,10 @@ import org.springframework.test.web.servlet.MockMvc;
 import vn.motoshop.document.ProductDetails;
 import vn.motoshop.dto.CartRequests;
 import vn.motoshop.dto.CheckoutRequest;
-import vn.motoshop.dto.ConsultationRequestDto;
 import vn.motoshop.dto.OrderDto;
 import vn.motoshop.dto.ReviewRequest;
 import vn.motoshop.entity.OrderStatus;
 import vn.motoshop.entity.OrderType;
-import vn.motoshop.entity.PaymentMethod;
 import vn.motoshop.entity.User;
 import vn.motoshop.exception.ApiException;
 import vn.motoshop.mongo.CartRepository;
@@ -43,7 +41,6 @@ import vn.motoshop.service.CartService;
 import vn.motoshop.service.CartStore;
 import vn.motoshop.service.ChatOrderService;
 import vn.motoshop.service.CheckoutService;
-import vn.motoshop.service.ConsultationService;
 import vn.motoshop.service.OrderService;
 import vn.motoshop.service.ReviewService;
 import vn.motoshop.tracking.TrackingPublisher;
@@ -82,7 +79,6 @@ class SalesIntegrationTest {
   @Autowired ReviewService reviews;
   @Autowired ReviewRepository reviewRepository;
   @Autowired ProductDetailsRepository details;
-  @Autowired ConsultationService consultations;
   @Autowired JwtService jwt;
   @Autowired MockMvc mvc;
   @Autowired MongoTemplate mongoTemplate;
@@ -102,10 +98,7 @@ class SalesIntegrationTest {
     document.setModerationReason("Review under moderation");
     document.setModeratedBy(seller.getId());
     document.setRepliedBy(seller.getId());
-    document.setReplyHistory(
-        List.of(
-            new vn.motoshop.document.Review.Reply(
-                "Internal history", seller.getId(), java.time.Instant.now())));
+    document.setAdminReply("Current reply");
     reviewRepository.insert(document);
     try {
       mvc.perform(get("/api/me/reviews").header("Authorization", bearer(a)))
@@ -189,7 +182,7 @@ class SalesIntegrationTest {
     return jdbc.queryForObject("select stock_quantity from product where id=?", Integer.class, id);
   }
 
-  private CheckoutRequest request(OrderType type, PaymentMethod payment) {
+  private CheckoutRequest request(OrderType type, String payment) {
     return new CheckoutRequest(
         UUID.randomUUID(), type, payment, "Khách demo", "0900000000", "Địa chỉ demo", null);
   }
@@ -198,15 +191,15 @@ class SalesIntegrationTest {
     as(user, () -> carts.add(new CartRequests.Item(product, qty)));
   }
 
-  private OrderDto place(User user, Long product, int qty, PaymentMethod payment) {
+  private OrderDto place(User user, Long product, int qty, String payment) {
     add(user, product, qty);
     return as(user, () -> checkout.place(request(OrderType.RETAIL, payment)));
   }
 
   private OrderDto done(User user, Long product) {
-    var o = place(user, product, 1, PaymentMethod.COD);
+    var o = place(user, product, 1, "CASH");
     as(seller, () -> orders.transition(o.id(), OrderStatus.CONFIRMED));
-    as(seller, () -> cash.collect(o.id(), o.totalAmount(), "test-cash-" + o.id()));
+    as(seller, () -> cash.confirmCash(o.id(), o.totalAmount(), BigDecimal.ZERO));
     as(seller, () -> orders.transition(o.id(), OrderStatus.SHIPPING));
     return as(seller, () -> orders.transition(o.id(), OrderStatus.DONE));
   }
@@ -268,7 +261,7 @@ class SalesIntegrationTest {
     String body =
         "{\"requestId\":\""
             + key
-            + "\",\"orderType\":\"RETAIL\",\"paymentMethod\":\"COD\",\"customerName\":\"Khách\",\"phone\":\"0900000000\",\"address\":\"Demo\",\"price\":1,\"totalAmount\":1,\"items\":[{\"productId\":"
+            + "\",\"orderType\":\"RETAIL\",\"paymentMethod\":\"CASH\",\"customerName\":\"Khách\",\"phone\":\"0900000000\",\"address\":\"Demo\",\"price\":1,\"totalAmount\":1,\"items\":[{\"productId\":"
             + id
             + ",\"quantity\":99,\"unitPrice\":1}]}";
     var result =
@@ -341,7 +334,7 @@ class SalesIntegrationTest {
 
   private boolean purchaseOutcome(User user) {
     try {
-      as(user, () -> checkout.place(request(OrderType.RETAIL, PaymentMethod.COD)));
+      as(user, () -> checkout.place(request(OrderType.RETAIL, "CASH")));
       return true;
     } catch (ApiException ex) {
       assertThat(ex.status().value()).isEqualTo(409);
@@ -356,7 +349,7 @@ class SalesIntegrationTest {
     add(a, first, 1);
     add(a, second, 1);
     jdbc.update("update product set stock_quantity=0 where id=?", second);
-    var r = request(OrderType.RETAIL, PaymentMethod.COD);
+    var r = request(OrderType.RETAIL, "CASH");
     assertThatThrownBy(() -> as(a, () -> checkout.place(r))).isInstanceOf(ApiException.class);
     assertThat(stock(first)).isEqualTo(2);
     assertThat(stock(second)).isZero();
@@ -371,7 +364,7 @@ class SalesIntegrationTest {
     add(a, id, 1);
     jdbc.update("update product set status='ARCHIVED' where id=?", id);
     assertThatThrownBy(
-            () -> as(a, () -> checkout.place(request(OrderType.RETAIL, PaymentMethod.COD))))
+            () -> as(a, () -> checkout.place(request(OrderType.RETAIL, "CASH"))))
         .isInstanceOf(ApiException.class);
     assertThat(stock(id)).isEqualTo(2);
   }
@@ -379,7 +372,7 @@ class SalesIntegrationTest {
   @Test
   void customerCannotViewCancelOrPayAnotherCustomersOrder() throws Exception {
     Long id = product("ACCESSORY", 3, new BigDecimal("100000"));
-    var order = place(a, id, 1, PaymentMethod.COD);
+    var order = place(a, id, 1, "CASH");
     mvc.perform(get("/api/orders/" + order.id()).header("Authorization", bearer(b)))
         .andExpect(status().isNotFound());
     mvc.perform(post("/api/orders/" + order.id() + "/cancel").header("Authorization", bearer(b)))
@@ -394,7 +387,7 @@ class SalesIntegrationTest {
   @Test
   void cancellationRestoresExactlyOnceEvenWhenCustomerAndSellerRace() throws Exception {
     Long id = product("ACCESSORY", 5, new BigDecimal("100000"));
-    var order = place(a, id, 2, PaymentMethod.COD);
+    var order = place(a, id, 2, "CASH");
     assertThat(stock(id)).isEqualTo(3);
     var barrier = new CyclicBarrier(2);
     try (var pool = Executors.newFixedThreadPool(2)) {
@@ -421,7 +414,7 @@ class SalesIntegrationTest {
   @Test
   void transitionRulesAndCashOnlyPaymentAreEnforced() {
     Long id = product("ACCESSORY", 6, new BigDecimal("100000"));
-    var order = place(a, id, 1, PaymentMethod.COD);
+    var order = place(a, id, 1, "CASH");
     assertThatThrownBy(() -> as(a, () -> orders.payMine(order.id())))
         .isInstanceOf(ApiException.class);
     assertThatThrownBy(() -> as(seller, () -> orders.transition(order.id(), OrderStatus.SHIPPING)))
@@ -430,7 +423,7 @@ class SalesIntegrationTest {
     as(seller, () -> orders.transition(order.id(), OrderStatus.SHIPPING));
     assertThatThrownBy(() -> as(seller, () -> orders.transition(order.id(), OrderStatus.DONE)))
         .isInstanceOf(ApiException.class);
-    as(seller, () -> cash.collect(order.id(), order.totalAmount(), "cash-test-" + order.id()));
+    as(seller, () -> cash.confirmCash(order.id(), order.totalAmount(), BigDecimal.ZERO));
     as(seller, () -> orders.transition(order.id(), OrderStatus.DONE));
     assertThatThrownBy(() -> as(seller, () -> orders.transition(order.id(), OrderStatus.CANCELLED)))
         .isInstanceOf(ApiException.class);
@@ -442,11 +435,11 @@ class SalesIntegrationTest {
     Long bike = product("MOTORBIKE", 2, new BigDecimal("45000000"));
     add(a, bike, 1);
     assertThatThrownBy(
-            () -> as(a, () -> checkout.place(request(OrderType.DEPOSIT, PaymentMethod.BANKING))))
+            () -> as(a, () -> checkout.place(request(OrderType.DEPOSIT, "BANKING"))))
         .hasMessageContaining("tiền mặt");
     assertThat(stock(bike)).isEqualTo(2);
     assertThatThrownBy(
-            () -> as(a, () -> checkout.place(request(OrderType.RETAIL, PaymentMethod.BANKING))))
+            () -> as(a, () -> checkout.place(request(OrderType.RETAIL, "BANKING"))))
         .hasMessageContaining("tiền mặt");
     assertThat(stock(bike)).isEqualTo(2);
   }
@@ -460,7 +453,7 @@ class SalesIntegrationTest {
         .removePurchased(any());
     OrderDto order;
     try {
-      order = as(a, () -> checkout.place(request(OrderType.RETAIL, PaymentMethod.COD)));
+      order = as(a, () -> checkout.place(request(OrderType.RETAIL, "CASH")));
     } finally {
       reset(cartStore);
     }
@@ -478,13 +471,13 @@ class SalesIntegrationTest {
     var review = new ReviewRequest(5, "Đánh giá minh họa", List.of());
     assertThatThrownBy(() -> as(a, () -> reviews.create(id, review)))
         .isInstanceOf(ApiException.class);
-    var pending = place(a, id, 1, PaymentMethod.COD);
+    var pending = place(a, id, 1, "CASH");
     assertThatThrownBy(() -> as(a, () -> reviews.create(id, review)))
         .isInstanceOf(ApiException.class);
     as(seller, () -> orders.transition(pending.id(), OrderStatus.CONFIRMED));
     as(
         seller,
-        () -> cash.collect(pending.id(), pending.totalAmount(), "review-cash-" + pending.id()));
+        () -> cash.confirmCash(pending.id(), pending.totalAmount(), BigDecimal.ZERO));
     as(seller, () -> orders.transition(pending.id(), OrderStatus.SHIPPING));
     as(seller, () -> orders.transition(pending.id(), OrderStatus.DONE));
     as(a, () -> reviews.create(id, review));
@@ -501,55 +494,6 @@ class SalesIntegrationTest {
     mvc.perform(get("/api/products/" + id))
         .andExpect(status().isOk())
         .andExpect(jsonPath("$.reviewCount").value(2));
-  }
-
-  @Test
-  void guestConsultationAndStaffWorkflowRespectRolesAndTransitions() throws Exception {
-    Long id = product("MOTORBIKE", 2, new BigDecimal("30000000"));
-    String body =
-        "{\"productId\":"
-            + id
-            + ",\"requestType\":\"TEST_RIDE\",\"customerName\":\"Khách"
-            + " demo\",\"phone\":\"0900000000\"}";
-    var result =
-        mvc.perform(post("/api/consultations").contentType("application/json").content(body))
-            .andExpect(status().isCreated())
-            .andExpect(jsonPath("$.userId").isEmpty())
-            .andReturn();
-    Long cid =
-        tools.jackson.databind.json.JsonMapper.builder()
-            .build()
-            .readTree(result.getResponse().getContentAsString())
-            .get("id")
-            .asLong();
-    mvc.perform(get("/api/admin/consultations").header("Authorization", bearer(a)))
-        .andExpect(status().isForbidden());
-    assertThatThrownBy(
-            () -> as(seller, () -> consultations.transition(cid, ConsultationService.Status.DONE)))
-        .isInstanceOf(ApiException.class);
-    as(seller, () -> consultations.transition(cid, ConsultationService.Status.CONTACTED));
-    assertThat(
-            as(seller, () -> consultations.transition(cid, ConsultationService.Status.DONE))
-                .status())
-        .isEqualTo("DONE");
-    assertThatThrownBy(
-            () ->
-                as(
-                    seller,
-                    () -> consultations.transition(cid, ConsultationService.Status.CONTACTED)))
-        .isInstanceOf(ApiException.class);
-    var own =
-        as(
-            a,
-            () ->
-                consultations.submit(
-                    new ConsultationRequestDto(
-                        id,
-                        ConsultationRequestDto.Type.QUOTATION,
-                        "Khách demo",
-                        "0900000000",
-                        null)));
-    assertThat(own.userId()).isEqualTo(a.getId());
   }
 
   @Test
@@ -615,14 +559,14 @@ class SalesIntegrationTest {
   @Test
   void cashAndAdminStateRoutesWorkOverHttp() throws Exception {
     Long id = product("ACCESSORY", 5, new BigDecimal("100000"));
-    var order = place(a, id, 1, PaymentMethod.COD);
+    var order = place(a, id, 1, "CASH");
     mvc.perform(post("/api/orders/" + order.id() + "/pay").header("Authorization", bearer(a)))
         .andExpect(status().isConflict());
     mvc.perform(
-            post("/api/admin/orders/" + order.id() + "/cash-receipts")
+            post("/api/admin/orders/" + order.id() + "/cash-received")
                 .header("Authorization", bearer(seller))
                 .contentType("application/json")
-                .content("{\"amount\":100000,\"receiptKey\":\"http-cash-" + order.id() + "\"}"))
+                .content("{\"receivedTotal\":100000,\"expectedReceived\":0}"))
         .andExpect(status().isOk());
     for (String next : List.of("CONFIRMED", "SHIPPING", "DONE"))
       mvc.perform(
@@ -677,7 +621,7 @@ class SalesIntegrationTest {
     details.save(d);
     as(a, () -> carts.add(new CartRequests.Item(id, 2, "black")));
     as(a, () -> carts.add(new CartRequests.Item(id, 1, "red")));
-    var order = as(a, () -> checkout.place(request(OrderType.RETAIL, PaymentMethod.COD)));
+    var order = as(a, () -> checkout.place(request(OrderType.RETAIL, "CASH")));
     assertThat(order.items()).hasSize(2);
     assertThat(stock(id)).isEqualTo(2);
     d.setColors(

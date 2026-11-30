@@ -181,11 +181,6 @@ public class StarterDataInitializer implements ApplicationRunner {
           }
         }
         var d = details.findByProductId(id).orElseThrow();
-        if (p.hasNonNull("source"))
-          d.setSource(json.treeToValue(p.get("source"), ProductDetails.CatalogSource.class));
-        if (p.hasNonNull("imageSource"))
-          d.setImageSource(
-              json.treeToValue(p.get("imageSource"), ProductDetails.MediaSource.class));
         if (p.hasNonNull("specLabels"))
           d.setSpecLabels(
               json.convertValue(p.get("specLabels"), new TypeReference<Map<String, String>>() {}));
@@ -199,36 +194,12 @@ public class StarterDataInitializer implements ApplicationRunner {
         var compatible = new ArrayList<Long>();
         for (var s : p.path("compatibleSkus"))
           if (bySku.containsKey(s.asText())) compatible.add(bySku.get(s.asText()));
-        var fitments = new ArrayList<ProductDetails.Fitment>();
-        for (var f : p.path("starterFitments")) {
-          Long vehicle = bySku.get(f.path("vehicleSku").asText());
-          if (vehicle != null)
-            fitments.add(
-                new ProductDetails.Fitment(
-                    vehicle,
-                    f.path("modelYear").isNumber() ? f.path("modelYear").asInt() : null,
-                    variantIds.get(f.path("variantSku").asText())));
-        }
         mongo.updateFirst(
             Query.query(Criteria.where("productId").is(id)),
             new Update()
                 .set("compatibleModels", compatible)
-                .set("fitments", fitments)
                 .inc("revision", 1),
             ProductDetails.class);
-      }
-      var articles = json.readTree(root.resolve("data/starter/articles.json").toFile());
-      for (var a : articles) {
-        Document article = Document.parse(json.writeValueAsString(a));
-        var date = article.get("createdAt");
-        if (date instanceof Document value && value.getString("$date") != null)
-          article.put("createdAt", Date.from(Instant.parse(value.getString("$date"))));
-        mongo
-            .getCollection("articles")
-            .replaceOne(
-                new Document("_id", article.get("_id")),
-                article,
-                new com.mongodb.client.model.ReplaceOptions().upsert(true));
       }
       long expectedVariants = source.stream().mapToLong(p -> p.path("variants").size()).sum();
       if (products.count() != source.size()

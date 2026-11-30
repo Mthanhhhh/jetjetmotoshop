@@ -13,7 +13,6 @@ type Audit = {
   latencyMs: number;
   ts: string;
   drafts: Row[];
-  tickets: Row[];
 };
 export function AiAuditPanel() {
   const [page, setPage] = useState(0);
@@ -27,8 +26,7 @@ export function AiAuditPanel() {
       <h2>Theo dõi tư vấn AI</h2>
       <p>
         Đối chiếu công cụ đã dùng, nguồn tham khảo, báo giá, đơn được xác nhận
-        và yêu cầu chuyển quản lý. Nội dung hội thoại chỉ chuyển vào phiếu hỗ
-        trợ khi khách đồng ý.
+        qua hội thoại AI.
       </p>
       {q.isPending && <p>Đang tải…</p>}
       {q.isError && (
@@ -64,14 +62,6 @@ export function AiAuditPanel() {
               ) : (
                 `Hết hạn ${display(d.expires_at)}`
               )}
-            </p>
-          ))}
-          {a.tickets.map((t) => (
-            <p key={String(t.id)}>
-              <Link to="/admin/commerce?tab=tickets">
-                Yêu cầu hỗ trợ #{String(t.id)}
-              </Link>{" "}
-              · {display(t.status)}
             </p>
           ))}
         </article>

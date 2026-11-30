@@ -14,9 +14,7 @@ import org.springframework.security.authentication.UsernamePasswordAuthenticatio
 import org.springframework.security.config.annotation.method.configuration.EnableMethodSecurity;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.context.SecurityContextHolder;
-import vn.motoshop.document.Article;
 import vn.motoshop.dto.*;
-import vn.motoshop.mongo.ArticleRepository;
 import vn.motoshop.service.*;
 
 class AdminStage9Test {
@@ -25,15 +23,6 @@ class AdminStage9Test {
   @Configuration
   @EnableMethodSecurity
   static class Config {
-    @Bean
-    ArticleRepository articles() {
-      return mock(ArticleRepository.class);
-    }
-
-    @Bean
-    AdminArticleService service(ArticleRepository r) {
-      return new AdminArticleService(r);
-    }
 
     @Bean
     JdbcTemplate jdbc() {
@@ -73,62 +62,15 @@ class AdminStage9Test {
   }
 
   @Test
-  void customerCannotBypassControllerForArticleOrSales() {
+  void customerCannotBypassControllerForSales() {
     role("ROLE_CUSTOMER");
-    assertThatThrownBy(() -> context.getBean(AdminArticleService.class).get("id"))
-        .isInstanceOf(org.springframework.security.access.AccessDeniedException.class);
     assertThatThrownBy(
             () ->
                 context
                     .getBean(SalesDashboardService.class)
                     .get(Instant.now().minusSeconds(60), Instant.now()))
         .isInstanceOf(org.springframework.security.access.AccessDeniedException.class);
-    verifyNoInteractions(
-        context.getBean(ArticleRepository.class), context.getBean(JdbcTemplate.class));
-  }
-
-  @Test
-  void sellerAndInheritedAdminCanReadArticle() {
-    var repo = context.getBean(ArticleRepository.class);
-    var a = new Article();
-    a.setId("id");
-    a.setTitle("Demo");
-    when(repo.findById("id")).thenReturn(Optional.of(a));
-    for (String r : List.of("ROLE_ADMIN", "ROLE_ADMIN")) {
-      role(r);
-      assertThat(context.getBean(AdminArticleService.class).get("id").title()).isEqualTo("Demo");
-    }
-  }
-
-  @Test
-  void duplicateSlugIsRejectedBeforeWrite() {
-    role("ROLE_ADMIN");
-    var repo = context.getBean(ArticleRepository.class);
-    var a = new Article();
-    a.setId("old");
-    when(repo.findBySlug("taken")).thenReturn(Optional.of(a));
-    assertThatThrownBy(
-            () ->
-                context
-                    .getBean(AdminArticleService.class)
-                    .save(
-                        null, new ArticleRequest("taken", "Title", "ARTICLE", "Content", "ACTIVE")))
-        .isInstanceOf(vn.motoshop.exception.ApiException.class);
-    verify(repo, never()).save(any());
-  }
-
-  @Test
-  void archiveKeepsDocumentAndUsesArchivedState() {
-    role("ROLE_ADMIN");
-    var repo = context.getBean(ArticleRepository.class);
-    var a = new Article();
-    a.setId("id");
-    a.setStatus("ACTIVE");
-    when(repo.findById("id")).thenReturn(Optional.of(a));
-    context.getBean(AdminArticleService.class).archive("id");
-    assertThat(a.getStatus()).isEqualTo("ARCHIVED");
-    verify(repo).save(a);
-    verify(repo, never()).delete(any(Article.class));
+    verifyNoInteractions(context.getBean(JdbcTemplate.class));
   }
 
   @Test

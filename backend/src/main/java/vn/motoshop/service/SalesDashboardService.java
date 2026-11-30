@@ -26,12 +26,9 @@ public class SalesDashboardService {
             select to_char(ts AT TIME ZONE 'Asia/Ho_Chi_Minh','YYYY-MM-DD') as day,
               sum(amount) as amount
             from (
-              select collected_at as ts, amount from payment
+              select delivered_at as ts, total_amount as amount from orders where status='DONE'
               union all
-              select refunded_at as ts, -amount from refund
-              union all
-              select a.created_at as ts, case when a.payment_id is not null then -p.amount else r.amount end
-              from cash_adjustment a left join payment p on p.id=a.payment_id left join refund r on r.id=a.refund_id
+              select r.refunded_at as ts, -r.amount from refund r join orders o on o.id=r.order_id where r.voided=false and o.status='DONE'
             ) cash where ts>=? and ts<?
             group by day order by day
             """,

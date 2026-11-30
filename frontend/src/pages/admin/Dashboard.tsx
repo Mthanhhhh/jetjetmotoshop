@@ -44,7 +44,7 @@ export default function Dashboard() {
       <section>
         <h2>Bán hàng</h2>
         <p>
-          Tiền mặt đã thu trừ tiền đã hoàn, theo ngày thực hiện phiếu thu và
+          Doanh thu đơn đã hoàn tất trừ tiền hoàn, theo ngày hoàn tất đơn và
           phiếu hoàn theo giờ Việt Nam.
         </p>
         {q.isPending ? (
@@ -58,7 +58,7 @@ export default function Dashboard() {
           <>
             <div className="admin-metrics">
               <div className="card">
-                <span>Doanh thu mô phỏng đã xác nhận</span>
+                <span>Doanh thu đã xác nhận</span>
                 <strong>
                   {money(q.data.revenue.reduce((s, r) => s + r.amount, 0))}
                 </strong>
@@ -72,7 +72,7 @@ export default function Dashboard() {
             </div>
             <div className="admin-charts">
               <Bars
-                title="Doanh thu mô phỏng theo ngày tạo đơn"
+                title="Doanh thu theo ngày tạo đơn"
                 rows={q.data.revenue.map((r) => ({
                   label: r.day,
                   value: r.amount,

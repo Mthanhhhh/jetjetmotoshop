@@ -105,7 +105,7 @@ export function DraftCard({ draft: d }: { draft: Draft }) {
                 checkout: {
                   requestId: d.id,
                   orderType: "RETAIL",
-                  paymentMethod: "COD",
+                  paymentMethod: "CASH",
                   customerName: f.get("name"),
                   phone: f.get("phone"),
                   address:
