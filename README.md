@@ -2,13 +2,15 @@
 
 Hệ thống bán xe máy và phụ kiện: Spring Boot, React/Vite, PostgreSQL + pgvector và MongoDB. **Docker chỉ chạy hai database; backend chạy bằng IntelliJ/Maven, frontend chạy bằng Node.js.**
 
+Xem [cấu trúc dự án và dữ liệu được lưu riêng](docs/CAU-TRUC-PROJECT.md). Bộ ảnh gốc và công cụ cào không thuộc quy trình chạy ứng dụng.
+
 ## Nội dung
 
 - `backend/`: API, phân quyền khách hàng/admin, đơn hàng, kho xe vật lý, thu/hoàn tiền mặt, bảo hành, khuyến mãi, AI và kiểm thử.
 - `frontend/`: giao diện khách hàng và quản lý.
 - `backend/docs/`: phân tích nghiệp vụ, sơ đồ lớp và database.
-- `data/catalog/`: 442 sản phẩm tham khảo nguồn công khai, biến thể, nguồn ảnh, công cụ nhập dữ liệu và báo cáo kiểm tra.
-- `data/catalog/images/`: bộ ảnh đang được sử dụng. Các ảnh cào thử không sử dụng không được đưa vào repository.
+- `data/starter/`: bộ JSON khởi tạo 442 sản phẩm, 1.390 biến thể, bài viết và ánh xạ ảnh Cloudinary.
+- `data/sources/`: thông tin nguồn sản phẩm và ảnh. Bộ ảnh gốc, công cụ cào và dữ liệu trung gian đã tách khỏi repository; không cần để chạy ứng dụng.
 
 ## Chuẩn bị sau khi clone
 
@@ -21,11 +23,11 @@ Hệ thống bán xe máy và phụ kiện: Spring Boot, React/Vite, PostgreSQL 
 
 Backend mặc định cổng 8080; PostgreSQL Docker ở 5433, MongoDB Docker ở 27018. Các cổng database chỉ mở trên `127.0.0.1`. Nếu cổng bận, truyền `-PostgresPort`, `-MongoPort`, `-BackendPort`, `-FrontendPort` trong lần chạy Setup đầu. Không đổi tham số trên một môi trường đã có dữ liệu để mong tự chuyển database.
 
-Xem [hướng dẫn database và khởi tạo](docs/CAI-DAT-VA-DU-LIEU.md), `HUONG-DAN-CHAY-INTELLIJ.txt` và tài liệu nghiệp vụ trong `backend/docs/`. Các công cụ Python ở `data/catalog/scripts/` phục vụ thu thập/biên soạn dữ liệu, không thuộc quy trình chạy lần đầu.
+Xem [hướng dẫn database và khởi tạo](docs/CAI-DAT-VA-DU-LIEU.md), `HUONG-DAN-CHAY-INTELLIJ.txt` và tài liệu nghiệp vụ trong `backend/docs/`. Không cần Python, công cụ cào hoặc bộ ảnh gốc để chạy lần đầu.
 
 ## Dữ liệu và cấu hình riêng
 
-Ảnh được tải và phục vụ qua Cloudinary. Cấu hình các biến `CLOUDINARY_*` trong `.env`, mở `/admin/media` để chuyển bộ ảnh gốc và đồng bộ đường dẫn trong PostgreSQL/MongoDB. Xem [hướng dẫn Cloudinary](backend/docs/CLOUDINARY.md) về upload ảnh sản phẩm, ảnh đánh giá, bản tối ưu và cách tiếp tục khi gián đoạn.
+Ảnh được phục vụ qua URL Cloudinary có sẵn trong bộ khởi tạo. Để upload ảnh mới, cấu hình các biến `CLOUDINARY_*` trong `.env` và dùng biểu mẫu ảnh sản phẩm/đánh giá. Chức năng chuyển ảnh cục bộ tại `/admin/media` chỉ dành cho dữ liệu cũ khi đã khôi phục bộ ảnh từ bản lưu ngoài repository. Xem [hướng dẫn Cloudinary](backend/docs/CLOUDINARY.md) về upload ảnh sản phẩm, ảnh đánh giá, bản tối ưu và cách tiếp tục khi gián đoạn.
 
 Repository không chứa `.env`, mật khẩu tài khoản cục bộ, API key, thư mục `.runtime`, database dump, `node_modules` hay kết quả build. **Hai database mới được tạo trên máy người nhận**, dùng volume Docker riêng. Bộ dữ liệu `data/starter/` là dữ liệu khởi tạo có thể công khai, không phải bản sao tài khoản, giỏ hàng, chat hoặc giao dịch của tác giả.
 
@@ -35,7 +37,7 @@ Lần khởi động sau giữ nguyên dữ liệu. Dừng hai database bằng `
 
 Nếu `.env` cũ không dùng Docker đã tồn tại, Setup từ chối ghi đè. Bản native cũ trên máy tác giả vẫn có thể dùng các script hiện tại; để thử phương án mới, dùng thư mục riêng và cổng riêng.
 
-Ảnh và thông tin sản phẩm có nguồn tham khảo tại `data/catalog/SOURCES.csv`, `IMAGE_SOURCES.csv`, `images.json` và các báo cáo xử lý ảnh. Nguồn ảnh thuộc các chủ sở hữu tương ứng. Tồn kho, số khung/số máy `LOCALTEST` và giao dịch kiểm thử là dữ liệu mô phỏng phục vụ bài tập.
+Ảnh và thông tin sản phẩm có nguồn tham khảo tại `data/sources/SOURCES.csv`, `data/sources/IMAGE_SOURCES.csv` và trường nguồn trong bộ JSON khởi tạo. Nguồn ảnh thuộc các chủ sở hữu tương ứng. Tồn kho, số khung/số máy `LOCALTEST` và giao dịch kiểm thử là dữ liệu mô phỏng phục vụ bài tập.
 
 ## Kiểm tra
 

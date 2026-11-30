@@ -51,4 +51,4 @@ Khởi tạo không tạo khách hàng thật, đơn hàng thật, chat, trackin
 
 README và script dành cho Windows đã được chuẩn bị theo dự án hiện tại. Máy mới vẫn phải có Docker Desktop/JDK/Node và mạng cho lần tải đầu. Không khẳng định chạy được trên mọi hệ điều hành chỉ vì có Docker; backend/frontend và script vẫn chạy trên host.
 
-`tools/verify-clean-install.mjs` kiểm tra một bản sao sạch từ mã nguồn làm việc, loại `.env`, `.runtime`, `node_modules` và kết quả build. Không chạy Git clone vì người dùng yêu cầu chưa thao tác Git. Các file mới phải được nhóm đưa vào repo sau thì người khác mới nhận được chúng.
+`tools/verify-clean-install.mjs` kiểm tra một bản sao sạch từ mã nguồn làm việc, loại `.env`, `.runtime`, `node_modules` và kết quả build. Bản thử chỉ sao chép các file cần chạy, không chứa bộ ảnh gốc hoặc công cụ cào đã lưu ngoài repository. Các file khởi tạo và cấu hình đã có trên GitHub.

@@ -19,13 +19,15 @@ Upload trả về đường dẫn HTTPS thật. Khi thiếu cấu hình hoặc n
 
 Quá trình chuyển chỉ quét manifest đang dùng, ảnh trình bày, ảnh upload cũ và các ảnh nội bộ được tham chiếu trong database. Không tải toàn bộ ảnh cào thử hoặc sao chép nguồn ảnh bên ngoài tùy ý. Cập nhật database có điều kiện để tránh ghi đè thay đổi đồng thời. Chạy lại hoàn tất các trường hợp xung đột. URL của phiên bản cũ được giữ trong ánh xạ khi file nội bộ thay đổi.
 
-## Bản tối ưu được người dùng chấp thuận
+## Ảnh gốc và công cụ lưu riêng
 
-Chạy `python data/catalog/scripts/optimize_cloudinary.py` (cần Pillow hỗ trợ WebP) trước khi chuyển lại bộ ảnh. Công cụ tạo bản WebP lossless cho file vượt 10 MB. Với ảnh vượt 25 triệu điểm ảnh, công cụ tạo thêm bản cạnh dài tối đa 3840 px, giữ tỷ lệ và alpha, rồi mã hóa WebP lossless. Ảnh gốc được giữ nguyên. Khi giảm kích thước, các điểm ảnh được lấy mẫu lại; không thể gọi bản 4K là giữ nguyên toàn bộ điểm ảnh gốc.
+Máy mới hiển thị ảnh bằng URL Cloudinary trong `data/starter/`; không cần tải hoặc xử lý lại ảnh gốc. Upload ảnh mới vẫn dùng SDK tại backend như bình thường.
 
-Bản tối ưu nằm trong `.runtime/cloudinary-optimized`, chỉ mục nằm trong `.runtime/cloudinary-overrides.json`. Backend kiểm tra checksum cả ảnh gốc lẫn bản tối ưu trước khi dùng, vẫn giữ khóa đường dẫn cũ để cập nhật đúng ảnh. Công cụ kiểm tra lại điểm ảnh giải mã WebP so với ảnh đưa vào bộ mã hóa và ghi báo cáo `.runtime/cloudinary-optimization-report.json`. Không dùng AI vẽ lại ảnh, không sửa logo, màu hoặc phông.
+Bộ ảnh gốc, manifest, script Python tối ưu và báo cáo chuyển ảnh đã được đưa ra ngoài repository. Bản lưu trên máy tác giả nằm dưới `T:/docs`, giữ cấu trúc đường dẫn để có thể phục hồi khi cần. Không cần Python trong quy trình cài đặt dự án.
 
-Thư mục `.runtime` không được đưa lên Git. Trên máy mới, chạy lại công cụ để tái tạo bản tối ưu nếu cần chuyển bộ ảnh gốc. Ảnh gốc và các bản phục vụ cục bộ được giữ làm bản dự phòng; xóa file gốc không phải một phần của tác vụ chuyển này.
+Chức năng chuyển ảnh cục bộ là công cụ hỗ trợ dữ liệu cũ, không phải bước khởi tạo. Khi cần chạy lại, khôi phục `data/catalog/images.json` cùng `data/catalog/images/` từ bản lưu; ảnh trình bày nằm trong `frontend/public/catalog-presentation/`. Nếu dùng lại bản tối ưu, phải phục hồi cả ảnh gốc, bản tối ưu và chỉ mục tương ứng để kiểm tra checksum. Không chép các bộ ảnh này vào Git.
+
+Các ảnh vượt giới hạn đã được xử lý bằng WebP lossless; ảnh vượt giới hạn điểm ảnh có bản tối đa 3840 px, giữ tỷ lệ và alpha. Bản gốc được lưu riêng. Đây là kết quả xử lý trước đây, không phải thao tác cần chạy mỗi lần khởi động.
 
 ## API
 
@@ -52,5 +54,4 @@ Upload có chữ ký qua SDK Cloudinary tại backend. API key/secret không tr�
 - Giao diện sau khi chuyển đã kiểm tra tại 1440 px và 390 px: ảnh trang chủ, banner, chi tiết sản phẩm và đổi màu xe dùng URL Cloudinary; không có lỗi JavaScript hoặc tràn ngang. Các ảnh BMW tách phông vẫn được chọn đúng sau khi URL gốc đổi.
 - Bộ kiểm thử backend gồm lượt đầy đủ và các lượt bổ sung: 278 kiểm thử đạt, 1 bỏ qua, 0 lỗi; frontend 42 kiểm thử đạt. Build và lint frontend đạt.
 
-Báo cáo máy đọc được: `data/catalog/cloudinary-verification.json`, `data/catalog/cloudinary-optimization-report.json` và `data/catalog/cloudinary-browser-verification.json`. Bản sao trước khi chuyển nằm trong `.runtime/backups/`, không đưa lên Git.
-
+Báo cáo máy đọc được `cloudinary-verification.json`, `cloudinary-optimization-report.json` và `cloudinary-browser-verification.json` được giữ trong bản lưu ngoài repository. Bản sao dữ liệu trước khi chuyển cũng được giữ riêng, không đưa lên Git.

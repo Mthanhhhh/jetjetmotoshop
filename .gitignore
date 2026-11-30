@@ -6,7 +6,8 @@ backend/target/
 frontend/node_modules/
 frontend/dist/
 frontend/.cache/
-data/catalog/raw/
+# Historical crawling tools and original photos are archived outside the project.
+data/catalog/
 backend/.idea/workspace.xml
 
 # Local credentials, generated files and installed tools.
@@ -20,10 +21,9 @@ backend/.idea/workspace.xml
 .taste-skill/
 frontend/taiKhoan.txt
 
-# Active catalog originals are explicitly added from images.json.
-# Keep one canonical copy; Sync-CatalogAssets.ps1 restores serving copies.
-data/catalog/images/
+# Optional legacy serving copies must not be committed when restored for migration.
 frontend/public/catalog/
+frontend/public/catalog-presentation/
 backend/src/main/resources/static/catalog/
 backend/src/main/resources/static/catalog-presentation/
 

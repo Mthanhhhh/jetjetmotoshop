@@ -1,6 +1,6 @@
 # Các luồng đã hoàn thiện
 
-Ngày đối soát: 27/11/2026. Chạy trực tiếp trên Windows/IntelliJ, PostgreSQL và MongoDB; không dùng Docker.
+Ngày đối soát nghiệp vụ: 27/11/2026. Cách triển khai hiện tại: backend chạy trên Windows/IntelliJ, frontend chạy bằng Node.js; PostgreSQL và MongoDB chạy trong Docker. Xem README để thiết lập.
 
 ## Quyền sử dụng
 

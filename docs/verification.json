@@ -116,5 +116,39 @@
       "stockDrifts": 0
     },
     "managedReviewDtoInOpenApi": true
+  },
+  "projectCleanup": {
+    "date": "2026-11-30",
+    "backend": {
+      "total": 284,
+      "passed": 283,
+      "skipped": 1,
+      "failures": 0,
+      "errors": 0
+    },
+    "frontend": {
+      "passed": 42,
+      "build": true,
+      "lint": true
+    },
+    "withoutArchivedOriginals": true,
+    "cleanInstallationPassed": true,
+    "cleanInstallationChecks": [
+      "Setup from a copy without .env, .runtime, node_modules or compiled backend",
+      "Flyway and full catalog initialization on empty PostgreSQL/MongoDB",
+      "Generated admin credentials authenticate",
+      "Catalog, MongoDB metadata and eight Cloudinary image URLs work without originals or private provider keys",
+      "Setup can run again without replacing configuration",
+      "Backend restart does not duplicate seed data",
+      "Frontend starts and proxies to the configured backend port"
+    ],
+    "catalog": {
+      "status": "DONE",
+      "products": 442,
+      "variants": 1390,
+      "stockDrifts": 0
+    },
+    "publicCloudinaryImageHeadsChecked": 8,
+    "gitHistoryRewritten": false
   }
 }

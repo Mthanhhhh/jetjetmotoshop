@@ -18,14 +18,16 @@ function copy(relative){
 }
 for(const f of ['Setup-Project.ps1','Start-Database.ps1','Stop-Database.ps1','Start-Backend.ps1','Stop-Backend.ps1','Start-Frontend.ps1','compose.yaml','.env.example','README.md','tools','docker','postman',...(resume?[]:['frontend'])])copy(f);
 for(const f of ['pom.xml','mvnw','mvnw.cmd','.mvn','src','.run'])copy('backend/'+f);
-copy('data/starter');copy('data/catalog/images.json');
-const manifest=JSON.parse(fs.readFileSync(path.join(root,'data/catalog/images.json'),'utf8'));
-for(const item of manifest){const relative=path.join('data/catalog/images',item.localPath.slice(9));const dest=path.join(stage,relative);fs.mkdirSync(path.dirname(dest),{recursive:true});try{fs.linkSync(path.join(root,relative),dest);}catch{fs.copyFileSync(path.join(root,relative),dest);}}
+copy('data/starter');
+assert(!fs.existsSync(path.join(stage,'data/catalog')), 'Clean installation must not depend on archived catalog originals');
 console.log('Clean project prepared:',stage);
 fs.mkdirSync(path.join(stage,'.runtime'),{recursive:true});
 function start(command,args,name,cwd=stage,extraEnv={}){
  const stream=fs.openSync(path.join(stage,'.runtime',name+'.log'),'a');
- const child=spawn(command,args,{cwd,windowsHide:true,detached:name.startsWith('backend')||name==='frontend',env:{...env,...extraEnv},stdio:['ignore',stream,stream]});fs.closeSync(stream);return child;
+ // Windows PowerShell can exit without running the script in a detached console.
+ // Redirected handles plus unref() below keep services independent of this runner.
+ const detached=process.platform!=='win32'&&(name.startsWith('backend')||name==='frontend');
+ const child=spawn(command,args,{cwd,windowsHide:true,detached,env:{...env,...extraEnv},stdio:['ignore',stream,stream]});fs.closeSync(stream);return child;
 }
 async function run(command,args,name,cwd=stage,extraEnv={}){
  const child=start(command,args,name,cwd,extraEnv);const code=await new Promise((resolve,reject)=>{child.on('error',reject);child.on('exit',resolve);});if(code!==0)throw new Error(name+' failed; see '+path.join(stage,'.runtime',name+'.log'));
@@ -42,7 +44,7 @@ try{
  backend=start(powershell,['-NoProfile','-ExecutionPolicy','Bypass','-File',path.join(stage,'Start-Backend.ps1')],'backend');
  const readyFile=path.join(stage,'.runtime/starter-ready.json');let ready;
  for(let n=0;n<240;n++){
-  if(backend.exitCode!==null)throw new Error('Backend exited before seed readiness; see backend.log');
+  if(backend.exitCode!==null)throw new Error('Backend exited before seed readiness (exit '+backend.exitCode+'); see backend.log');
   if(fs.existsSync(readyFile)&&fs.statSync(readyFile).mtimeMs>=readyAfter){ready=JSON.parse(fs.readFileSync(readyFile,'utf8'));break;}
   await delay(5000);
  }
@@ -53,7 +55,17 @@ try{
  report.checks.push('Generated admin credentials authenticate');
  assert.equal((await api('/products?size=1')).totalElements,442);
  const photo=await api('/products/honda-air-blade-160125');assert(photo.thumbnailUrl.startsWith('https://res.cloudinary.com/'));assert(photo.gallery.length);assert(photo.source?.url);
- assert.equal(Object.keys(await api('/media/urls')).length,1737);report.checks.push('Catalog, MongoDB metadata and Cloudinary images work without private provider keys');
+ const mediaUrls=await api('/media/urls');
+ assert.equal(Object.keys(mediaUrls).length,1737);
+ const presentation=Object.entries(mediaUrls).filter(([legacy])=>legacy.startsWith('/catalog-presentation/'));
+ assert.equal(presentation.length,7);
+ for(const url of [photo.thumbnailUrl,...presentation.map(([,url])=>url)]) {
+  assert(url.startsWith('https://res.cloudinary.com/'));
+  const response=await fetch(url,{method:'HEAD',signal:AbortSignal.timeout(30000)});
+  assert(response.ok,'Cloudinary image unavailable: '+response.status);
+  assert(response.headers.get('content-type')?.startsWith('image/'));
+ }
+ report.checks.push('Catalog, MongoDB metadata and eight Cloudinary image URLs work without originals or private provider keys');
  const seedBefore=JSON.stringify(await api('/admin/orders?size=1',token));
  await ps('Setup-Project.ps1',[],'setup-repeat');report.checks.push('Setup can run again without replacing configuration');
  await ps('Stop-Backend.ps1',[],'stop-backend');await delay(1500);
